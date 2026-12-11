@@ -5,6 +5,7 @@ import { REGISTRE } from '../content/registry';
 import { SUITE_SKILLS } from '../gen/suites';
 import { CODAGE_SKILLS } from '../gen/codage';
 import { COMPARAISON_SKILL } from '../gen/comparaison';
+import { ROTATION_SKILL } from '../gen/rotation';
 import { useCarnet } from '../engine/carnet';
 import { stockageEnMemoire } from '../engine/db';
 import { go, type Route } from '../lib/router';
@@ -217,6 +218,7 @@ function Recherche() {
     for (const [id, k] of Object.entries(CODAGE_SKILLS))
       c.push({ id: `g:${id}`, label: `Sprint · ${k.name}`, groupe: 'S’entraîner', hint: '90 S', mots: 'codage psychotechnique vitesse', run: () => (setMode('entrainer'), go('epreuves', { train: id })) });
     c.push({ id: 'g:barrage', label: 'Planche de barrage', groupe: 'S’entraîner', hint: 'GÉNÉRATEUR', mots: 'barrage attention psychotechnique', run: () => (setMode('entrainer'), go('epreuves', { train: 'barrage' })) });
+    c.push({ id: 'g:rotation', label: 'Rotation mentale', groupe: 'S’entraîner', hint: 'GÉNÉRATEUR', mots: 'rotation mentale spatial cubes miroir raisonnement', run: () => (setMode('entrainer'), go('epreuves', { train: ROTATION_SKILL })) });
     c.push({ id: 'g:comparaison', label: 'Sprint · Comparaison de chaînes', groupe: 'S’entraîner', hint: '60 S', mots: 'comparaison chaines identiques differentes attention psychotechnique', run: () => (setMode('entrainer'), go('epreuves', { train: COMPARAISON_SKILL })) });
     for (const a of REGISTRE.appareils.values())
       c.push({

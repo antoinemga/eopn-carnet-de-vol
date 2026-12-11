@@ -18,6 +18,8 @@ import { SuitesRun } from './Suites';
 import { CodageRun } from './Codage';
 import { BarrageRun } from './Barrage';
 import { ComparaisonRun } from './Comparaison';
+import { RotationRun } from './Rotation';
+import { ROTATION_SKILL, ROTATION_SKILLS } from '../gen/rotation';
 import { COMPARAISON_SKILL, COMPARAISON_SKILLS } from '../gen/comparaison';
 import { CODAGE_SKILLS, type CodageSkill } from '../gen/codage';
 import './calcul.css';
@@ -80,7 +82,7 @@ const nbItems = (c: string) => [...REGISTRE.items.values()].filter((i) => i.comp
 const competencesDe = (d: Dom) => [...REGISTRE.competences.values()].filter((c) => c.domaine === d && nbItems(c.id) > 0);
 const leconsDe = (d: Dom) => [...REGISTRE.lecons.values()].filter((l) => l.domaine === d).sort((a, b) => a.niveau - b.niveau);
 
-type Run = { kind: 'banque'; c: string[]; n?: number } | { kind: 'suites'; s: SuiteSkill[] } | { kind: 'codage'; s: CodageSkill } | { kind: 'barrage' } | { kind: 'comparaison' } | { kind: 'lecon'; id: string };
+type Run = { kind: 'banque'; c: string[]; n?: number } | { kind: 'suites'; s: SuiteSkill[] } | { kind: 'codage'; s: CodageSkill } | { kind: 'barrage' } | { kind: 'comparaison' } | { kind: 'rotation' } | { kind: 'lecon'; id: string };
 
 export function Epreuves() {
   const { mode } = useCarnet();
@@ -93,6 +95,7 @@ export function Epreuves() {
     if (t && t in CODAGE_SKILLS) return { kind: 'codage', s: t as CodageSkill };
     if (t === 'barrage') return { kind: 'barrage' };
     if (t === COMPARAISON_SKILL) return { kind: 'comparaison' };
+    if (t === ROTATION_SKILL) return { kind: 'rotation' };
     if (t && nbItems(t) > 0) return { kind: 'banque', c: [t], n: Math.min(10, nbItems(t)) };
     return null;
   });
@@ -102,6 +105,7 @@ export function Epreuves() {
   if (run?.kind === 'codage') return <CodageRun skill={run.s} route="epreuves" onExit={exit} />;
   if (run?.kind === 'barrage') return <BarrageRun route="epreuves" onExit={exit} />;
   if (run?.kind === 'comparaison') return <ComparaisonRun route="epreuves" onExit={exit} />;
+  if (run?.kind === 'rotation') return <RotationRun route="epreuves" onExit={exit} />;
   if (run?.kind === 'lecon') return <LeconRun id={run.id} route="epreuves" onExit={exit} />;
   const presentes = EPREUVES.filter((e) => leconsDe(e.dom).length > 0 || competencesDe(e.dom).length > 0 || GENERATEURS[e.dom] || (e.dom === 'culture-aae' && REGISTRE.unites.size > 0));
   return (
@@ -198,6 +202,7 @@ function Entrainer({ list, onRun }: { list: typeof EPREUVES; onRun: (r: Run) => 
     ...competencesDe(e.dom).map((c) => ({ id: c.id, name: c.nom })),
     ...(GENERATEURS[e.dom]?.skills ?? []).filter((s) => !REGISTRE.competences.has(s) || nbItems(s) === 0).map((s) => ({ id: s, name: SUITE_SKILLS[s].name })),
     ...(e.dom === 'psychotechnique' ? (Object.keys(CODAGE_SKILLS) as CodageSkill[]).filter((s) => nbItems(s) === 0).map((s) => ({ id: s, name: CODAGE_SKILLS[s].name })) : []),
+    ...(e.dom === 'raisonnement' && nbItems(ROTATION_SKILL) === 0 ? [{ id: ROTATION_SKILL, name: ROTATION_SKILLS[ROTATION_SKILL].name }] : []),
     ...(e.dom === 'psychotechnique' && nbItems(COMPARAISON_SKILL) === 0 ? [{ id: COMPARAISON_SKILL, name: COMPARAISON_SKILLS[COMPARAISON_SKILL].name }] : []),
   ]);
   const opts = all.filter((o, i) => all.findIndex((x) => x.id === o.id) === i);
@@ -213,7 +218,7 @@ function Entrainer({ list, onRun }: { list: typeof EPREUVES; onRun: (r: Run) => 
         <SkillTable
           etat={etats.banque}
           options={opts}
-          eopn={(id) => REGISTRE.competences.get(id)?.eopn.join(' · ') ?? SUITE_SKILLS[id as SuiteSkill]?.eopn.join(' · ') ?? CODAGE_SKILLS[id as CodageSkill]?.eopn.join(' · ') ?? COMPARAISON_SKILLS[id]?.eopn.join(' · ') ?? ''}
+          eopn={(id) => REGISTRE.competences.get(id)?.eopn.join(' · ') ?? SUITE_SKILLS[id as SuiteSkill]?.eopn.join(' · ') ?? CODAGE_SKILLS[id as CodageSkill]?.eopn.join(' · ') ?? COMPARAISON_SKILLS[id]?.eopn.join(' · ') ?? ROTATION_SKILLS[id]?.eopn.join(' · ') ?? ''}
         />
       </div>
     </>
@@ -258,6 +263,7 @@ function Lanceur({ e, k, onRun }: { e: (typeof EPREUVES)[number]; k: number; onR
           </div>
         </div>
       )}
+      {e.dom === 'raisonnement' && <RotationBloc onRun={onRun} />}
       {e.dom === 'psychotechnique' && <CodageBloc onRun={onRun} />}
       <ol className="howto ep-howto">
         {e.methode.map((m) => (
@@ -301,6 +307,23 @@ function QuiVoleOu() {
           {ouvert ? 'RÉDUIRE' : `VOIR LES ${cartes.length} BASES`}
         </button>
       )}
+    </div>
+  );
+}
+
+function RotationBloc({ onRun }: { onRun: (r: Run) => void }) {
+  const { etats } = useCarnet();
+  const e = Math.floor(etats.banque.skills[ROTATION_SKILL]?.echelon ?? 1);
+  return (
+    <div className="ep-block ep-gen">
+      <span className="mono muted ep-block-h">GÉNÉRATEUR · ROTATION MENTALE · ÉCH. {e}</span>
+      <p className="ep-gen-p">La même figure, seulement tournée, ou son miroir ? Formes planes puis assemblages de cubes en 3D. La correction fait tourner le modèle sous tes yeux.</p>
+      <div className="launch-row">
+        <button type="button" className="btn ghost" onClick={() => onRun({ kind: 'rotation' })}>
+          Lancer 10 figures
+          <Icon d={ICON_PATHS.fleche} size={20} width={2} />
+        </button>
+      </div>
     </div>
   );
 }
