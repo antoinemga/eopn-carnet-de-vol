@@ -9,7 +9,7 @@ export default defineConfig({
     react(),
     VitePWA({
       registerType: 'autoUpdate',
-      injectRegister: 'auto',
+      injectRegister: null, // enregistré dans main.tsx, hors cadre d'aperçu
       includeAssets: ['favicon.svg', 'icons/icon-180.png', 'img/*.webp'],
       manifest: {
         name: 'EOPN · Carnet de vol',

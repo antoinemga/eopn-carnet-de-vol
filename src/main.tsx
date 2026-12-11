@@ -11,3 +11,12 @@ createRoot(document.getElementById('root')!).render(
     <App />
   </StrictMode>,
 );
+
+// Hors ligne : le service worker n'est enregistré que dans l'application elle-même, jamais dans un cadre d'aperçu.
+if ('serviceWorker' in navigator && window.self === window.top && import.meta.env.PROD) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('./sw.js', { scope: './' }).catch(() => {
+      /* sans service worker, l'application marche quand même en ligne */
+    });
+  });
+}

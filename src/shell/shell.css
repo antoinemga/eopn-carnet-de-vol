@@ -25,7 +25,7 @@
 }
 .brand { display: flex; align-items: baseline; gap: 12px; text-decoration: none; color: var(--text); }
 .brand-name { font-weight: 500; font-size: 27px; letter-spacing: .01em; }
-.brand-sub { font-size: 10px; color: var(--muted); }
+.brand-sub { white-space: nowrap; font-size: 10px; color: var(--muted); }
 .nav { display: flex; height: 100%; }
 .navi {
   position: relative;
@@ -171,6 +171,11 @@
 .section-right { font-size: 12px; color: var(--muted); }
 
 .shell.focus .head { justify-content: space-between; }
+
+@media (max-width: 1320px) {
+  .foot-mid { display: none; }
+  .foot { grid-template-columns: 1fr 1fr; }
+}
 
 @media (max-width: 1180px) {
   .navi { padding: 0 12px; }
