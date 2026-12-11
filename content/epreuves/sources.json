@@ -50,6 +50,46 @@
    "publie": null,
    "consulte": "2026-12-11",
    "note": "Copie lue datée du 19/10/2026 : BA 188 Djibouti."
+  },
+  {
+   "id": "ep-fiche-metier-pilote-chasse",
+   "titre": "Pilote de chasse (fiche métier)",
+   "editeur": "Armée de l'Air et de l'Espace, site de recrutement devenir-aviateur.gouv.fr",
+   "url": "https://devenir-aviateur.gouv.fr/choisir-votre-metier/tous-nos-domaines-et-metiers/pilote-et-navigateur/pilote-de-chasse",
+   "type": "primaire",
+   "publie": null,
+   "consulte": "2026-12-10",
+   "note": "Lue le 10/12/2026 pour le référentiel EOPN : engagement de 10 ans, formation militaire initiale de 12 semaines à Salon-de-Provence, grilles de solde élève officier, aspirant, sous-lieutenant."
+  },
+  {
+   "id": "ep-bo-decision-350-cemaae-2025",
+   "titre": "Décision n° 350/ARM/CEMAAE du 12 juin 2025 portant création, dissolution et changements de rattachement",
+   "editeur": "Ministère des Armées, Bulletin officiel des armées n° 50 du 4 juillet 2025",
+   "url": "https://prod-site-internet-minarm-admin.cloud.defense.gouv.fr/sites/default/files/bulletin-officiel/D%C3%A9cision%20n%C2%B0%20350%20ARM%20CEMAAE%20du%2012%20juin%202025%20portant%20cr%C3%A9ation%2C%20dissolution%20et%20changements%20de%20rattachement.pdf",
+   "type": "primaire",
+   "publie": "2025-07-04",
+   "consulte": "2026-12-11",
+   "note": "Signée par le général d'armée aérienne Jérôme Bellanger, chef d'état-major de l'armée de l'Air et de l'Espace."
+  },
+  {
+   "id": "ep-wikipedia-en-aae",
+   "titre": "French Air and Space Force",
+   "editeur": "Wikipédia (anglais)",
+   "url": "https://en.wikipedia.org/wiki/French_Air_and_Space_Force",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-11",
+   "note": "Copie lue datée du 30/11/2026."
+  },
+  {
+   "id": "ep-wikipedia-en-grades-aae",
+   "titre": "Ranks in the French Air and Space Force",
+   "editeur": "Wikipédia (anglais)",
+   "url": "https://en.wikipedia.org/wiki/Ranks_in_the_French_Air_and_Space_Force",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-11",
+   "note": "Copie lue datée du 04/09/2026 ; les insignes n'y sont décrits qu'en images."
   }
  ]
 }

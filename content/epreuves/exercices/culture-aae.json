@@ -1,0 +1,568 @@
+{
+ "contenu": "eopn-contenu/1",
+ "competences": [
+  {
+   "id": "culture-aae",
+   "nom": "Culture AAE",
+   "domaine": "culture-aae",
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "description": "Grades, histoire, organisation de l'armée de l'Air et de l'Espace, utiles à l'épreuve de culture et aux entretiens."
+  },
+  {
+   "id": "culture-selection",
+   "nom": "Connaître sa sélection et sa formation",
+   "domaine": "culture-aae",
+   "eopn": [
+    "EOPN-017",
+    "EOPN-019"
+   ],
+   "description": "Ce qu'un candidat doit savoir de la sélection EOPN et de la formation qui suit, pour l'entretien."
+  }
+ ],
+ "items": [
+  {
+   "id": "cult-grades-officiers",
+   "format": "ordre",
+   "competence": "culture-aae",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 1,
+   "enonce": "Range les grades d'officier du plus bas au plus haut.",
+   "ordre": [
+    "Sous-lieutenant",
+    "Lieutenant",
+    "Capitaine",
+    "Commandant",
+    "Lieutenant-colonel",
+    "Colonel"
+   ],
+   "explication": "Officiers subalternes (sous-lieutenant, lieutenant, capitaine), puis supérieurs (commandant, lieutenant-colonel, colonel).",
+   "tempsCible": 20,
+   "sources": [
+    "ep-wikipedia-en-grades-aae"
+   ],
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "secondaire"
+   },
+   "pieges": []
+  },
+  {
+   "id": "cult-grades-generaux",
+   "format": "ordre",
+   "competence": "culture-aae",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 2,
+   "enonce": "Range les grades d'officier général du plus bas au plus haut.",
+   "ordre": [
+    "Général de brigade aérienne",
+    "Général de division aérienne",
+    "Général de corps aérien",
+    "Général d'armée aérienne"
+   ],
+   "explication": "Brigade, division, corps, armée : l'ordre des grandes unités, de la plus petite à la plus grande.",
+   "tempsCible": 20,
+   "sources": [
+    "ep-wikipedia-en-grades-aae"
+   ],
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "secondaire"
+   },
+   "pieges": []
+  },
+  {
+   "id": "cult-grades-sous-officiers",
+   "format": "ordre",
+   "competence": "culture-aae",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 2,
+   "enonce": "Range les grades de sous-officier du plus bas au plus haut.",
+   "ordre": [
+    "Sergent",
+    "Sergent-chef",
+    "Adjudant",
+    "Adjudant-chef",
+    "Major"
+   ],
+   "explication": "Dans l'armée de l'Air et de l'Espace, major est le plus haut grade de sous-officier.",
+   "tempsCible": 20,
+   "sources": [
+    "ep-wikipedia-en-grades-aae"
+   ],
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "secondaire"
+   },
+   "pieges": []
+  },
+  {
+   "id": "cult-grades-rang",
+   "format": "ordre",
+   "competence": "culture-aae",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 1,
+   "enonce": "Range les grades de militaire du rang du plus bas au plus haut.",
+   "ordre": [
+    "Aviateur de deuxième classe",
+    "Aviateur de première classe",
+    "Caporal",
+    "Caporal-chef"
+   ],
+   "explication": "Dans l'armée de l'Air et de l'Espace, le soldat s'appelle aviateur.",
+   "tempsCible": 20,
+   "sources": [
+    "ep-wikipedia-en-grades-aae"
+   ],
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "secondaire"
+   },
+   "pieges": []
+  },
+  {
+   "id": "sel-parcours-eopn",
+   "format": "ordre",
+   "competence": "culture-selection",
+   "eopn": [
+    "EOPN-019"
+   ],
+   "niveau": 1,
+   "enonce": "Range les étapes d'un EOPN admis, d'après les grilles de solde officielles.",
+   "ordre": [
+    "Élève officier",
+    "Aspirant",
+    "Sous-lieutenant"
+   ],
+   "explication": "La fiche métier officielle donne la solde dans cet ordre : élève officier (1 328 € net), aspirant (1 408 €), sous-lieutenant (2 636 €).",
+   "tempsCible": 20,
+   "sources": [
+    "ep-fiche-metier-pilote-chasse"
+   ],
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   },
+   "pieges": []
+  },
+  {
+   "id": "cult-q-major",
+   "format": "qcm",
+   "competence": "culture-aae",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 2,
+   "enonce": "Dans l'armée de l'Air et de l'Espace, « major » est…",
+   "explication": "Sous-officiers : sergent, sergent-chef, adjudant, adjudant-chef, major.",
+   "tempsCible": 15,
+   "choix": [
+    {
+     "texte": "le plus haut grade de sous-officier",
+     "juste": true
+    },
+    {
+     "texte": "un grade d'officier supérieur",
+     "juste": false,
+     "pourquoi": "Le premier grade d'officier supérieur est commandant.",
+     "piege": "grade-confusion"
+    },
+    {
+     "texte": "le grade qui suit capitaine",
+     "juste": false,
+     "pourquoi": "Après capitaine vient commandant.",
+     "piege": "grade-confusion"
+    },
+    {
+     "texte": "une fonction de médecin",
+     "juste": false,
+     "pourquoi": "Confusion avec le sens courant du mot ; ici c'est un grade."
+    }
+   ],
+   "pieges": [
+    "grade-confusion"
+   ],
+   "sources": [
+    "ep-wikipedia-en-grades-aae"
+   ],
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "secondaire"
+   }
+  },
+  {
+   "id": "cult-q-apres-capitaine",
+   "format": "qcm",
+   "competence": "culture-aae",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 1,
+   "enonce": "Quel grade vient juste après capitaine ?",
+   "explication": "Capitaine, commandant, lieutenant-colonel, colonel.",
+   "tempsCible": 15,
+   "choix": [
+    {
+     "texte": "Colonel",
+     "juste": false,
+     "pourquoi": "Deux grades plus haut."
+    },
+    {
+     "texte": "Commandant",
+     "juste": true
+    },
+    {
+     "texte": "Major",
+     "juste": false,
+     "pourquoi": "Major est un grade de sous-officier.",
+     "piege": "grade-confusion"
+    },
+    {
+     "texte": "Lieutenant-colonel",
+     "juste": false,
+     "pourquoi": "Il vient après commandant.",
+     "piege": "grade-confusion"
+    }
+   ],
+   "pieges": [
+    "grade-confusion"
+   ],
+   "sources": [
+    "ep-wikipedia-en-grades-aae"
+   ],
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "secondaire"
+   }
+  },
+  {
+   "id": "cult-q-1934",
+   "format": "qcm",
+   "competence": "culture-aae",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 2,
+   "enonce": "En quelle année l'armée de l'Air devient-elle une armée indépendante ?",
+   "explication": "Indépendance le 2 juillet 1934, d'après Wikipédia. Étapes : 1909 débuts, 1922 arme spéciale, 1934 armée, 2020 armée de l'Air et de l'Espace.",
+   "tempsCible": 15,
+   "choix": [
+    {
+     "texte": "1909",
+     "juste": false,
+     "pourquoi": "1909 : débuts de l'aéronautique militaire au sein de l'armée de Terre.",
+     "piege": "date-proche"
+    },
+    {
+     "texte": "1946",
+     "juste": false,
+     "pourquoi": "Aucun événement fondateur à cette date dans les sources retenues."
+    },
+    {
+     "texte": "1934",
+     "juste": true
+    },
+    {
+     "texte": "1922",
+     "juste": false,
+     "pourquoi": "1922 : l'aéronautique militaire devient une « arme » de l'armée de Terre, pas encore une armée.",
+     "piege": "date-proche"
+    }
+   ],
+   "pieges": [
+    "date-proche"
+   ],
+   "sources": [
+    "ep-wikipedia-en-aae"
+   ],
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "secondaire"
+   }
+  },
+  {
+   "id": "cult-q-2020-nom",
+   "format": "qcm",
+   "competence": "culture-aae",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 1,
+   "enonce": "Depuis quand l'armée de l'Air s'appelle-t-elle officiellement « armée de l'Air et de l'Espace » ?",
+   "explication": "Annonce le 13 juillet 2019, changement officiel le 24 juillet 2020, d'après Wikipédia.",
+   "tempsCible": 15,
+   "choix": [
+    {
+     "texte": "2024",
+     "juste": false,
+     "pourquoi": "Trop tard : le nouveau nom est officiel depuis 2020."
+    },
+    {
+     "texte": "2020",
+     "juste": true
+    },
+    {
+     "texte": "2009",
+     "juste": false,
+     "pourquoi": "Aucun changement de nom à cette date."
+    },
+    {
+     "texte": "2019",
+     "juste": false,
+     "pourquoi": "2019 : annonce par le président de la République (13 juillet) ; le changement officiel suit en 2020.",
+     "piege": "date-proche"
+    }
+   ],
+   "pieges": [
+    "date-proche"
+   ],
+   "sources": [
+    "ep-wikipedia-en-aae"
+   ],
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "secondaire"
+   }
+  },
+  {
+   "id": "cult-q-cemaae",
+   "format": "qcm",
+   "competence": "culture-aae",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 2,
+   "enonce": "Qui est le chef d'état-major de l'armée de l'Air et de l'Espace (décembre 2026) ?",
+   "explication": "Jérôme Bellanger signe comme CEMAAE la décision 350 du 12 juin 2025 ; Wikipédia le donne toujours en poste fin novembre 2026. À revérifier juste avant tes entretiens.",
+   "tempsCible": 15,
+   "choix": [
+    {
+     "texte": "Le ministre des Armées",
+     "juste": false,
+     "pourquoi": "Le ministre est un civil, membre du gouvernement ; le CEMAAE est un général.",
+     "piege": "organisation-confusion"
+    },
+    {
+     "texte": "Le commandant de l'École de l'air et de l'espace",
+     "juste": false,
+     "pourquoi": "Il commande l'école de Salon-de-Provence, pas l'armée de l'Air et de l'Espace.",
+     "piege": "organisation-confusion"
+    },
+    {
+     "texte": "Le chef d'état-major des armées",
+     "juste": false,
+     "pourquoi": "Le CEMA commande l'ensemble des armées ; chaque armée a son propre chef d'état-major.",
+     "piege": "organisation-confusion"
+    },
+    {
+     "texte": "Le général d'armée aérienne Jérôme Bellanger",
+     "juste": true
+    }
+   ],
+   "pieges": [
+    "organisation-confusion"
+   ],
+   "sources": [
+    "ep-bo-decision-350-cemaae-2025",
+    "ep-wikipedia-en-aae"
+   ],
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "secondaire"
+   }
+  },
+  {
+   "id": "sel-q-engagement",
+   "format": "qcm",
+   "competence": "culture-selection",
+   "eopn": [
+    "EOPN-017",
+    "EOPN-019"
+   ],
+   "niveau": 1,
+   "enonce": "Quelle durée d'engagement initial affichent les fiches de poste pilote ?",
+   "explication": "Engagement initial de 10 ans, renouvelable (fiche métier pilote de chasse).",
+   "tempsCible": 15,
+   "choix": [
+    {
+     "texte": "La durée de la formation seulement",
+     "juste": false,
+     "pourquoi": "L'engagement couvre la formation puis plusieurs années en unité : 10 ans au départ."
+    },
+    {
+     "texte": "10 ans",
+     "juste": true
+    },
+    {
+     "texte": "15 ans",
+     "juste": false,
+     "pourquoi": "Les fiches officielles affichent 10 ans, renouvelables."
+    },
+    {
+     "texte": "5 ans",
+     "juste": false,
+     "pourquoi": "Les fiches officielles affichent « Officier - 10 ans ».",
+     "piege": "info-non-verifiee"
+    }
+   ],
+   "pieges": [
+    "info-non-verifiee"
+   ],
+   "sources": [
+    "ep-fiche-metier-pilote-chasse"
+   ],
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  },
+  {
+   "id": "sel-q-fmi",
+   "format": "qcm",
+   "competence": "culture-selection",
+   "eopn": [
+    "EOPN-017",
+    "EOPN-019"
+   ],
+   "niveau": 1,
+   "enonce": "Où et combien de temps dure la formation militaire initiale d'un EOPN ?",
+   "explication": "Formation militaire initiale de 12 semaines à Salon-de-Provence (BA 701), puis environ 3 ans de formation professionnelle.",
+   "tempsCible": 15,
+   "choix": [
+    {
+     "texte": "12 semaines à l'École de l'air et de l'espace, à Salon-de-Provence",
+     "juste": true
+    },
+    {
+     "texte": "12 semaines à Tours",
+     "juste": false,
+     "pourquoi": "Tours (BA 705) accueille le CSSA, la semaine de sélection.",
+     "piege": "lieu-selection"
+    },
+    {
+     "texte": "1 an à Salon-de-Provence",
+     "juste": false,
+     "pourquoi": "La formation militaire initiale dure 12 semaines ; la formation professionnelle dure ensuite environ 3 ans."
+    },
+    {
+     "texte": "4 jours à Tours",
+     "juste": false,
+     "pourquoi": "4 jours, c'est la durée des tests au CSSA.",
+     "piege": "lieu-selection"
+    }
+   ],
+   "pieges": [
+    "lieu-selection"
+   ],
+   "sources": [
+    "ep-fiche-metier-pilote-chasse"
+   ],
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  },
+  {
+   "id": "sel-q-cssa",
+   "format": "qcm",
+   "competence": "culture-selection",
+   "eopn": [
+    "EOPN-017",
+    "EOPN-019"
+   ],
+   "niveau": 1,
+   "enonce": "Où se déroulent les 4 jours de tests spécifiques EOPN ?",
+   "explication": "Centre de sélection spécifique air (CSSA), BA 705 de Tours, 4 jours.",
+   "tempsCible": 15,
+   "choix": [
+    {
+     "texte": "Au CSSA, sur la base aérienne 705 de Tours",
+     "juste": true
+    },
+    {
+     "texte": "À l'École de l'air et de l'espace de Salon-de-Provence",
+     "juste": false,
+     "pourquoi": "Salon accueille la formation, après la sélection.",
+     "piege": "lieu-selection"
+    },
+    {
+     "texte": "Au CIRFA de son département",
+     "juste": false,
+     "pourquoi": "Le CIRFA accompagne le dossier, il n'organise pas les tests spécifiques.",
+     "piege": "lieu-selection"
+    },
+    {
+     "texte": "Dans un CEMPN",
+     "juste": false,
+     "pourquoi": "Le CEMPN fait l'expertise médicale du personnel navigant.",
+     "piege": "lieu-selection"
+    }
+   ],
+   "pieges": [
+    "lieu-selection"
+   ],
+   "sources": [
+    "devenir-aviateur-se-preparer-aux-tests"
+   ],
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  },
+  {
+   "id": "sel-q-palonnier-specialite",
+   "format": "qcm",
+   "competence": "culture-selection",
+   "eopn": [
+    "EOPN-009",
+    "EOPN-017"
+   ],
+   "niveau": 2,
+   "enonce": "D'après la page officielle, à quoi servent les résultats du test de contrôle palonnier ?",
+   "explication": "Le palonnier évalue la coordination jambes-stimuli visuels ; ses résultats définissent la spécialité.",
+   "tempsCible": 15,
+   "choix": [
+    {
+     "texte": "À mesurer l'endurance",
+     "juste": false,
+     "pourquoi": "L'endurance est mesurée par le Luc Léger."
+    },
+    {
+     "texte": "À définir la spécialité : pilote, navigateur et/ou pilote à distance",
+     "juste": true
+    },
+    {
+     "texte": "À choisir l'avion de la future carrière",
+     "juste": false,
+     "pourquoi": "La page ne dit rien de tel."
+    },
+    {
+     "texte": "À éliminer directement les candidats",
+     "juste": false,
+     "pourquoi": "Le test éliminatoire officiel est le SECPIL, pas le palonnier.",
+     "piege": "info-non-verifiee"
+    }
+   ],
+   "pieges": [
+    "info-non-verifiee"
+   ],
+   "sources": [
+    "devenir-aviateur-se-preparer-aux-tests"
+   ],
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  }
+ ]
+}
