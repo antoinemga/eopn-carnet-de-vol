@@ -1,0 +1,102 @@
+{
+ "contenu": "eopn-contenu/1",
+ "id": "lecon-espace-patrons",
+ "titre": "Patrons de cube et rotation : voir dans l'espace",
+ "domaine": "raisonnement",
+ "eopn": [
+  "EOPN-001",
+  "EOPN-010"
+ ],
+ "niveau": 1,
+ "dureeMin": 6,
+ "objectifs": [
+  "Trouver les faces opposées d'un patron en 5 secondes",
+  "Distinguer une forme tournée de son miroir"
+ ],
+ "prerequis": [],
+ "etapes": [
+  {
+   "type": "texte",
+   "texte": "Les tests TAMI-C évaluent officiellement le **raisonnement spatial**, et un test du CSSA la **visualisation spatiale** ; leurs questions ne sont pas publiées. Patrons de cube et rotation mentale sont des formats classiques pour l'entraîner.",
+   "sources": [
+    "devenir-aviateur-se-preparer-aux-tests"
+   ]
+  },
+  {
+   "type": "predis",
+   "question": "Sur un patron en croix, la face du haut de la colonne est opposée à…",
+   "choix": [
+    "la case juste en dessous",
+    "la case deux crans plus bas",
+    "un des bras de la croix"
+   ],
+   "revelation": "**La case deux crans plus bas.** Deux cases alignées, séparées par une seule case, sont opposées."
+  },
+  {
+   "type": "image",
+   "image": {
+    "fichier": "assets/espace/patron-croix.svg",
+    "alt": "Patron de cube en croix, faces A à F",
+    "auteur": "Fil Épreuves, dessin original",
+    "licence": "CC0 1.0",
+    "url": "https://github.com/antoinemga/eopn-carnet-de-vol/blob/main/content/epreuves/assets/espace/patron-croix.svg",
+    "largeur": 140,
+    "hauteur": 180
+   }
+  },
+  {
+   "type": "cartes-memoire",
+   "cartes": [
+    {
+     "recto": "Deux cases alignées séparées par une case",
+     "verso": "Faces opposées"
+    },
+    {
+     "recto": "Un bloc de 2 × 2 dans le patron",
+     "verso": "Ce n'est pas un patron de cube"
+    },
+    {
+     "recto": "Deux faces opposées",
+     "verso": "Jamais visibles ensemble sur une vue du cube"
+    },
+    {
+     "recto": "Forme et son miroir",
+     "verso": "Aucune rotation ne les superpose : suis un détail asymétrique"
+    }
+   ]
+  },
+  {
+   "type": "check",
+   "item": "esp-patron-croix-oppose-a"
+  },
+  {
+   "type": "check",
+   "item": "esp-patron-bloc-2x2"
+  },
+  {
+   "type": "check",
+   "item": "esp-rotation-f-miroir"
+  },
+  {
+   "type": "check",
+   "item": "esp-rotation-f-180"
+  },
+  {
+   "type": "resume",
+   "points": [
+    "Opposées : alignées, séparées par une case.",
+    "Bloc 2 × 2 : pas un cube.",
+    "Miroir ou rotation : suis un seul détail asymétrique."
+   ]
+  }
+ ],
+ "competences": [
+  "patrons-cube",
+  "rotation-mentale"
+ ],
+ "verifie": {
+  "date": "2026-12-11",
+  "par": "fil Épreuves",
+  "pointsOuverts": []
+ }
+}
