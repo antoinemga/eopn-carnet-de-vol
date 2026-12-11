@@ -487,7 +487,9 @@
    "designation": "EH 1/44 Solenzara",
    "type": "helicoptere",
    "base": "ba126",
-   "appareils": [],
+   "appareils": [
+    "sa330-puma"
+   ],
    "missions": [
     "Hélicoptères Puma en Corse."
    ],
@@ -503,7 +505,9 @@
    "designation": "EH 1/67 Pyrénées",
    "type": "helicoptere",
    "base": "ba120",
-   "appareils": [],
+   "appareils": [
+    "h225m-caracal"
+   ],
    "missions": [
     "Hélicoptères Caracal à Cazaux."
    ],
@@ -519,7 +523,9 @@
    "designation": "EH 3/67 Parisis",
    "type": "helicoptere",
    "base": "ba107",
-   "appareils": [],
+   "appareils": [
+    "as555-fennec"
+   ],
    "missions": [
     "Hélicoptères Fennec à Villacoublay."
    ],
