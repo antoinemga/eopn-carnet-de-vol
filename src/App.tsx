@@ -1,5 +1,6 @@
 import { CarnetProvider, useCarnet } from './engine/carnet';
-import { useRoute } from './lib/router';
+import { Fragment } from 'react';
+import { useNav, type Route } from './lib/router';
 import { Accueil } from './screens/Accueil';
 import { Calcul } from './screens/Calcul';
 import { Carnet } from './screens/Carnet';
@@ -13,8 +14,12 @@ import { Vol } from './screens/Vol';
 
 function Router() {
   const { ready } = useCarnet();
-  const route = useRoute();
+  const { route, n } = useNav();
   if (!ready) return <div className="boot serif">EOPN</div>;
+  return <Fragment key={n}>{ecran(route)}</Fragment>;
+}
+
+function ecran(route: Route) {
   switch (route) {
     case 'vol':
       return <Vol />;

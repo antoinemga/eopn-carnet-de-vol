@@ -6,6 +6,7 @@ import { CARTE_ALL, CARTE_SKILLS, nomBase, type CarteSkill } from '../gen/carte'
 import { BASES, type BaseAerienne } from '../geo/carte-data';
 import { KM_PAR_NM, distanceNm, rose, routeVraie } from '../geo/nav';
 import { fmtNum } from '../lib/day';
+import { UnitesListe, unitesDe } from '../components/Unites';
 import { Shell, SectionHead } from '../shell/Shell';
 import { Icon, ICON_PATHS } from '../shell/icons';
 import { FreeRun } from './FreeRun';
@@ -142,6 +143,12 @@ function Fiche({ base }: { base: BaseAerienne }) {
           <dd>{base.oaci}</dd>
         </div>
       </dl>
+      {unitesDe(base.id).length > 0 && (
+        <>
+          <span className="mono muted carte-sub">UNITÉS STATIONNÉES</span>
+          <UnitesListe base={base.id} detail={false} />
+        </>
+      )}
       <span className="mono muted carte-sub">BASES LES PLUS PROCHES</span>
       <ul className="carte-near">
         {near.map((n) => {

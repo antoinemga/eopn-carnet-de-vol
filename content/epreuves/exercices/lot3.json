@@ -1,0 +1,784 @@
+{
+ "contenu": "eopn-contenu/1",
+ "competences": [
+  {
+   "id": "patrons-cube",
+   "nom": "Patrons de cube",
+   "domaine": "raisonnement",
+   "eopn": [
+    "EOPN-001"
+   ],
+   "description": "Replier mentalement un patron : faces opposées, patrons valides, vues du cube."
+  },
+  {
+   "id": "rotation-mentale",
+   "nom": "Rotation mentale",
+   "domaine": "raisonnement",
+   "eopn": [
+    "EOPN-001",
+    "EOPN-010"
+   ],
+   "description": "Distinguer une forme tournée de son image dans un miroir."
+  },
+  {
+   "id": "structuration",
+   "nom": "Structuration et priorités",
+   "domaine": "psychotechnique",
+   "eopn": [
+    "EOPN-014"
+   ],
+   "description": "Classer vite des informations en appliquant des règles de priorité et leurs exceptions."
+  },
+  {
+   "id": "groupe-methode",
+   "nom": "Méthode de l'épreuve de groupe",
+   "domaine": "oral",
+   "eopn": [
+    "EOPN-016"
+   ],
+   "description": "Faire avancer un groupe vers une solution dans le temps : méthode, écoute, argumentation, conclusion."
+  },
+  {
+   "id": "barrage",
+   "nom": "Barrage",
+   "domaine": "psychotechnique",
+   "eopn": [
+    "EOPN-001"
+   ],
+   "description": "Repérer toutes les cibles parmi des leurres, vite et sans fausse alarme."
+  }
+ ],
+ "items": [
+  {
+   "id": "esp-patron-croix-oppose-a",
+   "format": "qcm",
+   "competence": "patrons-cube",
+   "eopn": [
+    "EOPN-001"
+   ],
+   "niveau": 1,
+   "enonce": "Une fois le patron replié en cube, quelle face est opposée à A ?",
+   "explication": "Deux cases alignées et séparées par une seule case sont opposées : A et C, B et D. Les bras E et F sont opposés entre eux.",
+   "tempsCible": 10,
+   "choix": [
+    {
+     "texte": "F",
+     "juste": false,
+     "pourquoi": "Même raison que E, de l'autre côté.",
+     "piege": "patron-voisine"
+    },
+    {
+     "texte": "C",
+     "juste": true
+    },
+    {
+     "texte": "B",
+     "juste": false,
+     "pourquoi": "B touche A sur le patron : elles seront voisines sur le cube.",
+     "piege": "patron-voisine"
+    },
+    {
+     "texte": "E",
+     "juste": false,
+     "pourquoi": "E touche B, qui touche A : sur le cube, E et A partagent une arête.",
+     "piege": "patron-voisine"
+    }
+   ],
+   "pieges": [
+    "patron-voisine"
+   ],
+   "media": [
+    {
+     "image": {
+      "fichier": "assets/espace/patron-croix.svg",
+      "alt": "Patron de cube, faces A à F",
+      "auteur": "Fil Épreuves, dessin original",
+      "licence": "CC0 1.0",
+      "url": "https://github.com/antoinemga/eopn-carnet-de-vol/blob/main/content/epreuves/assets/espace/patron-croix.svg",
+      "largeur": 140,
+      "hauteur": 180
+     }
+    }
+   ]
+  },
+  {
+   "id": "esp-patron-croix-oppose-e",
+   "format": "qcm",
+   "competence": "patrons-cube",
+   "eopn": [
+    "EOPN-001"
+   ],
+   "niveau": 1,
+   "enonce": "Sur le même patron, quelle face est opposée à E ?",
+   "explication": "E et F sont alignés de part et d'autre de B, séparés par une seule case : ils sont opposés.",
+   "tempsCible": 10,
+   "choix": [
+    {
+     "texte": "F",
+     "juste": true
+    },
+    {
+     "texte": "D",
+     "juste": false,
+     "pourquoi": "D sera voisine de E une fois la colonne repliée.",
+     "piege": "patron-voisine"
+    },
+    {
+     "texte": "B",
+     "juste": false,
+     "pourquoi": "E est collée à B.",
+     "piege": "patron-voisine"
+    },
+    {
+     "texte": "A",
+     "juste": false,
+     "pourquoi": "A et E se touchent par un coin du patron et partagent une arête sur le cube.",
+     "piege": "patron-voisine"
+    }
+   ],
+   "pieges": [
+    "patron-voisine"
+   ],
+   "media": [
+    {
+     "image": {
+      "fichier": "assets/espace/patron-croix.svg",
+      "alt": "Patron de cube, faces A à F",
+      "auteur": "Fil Épreuves, dessin original",
+      "licence": "CC0 1.0",
+      "url": "https://github.com/antoinemga/eopn-carnet-de-vol/blob/main/content/epreuves/assets/espace/patron-croix.svg",
+      "largeur": 140,
+      "hauteur": 180
+     }
+    }
+   ]
+  },
+  {
+   "id": "esp-patron-escalier-oppose-a",
+   "format": "qcm",
+   "competence": "patrons-cube",
+   "eopn": [
+    "EOPN-001"
+   ],
+   "niveau": 2,
+   "enonce": "Une fois ce patron en escalier replié, quelle face est opposée à A ?",
+   "explication": "Pliage vérifié par simulation : A est opposée à D, B à E, C à F. Dans un escalier, les faces opposées sont décalées de trois cases.",
+   "tempsCible": 15,
+   "choix": [
+    {
+     "texte": "B",
+     "juste": false,
+     "pourquoi": "B touche A.",
+     "piege": "patron-voisine"
+    },
+    {
+     "texte": "D",
+     "juste": true
+    },
+    {
+     "texte": "F",
+     "juste": false,
+     "pourquoi": "F est opposée à C.",
+     "piege": "patron-voisine"
+    },
+    {
+     "texte": "C",
+     "juste": false,
+     "pourquoi": "C touche B à angle droit : il sera voisin de A.",
+     "piege": "patron-voisine"
+    }
+   ],
+   "pieges": [
+    "patron-voisine"
+   ],
+   "media": [
+    {
+     "image": {
+      "fichier": "assets/espace/patron-escalier.svg",
+      "alt": "Patron de cube, faces A à F",
+      "auteur": "Fil Épreuves, dessin original",
+      "licence": "CC0 1.0",
+      "url": "https://github.com/antoinemga/eopn-carnet-de-vol/blob/main/content/epreuves/assets/espace/patron-escalier.svg",
+      "largeur": 180,
+      "hauteur": 140
+     }
+    }
+   ]
+  },
+  {
+   "id": "esp-patron-bloc-2x2",
+   "format": "vrai-faux",
+   "competence": "patrons-cube",
+   "eopn": [
+    "EOPN-001"
+   ],
+   "niveau": 1,
+   "enonce": "Ces six cases forment un patron de cube.",
+   "reponse": false,
+   "justification": "Un patron de cube ne contient jamais de bloc de 2 cases sur 2 : deux faces se superposeraient au pliage.",
+   "explication": "Règle éclair : bloc 2×2 = pas un cube.",
+   "media": [
+    {
+     "image": {
+      "fichier": "assets/espace/patron-bloc-2x2.svg",
+      "alt": "Six cases dont un bloc de deux sur deux",
+      "auteur": "Fil Épreuves, dessin original",
+      "licence": "CC0 1.0",
+      "url": "https://github.com/antoinemga/eopn-carnet-de-vol/blob/main/content/epreuves/assets/espace/patron-bloc-2x2.svg",
+      "largeur": 180,
+      "hauteur": 100
+     }
+    }
+   ],
+   "tempsCible": 10,
+   "pieges": [
+    "patron-invalide"
+   ]
+  },
+  {
+   "id": "esp-patron-pont",
+   "format": "vrai-faux",
+   "competence": "patrons-cube",
+   "eopn": [
+    "EOPN-001"
+   ],
+   "niveau": 3,
+   "enonce": "Ces six cases forment un patron de cube.",
+   "reponse": false,
+   "justification": "Au pliage, les deux cases des extrémités du pont viennent sur la même face : il manque une face et deux se superposent (vérifié par simulation).",
+   "explication": "Replie case par case à partir du centre et suis où arrive chaque case.",
+   "media": [
+    {
+     "image": {
+      "fichier": "assets/espace/patron-pont.svg",
+      "alt": "Six cases en forme de pont",
+      "auteur": "Fil Épreuves, dessin original",
+      "licence": "CC0 1.0",
+      "url": "https://github.com/antoinemga/eopn-carnet-de-vol/blob/main/content/epreuves/assets/espace/patron-pont.svg",
+      "largeur": 180,
+      "hauteur": 100
+     }
+    }
+   ],
+   "tempsCible": 20,
+   "pieges": [
+    "patron-invalide"
+   ]
+  },
+  {
+   "id": "esp-rotation-f-miroir",
+   "format": "vrai-faux",
+   "competence": "rotation-mentale",
+   "eopn": [
+    "EOPN-001",
+    "EOPN-010"
+   ],
+   "niveau": 1,
+   "enonce": "La forme de droite est la forme de gauche, seulement tournée.",
+   "reponse": false,
+   "justification": "C'est son image dans un miroir : aucune rotation ne la superpose au modèle.",
+   "explication": "Suis un détail asymétrique : ici la case isolée du haut est à droite sur le modèle et à gauche sur l'autre, sans qu'une rotation l'explique.",
+   "media": [
+    {
+     "image": {
+      "fichier": "assets/espace/forme-f.svg",
+      "alt": "Forme de cinq cases en F",
+      "auteur": "Fil Épreuves, dessin original",
+      "licence": "CC0 1.0",
+      "url": "https://github.com/antoinemga/eopn-carnet-de-vol/blob/main/content/epreuves/assets/espace/forme-f.svg",
+      "largeur": 140,
+      "hauteur": 140
+     }
+    },
+    {
+     "image": {
+      "fichier": "assets/espace/forme-f-miroir.svg",
+      "alt": "Forme comparée",
+      "auteur": "Fil Épreuves, dessin original",
+      "licence": "CC0 1.0",
+      "url": "https://github.com/antoinemga/eopn-carnet-de-vol/blob/main/content/epreuves/assets/espace/forme-f-miroir.svg",
+      "largeur": 140,
+      "hauteur": 140
+     }
+    }
+   ],
+   "tempsCible": 10,
+   "pieges": [
+    "rotation-miroir"
+   ]
+  },
+  {
+   "id": "esp-rotation-f-180",
+   "format": "vrai-faux",
+   "competence": "rotation-mentale",
+   "eopn": [
+    "EOPN-001",
+    "EOPN-010"
+   ],
+   "niveau": 1,
+   "enonce": "La forme de droite est la forme de gauche, seulement tournée.",
+   "reponse": true,
+   "justification": "Elle est tournée d'un demi-tour (180°).",
+   "explication": "Fais tourner le modèle de deux quarts de tour : la case isolée du haut passe en bas.",
+   "media": [
+    {
+     "image": {
+      "fichier": "assets/espace/forme-f.svg",
+      "alt": "Forme de cinq cases en F",
+      "auteur": "Fil Épreuves, dessin original",
+      "licence": "CC0 1.0",
+      "url": "https://github.com/antoinemga/eopn-carnet-de-vol/blob/main/content/epreuves/assets/espace/forme-f.svg",
+      "largeur": 140,
+      "hauteur": 140
+     }
+    },
+    {
+     "image": {
+      "fichier": "assets/espace/forme-f-180.svg",
+      "alt": "Forme comparée",
+      "auteur": "Fil Épreuves, dessin original",
+      "licence": "CC0 1.0",
+      "url": "https://github.com/antoinemga/eopn-carnet-de-vol/blob/main/content/epreuves/assets/espace/forme-f-180.svg",
+      "largeur": 140,
+      "hauteur": 140
+     }
+    }
+   ],
+   "tempsCible": 10,
+   "pieges": [
+    "rotation-miroir"
+   ]
+  },
+  {
+   "id": "str-prioritaire-1",
+   "format": "qcm",
+   "competence": "structuration",
+   "eopn": [
+    "EOPN-014"
+   ],
+   "niveau": 1,
+   "enonce": "Règles : 1. hostile avant inconnu avant ami. 2. À rang égal, le plus proche d'abord.\nQuel contact traiter en premier ?\n**W** : ami, 10 NM, s'approche\n**X** : inconnu, 20 NM, s'approche\n**Y** : hostile, 35 NM, s'approche\n**Z** : hostile, 15 NM, s'approche",
+   "explication": "Applique la règle 1 (hostiles : Y et Z), puis la règle 2 pour les départager : Z, à 15 NM.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "W",
+     "juste": false,
+     "pourquoi": "W est le plus proche mais ami : la règle 1 passe avant la distance.",
+     "piege": "structuration-regle"
+    },
+    {
+     "texte": "Y",
+     "juste": false,
+     "pourquoi": "Y est hostile aussi, mais plus loin (35 NM contre 15).",
+     "piege": "structuration-distance"
+    },
+    {
+     "texte": "Z",
+     "juste": true
+    },
+    {
+     "texte": "X",
+     "juste": false,
+     "pourquoi": "Inconnu : passe après les hostiles.",
+     "piege": "structuration-regle"
+    }
+   ],
+   "pieges": [
+    "structuration-distance",
+    "structuration-regle"
+   ]
+  },
+  {
+   "id": "str-classement-1",
+   "format": "ordre",
+   "competence": "structuration",
+   "eopn": [
+    "EOPN-014"
+   ],
+   "niveau": 2,
+   "enonce": "Règles : 1. hostile avant inconnu avant ami. 2. À rang égal, le plus proche d'abord.\nClasse les contacts du plus prioritaire au moins prioritaire.\n**W** : ami, 10 NM, s'approche\n**X** : inconnu, 20 NM, s'approche\n**Y** : hostile, 35 NM, s'approche\n**Z** : hostile, 15 NM, s'approche",
+   "ordre": [
+    "**Z** : hostile, 15 NM, s'approche",
+    "**Y** : hostile, 35 NM, s'approche",
+    "**X** : inconnu, 20 NM, s'approche",
+    "**W** : ami, 10 NM, s'approche"
+   ],
+   "explication": "Hostiles d'abord (Z 15 NM, Y 35 NM), puis l'inconnu X, puis l'ami W.",
+   "tempsCible": 40,
+   "pieges": [
+    "structuration-distance"
+   ]
+  },
+  {
+   "id": "str-classement-eloigne",
+   "format": "ordre",
+   "competence": "structuration",
+   "eopn": [
+    "EOPN-014"
+   ],
+   "niveau": 3,
+   "enonce": "Règles : 1. hostile avant inconnu avant ami. 2. À rang égal, le plus proche d'abord. 3. Un contact qui s'éloigne recule d'un rang.\nClasse les contacts du plus prioritaire au moins prioritaire.\n**A** : hostile, 30 NM, s'approche\n**B** : hostile, 10 NM, s'éloigne\n**C** : inconnu, 20 NM, s'approche\n**D** : ami, 6 NM, s'approche",
+   "ordre": [
+    "**A** : hostile, 30 NM, s'approche",
+    "**B** : hostile, 10 NM, s'éloigne",
+    "**C** : inconnu, 20 NM, s'approche",
+    "**D** : ami, 6 NM, s'approche"
+   ],
+   "explication": "B est hostile mais s'éloigne : il recule au rang « inconnu », où il passe avant C car il est plus proche (10 NM contre 20). A reste seul au premier rang.",
+   "tempsCible": 50,
+   "pieges": [
+    "structuration-eloigne",
+    "structuration-distance"
+   ]
+  },
+  {
+   "id": "str-classement-exception",
+   "format": "ordre",
+   "competence": "structuration",
+   "eopn": [
+    "EOPN-014"
+   ],
+   "niveau": 4,
+   "enonce": "Règles : 1. hostile avant inconnu avant ami. 2. À rang égal, le plus proche d'abord. 3. Un contact qui s'éloigne recule d'un rang. 4. Exception : tout contact à moins de 5 NM passe en tête.\nClasse les contacts du plus prioritaire au moins prioritaire.\n**A** : inconnu, 30 NM, s'approche\n**B** : hostile, 40 NM, s'éloigne\n**C** : ami, 12 NM, s'approche\n**D** : inconnu, 4 NM, s'éloigne\n**E** : hostile, 25 NM, s'approche\n**F** : inconnu, 18 NM, s'approche",
+   "ordre": [
+    "**D** : inconnu, 4 NM, s'éloigne",
+    "**E** : hostile, 25 NM, s'approche",
+    "**F** : inconnu, 18 NM, s'approche",
+    "**A** : inconnu, 30 NM, s'approche",
+    "**B** : hostile, 40 NM, s'éloigne",
+    "**C** : ami, 12 NM, s'approche"
+   ],
+   "explication": "D d'abord (moins de 5 NM, règle 4). Puis E, seul hostile qui s'approche. Au rang « inconnu » : F (18 NM), A (30 NM), B (hostile qui s'éloigne, 40 NM). C, ami, en dernier.",
+   "tempsCible": 60,
+   "pieges": [
+    "structuration-eloigne",
+    "structuration-exception",
+    "structuration-distance"
+   ]
+  },
+  {
+   "id": "str-temps-arrivee",
+   "format": "qcm",
+   "competence": "structuration",
+   "eopn": [
+    "EOPN-014",
+    "EOPN-012"
+   ],
+   "niveau": 5,
+   "enonce": "Règle : à rang égal, le contact qui arrive le plus tôt passe d'abord (temps = distance ÷ vitesse × 60, en minutes).\n**P** : inconnu, 30 NM, 360 kt. **Q** : inconnu, 20 NM, 120 kt. Lequel traiter d'abord ?",
+   "explication": "P : 30 ÷ 360 × 60 = 5 min. Q : 20 ÷ 120 × 60 = 10 min. Raisonner en temps, pas en distance.",
+   "tempsCible": 30,
+   "choix": [
+    {
+     "texte": "P, qui arrive dans 5 minutes",
+     "juste": true
+    },
+    {
+     "texte": "Q, qui est plus proche",
+     "juste": false,
+     "pourquoi": "Q est plus proche, mais arrive dans 10 minutes (20 ÷ 120 × 60).",
+     "piege": "structuration-temps"
+    },
+    {
+     "texte": "Q, qui arrive dans 6 minutes",
+     "juste": false,
+     "pourquoi": "Erreur de calcul : 20 ÷ 120 × 60 = 10 minutes.",
+     "piege": "structuration-temps"
+    },
+    {
+     "texte": "Les deux en même temps",
+     "juste": false,
+     "pourquoi": "5 minutes contre 10 : ils ne sont pas à égalité.",
+     "piege": "structuration-temps"
+    }
+   ],
+   "pieges": [
+    "structuration-temps"
+   ]
+  },
+  {
+   "id": "grp-premiere-minute",
+   "format": "qcm",
+   "competence": "groupe-methode",
+   "eopn": [
+    "EOPN-016"
+   ],
+   "niveau": 1,
+   "enonce": "L'épreuve commence. Que faire dans la première minute ?",
+   "explication": "Méthode d'entraînement (pas une grille officielle) : comprendre la consigne, fixer le temps, proposer une méthode, puis seulement chercher la solution.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "Proposer de relire ensemble la consigne et le temps, puis une méthode",
+     "juste": true
+    },
+    {
+     "texte": "Proposer un vote immédiat",
+     "juste": false,
+     "pourquoi": "Voter avant d'avoir compris le problème ne résout rien.",
+     "piege": "groupe-precipitation"
+    },
+    {
+     "texte": "Attendre de voir qui prend la parole",
+     "juste": false,
+     "pourquoi": "Observer un peu est utile, mais une minute de silence te rend invisible.",
+     "piege": "groupe-effacement"
+    },
+    {
+     "texte": "Donner tout de suite ta solution",
+     "juste": false,
+     "pourquoi": "Sans méthode partagée, le groupe se disperse et ta solution paraît imposée.",
+     "piege": "groupe-imposer"
+    }
+   ],
+   "pieges": [
+    "groupe-imposer",
+    "groupe-effacement",
+    "groupe-precipitation"
+   ]
+  },
+  {
+   "id": "grp-monopolise",
+   "format": "qcm",
+   "competence": "groupe-methode",
+   "eopn": [
+    "EOPN-016"
+   ],
+   "niveau": 2,
+   "enonce": "Un candidat monopolise la parole depuis plusieurs minutes. Que faire ?",
+   "explication": "Reformuler montre l'écoute ; redonner la parole sert le groupe. Les deux se voient.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "Le signaler à l'examinateur",
+     "juste": false,
+     "pourquoi": "L'épreuve consiste à résoudre le problème en groupe : c'est au groupe de se réguler."
+    },
+    {
+     "texte": "Reformuler son idée en une phrase, puis inviter ceux qui n'ont pas parlé",
+     "juste": true
+    },
+    {
+     "texte": "Le laisser faire pour éviter le conflit",
+     "juste": false,
+     "pourquoi": "Le groupe perd du temps et toi de la visibilité.",
+     "piege": "groupe-effacement"
+    },
+    {
+     "texte": "Le couper sèchement",
+     "juste": false,
+     "pourquoi": "Tu règles le problème mais tu montres de l'agressivité.",
+     "piege": "groupe-imposer"
+    }
+   ],
+   "pieges": [
+    "groupe-imposer",
+    "groupe-effacement"
+   ]
+  },
+  {
+   "id": "grp-desaccord",
+   "format": "qcm",
+   "competence": "groupe-methode",
+   "eopn": [
+    "EOPN-016"
+   ],
+   "niveau": 2,
+   "enonce": "Le groupe penche pour une solution que tu crois fausse. Que faire ?",
+   "explication": "Argumenter avec un fait, puis jouer collectif : c'est ce qu'on attend d'un équipier comme d'un officier.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "Exposer un argument factuel une fois, clairement, puis accepter la décision du groupe",
+     "juste": true
+    },
+    {
+     "texte": "Rallier la majorité sans rien dire de tes doutes",
+     "juste": false,
+     "pourquoi": "Même problème : ton argument ne sera jamais entendu.",
+     "piege": "groupe-effacement"
+    },
+    {
+     "texte": "Te taire",
+     "juste": false,
+     "pourquoi": "Ne pas dire ce que tu crois juste, c'est priver le groupe d'une information.",
+     "piege": "groupe-effacement"
+    },
+    {
+     "texte": "Insister jusqu'à ce qu'ils changent d'avis",
+     "juste": false,
+     "pourquoi": "S'obstiner bloque le groupe.",
+     "piege": "groupe-imposer"
+    }
+   ],
+   "pieges": [
+    "groupe-imposer",
+    "groupe-effacement"
+   ]
+  },
+  {
+   "id": "grp-temps",
+   "format": "qcm",
+   "competence": "groupe-methode",
+   "eopn": [
+    "EOPN-016"
+   ],
+   "niveau": 1,
+   "enonce": "Il reste 3 minutes et le groupe n'a pas conclu. Que faire ?",
+   "explication": "Gardien du temps : le rôle qu'il est utile de prendre si personne ne le prend.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "Laisser le temps s'écouler",
+     "juste": false,
+     "pourquoi": "Un groupe sans conclusion n'a pas résolu le problème.",
+     "piege": "groupe-effacement"
+    },
+    {
+     "texte": "Rouvrir le débat sur un point de détail",
+     "juste": false,
+     "pourquoi": "Il faut conclure ; un détail peut rester en réserve.",
+     "piege": "groupe-precipitation"
+    },
+    {
+     "texte": "Proposer de figer la meilleure solution actuelle et de la formuler ensemble",
+     "juste": true
+    },
+    {
+     "texte": "Annoncer ta propre conclusion sans consulter",
+     "juste": false,
+     "pourquoi": "Conclure seul n'est pas conclure en groupe.",
+     "piege": "groupe-imposer"
+    }
+   ],
+   "pieges": [
+    "groupe-precipitation",
+    "groupe-effacement",
+    "groupe-imposer"
+   ]
+  },
+  {
+   "id": "grp-role-utile",
+   "format": "qcm",
+   "competence": "groupe-methode",
+   "eopn": [
+    "EOPN-016"
+   ],
+   "niveau": 1,
+   "enonce": "Quel rôle peut-on prendre utilement si personne ne le fait ?",
+   "explication": "Ces rôles servent le groupe et rendent ta contribution visible sans écraser personne.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "Chef qui distribue la parole à sa guise",
+     "juste": false,
+     "pourquoi": "Se proclamer chef braque le groupe.",
+     "piege": "groupe-imposer"
+    },
+    {
+     "texte": "Gardien du temps ou secrétaire qui résume les idées",
+     "juste": true
+    },
+    {
+     "texte": "Observateur silencieux",
+     "juste": false,
+     "pourquoi": "Le jury ne peut pas évaluer ce qu'il ne voit pas.",
+     "piege": "groupe-effacement"
+    },
+    {
+     "texte": "Avocat du diable sur chaque proposition",
+     "juste": false,
+     "pourquoi": "Critiquer tout ralentit le groupe sans l'aider."
+    }
+   ],
+   "pieges": [
+    "groupe-imposer",
+    "groupe-effacement"
+   ]
+  },
+  {
+   "id": "grp-oral-methode",
+   "format": "oral",
+   "competence": "groupe-methode",
+   "eopn": [
+    "EOPN-016"
+   ],
+   "niveau": 2,
+   "enonce": "Ton groupe de 5 doit classer 10 objets par ordre d'utilité après un atterrissage forcé en montagne. Tu as 1 minute pour proposer au groupe une méthode de travail.",
+   "preparationS": 30,
+   "paroleS": 60,
+   "criteres": [
+    "Rappel de la consigne et du temps",
+    "Étapes claires",
+    "Rôles proposés (temps, synthèse)",
+    "Ton qui invite, sans imposer"
+   ],
+   "attendus": [
+    "Relire la consigne et fixer une heure de fin",
+    "Un tour de table rapide des priorités de chacun",
+    "Des critères de choix (survie, signalement, abri)",
+    "Une conclusion commune à formuler 2 minutes avant la fin"
+   ],
+   "explication": "La page officielle dit seulement qu'il s'agit de résoudre un problème en groupe, à 4 candidats au moins. Le scénario est un exercice d'entraînement.",
+   "tempsCible": 90,
+   "pieges": [],
+   "sources": [
+    "devenir-aviateur-se-preparer-aux-tests"
+   ],
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  },
+  {
+   "id": "bar-k-1",
+   "format": "nombre",
+   "competence": "barrage",
+   "eopn": [
+    "EOPN-001"
+   ],
+   "niveau": 1,
+   "enonce": "Combien de K dans cette ligne ?\nO C K S U K O C S K",
+   "reponse": 3,
+   "tolerance": 0,
+   "explication": "K en 3e, 6e et 10e position. Balaye de gauche à droite sans revenir en arrière.",
+   "tempsCible": 10,
+   "pieges": []
+  },
+  {
+   "id": "bar-bd-1",
+   "format": "nombre",
+   "competence": "barrage",
+   "eopn": [
+    "EOPN-001"
+   ],
+   "niveau": 3,
+   "enonce": "Combien de b et de d minuscules dans cette ligne ?\np b q d B b p d q D",
+   "reponse": 4,
+   "tolerance": 0,
+   "explication": "b en 2e et 6e, d en 4e et 8e. B et D majuscules sont des leurres.",
+   "tempsCible": 14,
+   "pieges": [
+    "barrage-miroir"
+   ]
+  },
+  {
+   "id": "bar-regle-1",
+   "format": "nombre",
+   "competence": "barrage",
+   "eopn": [
+    "EOPN-001"
+   ],
+   "niveau": 5,
+   "enonce": "Combien de chiffres pairs placés juste après une voyelle ?\nA 4 K 6 E 3 O 8 U 2",
+   "reponse": 3,
+   "tolerance": 0,
+   "explication": "4 (après A), 8 (après O), 2 (après U). 6 suit K, une consonne.",
+   "tempsCible": 18,
+   "pieges": [
+    "barrage-regle"
+   ]
+  }
+ ]
+}

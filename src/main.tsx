@@ -1,6 +1,9 @@
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 import './theme/global.css';
+import '../design/stark/tokens.css';
+import '../design/stark/stark.css';
+import './theme/stark-app.css';
 import { applyTheme } from './theme/tokens';
 import { App } from './App';
 

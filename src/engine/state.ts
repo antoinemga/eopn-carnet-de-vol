@@ -30,6 +30,12 @@ function applyTentative(etat: Etat, t: Tentative, jour: string): void {
   sk.n += 1;
   sk.recent = [...sk.recent, t.resultat].slice(-20);
   sk.dernierJour = jour;
+  if (t.sprint) {
+    // Sprint : un seul résumé ; l'échelon monte ou descend d'un demi-cran selon les seuils du générateur, et rien ne part en révision.
+    if (t.resultat === 'juste') sk.justes += 1;
+    if (!t.revision) sk.echelon = Math.max(1, Math.min(5, sk.echelon + (t.sprint.monte ? 0.5 : t.sprint.descend ? -0.5 : 0)));
+    return;
+  }
   if (t.resultat === 'juste') {
     sk.justes += 1;
     sk.temps = [...sk.temps, t.tempsMs].slice(-20);

@@ -1,0 +1,520 @@
+{
+ "contenu": "eopn-contenu/1",
+ "competences": [
+  {
+   "id": "oral-entretien",
+   "nom": "Entretiens de sélection",
+   "domaine": "oral",
+   "eopn": [
+    "EOPN-017",
+    "EOPN-018",
+    "EOPN-019"
+   ],
+   "description": "Répondre à voix haute, au chrono, de façon structurée, sincère et concrète, aux questions d'un jury."
+  }
+ ],
+ "items": [
+  {
+   "id": "oral-presentation-5min",
+   "format": "oral",
+   "competence": "oral-entretien",
+   "eopn": [
+    "EOPN-019",
+    "EOPN-017"
+   ],
+   "niveau": 2,
+   "enonce": "Présentez-vous.",
+   "preparationS": 60,
+   "paroleS": 300,
+   "criteres": [
+    "Structure claire : idée, exemple, conclusion",
+    "Un exemple concret et personnel",
+    "Durée tenue sans précipitation",
+    "Réponse sincère, pas récitée",
+    "Lien avec le métier d'officier pilote"
+   ],
+   "attendus": [
+    "Parcours en 3 étapes, sans réciter un CV",
+    "Ce qui vous a amené à l'aéronautique et au militaire",
+    "Ce que vous avez fait pour vous préparer",
+    "Une conclusion tournée vers le métier d'officier pilote"
+   ],
+   "explication": "La page officielle décrit, pour l'entretien de motivation, une présentation d'environ 5 minutes suivie de questions. Prépare un fil, pas un texte.",
+   "tempsCible": 360,
+   "pieges": [],
+   "attention": "Ne récite pas : un jury coupe vite un texte appris.",
+   "sources": [
+    "devenir-aviateur-se-preparer-aux-tests",
+    "ep-fiche-metier-pilote-chasse"
+   ],
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  },
+  {
+   "id": "oral-pourquoi-pilote",
+   "format": "oral",
+   "competence": "oral-entretien",
+   "eopn": [
+    "EOPN-017",
+    "EOPN-019"
+   ],
+   "niveau": 1,
+   "enonce": "Pourquoi voulez-vous devenir pilote ?",
+   "preparationS": 30,
+   "paroleS": 90,
+   "criteres": [
+    "Structure claire : idée, exemple, conclusion",
+    "Un exemple concret et personnel",
+    "Durée tenue sans précipitation",
+    "Réponse sincère, pas récitée",
+    "Lien avec le métier d'officier pilote"
+   ],
+   "attendus": [
+    "Une origine personnelle et datée de la motivation",
+    "Ce que vous savez concrètement du métier",
+    "Pourquoi pilote militaire, pas seulement pilote"
+   ],
+   "explication": "Le jury de deux PN évalue la motivation et l'aptitude au métier (page officielle).",
+   "tempsCible": 120,
+   "pieges": [],
+   "sources": [
+    "devenir-aviateur-se-preparer-aux-tests"
+   ],
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  },
+  {
+   "id": "oral-pourquoi-aae",
+   "format": "oral",
+   "competence": "oral-entretien",
+   "eopn": [
+    "EOPN-017"
+   ],
+   "niveau": 2,
+   "enonce": "Pourquoi l'armée de l'Air et de l'Espace plutôt que l'aviation civile ?",
+   "preparationS": 30,
+   "paroleS": 90,
+   "criteres": [
+    "Structure claire : idée, exemple, conclusion",
+    "Un exemple concret et personnel",
+    "Durée tenue sans précipitation",
+    "Réponse sincère, pas récitée",
+    "Lien avec le métier d'officier pilote"
+   ],
+   "attendus": [
+    "La dimension de service et de défense",
+    "L'état d'officier : commander, décider",
+    "Une connaissance précise des missions de l'AAE",
+    "Pas de dénigrement de l'aviation civile"
+   ],
+   "explication": "Montre que tu choisis un métier d'officier, pas seulement un accès au pilotage.",
+   "tempsCible": 120,
+   "pieges": []
+  },
+  {
+   "id": "oral-formation-apres",
+   "format": "oral",
+   "competence": "oral-entretien",
+   "eopn": [
+    "EOPN-017",
+    "EOPN-019"
+   ],
+   "niveau": 2,
+   "enonce": "Que savez-vous de la formation qui suit la sélection ?",
+   "preparationS": 30,
+   "paroleS": 90,
+   "criteres": [
+    "Structure claire : idée, exemple, conclusion",
+    "Un exemple concret et personnel",
+    "Durée tenue sans précipitation",
+    "Réponse sincère, pas récitée",
+    "Lien avec le métier d'officier pilote"
+   ],
+   "attendus": [
+    "12 semaines de formation militaire initiale à Salon-de-Provence",
+    "Environ 3 ans de formation professionnelle, rémunérée",
+    "Engagement initial de 10 ans",
+    "Ce qui vous attire ou vous inquiète dans ce parcours"
+   ],
+   "explication": "Faits officiels à connaître par cœur (fiche métier).",
+   "tempsCible": 120,
+   "pieges": [],
+   "sources": [
+    "ep-fiche-metier-pilote-chasse"
+   ],
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  },
+  {
+   "id": "oral-si-pas-pilote",
+   "format": "oral",
+   "competence": "oral-entretien",
+   "eopn": [
+    "EOPN-017",
+    "EOPN-018"
+   ],
+   "niveau": 3,
+   "enonce": "Que ferez-vous si vous n'êtes pas retenu dans la spécialité pilote ?",
+   "preparationS": 30,
+   "paroleS": 90,
+   "criteres": [
+    "Structure claire : idée, exemple, conclusion",
+    "Un exemple concret et personnel",
+    "Durée tenue sans précipitation",
+    "Réponse sincère, pas récitée",
+    "Lien avec le métier d'officier pilote"
+   ],
+   "attendus": [
+    "Connaître les autres spécialités : navigateur, pilote à distance",
+    "Une réponse honnête, ni désespérée ni désinvolte",
+    "Un plan concret dans les deux cas"
+   ],
+   "explication": "Les résultats du palonnier définissent la spécialité (pilote, navigateur et/ou pilote à distance) : la question est réaliste.",
+   "tempsCible": 120,
+   "pieges": [],
+   "sources": [
+    "devenir-aviateur-se-preparer-aux-tests"
+   ],
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  },
+  {
+   "id": "oral-echec",
+   "format": "oral",
+   "competence": "oral-entretien",
+   "eopn": [
+    "EOPN-018",
+    "EOPN-017"
+   ],
+   "niveau": 2,
+   "enonce": "Parlez-moi d'un échec et de ce que vous en avez appris.",
+   "preparationS": 45,
+   "paroleS": 120,
+   "criteres": [
+    "Structure claire : idée, exemple, conclusion",
+    "Un exemple concret et personnel",
+    "Durée tenue sans précipitation",
+    "Réponse sincère, pas récitée",
+    "Lien avec le métier d'officier pilote"
+   ],
+   "attendus": [
+    "Un vrai échec, assumé",
+    "Ce que vous avez fait ensuite (action)",
+    "Ce que vous faites différemment aujourd'hui"
+   ],
+   "explication": "Méthode d'entraînement : situation, action, résultat, leçon. Le jury cherche la capacité à progresser, pas un échec déguisé en qualité.",
+   "tempsCible": 165,
+   "pieges": []
+  },
+  {
+   "id": "oral-equipe-pression",
+   "format": "oral",
+   "competence": "oral-entretien",
+   "eopn": [
+    "EOPN-017",
+    "EOPN-018"
+   ],
+   "niveau": 2,
+   "enonce": "Racontez une situation où vous avez dû travailler en équipe sous pression.",
+   "preparationS": 45,
+   "paroleS": 120,
+   "criteres": [
+    "Structure claire : idée, exemple, conclusion",
+    "Un exemple concret et personnel",
+    "Durée tenue sans précipitation",
+    "Réponse sincère, pas récitée",
+    "Lien avec le métier d'officier pilote"
+   ],
+   "attendus": [
+    "Contexte bref",
+    "Votre rôle précis",
+    "Ce que vous avez fait pour le groupe",
+    "Le résultat et ce que vous en retenez"
+   ],
+   "explication": "Un exemple vécu, daté, avec ton rôle exact. Évite les généralités (« je suis quelqu'un d'esprit d'équipe »).",
+   "tempsCible": 165,
+   "pieges": []
+  },
+  {
+   "id": "oral-qualites-defauts",
+   "format": "oral",
+   "competence": "oral-entretien",
+   "eopn": [
+    "EOPN-018"
+   ],
+   "niveau": 1,
+   "enonce": "Quelles sont vos qualités et vos défauts ?",
+   "preparationS": 30,
+   "paroleS": 90,
+   "criteres": [
+    "Structure claire : idée, exemple, conclusion",
+    "Un exemple concret et personnel",
+    "Durée tenue sans précipitation",
+    "Réponse sincère, pas récitée",
+    "Lien avec le métier d'officier pilote"
+   ],
+   "attendus": [
+    "Deux qualités prouvées par un fait",
+    "Un défaut réel",
+    "Ce que vous faites pour le corriger"
+   ],
+   "explication": "Un défaut déguisé (« je suis trop perfectionniste ») sonne faux. Choisis un vrai défaut qui n'est pas rédhibitoire pour un pilote, et montre ton plan.",
+   "tempsCible": 120,
+   "pieges": []
+  },
+  {
+   "id": "oral-australie",
+   "format": "oral",
+   "competence": "oral-entretien",
+   "eopn": [
+    "EOPN-018",
+    "EOPN-017"
+   ],
+   "niveau": 2,
+   "enonce": "Que vous a apporté votre séjour à l'étranger ?",
+   "preparationS": 30,
+   "paroleS": 90,
+   "criteres": [
+    "Structure claire : idée, exemple, conclusion",
+    "Un exemple concret et personnel",
+    "Durée tenue sans précipitation",
+    "Réponse sincère, pas récitée",
+    "Lien avec le métier d'officier pilote"
+   ],
+   "attendus": [
+    "Une situation précise vécue là-bas",
+    "Ce qu'elle a changé chez vous",
+    "Le lien avec la vie militaire (adaptation, autonomie, anglais)"
+   ],
+   "explication": "Une expérience à l'étranger se raconte par un fait, pas par une liste d'adjectifs.",
+   "tempsCible": 120,
+   "pieges": []
+  },
+  {
+   "id": "oral-ordre-incompris",
+   "format": "oral",
+   "competence": "oral-entretien",
+   "eopn": [
+    "EOPN-017"
+   ],
+   "niveau": 3,
+   "enonce": "Comment réagiriez-vous à un ordre que vous ne comprenez pas ?",
+   "preparationS": 30,
+   "paroleS": 90,
+   "criteres": [
+    "Structure claire : idée, exemple, conclusion",
+    "Un exemple concret et personnel",
+    "Durée tenue sans précipitation",
+    "Réponse sincère, pas récitée",
+    "Lien avec le métier d'officier pilote"
+   ],
+   "attendus": [
+    "Exécuter ce qui est légal et sûr",
+    "Demander une précision au bon moment",
+    "Distinguer incompréhension et désaccord"
+   ],
+   "explication": "Le jury teste ton rapport à la discipline et ton jugement. Une réponse nuancée vaut mieux qu'un « j'obéis » ou un « je refuse ».",
+   "tempsCible": 120,
+   "pieges": []
+  },
+  {
+   "id": "oral-officier",
+   "format": "oral",
+   "competence": "oral-entretien",
+   "eopn": [
+    "EOPN-017"
+   ],
+   "niveau": 2,
+   "enonce": "Qu'est-ce qu'un officier, selon vous ?",
+   "preparationS": 30,
+   "paroleS": 90,
+   "criteres": [
+    "Structure claire : idée, exemple, conclusion",
+    "Un exemple concret et personnel",
+    "Durée tenue sans précipitation",
+    "Réponse sincère, pas récitée",
+    "Lien avec le métier d'officier pilote"
+   ],
+   "attendus": [
+    "Commander et être responsable des autres",
+    "Exemplarité",
+    "Un exemple d'officier qui vous inspire, réel et connu de vous"
+   ],
+   "explication": "EOPN signifie élève officier du personnel navigant : tu postules d'abord pour être officier.",
+   "tempsCible": 120,
+   "pieges": []
+  },
+  {
+   "id": "oral-actualite",
+   "format": "oral",
+   "competence": "oral-entretien",
+   "eopn": [
+    "EOPN-017"
+   ],
+   "niveau": 3,
+   "enonce": "Citez une actualité récente de l'armée de l'Air et de l'Espace et expliquez son enjeu.",
+   "preparationS": 45,
+   "paroleS": 90,
+   "criteres": [
+    "Structure claire : idée, exemple, conclusion",
+    "Un exemple concret et personnel",
+    "Durée tenue sans précipitation",
+    "Réponse sincère, pas récitée",
+    "Lien avec le métier d'officier pilote"
+   ],
+   "attendus": [
+    "Un fait récent et daté",
+    "Sa source",
+    "L'enjeu expliqué simplement",
+    "Votre avis argumenté"
+   ],
+   "explication": "Prépare 3 actualités datées de moins de 3 mois, avec leur source. Une actualité approximative fait plus de mal qu'aucune.",
+   "tempsCible": 135,
+   "pieges": []
+  },
+  {
+   "id": "oral-stress",
+   "format": "oral",
+   "competence": "oral-entretien",
+   "eopn": [
+    "EOPN-018"
+   ],
+   "niveau": 2,
+   "enonce": "Comment gérez-vous le stress ? Donnez un exemple.",
+   "preparationS": 30,
+   "paroleS": 90,
+   "criteres": [
+    "Structure claire : idée, exemple, conclusion",
+    "Un exemple concret et personnel",
+    "Durée tenue sans précipitation",
+    "Réponse sincère, pas récitée",
+    "Lien avec le métier d'officier pilote"
+   ],
+   "attendus": [
+    "Un exemple réel de situation stressante",
+    "Ce que vous avez fait concrètement",
+    "Une méthode que vous utilisez réellement"
+   ],
+   "explication": "Le psychologue cherche la cohérence entre ce que tu dis et ce que tu as vécu.",
+   "tempsCible": 120,
+   "pieges": []
+  },
+  {
+   "id": "oral-desaccord-groupe",
+   "format": "oral",
+   "competence": "oral-entretien",
+   "eopn": [
+    "EOPN-018",
+    "EOPN-016"
+   ],
+   "niveau": 2,
+   "enonce": "Vous êtes en désaccord avec un camarade sur une décision de groupe. Que faites-vous ?",
+   "preparationS": 30,
+   "paroleS": 90,
+   "criteres": [
+    "Structure claire : idée, exemple, conclusion",
+    "Un exemple concret et personnel",
+    "Durée tenue sans précipitation",
+    "Réponse sincère, pas récitée",
+    "Lien avec le métier d'officier pilote"
+   ],
+   "attendus": [
+    "Écouter et reformuler son point de vue",
+    "Argumenter avec des faits",
+    "Accepter la décision du groupe ou du chef une fois prise"
+   ],
+   "explication": "C'est aussi l'attitude attendue dans l'épreuve de groupe : convaincre sans écraser.",
+   "tempsCible": 120,
+   "pieges": []
+  },
+  {
+   "id": "oral-pourquoi-vous",
+   "format": "oral",
+   "competence": "oral-entretien",
+   "eopn": [
+    "EOPN-017"
+   ],
+   "niveau": 3,
+   "enonce": "Pourquoi devrions-nous vous choisir plutôt qu'un autre candidat ?",
+   "preparationS": 30,
+   "paroleS": 90,
+   "criteres": [
+    "Structure claire : idée, exemple, conclusion",
+    "Un exemple concret et personnel",
+    "Durée tenue sans précipitation",
+    "Réponse sincère, pas récitée",
+    "Lien avec le métier d'officier pilote"
+   ],
+   "attendus": [
+    "Deux atouts prouvés par des faits",
+    "Une préparation sérieuse et mesurable",
+    "Pas de comparaison avec les autres candidats"
+   ],
+   "explication": "Réponds avec des preuves (heures de préparation, progrès mesurés), pas avec des adjectifs.",
+   "tempsCible": 120,
+   "pieges": []
+  },
+  {
+   "id": "oral-preparation",
+   "format": "oral",
+   "competence": "oral-entretien",
+   "eopn": [
+    "EOPN-019",
+    "EOPN-017"
+   ],
+   "niveau": 1,
+   "enonce": "Qu'avez-vous fait pour vous préparer à cette sélection ?",
+   "preparationS": 30,
+   "paroleS": 90,
+   "criteres": [
+    "Structure claire : idée, exemple, conclusion",
+    "Un exemple concret et personnel",
+    "Durée tenue sans précipitation",
+    "Réponse sincère, pas récitée",
+    "Lien avec le métier d'officier pilote"
+   ],
+   "attendus": [
+    "Des actions concrètes et datées",
+    "Les résultats obtenus",
+    "Ce qui vous reste à améliorer"
+   ],
+   "explication": "Ton carnet de vol dans l'appli est une preuve chiffrée de ta préparation : sers-t'en.",
+   "tempsCible": 120,
+   "pieges": []
+  },
+  {
+   "id": "oral-questions-jury",
+   "format": "oral",
+   "competence": "oral-entretien",
+   "eopn": [
+    "EOPN-017"
+   ],
+   "niveau": 1,
+   "enonce": "Avez-vous des questions pour le jury ?",
+   "preparationS": 15,
+   "paroleS": 60,
+   "criteres": [
+    "Structure claire : idée, exemple, conclusion",
+    "Un exemple concret et personnel",
+    "Durée tenue sans précipitation",
+    "Réponse sincère, pas récitée",
+    "Lien avec le métier d'officier pilote"
+   ],
+   "attendus": [
+    "Une ou deux questions préparées et sincères",
+    "Une question sur le métier, pas sur la solde ou les congés"
+   ],
+   "explication": "Avoir une vraie question montre l'intérêt ; « non » ferme la discussion.",
+   "tempsCible": 75,
+   "pieges": []
+  }
+ ]
+}

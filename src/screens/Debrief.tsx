@@ -17,6 +17,7 @@ import { REGISTRE } from '../content/registry';
 import { bonneReponse } from '../engine/banque';
 import { SUITE_SKILLS, lettre, makeSuiteItem, type SuiteSkill } from '../gen/suites';
 import { SuiteQuestion } from './Suites';
+import { CODAGE_SKILLS, type CodageSkill } from '../gen/codage';
 import { go } from '../lib/router';
 import { Shell, SectionHead } from '../shell/Shell';
 import { Icon, ICON_PATHS } from '../shell/icons';
@@ -42,6 +43,16 @@ function regen(t: Tentative): Regen {
   if (t.module === 'maths') {
     const it = makeMathItem(t.skill as MathSkill, t.echelon, t.seed);
     return { prompt: it.prompt, answer: it.answerText, why: it.why, skillName: SKILLS[t.skill as MathSkill]?.name ?? t.skill, carte: null };
+  }
+  if (t.sprint) {
+    const [, skill] = t.itemKey.split(':');
+    return {
+      prompt: `Sprint · échelon ${t.echelon}`,
+      answer: `${t.sprint.justes}/${t.sprint.tentes} justes · ${Math.round(t.sprint.debit)} par min`,
+      why: 'Débit et précision du sprint : le détail des confusions est affiché à la fin du sprint.',
+      skillName: CODAGE_SKILLS[skill as CodageSkill]?.name ?? t.skill,
+      carte: null,
+    };
   }
   if (t.module === 'banque' && t.itemKey.startsWith('suites:')) {
     const it = makeSuiteItem(t.skill as SuiteSkill, t.echelon, t.seed);
@@ -112,7 +123,7 @@ export function Debrief() {
 
   const all = seance.tentatives;
   const ok = all.filter((t) => t.resultat === 'juste').length;
-  const errors = all.filter((t) => t.resultat === 'faux');
+  const errors = all.filter((t) => t.resultat === 'faux' && !t.sprint);
   const minutes = Math.max(1, Math.round(((seance.fin ?? Date.now()) - seance.debut) / 60000));
 
   if (revanche) return <Revanche errors={errors} onEnd={() => setRevanche(false)} />;

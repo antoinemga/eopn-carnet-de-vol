@@ -7,13 +7,19 @@ import type { TEtape, TLecon } from '../content/schema';
 import { useCarnet } from '../engine/carnet';
 import { Panel } from '../instruments/Panel';
 import { Icon, ICON_PATHS } from '../shell/icons';
+import { Stepper } from '../../design/stark/components';
 import { ItemView, SourceLine } from './ItemView';
 import { MapView } from './MapView';
 import { RichText } from './RichText';
 import './lecon.css';
 
 export function LeconView({ lecon, onExit }: { lecon: TLecon; onExit: () => void }) {
-  const [k, setK] = useState(0);
+  const [k, setKRaw] = useState(0);
+  const [maxK, setMaxK] = useState(0);
+  const setK = (i: number) => {
+    setKRaw(i);
+    setMaxK((m) => Math.max(m, Math.min(i, etapes.length - 1)));
+  };
   const [ready, setReady] = useState<Record<number, boolean>>({});
   const etapes = lecon.etapes.filter((e) => e.type !== 'widget' || WIDGETS.has(e.widget) || import.meta.env.DEV);
   const e = etapes[k];
@@ -37,10 +43,8 @@ export function LeconView({ lecon, onExit }: { lecon: TLecon; onExit: () => void
           {Math.min(k + 1, etapes.length)}/{etapes.length}
         </span>
       </div>
-      <div className="lecon-progress" aria-hidden="true">
-        {etapes.map((_, i) => (
-          <span key={i} className={i < k ? 'past' : i === k ? 'now' : ''} />
-        ))}
+      <div className={etapes.length > 6 ? 'stepper-dense' : ''}>
+      <Stepper steps={libelles(etapes)} current={Math.min(k, etapes.length - 1)} done={maxK} onPick={(i) => setK(i)} />
       </div>
 
       {k === 0 && (
@@ -135,13 +139,13 @@ function Etape({ e, onDone }: { e: TEtape; onDone: () => void }) {
       );
     case 'chronologie':
       return (
-        <ol className="chrono">
+        <ol className="frise">
           {e.evenements.map((ev) => (
             <li key={ev.date + ev.titre}>
-              <span className="mono accent chrono-d">{ev.date}</span>
-              <span className="serif chrono-t">{ev.titre}</span>
+              <span className="mono accent frise-d">{ev.date}</span>
+              <span className="serif frise-t">{ev.titre}</span>
               {ev.texte && (
-                <span className="chrono-x">
+                <span className="frise-x">
                   <RichText text={ev.texte} />
                 </span>
               )}
@@ -373,4 +377,30 @@ function Check({ id, onDone }: { id: string; onDone: () => void }) {
       />
     </div>
   );
+}
+
+const LIBELLE: Record<TEtape['type'], string> = {
+  texte: 'Comprendre',
+  predis: 'Prédis',
+  exemple: 'Exemple',
+  widget: 'Manipule',
+  image: 'Observe',
+  comparaison: 'Compare',
+  chronologie: 'Frise',
+  carte: 'Carte',
+  check: 'Vérifie',
+  piege: 'Piège',
+  'cartes-memoire': 'Mémorise',
+  resume: 'Résumé',
+};
+
+/** Libellés uniques pour le fil de la leçon (« Vérifie », « Vérifie 2 »…). */
+function libelles(etapes: TEtape[]): string[] {
+  const vus = new Map<string, number>();
+  return etapes.map((e) => {
+    const l = LIBELLE[e.type];
+    const n = (vus.get(l) ?? 0) + 1;
+    vus.set(l, n);
+    return n > 1 ? `${l} ${n}` : l;
+  });
 }

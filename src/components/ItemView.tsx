@@ -12,6 +12,9 @@ import { ecartKm } from '../gen/carte';
 import { Choices } from './Choices';
 import { MapView, type Pin } from './MapView';
 import { NumberEntry } from './NumberEntry';
+import { ConfidencePicker, SourceTag, Verdict, type Statut } from '../../design/stark/components';
+import { signal } from '../../design/stark/feedback';
+import { bonneReponse } from '../engine/banque';
 import { RichText, plain } from './RichText';
 import './item.css';
 
@@ -34,7 +37,7 @@ interface Props {
   nextLabel: string;
 }
 
-type Out = Omit<ItemAnswer, 'ms' | 'confiance'> & { detail?: ReactNode };
+type Out = Omit<ItemAnswer, 'ms' | 'confiance'> & { detail?: ReactNode; /** tolérance de l'item : « proche » = écart ≤ 2 × tolérance */ tol?: number };
 
 /** Comparaison tolérante : casse, accents, espaces et apostrophes typographiques ignorés. */
 export const norm = (s: string) =>
@@ -72,8 +75,10 @@ export function ItemView({ item, seed, head, onAnswer, onNext, nextLabel }: Prop
   const finish = (o: Out) => {
     if (out) return;
     setOut(o);
-    const { detail: _detail, ...rest } = o;
+    if (item.format !== 'oral') signal(o.ok ? 'juste' : 'faux');
+    const { detail: _detail, tol: _tol, ...rest } = o;
     void _detail;
+    void _tol;
     onAnswer({ ...rest, ms: Date.now() - t0.current, ...(confiance ? { confiance } : {}) });
   };
 
@@ -127,29 +132,47 @@ export function ItemView({ item, seed, head, onAnswer, onNext, nextLabel }: Prop
         </div>
       )}
 
-      {!out && item.format !== 'oral' && <ConfidenceRow value={confiance} onChange={setConfiance} />}
+      {!out && item.format !== 'oral' && <ConfidencePicker value={confiance ?? null} onChange={setConfiance} />}
 
       <Body item={item} rng={rng} fil={fil} img={img} out={out} finish={finish} />
 
-      {out && (
+      {out && item.format !== 'oral' && (
+        <Verdict
+          issue={out.ok ? 'juste' : out.tol && out.ecart !== undefined && out.ecart <= 2 * out.tol ? 'proche' : 'faux'}
+          attendu={plain(bonneReponse(item))}
+          ecart={
+            <div className="verdict-detail">
+              {confiance === 'sur' && !out.ok && <p className="feedback-text attention">Tu étais sûr : c’est l’erreur à retenir en priorité.</p>}
+              {confiance === 'hasard' && out.ok && <p className="feedback-text">Au hasard : il reviendra quand même.</p>}
+              {out.detail}
+            </div>
+          }
+          pourquoi={
+            <>
+              <RichText text={item.explication} />
+              {item.attention && (
+                <>
+                  {' '}
+                  <b>Piège : </b>
+                  <RichText text={item.attention} />
+                </>
+              )}
+            </>
+          }
+          source={item.sources.length > 0 ? <SourceLine ids={item.sources} statut={item.verifie?.statut} date={item.verifie?.date} /> : undefined}
+          actions={
+            <button type="button" className="btn small" onClick={onNext} autoFocus>
+              {nextLabel}
+            </button>
+          }
+        />
+      )}
+      {out && item.format === 'oral' && (
         <div className="feedback pop">
-          {item.format !== 'oral' && (
-            <span className={`feedback-title ${out.ok ? 'ok' : 'bad'}`}>
-              {out.ok ? 'Juste.' : 'Pas encore.'}
-              {confiance === 'sur' && !out.ok ? ' Tu étais sûr : c’est l’erreur à retenir en priorité.' : ''}
-              {confiance === 'hasard' && out.ok ? ' Au hasard : il reviendra quand même.' : ''}
-            </span>
-          )}
           {out.detail}
           <p className="feedback-text">
             <RichText text={item.explication} />
           </p>
-          {item.attention && (
-            <p className="feedback-text attention">
-              <b>Piège : </b>
-              <RichText text={item.attention} />
-            </p>
-          )}
           {item.sources.length > 0 && <SourceLine ids={item.sources} statut={item.verifie?.statut} date={item.verifie?.date} />}
           <button type="button" className="btn small" onClick={onNext} autoFocus>
             {nextLabel}
@@ -160,42 +183,32 @@ export function ItemView({ item, seed, head, onAnswer, onNext, nextLabel }: Prop
   );
 }
 
-function ConfidenceRow({ value, onChange }: { value?: Confiance; onChange: (c: Confiance) => void }) {
-  const opts: [Confiance, string][] = [
-    ['sur', 'Sûr'],
-    ['hesitant', 'J’hésite'],
-    ['hasard', 'Au hasard'],
-  ];
-  return (
-    <div className="confiance" role="radiogroup" aria-label="Confiance, facultative">
-      <span className="mono faint">CONFIANCE</span>
-      {opts.map(([k, l]) => (
-        <button key={k} type="button" role="radio" aria-checked={value === k} className={`conf${value === k ? ' on' : ''}`} onClick={() => onChange(k)}>
-          {l}
-        </button>
-      ))}
-    </div>
-  );
-}
-
 export function SourceLine({ ids, statut, date }: { ids: string[]; statut?: string; date?: string }) {
-  return (
-    <p className="source-line mono">
-      {statut && <span className={`statut s-${statut}`}>{statut.toUpperCase()}</span>}
-      {ids.map((id) => {
-        const s = REGISTRE.sources.get(id);
-        if (!s) return null;
-        return s.url ? (
-          <a key={id} href={s.url} target="_blank" rel="noreferrer noopener">
-            {s.editeur} · {s.titre}
-          </a>
-        ) : (
-          <span key={id}>
-            {s.editeur} · {s.titre}
+  const sources = ids.flatMap((id) => {
+    const r = REGISTRE.sources.get(id);
+    return r ? [{ titre: r.titre, editeur: r.editeur, url: r.url ?? null }] : [];
+  });
+  if (!statut)
+    // Sans statut déclaré, on cite sans qualifier : jamais de statut par défaut.
+    return (
+      <p className="source-line mono">
+        {sources.map((r, i) => (
+          <span key={r.titre + i}>
+            {i > 0 && ' · '}
+            {r.url ? (
+              <a href={r.url} target="_blank" rel="noreferrer noopener">
+                {r.editeur} · {r.titre}
+              </a>
+            ) : (
+              `${r.editeur} · ${r.titre}`
+            )}
           </span>
-        );
-      })}
-      {date && <span className="faint">VÉRIFIÉ LE {date.split('-').reverse().join('.')}</span>}
+        ))}
+      </p>
+    );
+  return (
+    <p className="source-line">
+      <SourceTag statut={statut as Statut} sources={sources} date={date} />
     </p>
   );
 }
@@ -346,6 +359,7 @@ function Nombre({ reponse, unite, tolerance, out, finish }: { reponse: number; u
       ok: ecart <= tolerance + 1e-9,
       reponse: `${fmt(v)}${unite ? ` ${unite}` : ''}`,
       ecart,
+      ...(tolerance ? { tol: tolerance } : {}),
       detail: (
         <p className="feedback-text mono">
           Réponse : {fmt(reponse)}
@@ -459,7 +473,7 @@ function Reperer({ src, img, cible, out, finish }: { src?: string; img?: BodyPro
   const valider = () => {
     if (!pt) return;
     const d = Math.hypot(pt.x - cible.x, (pt.y - cible.y) * ratio);
-    finish({ ok: d <= cible.rayon, reponse: `à ${Math.round(d * 100)} % de la largeur`, ecart: Math.round(d * 1000) / 1000 });
+    finish({ ok: d <= cible.rayon, reponse: `à ${Math.round(d * 100)} % de la largeur`, ecart: Math.round(d * 1000) / 1000, tol: cible.rayon });
   };
   return (
     <div className="reperer">
@@ -614,7 +628,7 @@ function CarteItem({ mode, base, tol, rng, out, finish }: { mode: 'placer' | 're
           onClick={() => {
             if (!pin) return;
             const e = ecartKm(target, pin.x, pin.y);
-            finish({ ok: e <= tol, reponse: `à ${Math.round(e)} km`, ecart: Math.round(e), detail: <p className="feedback-text mono">Écart : {Math.round(e)} km ({Math.round(e / KM_PAR_NM)} NM), tolérance {tol} km.</p> });
+            finish({ ok: e <= tol, reponse: `à ${Math.round(e)} km`, ecart: Math.round(e), tol, detail: <p className="feedback-text mono">Écart : {Math.round(e)} km ({Math.round(e / KM_PAR_NM)} NM), tolérance {tol} km.</p> });
           }}
         >
           {pin ? 'Valider ce point' : 'Touche la carte'}
@@ -678,8 +692,65 @@ function Lecture({ texte, questions, rng, out, finish }: { texte: string; questi
   );
 }
 
+/** Enregistre au micro pendant que `actif` est vrai ; l'audio reste en mémoire sur l'appareil, rien n'est stocké ni envoyé. */
+function useEnregistreur(actif: boolean) {
+  const [url, setUrl] = useState<string | null>(null);
+  const [err, setErr] = useState<string | null>(null);
+  useEffect(() => {
+    if (!actif) return;
+    let rec: MediaRecorder | null = null;
+    let stream: MediaStream | null = null;
+    let annule = false;
+    const chunks: Blob[] = [];
+    if (!navigator.mediaDevices?.getUserMedia || typeof MediaRecorder === 'undefined') {
+      setErr('Enregistrement non pris en charge par ce navigateur.');
+      return;
+    }
+    navigator.mediaDevices
+      .getUserMedia({ audio: true })
+      .then((s) => {
+        stream = s;
+        if (annule) return s.getTracks().forEach((t) => t.stop());
+        rec = new MediaRecorder(s);
+        rec.ondataavailable = (e) => e.data.size && chunks.push(e.data);
+        rec.onstop = () => {
+          s.getTracks().forEach((t) => t.stop());
+          if (chunks.length) setUrl(URL.createObjectURL(new Blob(chunks, { type: rec?.mimeType || 'audio/webm' })));
+        };
+        rec.start();
+      })
+      .catch(() => setErr('Micro refusé ou indisponible : réponds quand même à voix haute.'));
+    return () => {
+      annule = true;
+      if (rec && rec.state !== 'inactive') rec.stop();
+      else stream?.getTracks().forEach((t) => t.stop());
+    };
+  }, [actif]);
+  useEffect(() => () => void (url && URL.revokeObjectURL(url)), [url]);
+  return { url, err };
+}
+
+const MICRO_KEY = 'eopn.oral.micro';
+
 function Oral({ item, out, finish }: { item: Extract<TItem, { format: 'oral' }> } & Fin) {
   const [phase, setPhase] = useState<'pret' | 'prep' | 'parole' | 'grille'>('pret');
+  const [micro, setMicro] = useState(() => {
+    try {
+      return localStorage.getItem(MICRO_KEY) === '1';
+    } catch {
+      return false;
+    }
+  });
+  const enr = useEnregistreur(micro && phase === 'parole');
+  const toggleMicro = () => {
+    const v = !micro;
+    setMicro(v);
+    try {
+      localStorage.setItem(MICRO_KEY, v ? '1' : '0');
+    } catch {
+      /* stockage indisponible : réglage gardé pour la séance */
+    }
+  };
   const [t, setT] = useState(0);
   const [checks, setChecks] = useState<Set<string>>(new Set());
   const start = useRef(0);
@@ -715,6 +786,10 @@ function Oral({ item, out, finish }: { item: Extract<TItem, { format: 'oral' }> 
           {item.preparationS ? `${item.preparationS} s de préparation, ` : ''}puis {mmss(item.paroleS)} pour répondre à voix haute, debout, comme devant le jury. Ensuite, tu
           t’évalues honnêtement sur la grille.
         </p>
+        <label className="oral-check oral-micro">
+          <input type="checkbox" checked={micro} onChange={toggleMicro} />
+          <span>M’enregistrer pour me réécouter (l’audio reste sur cet appareil et disparaît après la question)</span>
+        </label>
         <button type="button" className="btn" onClick={() => setPhase(item.preparationS ? 'prep' : 'parole')}>
           {item.preparationS ? 'Commencer la préparation' : 'Prendre la parole'}
         </button>
@@ -725,6 +800,7 @@ function Oral({ item, out, finish }: { item: Extract<TItem, { format: 'oral' }> 
       <div className="oral">
         <span className="mono accent">{phase === 'prep' ? 'PRÉPARATION' : 'À TOI, À VOIX HAUTE'}</span>
         <span className="serif oral-clock">{mmss(t)}</span>
+        {phase === 'parole' && micro && (enr.err ? <span className="mono muted">{enr.err}</span> : <span className="mono oral-rec">● ENREGISTREMENT</span>)}
         <button type="button" className="btn ghost small" onClick={() => setPhase(phase === 'prep' ? 'parole' : 'grille')}>
           {phase === 'prep' ? 'Je suis prêt' : 'J’ai terminé'}
         </button>
@@ -732,6 +808,12 @@ function Oral({ item, out, finish }: { item: Extract<TItem, { format: 'oral' }> 
     );
   return (
     <div className="oral">
+      {enr.url && (
+        <div className="oral-ecoute">
+          <span className="mono accent">RÉÉCOUTE-TOI AVANT DE COCHER</span>
+          <audio controls src={enr.url} />
+        </div>
+      )}
       <span className="mono muted">CE QUE TU AS VRAIMENT FAIT</span>
       <div className="oral-grid">
         {item.criteres.map((c) => (

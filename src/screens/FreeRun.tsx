@@ -69,7 +69,7 @@ export function FreeRun({ kind, skills, budget, route, onExit }: Props) {
 
   return (
     <Shell route={route} focus>
-      <div className="vol">
+      <div className="vol chrono">
         <div className="route">
           <button type="button" className="route-abort" aria-label="Terminer" onClick={finish}>
             <Icon d={ICON_PATHS.retour} size={16} />

@@ -8,6 +8,7 @@ import { SkillChips, SkillTable } from '../components/Skills';
 import { REGISTRE, imageUrl } from '../content/registry';
 import type { TAppareil, TValeur } from '../content/schema';
 import { useCarnet } from '../engine/carnet';
+import { consumeParam } from '../lib/router';
 import { Shell, SectionHead } from '../shell/Shell';
 import { Icon, ICON_PATHS } from '../shell/icons';
 import { BanqueRun, LeconRun } from './Labo';
@@ -32,7 +33,10 @@ export function Hangar() {
   const { mode } = useCarnet();
   const quiz = mode === 'entrainer';
   const [run, setRun] = useState<string[] | null>(null);
-  const [lecon, setLecon] = useState<string | null>(null);
+  const [lecon, setLecon] = useState<string | null>(() => {
+    const l = consumeParam('lecon');
+    return l && REGISTRE.lecons.has(l) ? l : null;
+  });
   if (run) return <BanqueRun competences={run} route="hangar" onExit={() => setRun(null)} />;
   if (lecon) return <LeconRun id={lecon} route="hangar" onExit={() => setLecon(null)} />;
   return (
@@ -57,7 +61,10 @@ export function Hangar() {
 
 function Explorer({ onLecon }: { onLecon: (id: string) => void }) {
   const list = appareils();
-  const [id, setId] = useState(list[0]?.id);
+  const [id, setId] = useState(() => {
+    const a = consumeParam('appareil');
+    return a && list.some((x) => x.id === a) ? a : list[0]?.id;
+  });
   const [cmp, setCmp] = useState<string>('');
   const a = REGISTRE.appareils.get(id) ?? list[0];
   const b = cmp ? REGISTRE.appareils.get(cmp) : undefined;

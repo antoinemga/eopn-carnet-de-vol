@@ -1,0 +1,78 @@
+{
+ "contenu": "eopn-contenu/1",
+ "id": "lecon-structuration-regles",
+ "titre": "Structuration : appliquer des règles de priorité sous le chrono",
+ "domaine": "psychotechnique",
+ "eopn": [
+  "EOPN-014"
+ ],
+ "niveau": 1,
+ "dureeMin": 5,
+ "objectifs": [
+  "Classer des contacts en appliquant des règles dans le bon ordre",
+  "Ne jamais oublier une exception"
+ ],
+ "prerequis": [],
+ "etapes": [
+  {
+   "type": "texte",
+   "texte": "Un test cognitif du CSSA évalue officiellement la capacité à **structurer rapidement des informations**. Des sources secondaires parlent de priorisation (navires, drones). L'exercice de l'appli est une approximation d'entraînement.",
+   "sources": [
+    "devenir-aviateur-se-preparer-aux-tests"
+   ]
+  },
+  {
+   "type": "predis",
+   "question": "Règles : hostile avant ami ; exception, tout contact à moins de 5 NM passe en tête. Un ami à 3 NM et un hostile à 20 NM : lequel d'abord ?",
+   "choix": [
+    "L'hostile",
+    "L'ami à 3 NM"
+   ],
+   "revelation": "**L'ami à 3 NM** : l'exception passe avant la règle générale. C'est l'erreur la plus fréquente : appliquer la règle principale et oublier l'exception."
+  },
+  {
+   "type": "exemple",
+   "enonce": "Méthode en 3 passes",
+   "etapes": [
+    {
+     "texte": "1. Exceptions d'abord : qui passe en tête quoi qu'il arrive ?"
+    },
+    {
+     "texte": "2. Règle principale : range par rang (hostile, inconnu, ami), en tenant compte des contacts qui reculent."
+    },
+    {
+     "texte": "3. Départage : à rang égal, distance ou temps d'arrivée."
+    }
+   ]
+  },
+  {
+   "type": "check",
+   "item": "str-prioritaire-1"
+  },
+  {
+   "type": "check",
+   "item": "str-classement-exception"
+  },
+  {
+   "type": "check",
+   "item": "str-temps-arrivee"
+  },
+  {
+   "type": "resume",
+   "points": [
+    "Exceptions, puis règle principale, puis départage.",
+    "Raisonner en temps d'arrivée quand la règle le demande, pas en distance."
+   ]
+  }
+ ],
+ "competences": [
+  "structuration"
+ ],
+ "verifie": {
+  "date": "2026-12-11",
+  "par": "fil Épreuves",
+  "pointsOuverts": [
+   "Contenu réel du test non publié."
+  ]
+ }
+}

@@ -32,6 +32,8 @@ export interface Tentative {
   piege?: string; // étiquette de l'erreur commise (leurre choisi), pour repérer les erreurs récurrentes
   ecart?: number; // réponse continue (carte, estimation) : écart dans l'unité de l'item
   auto?: { coches: number; total: number }; // oral : auto-évaluation sur la grille
+  /** Sprint chronométré (codage, barrage…) : une tentative résume le sprint ; l'échelon suit ses seuils, pas l'escalier. */
+  sprint?: { tentes: number; justes: number; debit: number; monte: boolean; descend: boolean };
 }
 
 /** Formats de réponse : ceux des générateurs, puis ceux des banques de contenu (src/content/schema.ts). */
@@ -48,7 +50,8 @@ export type Format =
   | 'ordre'
   | 'carte'
   | 'lecture'
-  | 'oral';
+  | 'oral'
+  | 'sprint';
 
 export type Confiance = 'sur' | 'hesitant' | 'hasard';
 

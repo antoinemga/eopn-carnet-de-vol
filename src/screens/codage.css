@@ -1,0 +1,55 @@
+/* Sprint de codage */
+.cod { max-width: 860px; }
+.cod-cle { display: grid; grid-template-columns: repeat(var(--n), minmax(0, 1fr)); border: 1px solid var(--rule2); background: var(--panel); }
+.cod-case { display: flex; flex-direction: column; align-items: center; border-right: 1px solid var(--rule); }
+.cod-case:last-child { border-right: 0; }
+.cod-s { height: 46px; display: grid; place-items: center; color: var(--text); border-bottom: 1px solid var(--rule); width: 100%; }
+.cod-d { height: 34px; display: grid; place-items: center; font-size: 17px; color: var(--accent); }
+.cod-cle.cachee .cod-s { background: repeating-linear-gradient(135deg, transparent 0 6px, var(--rule) 6px 7px); }
+.cod-lettre { font: 500 26px var(--mono); }
+.cod-cle .cod-lettre { font-size: 19px; }
+.cod-cle-wrap { display: flex; flex-direction: column; gap: 8px; align-items: flex-start; }
+.cod-cle-wrap .cod-cle { width: 100%; }
+.cod-voir:disabled { opacity: .4; cursor: default; }
+.cod-jeu { display: flex; flex-direction: column; gap: 22px; margin-top: 18px; }
+.cod-code { display: flex; justify-content: center; gap: 18px; padding: 26px 0 10px; animation: fadein var(--t-quick, .2s) ease both; }
+.cod-sym { width: 92px; height: 92px; display: grid; place-items: center; border: 1px solid var(--rule2); background: var(--panel); color: var(--text); transition: border-color .15s, opacity .15s; }
+.cod-sym .cod-lettre { font-size: 44px; }
+.cod-sym.fait { border-color: var(--accent); opacity: .45; }
+.cod-tape { display: flex; justify-content: center; gap: 10px; font-size: 28px; color: var(--muted); }
+.cod-tape span { width: 34px; text-align: center; border-bottom: 1px solid var(--rule2); }
+.cod-tape span.plein { color: var(--accent); border-color: var(--accent); }
+.cod-pad { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; max-width: 520px; width: 100%; align-self: center; }
+.cod-k { height: 58px; border: 1px solid var(--rule2); background: var(--panel); color: var(--text); font-size: 22px; cursor: pointer; touch-action: manipulation; user-select: none; }
+.cod-k:active { background: var(--accent-soft); border-color: var(--accent); }
+.cod-k.del { color: var(--muted); }
+.cod-note { text-align: center; font-size: 10.5px; letter-spacing: .14em; }
+.route-count.late { color: var(--bad); }
+.cod-etude { display: flex; flex-direction: column; gap: 18px; margin-top: 18px; }
+
+.cod-bilan { display: flex; flex-direction: column; gap: 14px; margin-top: 18px; }
+.cod-kpi { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.cod-kpi > div { display: flex; flex-direction: column; gap: 4px; padding: 14px 16px; border: 1px solid var(--rule2); background: var(--panel); }
+.cod-kpi b { font-size: 40px; font-weight: 400; line-height: 1; color: var(--text); }
+.cod-kpi .mono { font-size: 10px; letter-spacing: .12em; }
+.cod-sub { font-size: 10.5px; letter-spacing: .14em; margin-top: 6px; }
+.cod-courbe { display: flex; gap: 8px; align-items: flex-end; height: 110px; padding-bottom: 18px; border-bottom: 1px solid var(--rule2); }
+.cod-barre { flex: 1; height: 100%; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; position: relative; }
+.cod-barre span { width: 100%; background: var(--accent); opacity: .75; min-height: 2px; }
+.cod-barre em { position: absolute; bottom: -18px; font-style: normal; font-size: 11px; color: var(--muted); }
+.cod-fautes { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; }
+.cod-fautes li { display: grid; grid-template-columns: auto 1fr auto; gap: 14px; align-items: center; padding: 8px 0; border-bottom: 1px solid var(--rule); font-size: 13px; }
+.cod-f-code { display: flex; gap: 4px; color: var(--text); }
+.cod-fautes b.bad { color: var(--bad); font-weight: 500; }
+.cod-fautes b.ok { color: var(--ok); font-weight: 500; }
+@media (max-width: 640px) {
+  .cod-sym { width: 70px; height: 70px; }
+  .cod-pad { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  .cod-k { height: 54px; }
+  .cod-kpi b { font-size: 30px; }
+  .cod-fautes li { grid-template-columns: auto 1fr; }
+  .cod-fautes li > :last-child { grid-column: 1 / -1; }
+  .cod-s { height: 38px; }
+}
+.cod-f-code .cod-lettre { font-size: 16px; }
+.cod-kpi:has(> div:nth-child(2):last-child) { grid-template-columns: repeat(2, minmax(0, 1fr)); }

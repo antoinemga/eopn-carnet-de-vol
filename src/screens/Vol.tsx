@@ -58,7 +58,7 @@ export function Vol() {
 
   return (
     <Shell route="accueil" focus>
-      <div className="vol">
+      <div className="vol chrono">
         <div className="route">
           <button type="button" className="route-abort" aria-label="Interrompre" onClick={abort}>
             <Icon d={ICON_PATHS.retour} size={16} />

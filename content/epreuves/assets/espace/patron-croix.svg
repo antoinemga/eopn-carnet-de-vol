@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 180" width="140" height="180" role="img" aria-label="Patron de cube en croix, faces A à F">
+<rect width="100%" height="100%" fill="none"/>
+<rect x="50" y="10" width="40" height="40" fill="#8DB6DA" fill-opacity="0.15" stroke="#8DB6DA" stroke-width="2"/>
+<text x="70.0" y="37.0" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="20" fill="#ECE6D6">A</text>
+<rect x="50" y="50" width="40" height="40" fill="#8DB6DA" fill-opacity="0.15" stroke="#8DB6DA" stroke-width="2"/>
+<text x="70.0" y="77.0" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="20" fill="#ECE6D6">B</text>
+<rect x="50" y="90" width="40" height="40" fill="#8DB6DA" fill-opacity="0.15" stroke="#8DB6DA" stroke-width="2"/>
+<text x="70.0" y="117.0" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="20" fill="#ECE6D6">C</text>
+<rect x="50" y="130" width="40" height="40" fill="#8DB6DA" fill-opacity="0.15" stroke="#8DB6DA" stroke-width="2"/>
+<text x="70.0" y="157.0" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="20" fill="#ECE6D6">D</text>
+<rect x="10" y="50" width="40" height="40" fill="#8DB6DA" fill-opacity="0.15" stroke="#8DB6DA" stroke-width="2"/>
+<text x="30.0" y="77.0" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="20" fill="#ECE6D6">E</text>
+<rect x="90" y="50" width="40" height="40" fill="#8DB6DA" fill-opacity="0.15" stroke="#8DB6DA" stroke-width="2"/>
+<text x="110.0" y="77.0" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="20" fill="#ECE6D6">F</text>
+</svg>
