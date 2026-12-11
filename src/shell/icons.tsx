@@ -16,6 +16,7 @@ export const ICON_PATHS = {
   retour: 'M20 12 H5 M11 6 L5 12 L11 18',
   info: 'M12 3 A9 9 0 1 0 12.01 3 Z M12 11 V16 M12 7.5 V8',
   fermer: 'M6 6 L18 18 M18 6 L6 18',
+  chercher: 'M10.5 4 A6.5 6.5 0 1 0 10.51 4 Z M15.2 15.2 L20 20',
 };
 
 export function Icon({ d, size = 17, width = 1.5 }: { d: string; size?: number; width?: number }) {

@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
+import { getPrefs, onPrefs, setPrefs, signal } from '../../design/stark/feedback';
 import { useCarnet } from '../engine/carnet';
 import { allSeances, exportAll, importAll } from '../engine/db';
 import { dueRevisions, streak } from '../engine/state';
@@ -169,6 +170,7 @@ export function Carnet() {
                   ))}
                 </div>
               </div>
+              <RetoursSetting />
               <div className="setting">
                 <span>Durée de mission par défaut</span>
                 <div className="duree seg-s" role="radiogroup" aria-label="Durée par défaut">
@@ -207,6 +209,42 @@ function Kpi({ v, l, accent = false }: { v: string; l: string; accent?: boolean 
     <div className="kpi">
       <span className={`serif kpi-v${accent ? ' accent' : ''}`}>{v}</span>
       <span className="cap muted kpi-l">{l}</span>
+    </div>
+  );
+}
+
+/** Sons et vibrations du système « Stark » : coupés par défaut, réglage gardé sur l'appareil. */
+function RetoursSetting() {
+  const [p, setP] = useState(getPrefs());
+  useEffect(() => onPrefs(setP), []);
+  const opts: [string, boolean, boolean][] = [
+    ['Coupés', false, false],
+    ['Son', true, false],
+    ['Son et vibration', true, true],
+  ];
+  return (
+    <div className="setting">
+      <span>Sons et vibrations à la correction</span>
+      <div className="duree seg-s" role="radiogroup" aria-label="Sons et vibrations">
+        {opts.map(([l, son, haptique]) => {
+          const on = p.son === son && p.haptique === haptique;
+          return (
+            <button
+              key={l}
+              type="button"
+              role="radio"
+              aria-checked={on}
+              className={`duree-b${on ? ' on' : ''}`}
+              onClick={() => {
+                setPrefs({ son, haptique });
+                if (son) signal('juste');
+              }}
+            >
+              {l}
+            </button>
+          );
+        })}
+      </div>
     </div>
   );
 }

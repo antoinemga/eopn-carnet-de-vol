@@ -35,12 +35,12 @@
 .cmp thead th { font-size: 10.5px; letter-spacing: .12em; color: var(--muted); font-weight: 500; }
 .cmp tbody th { font-weight: 500; color: var(--lead); }
 
-.chrono { list-style: none; margin: 0; padding: 0 0 0 18px; border-left: 1px solid var(--accent); display: flex; flex-direction: column; gap: 16px; }
-.chrono li { position: relative; display: flex; flex-direction: column; gap: 2px; }
-.chrono li::before { content: ''; position: absolute; left: -23px; top: 6px; width: 9px; height: 9px; transform: rotate(45deg); background: var(--accent); }
-.chrono-d { font-size: 12px; letter-spacing: .1em; }
-.chrono-t { font-size: 22px; }
-.chrono-x { font-size: 15px; line-height: 1.5; color: var(--lead); }
+.frise { list-style: none; margin: 0; padding: 0 0 0 18px; border-left: 1px solid var(--accent); display: flex; flex-direction: column; gap: 16px; }
+.frise li { position: relative; display: flex; flex-direction: column; gap: 2px; }
+.frise li::before { content: ''; position: absolute; left: -23px; top: 6px; width: 9px; height: 9px; transform: rotate(45deg); background: var(--accent); }
+.frise-d { font-size: 12px; letter-spacing: .1em; }
+.frise-t { font-size: 22px; }
+.frise-x { font-size: 15px; line-height: 1.5; color: var(--lead); }
 
 .annotee { margin: 0; display: flex; flex-direction: column; gap: 8px; }
 .annotee-stage { position: relative; border: 1px solid var(--rule2); background: var(--stage); }

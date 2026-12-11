@@ -12,6 +12,9 @@ import { ecartKm } from '../gen/carte';
 import { Choices } from './Choices';
 import { MapView, type Pin } from './MapView';
 import { NumberEntry } from './NumberEntry';
+import { ConfidencePicker, SourceTag, Verdict, type Statut } from '../../design/stark/components';
+import { signal } from '../../design/stark/feedback';
+import { bonneReponse } from '../engine/banque';
 import { RichText, plain } from './RichText';
 import './item.css';
 
@@ -34,7 +37,7 @@ interface Props {
   nextLabel: string;
 }
 
-type Out = Omit<ItemAnswer, 'ms' | 'confiance'> & { detail?: ReactNode };
+type Out = Omit<ItemAnswer, 'ms' | 'confiance'> & { detail?: ReactNode; /** tolérance de l'item : « proche » = écart ≤ 2 × tolérance */ tol?: number };
 
 /** Comparaison tolérante : casse, accents, espaces et apostrophes typographiques ignorés. */
 export const norm = (s: string) =>
@@ -72,8 +75,10 @@ export function ItemView({ item, seed, head, onAnswer, onNext, nextLabel }: Prop
   const finish = (o: Out) => {
     if (out) return;
     setOut(o);
-    const { detail: _detail, ...rest } = o;
+    if (item.format !== 'oral') signal(o.ok ? 'juste' : 'faux');
+    const { detail: _detail, tol: _tol, ...rest } = o;
     void _detail;
+    void _tol;
     onAnswer({ ...rest, ms: Date.now() - t0.current, ...(confiance ? { confiance } : {}) });
   };
 
@@ -127,29 +132,47 @@ export function ItemView({ item, seed, head, onAnswer, onNext, nextLabel }: Prop
         </div>
       )}
 
-      {!out && item.format !== 'oral' && <ConfidenceRow value={confiance} onChange={setConfiance} />}
+      {!out && item.format !== 'oral' && <ConfidencePicker value={confiance ?? null} onChange={setConfiance} />}
 
       <Body item={item} rng={rng} fil={fil} img={img} out={out} finish={finish} />
 
-      {out && (
+      {out && item.format !== 'oral' && (
+        <Verdict
+          issue={out.ok ? 'juste' : out.tol && out.ecart !== undefined && out.ecart <= 2 * out.tol ? 'proche' : 'faux'}
+          attendu={plain(bonneReponse(item))}
+          ecart={
+            <div className="verdict-detail">
+              {confiance === 'sur' && !out.ok && <p className="feedback-text attention">Tu étais sûr : c’est l’erreur à retenir en priorité.</p>}
+              {confiance === 'hasard' && out.ok && <p className="feedback-text">Au hasard : il reviendra quand même.</p>}
+              {out.detail}
+            </div>
+          }
+          pourquoi={
+            <>
+              <RichText text={item.explication} />
+              {item.attention && (
+                <>
+                  {' '}
+                  <b>Piège : </b>
+                  <RichText text={item.attention} />
+                </>
+              )}
+            </>
+          }
+          source={item.sources.length > 0 ? <SourceLine ids={item.sources} statut={item.verifie?.statut} date={item.verifie?.date} /> : undefined}
+          actions={
+            <button type="button" className="btn small" onClick={onNext} autoFocus>
+              {nextLabel}
+            </button>
+          }
+        />
+      )}
+      {out && item.format === 'oral' && (
         <div className="feedback pop">
-          {item.format !== 'oral' && (
-            <span className={`feedback-title ${out.ok ? 'ok' : 'bad'}`}>
-              {out.ok ? 'Juste.' : 'Pas encore.'}
-              {confiance === 'sur' && !out.ok ? ' Tu étais sûr : c’est l’erreur à retenir en priorité.' : ''}
-              {confiance === 'hasard' && out.ok ? ' Au hasard : il reviendra quand même.' : ''}
-            </span>
-          )}
           {out.detail}
           <p className="feedback-text">
             <RichText text={item.explication} />
           </p>
-          {item.attention && (
-            <p className="feedback-text attention">
-              <b>Piège : </b>
-              <RichText text={item.attention} />
-            </p>
-          )}
           {item.sources.length > 0 && <SourceLine ids={item.sources} statut={item.verifie?.statut} date={item.verifie?.date} />}
           <button type="button" className="btn small" onClick={onNext} autoFocus>
             {nextLabel}
@@ -160,42 +183,32 @@ export function ItemView({ item, seed, head, onAnswer, onNext, nextLabel }: Prop
   );
 }
 
-function ConfidenceRow({ value, onChange }: { value?: Confiance; onChange: (c: Confiance) => void }) {
-  const opts: [Confiance, string][] = [
-    ['sur', 'Sûr'],
-    ['hesitant', 'J’hésite'],
-    ['hasard', 'Au hasard'],
-  ];
-  return (
-    <div className="confiance" role="radiogroup" aria-label="Confiance, facultative">
-      <span className="mono faint">CONFIANCE</span>
-      {opts.map(([k, l]) => (
-        <button key={k} type="button" role="radio" aria-checked={value === k} className={`conf${value === k ? ' on' : ''}`} onClick={() => onChange(k)}>
-          {l}
-        </button>
-      ))}
-    </div>
-  );
-}
-
 export function SourceLine({ ids, statut, date }: { ids: string[]; statut?: string; date?: string }) {
-  return (
-    <p className="source-line mono">
-      {statut && <span className={`statut s-${statut}`}>{statut.toUpperCase()}</span>}
-      {ids.map((id) => {
-        const s = REGISTRE.sources.get(id);
-        if (!s) return null;
-        return s.url ? (
-          <a key={id} href={s.url} target="_blank" rel="noreferrer noopener">
-            {s.editeur} · {s.titre}
-          </a>
-        ) : (
-          <span key={id}>
-            {s.editeur} · {s.titre}
+  const sources = ids.flatMap((id) => {
+    const r = REGISTRE.sources.get(id);
+    return r ? [{ titre: r.titre, editeur: r.editeur, url: r.url ?? null }] : [];
+  });
+  if (!statut)
+    // Sans statut déclaré, on cite sans qualifier : jamais de statut par défaut.
+    return (
+      <p className="source-line mono">
+        {sources.map((r, i) => (
+          <span key={r.titre + i}>
+            {i > 0 && ' · '}
+            {r.url ? (
+              <a href={r.url} target="_blank" rel="noreferrer noopener">
+                {r.editeur} · {r.titre}
+              </a>
+            ) : (
+              `${r.editeur} · ${r.titre}`
+            )}
           </span>
-        );
-      })}
-      {date && <span className="faint">VÉRIFIÉ LE {date.split('-').reverse().join('.')}</span>}
+        ))}
+      </p>
+    );
+  return (
+    <p className="source-line">
+      <SourceTag statut={statut as Statut} sources={sources} date={date} />
     </p>
   );
 }
@@ -346,6 +359,7 @@ function Nombre({ reponse, unite, tolerance, out, finish }: { reponse: number; u
       ok: ecart <= tolerance + 1e-9,
       reponse: `${fmt(v)}${unite ? ` ${unite}` : ''}`,
       ecart,
+      ...(tolerance ? { tol: tolerance } : {}),
       detail: (
         <p className="feedback-text mono">
           Réponse : {fmt(reponse)}
@@ -459,7 +473,7 @@ function Reperer({ src, img, cible, out, finish }: { src?: string; img?: BodyPro
   const valider = () => {
     if (!pt) return;
     const d = Math.hypot(pt.x - cible.x, (pt.y - cible.y) * ratio);
-    finish({ ok: d <= cible.rayon, reponse: `à ${Math.round(d * 100)} % de la largeur`, ecart: Math.round(d * 1000) / 1000 });
+    finish({ ok: d <= cible.rayon, reponse: `à ${Math.round(d * 100)} % de la largeur`, ecart: Math.round(d * 1000) / 1000, tol: cible.rayon });
   };
   return (
     <div className="reperer">
@@ -614,7 +628,7 @@ function CarteItem({ mode, base, tol, rng, out, finish }: { mode: 'placer' | 're
           onClick={() => {
             if (!pin) return;
             const e = ecartKm(target, pin.x, pin.y);
-            finish({ ok: e <= tol, reponse: `à ${Math.round(e)} km`, ecart: Math.round(e), detail: <p className="feedback-text mono">Écart : {Math.round(e)} km ({Math.round(e / KM_PAR_NM)} NM), tolérance {tol} km.</p> });
+            finish({ ok: e <= tol, reponse: `à ${Math.round(e)} km`, ecart: Math.round(e), tol, detail: <p className="feedback-text mono">Écart : {Math.round(e)} km ({Math.round(e / KM_PAR_NM)} NM), tolérance {tol} km.</p> });
           }}
         >
           {pin ? 'Valider ce point' : 'Touche la carte'}

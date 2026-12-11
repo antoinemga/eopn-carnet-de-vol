@@ -13,22 +13,6 @@
 .item-noimg { display: grid; place-items: center; min-height: 140px; font-size: 11px; letter-spacing: .14em; }
 .item-map .map svg { max-height: 340px; }
 
-.confiance { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
-.confiance .mono { font-size: 10px; letter-spacing: .16em; margin-right: 4px; }
-.conf {
-  height: 32px;
-  padding: 0 12px;
-  border: 1px solid var(--rule2);
-  border-radius: 16px;
-  background: transparent;
-  color: var(--muted);
-  font: 500 12px var(--sans);
-  cursor: pointer;
-  transition: border-color .2s, color .2s, background .2s;
-}
-.conf:hover { color: var(--text); }
-.conf.on { border-color: var(--accent); color: var(--accent); background: var(--accent-soft); }
-
 .choice.picked { border: 2px solid var(--accent); background: var(--accent-soft); }
 
 .attention { border-left: 2px solid var(--accent); padding-left: 10px; }

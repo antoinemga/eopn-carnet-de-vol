@@ -10,6 +10,7 @@ import { REGISTRE } from '../content/registry';
 import type { TLecon } from '../content/schema';
 import { useCarnet } from '../engine/carnet';
 import { SUITE_SKILLS, type SuiteSkill } from '../gen/suites';
+import { consumeParam } from '../lib/router';
 import { Shell, SectionHead } from '../shell/Shell';
 import { Icon, ICON_PATHS } from '../shell/icons';
 import { BanqueRun, LeconRun } from './Labo';
@@ -79,7 +80,14 @@ type Run = { kind: 'banque'; c: string[]; n?: number } | { kind: 'suites'; s: Su
 export function Epreuves() {
   const { mode } = useCarnet();
   const quiz = mode === 'entrainer';
-  const [run, setRun] = useState<Run | null>(null);
+  const [run, setRun] = useState<Run | null>(() => {
+    const l = consumeParam('lecon');
+    if (l && REGISTRE.lecons.has(l)) return { kind: 'lecon', id: l };
+    const t = consumeParam('train');
+    if (t && t in SUITE_SKILLS) return { kind: 'suites', s: [t as SuiteSkill] };
+    if (t && nbItems(t) > 0) return { kind: 'banque', c: [t], n: Math.min(10, nbItems(t)) };
+    return null;
+  });
   const exit = () => setRun(null);
   if (run?.kind === 'banque') return <BanqueRun competences={run.c} budget={run.n ?? 10} route="epreuves" onExit={exit} />;
   if (run?.kind === 'suites') return <SuitesRun skills={run.s} route="epreuves" onExit={exit} />;

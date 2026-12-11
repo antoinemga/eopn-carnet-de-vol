@@ -1,4 +1,8 @@
-import type { ReactNode } from 'react';
+import { useMemo, useState, type ReactNode } from 'react';
+import { CommandPalette, type Commande } from '../../design/stark/components';
+import { getPrefs, setPrefs } from '../../design/stark/feedback';
+import { REGISTRE } from '../content/registry';
+import { SUITE_SKILLS } from '../gen/suites';
 import { useCarnet } from '../engine/carnet';
 import { stockageEnMemoire } from '../engine/db';
 import { go, type Route } from '../lib/router';
@@ -87,6 +91,7 @@ export function Shell({ route, children, focus = false, hint, showBand = true }:
           </nav>
         )}
         <div className="head-tools">
+          {!focus && <Recherche />}
           {!focus && <ModeSwitch />}
           <ThemeToggle />
         </div>
@@ -166,5 +171,80 @@ export function SectionHead({ title, caption, right }: { title: string; caption?
       </div>
       {right && <div className="mono section-right">{right}</div>}
     </div>
+  );
+}
+
+// ---------- Commande (⌘K / Ctrl K) ----------
+
+function Recherche() {
+  const { setMode, toggleTheme, reglages } = useCarnet();
+  const [open, setOpen] = useState(false);
+  const mac = typeof navigator !== 'undefined' && /Mac|iPhone|iPad/.test(navigator.platform || navigator.userAgent);
+  const commandes = useMemo<Commande[]>(() => {
+    const c: Commande[] = PLANCHES.map((p) => ({ id: `p:${p.route}`, label: `${p.num} · ${p.title}`, groupe: 'Planches', mots: p.label, run: () => go(p.route) }));
+    for (const l of REGISTRE.lecons.values())
+      c.push({
+        id: `l:${l.id}`,
+        label: l.titre,
+        groupe: 'Leçons',
+        hint: `${l.dureeMin} MIN`,
+        mots: `${l.domaine} ${l.eopn.join(' ')} decouvrir`,
+        run: () => {
+          setMode('decouvrir');
+          go(l.domaine === 'hangar' ? 'hangar' : 'epreuves', { lecon: l.id });
+        },
+      });
+    const nb = new Map<string, number>();
+    for (const it of REGISTRE.items.values()) nb.set(it.competence, (nb.get(it.competence) ?? 0) + 1);
+    for (const comp of REGISTRE.competences.values())
+      if (nb.get(comp.id))
+        c.push({
+          id: `c:${comp.id}`,
+          label: comp.nom,
+          groupe: 'S’entraîner',
+          hint: `${nb.get(comp.id)} Q`,
+          mots: `${comp.domaine} ${comp.eopn.join(' ')} entrainer exercice`,
+          run: () => {
+            setMode('entrainer');
+            go('epreuves', { train: comp.id });
+          },
+        });
+    for (const [id, s] of Object.entries(SUITE_SKILLS))
+      if (!nb.get(id))
+        c.push({ id: `g:${id}`, label: s.name, groupe: 'S’entraîner', hint: 'GÉNÉRATEUR', mots: 'suites logique', run: () => (setMode('entrainer'), go('epreuves', { train: id })) });
+    for (const a of REGISTRE.appareils.values())
+      c.push({
+        id: `a:${a.id}`,
+        label: a.nom,
+        groupe: 'Hangar',
+        hint: a.nomCourt.toUpperCase(),
+        mots: `${a.nomCourt} avion appareil`,
+        run: () => {
+          setMode('decouvrir');
+          go('hangar', { appareil: a.id });
+        },
+      });
+    c.push(
+      { id: 'r:theme', label: `Passer en thème ${reglages.theme === 'nuit' ? 'jour' : 'nuit'}`, groupe: 'Réglages', mots: 'theme couleur sombre clair', run: toggleTheme },
+      {
+        id: 'r:son',
+        label: getPrefs().son ? 'Couper les sons et vibrations' : 'Activer le son à la correction',
+        groupe: 'Réglages',
+        mots: 'son audio vibration haptique',
+        run: () => setPrefs(getPrefs().son ? { son: false, haptique: false } : { son: true }),
+      },
+      { id: 'r:export', label: 'Sauvegarder ma progression', groupe: 'Réglages', mots: 'export sauvegarde json carnet', run: () => go('carnet') },
+    );
+    return c;
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [reglages.theme, open]);
+  return (
+    <>
+      <button type="button" className="theme-toggle recherche" onClick={() => setOpen(true)} aria-label="Aller à… (Ctrl K)">
+        <Icon d={ICON_PATHS.chercher} size={14} width={1.6} />
+        <span className="mono">{mac ? '⌘K' : 'CTRL K'}</span>
+      </button>
+      <CommandPalette commandes={commandes} open={open} setOpen={setOpen} />
+    </>
   );
 }

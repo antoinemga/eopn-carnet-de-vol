@@ -1,0 +1,13 @@
+/* Raccords entre le système « Stark » (design/stark/) et l'appli. */
+/* Les chiffres 1 à 4 répondent aux choix : on n'affiche pas de touches sur la confiance. */
+.item .conf-k { display: none; }
+.item .conf { margin: 4px 0 2px; }
+.item .verdict { margin-top: 6px; }
+.item .verdict .verdict-actions .btn { min-width: 180px; }
+.item .verdict .feedback-text { margin: 0; }
+.verdict-detail { display: flex; flex-direction: column; gap: 8px; }
+@media (max-width: 640px) {
+  .item .conf { flex-wrap: wrap; gap: 6px; }
+  .item .conf-q { flex-basis: 100%; }
+  .item .conf-b { flex: 1; padding-left: 6px; padding-right: 6px; justify-content: center; }
+}
