@@ -31,3 +31,60 @@
 .wg-ea-etat.ok { border-color: var(--ok); background: var(--ok-bg); }
 .wg-ea-etat .mono { font-size: 10px; letter-spacing: .12em; color: var(--muted); }
 .wg-ea-etat b { color: var(--text); font-weight: 500; font-size: 16px; }
+
+/* Palonnier (réutilisable) */
+.palo { display: grid; grid-template-columns: 1fr minmax(0, 1.2fr) 1fr; gap: 10px; align-items: stretch; }
+.palo-ped { min-height: 58px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; border: 1px solid var(--rule2); background: var(--panel); color: var(--text); font: 500 13px var(--sans); letter-spacing: .12em; text-transform: uppercase; cursor: pointer; touch-action: none; user-select: none; }
+.palo-ped .mono { font-size: 10px; }
+.palo-ped.on { border-color: var(--accent); background: var(--accent-soft); }
+.palo-pos { display: flex; flex-direction: column; justify-content: center; gap: 8px; }
+.palo-pos .mono { font-size: 10px; letter-spacing: .14em; text-align: center; }
+.palo-rail { position: relative; height: 6px; background: var(--rule); }
+.palo-zero { position: absolute; left: 50%; top: -4px; bottom: -4px; width: 1px; background: var(--muted); }
+.palo-curseur { position: absolute; top: -5px; width: 4px; height: 16px; margin-left: -2px; background: var(--accent); }
+
+/* Commandes d'hélicoptère */
+.wg-heli { gap: 14px; }
+.heli-vues { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 10px; }
+.heli-cote, .heli-dessus { width: 100%; height: auto; background: var(--stage, var(--panel)); border: 1px solid var(--rule); display: block; }
+.heli-ge { fill: var(--accent-soft); opacity: .55; }
+.heli-ge-l { stroke: var(--accent); stroke-dasharray: 4 5; stroke-width: 1; }
+.heli-sol { stroke: var(--text); stroke-width: 1.5; }
+.heli-repere { stroke: var(--accent); stroke-width: 2; fill: none; }
+.heli-val { font: 500 13px var(--mono); letter-spacing: .1em; fill: var(--text); }
+.heli-cercle { fill: none; stroke: var(--rule); stroke-dasharray: 2 4; }
+.heli-disque { fill: var(--accent-soft); stroke: var(--text); stroke-width: 1.2; }
+.heli-axe { stroke: var(--text); stroke-width: 2.5; }
+.heli-anticouple { stroke: var(--accent); stroke-width: 3; }
+.heli-nez { fill: none; stroke: var(--accent); stroke-width: 2; }
+.heli-rot { fill: none; stroke: var(--muted); stroke-width: 1.2; }
+.heli-fleche { fill: var(--muted); }
+.heli-conseil { padding: 10px 14px; border-left: 2px solid var(--rule2); background: var(--panel); font-size: 14.5px; min-height: 44px; }
+.heli-conseil.ok { border-color: var(--ok); }
+.heli-conseil.bad { border-color: var(--bad); }
+.heli-cmd { display: grid; grid-template-columns: minmax(0, 1fr) 150px; gap: 16px; align-items: center; }
+.heli-coll, .heli-cyc { display: flex; flex-direction: column; gap: 8px; }
+.heli-coll .mono, .heli-cyc .mono { font-size: 10px; letter-spacing: .14em; }
+.heli-cyc-zone { position: relative; width: 150px; height: 150px; border: 1px solid var(--rule2); background: var(--panel); border-radius: 50%; touch-action: none; cursor: grab; }
+.heli-cyc-croix { position: absolute; inset: 50% 12px auto; height: 1px; background: var(--rule); }
+.heli-cyc-croix::after { content: ''; position: absolute; left: 50%; top: -63px; height: 126px; width: 1px; background: var(--rule); }
+.heli-cyc-boule { position: absolute; width: 26px; height: 26px; margin: -13px 0 0 -13px; border-radius: 50%; background: var(--accent); pointer-events: none; }
+.heli-mission { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; font-size: 14px; color: var(--muted); }
+.heli-mission li .mono { display: inline-block; width: 26px; font-size: 11px; }
+.heli-mission li.en-cours { color: var(--text); }
+.heli-mission li.fait { color: var(--ok); }
+.heli-bas { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; }
+.heli-bas .mono { font-size: 10px; letter-spacing: .12em; }
+@media (max-width: 640px) {
+  .heli-vues { grid-template-columns: 1fr; }
+  .heli-dessus { max-width: 260px; justify-self: center; }
+  .heli-cmd { grid-template-columns: minmax(0, 1fr) 130px; }
+  .heli-cyc-zone { width: 130px; height: 130px; }
+  .heli-cyc-croix::after { top: -54px; height: 108px; }
+  .heli-cote .heli-val { font-size: 17px; }
+  .heli-dessus .ea-lbl { font-size: 9px; }
+  .heli-dessus .heli-val { font-size: 12px; }
+}
+
+.heli-photo { filter: drop-shadow(0 0 1px rgba(255, 255, 255, .35)) drop-shadow(0 4px 10px rgba(0, 0, 0, .35)); }
+:root[data-theme='nuit'] .heli-photo { filter: brightness(1.25) drop-shadow(0 0 1px rgba(255, 255, 255, .5)); }

@@ -12,6 +12,7 @@ import { ItemView, SourceLine } from './ItemView';
 import { MapView } from './MapView';
 import { BarrageEssai, CodageEssai } from './widgets/Essais';
 import { EntreeAir } from './widgets/EntreeAir';
+import { Helico } from './widgets/Helico';
 import { RichText } from './RichText';
 import './lecon.css';
 
@@ -91,7 +92,7 @@ export function LeconView({ lecon, onExit }: { lecon: TLecon; onExit: () => void
 }
 
 /** Widgets du contenu déjà disponibles dans l'appli ; un widget inconnu n'est montré qu'en développement. */
-const WIDGETS = new Set(['planche', 'carte', 'codage-sprint', 'barrage-planche', 'entree-air-mach']);
+const WIDGETS = new Set(['planche', 'carte', 'codage-sprint', 'barrage-planche', 'entree-air-mach', 'commandes-helicoptere']);
 
 function Etape({ e, onDone }: { e: TEtape; onDone: () => void }) {
   switch (e.type) {
@@ -288,6 +289,12 @@ function Widget({ e }: { e: Extract<TEtape, { type: 'widget' }> }) {
         <BarrageEssai echelon={p.echelon} dureeS={p.dureeS} />
       ) : e.widget === 'entree-air-mach' ? (
         <EntreeAir machMin={p.machMin} machMax={p.machMax} seuilReglage={p.seuilReglage} />
+      ) : e.widget === 'commandes-helicoptere' ? (
+        <Helico
+          couplageCollectifCouple={(e.params as { couplageCollectifCouple?: boolean }).couplageCollectifCouple !== false}
+          effetDeSol={(e.params as { effetDeSol?: boolean }).effetDeSol !== false}
+          hauteurEffetDeSolRotor={Number((e.params as { hauteurEffetDeSolRotor?: number }).hauteurEffetDeSolRotor ?? 1)}
+        />
       ) : (
         <p className="item-noimg mono faint">WIDGET « {e.widget.toUpperCase()} » À CODER · VISIBLE EN DÉVELOPPEMENT SEULEMENT</p>
       )}
