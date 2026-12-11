@@ -6,6 +6,7 @@ import { CARTE_MISSION, INST_ALL, Picker, planMission, type Duree, type LegPlan 
 import { MENTAL, PROBLEMS, SKILLS, isCorrect, makeMathItem, type MathItem, type MathSkill } from '../gen/maths';
 import { INST_SKILLS, makeInstItem, type InstItem, type InstSkill } from '../gen/instruments';
 import { Panel } from '../instruments/Panel';
+import { FlashPanel } from '../instruments/FlashPanel';
 import { CarteQuestion, type CarteAnswer } from '../components/CarteQuestion';
 import { CARTE_SKILLS, makeCarteItem, type CarteItem, type CarteSkill } from '../gen/carte';
 import { localDay } from '../lib/day';
@@ -219,12 +220,14 @@ export function Cadrans({ leg, onDone, skills = INST_ALL }: { leg: LegPlan; onDo
   const [count, setCount] = useState(0);
   const [now, setNow] = useState(Date.now());
   const [ms, setMs] = useState(0);
+  const [eteint, setEteint] = useState(false);
   const t0 = useRef(Date.now());
 
   const nextItem = useCallback(() => {
     const p = picker.next();
     setItem({ it: makeInstItem(p.skill, p.echelon, p.seed), review: p.review });
     setChosen(null);
+    setEteint(false);
     t0.current = Date.now();
   }, [picker]);
 
@@ -236,7 +239,7 @@ export function Cadrans({ leg, onDone, skills = INST_ALL }: { leg: LegPlan; onDo
   }, []);
 
   const pick = (c: string) => {
-    if (!item || chosen !== null) return;
+    if (!item || chosen !== null || (item.it.flashS !== undefined && !eteint)) return;
     const ok = c === item.it.answerText;
     const t = Date.now() - t0.current;
     setMs(t);
@@ -277,27 +280,47 @@ export function Cadrans({ leg, onDone, skills = INST_ALL }: { leg: LegPlan; onDo
   });
 
   if (!item) return null;
-  const elapsed = chosen === null ? (now - t0.current) / 1000 : ms / 1000;
+  const flash = item.it.flashS !== undefined;
+  const attente = flash && !eteint; // cadran fantôme : la question n'existe pas encore
+  const elapsed = attente ? 0 : chosen === null ? (now - t0.current) / 1000 : ms / 1000;
   const ok = chosen === item.it.answerText;
   const late = elapsed > item.it.limitS;
   return (
     <div className="run run-cadrans">
       <div className="cadrans-panel">
-        <Panel st={item.it.st} focus={item.it.focus} animate soloOnPhone />
+        {flash && chosen === null ? (
+          <FlashPanel
+            key={item.it.key}
+            st={item.it.st}
+            flashS={item.it.flashS!}
+            onEteint={() => {
+              t0.current = Date.now();
+              setEteint(true);
+            }}
+          />
+        ) : (
+          <Panel st={item.it.st} focus={item.it.focus ?? (item.it.sous === 'alt' ? 'alt' : item.it.sous === 'spd' ? 'asi' : item.it.sous === 'hdg' ? 'hdg' : item.it.sous === 'vs' ? 'vsi' : item.it.sous === 'turn' ? 'tc' : item.it.sous === 'att' ? 'ai' : null)} animate={!flash} soloOnPhone={!flash} />
+        )}
       </div>
       <aside className="cadrans-side panel">
         <div className="run-head">
           <span className="mono muted">
-            LECTURE RAPIDE · {Math.min(count + 1, leg.budget)}/{leg.budget}
+            {flash ? 'CADRAN FANTÔME' : 'LECTURE RAPIDE'} · {Math.min(count + 1, leg.budget)}/{leg.budget}
             {item.review ? ' · REVANCHE' : ''}
           </span>
-          <span className="mono muted">{item.it.limitS.toLocaleString('fr-FR')} S CONSEILLÉES</span>
+          <span className="mono muted">{flash ? `AFFICHÉ ${item.it.flashS!.toLocaleString('fr-FR')} S` : `${item.it.limitS.toLocaleString('fr-FR')} S CONSEILLÉES`}</span>
         </div>
         <div className={`timebar${late ? ' late' : ''}`}>
           <div style={{ width: `${Math.max(0, 100 - (elapsed / item.it.limitS) * 100)}%` }} />
         </div>
-        <h2 className="serif run-q">{item.it.prompt}</h2>
-        <Choices choices={item.it.choices} answer={item.it.answerText} chosen={chosen} onPick={pick} mono={item.it.skill !== 'att' && item.it.skill !== 'turn'} />
+        {attente ? (
+          <h2 className="serif run-q muted">Lis tout le tableau : la question arrive quand il s’éteint.</h2>
+        ) : (
+          <>
+            <h2 className="serif run-q">{item.it.prompt}</h2>
+            <Choices choices={item.it.choices} answer={item.it.answerText} chosen={chosen} onPick={pick} mono={!['att', 'turn'].includes(item.it.sous ?? item.it.skill)} />
+          </>
+        )}
         {chosen !== null && (
           <div className="feedback pop">
             <span className={`feedback-title ${ok ? 'ok' : 'bad'}`}>

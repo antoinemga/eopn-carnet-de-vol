@@ -8,6 +8,7 @@ import type { Seance, Tentative } from '../engine/types';
 import { SKILLS, isCorrect, makeMathItem, type MathSkill } from '../gen/maths';
 import { INST_SKILLS, makeInstItem, type InstSkill } from '../gen/instruments';
 import { Panel } from '../instruments/Panel';
+import { FlashPanel } from '../instruments/FlashPanel';
 import { CarteQuestion } from '../components/CarteQuestion';
 import { MapView } from '../components/MapView';
 import { CARTE_SKILLS, makeCarteItem, type CarteItem, type CarteSkill } from '../gen/carte';
@@ -242,6 +243,7 @@ function Revanche({ errors, onEnd }: { errors: Tentative[]; onEnd: () => void })
   const { startSeance, record, closeSeance } = useCarnet();
   const [i, setI] = useState(0);
   const [value, setValue] = useState('');
+  const [eteint, setEteint] = useState(-1); // cadran fantôme : index de la question dont le tableau s'est éteint
   const [chosen, setChosen] = useState<string | null>(null);
   const [res, setRes] = useState<'' | 'ok' | 'bad'>('');
   const [t0, setT0] = useState(Date.now());
@@ -387,12 +389,22 @@ function Revanche({ errors, onEnd }: { errors: Tentative[]; onEnd: () => void })
             <span>Arrêter</span>
           </button>
         </div>
-        {inst && <Panel st={inst.st} focus={inst.focus} soloOnPhone />}
+        {inst && inst.flashS !== undefined && chosen === null ? (
+          <FlashPanel key={`${i}`} st={inst.st} flashS={inst.flashS} onEteint={() => (setEteint(i), setT0(Date.now()))} />
+        ) : (
+          inst && <Panel st={inst.st} focus={inst.focus} soloOnPhone={inst.flashS === undefined} animate={inst.flashS === undefined} />
+        )}
+        {inst?.flashS !== undefined && eteint !== i ? (
+          <h2 className="serif revanche-q muted">Lis tout le tableau : la question arrive quand il s’éteint.</h2>
+        ) : (
+        <>
         <h2 className="serif revanche-q">{math ? math.prompt : inst?.prompt}</h2>
         {math && !math.choices ? (
           <NumberEntry value={value} onChange={setValue} onSubmit={() => submit(value)} disabled={chosen !== null} state={res} />
         ) : (
-          <Choices choices={math?.choices ?? inst?.choices ?? []} answer={answer} chosen={chosen} onPick={submit} mono={!inst || (inst.skill !== 'att' && inst.skill !== 'turn')} />
+          <Choices choices={math?.choices ?? inst?.choices ?? []} answer={answer} chosen={chosen} onPick={submit} mono={!inst || !['att', 'turn'].includes(inst.sous ?? inst.skill)} />
+        )}
+        </>
         )}
         {chosen !== null && (
           <div className="feedback pop">

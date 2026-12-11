@@ -28,7 +28,7 @@ export interface LegPlan {
   reviews: Revision[];
 }
 
-export const INST_ALL: InstSkill[] = ['alt', 'spd', 'hdg', 'vs', 'turn', 'att'];
+export const INST_ALL: InstSkill[] = ['alt', 'spd', 'hdg', 'vs', 'turn', 'att', 'cadran-flash'];
 
 export const CARTE_MISSION: CarteSkill[] = ['loc', 'ident', 'dist', 'cap', 'temps'];
 
