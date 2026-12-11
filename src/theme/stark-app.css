@@ -1,6 +1,4 @@
 /* Raccords entre le système « Stark » (design/stark/) et l'appli. */
-/* Les chiffres 1 à 4 répondent aux choix : on n'affiche pas de touches sur la confiance. */
-.item .conf-k { display: none; }
 .item .conf { margin: 4px 0 2px; }
 .item .verdict { margin-top: 6px; }
 .item .verdict .verdict-actions .btn { min-width: 180px; }
@@ -11,3 +9,9 @@
   .item .conf-q { flex-basis: 100%; }
   .item .conf-b { flex: 1; padding-left: 6px; padding-right: 6px; justify-content: center; }
 }
+/* Dessins SVG du contenu (couleurs du thème nuit) : en thème jour, posés sur une plaque sombre pour rester lisibles. */
+[data-theme='jour'] img[src*='svg'] { background: #13233a; padding: 10px; }
+.item-fig img[src*='svg'], .lecon img[src*='svg'] { max-height: 340px; width: auto; max-width: 100%; margin: 0 auto; }
+/* Fil de leçon dense : au-delà de 6 étapes, seul le libellé de l'étape en cours s'affiche. */
+.stepper-dense .stepper li:not(.on) .step-l { display: none; }
+.stepper-dense .stepper li.on .step-l { white-space: nowrap; }
