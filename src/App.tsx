@@ -6,6 +6,8 @@ import { Carnet } from './screens/Carnet';
 import { Carte } from './screens/Carte';
 import { Cockpit } from './screens/Cockpit';
 import { Debrief } from './screens/Debrief';
+import { Epreuves } from './screens/Epreuves';
+import { Hangar } from './screens/Hangar';
 import { Labo } from './screens/Labo';
 import { Vol } from './screens/Vol';
 
@@ -24,6 +26,10 @@ function Router() {
       return <Cockpit />;
     case 'carte':
       return <Carte />;
+    case 'hangar':
+      return <Hangar />;
+    case 'epreuves':
+      return <Epreuves />;
     case 'labo':
       return <Labo />;
     case 'carnet':

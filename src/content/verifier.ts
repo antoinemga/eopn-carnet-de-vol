@@ -8,6 +8,7 @@ import { BASES } from '../geo/carte-data';
 import { SKILLS } from '../gen/maths';
 import { INST_SKILLS } from '../gen/instruments';
 import { CARTE_SKILLS } from '../gen/carte';
+import { SUITE_SKILLS } from '../gen/suites';
 import { Appareil, FichierExercices, FichierGlossaire, FichierSources, FichierUnites, Lecon, type TAppareil, type TItem, type TLecon } from './schema';
 
 export interface Rapport {
@@ -57,13 +58,17 @@ export function verifierContenu(racine: string): Rapport {
 
   const add = (kind: keyof typeof ids, id: string, where: string) => {
     const prev = ids[kind].get(id);
+    if (kind === 'competence' && prev === 'appli') {
+      ids[kind].set(id, where); // le contenu peut déclarer une compétence d'un générateur : même id, même progression
+      return;
+    }
     if (prev) erreurs.push(`${where} : id ${kind} « ${id} » déjà utilisé dans ${prev}`);
     else ids[kind].set(id, where);
     compte[kind] = (compte[kind] ?? 0) + 1;
   };
 
   // Compétences déjà codées dans l'appli (générateurs)
-  for (const k of [...Object.keys(SKILLS), ...Object.keys(INST_SKILLS), ...Object.keys(CARTE_SKILLS)]) ids.competence.set(k, 'appli');
+  for (const k of [...Object.keys(SKILLS), ...Object.keys(INST_SKILLS), ...Object.keys(CARTE_SKILLS), ...Object.keys(SUITE_SKILLS)]) ids.competence.set(k, 'appli');
   const bases = new Set(BASES.map((b) => b.id));
 
   const files = walk(racine);

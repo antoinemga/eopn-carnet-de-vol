@@ -1,0 +1,118 @@
+{
+ "contenu": "eopn-contenu/1",
+ "id": "lecon-anglais-present-perfect",
+ "titre": "Present perfect ou past simple : la règle en 3 mots",
+ "domaine": "anglais",
+ "eopn": [
+  "EOPN-002"
+ ],
+ "niveau": 1,
+ "dureeMin": 6,
+ "objectifs": [
+  "Choisir sans hésiter entre present perfect et past simple",
+  "Éviter le calque « depuis + présent »"
+ ],
+ "prerequis": [
+  "lecon-anglais-test-rythme"
+ ],
+ "etapes": [
+  {
+   "type": "predis",
+   "question": "Comment traduire « J'apprends l'anglais depuis deux ans » ?",
+   "choix": [
+    "I learn English for two years.",
+    "I have been learning English for two years.",
+    "I learned English since two years."
+   ],
+   "revelation": "**I have been learning English for two years.** L'action a commencé dans le passé et continue : present perfect (ici en -ing). Et une durée se dit **for**, pas since."
+  },
+  {
+   "type": "comparaison",
+   "titre": "Le mot qui décide",
+   "colonnes": [
+    "Past simple",
+    "Present perfect"
+   ],
+   "lignes": [
+    {
+     "libelle": "Repères de temps",
+     "cellules": [
+      "yesterday, last week, in 2020, ago, when…",
+      "since, for, already, yet, ever, never, so far"
+     ]
+    },
+    {
+     "libelle": "Ce que ça dit",
+     "cellules": [
+      "Un passé terminé et daté",
+      "Un lien avec maintenant (durée, résultat, expérience)"
+     ]
+    },
+    {
+     "libelle": "Exemple",
+     "cellules": [
+      "I got my licence two years ago.",
+      "I have had my licence for two years."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "piege",
+   "texte": "« Depuis » + présent en français devient un **present perfect** en anglais. Et **for** + durée, **since** + point de départ."
+  },
+  {
+   "type": "check",
+   "item": "ang-t-two-years-ago"
+  },
+  {
+   "type": "check",
+   "item": "ang-t-first-time"
+  },
+  {
+   "type": "check",
+   "item": "ang-e-since-three-years"
+  },
+  {
+   "type": "cartes-memoire",
+   "cartes": [
+    {
+     "recto": "ago",
+     "verso": "Past simple : I arrived two days ago."
+    },
+    {
+     "recto": "since 2024",
+     "verso": "Present perfect : I have lived here since 2024."
+    },
+    {
+     "recto": "for two years",
+     "verso": "Present perfect : I have lived here for two years."
+    },
+    {
+     "recto": "It's the first time…",
+     "verso": "Present perfect : It's the first time I have flown."
+    },
+    {
+     "recto": "yesterday / last year",
+     "verso": "Past simple : We flew yesterday."
+    }
+   ]
+  },
+  {
+   "type": "resume",
+   "points": [
+    "Passé daté et terminé → past simple.",
+    "Lien avec maintenant → present perfect.",
+    "Depuis = for (durée) ou since (point de départ), avec un present perfect."
+   ]
+  }
+ ],
+ "competences": [
+  "anglais-temps"
+ ],
+ "verifie": {
+  "date": "2026-12-11",
+  "par": "fil Épreuves",
+  "pointsOuverts": []
+ }
+}

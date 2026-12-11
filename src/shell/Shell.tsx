@@ -18,10 +18,12 @@ export const PLANCHES: Planche[] = [
   { route: 'calcul', num: '02', label: 'Calcul', title: 'Calcul et problèmes', icon: ICON_PATHS.calcul },
   { route: 'cockpit', num: '03', label: 'Cockpit', title: 'Planche de bord', icon: ICON_PATHS.cockpit },
   { route: 'carte', num: '04', label: 'Carte', title: 'Carte et navigation', icon: ICON_PATHS.carte },
-  { route: 'carnet', num: '05', label: 'Carnet', title: 'Progression et sauvegarde', icon: ICON_PATHS.carnet },
+  { route: 'hangar', num: '05', label: 'Hangar', title: 'Le Hangar', icon: ICON_PATHS.hangar },
+  { route: 'epreuves', num: '06', label: 'Épreuves', title: 'Épreuves de sélection', icon: ICON_PATHS.epreuves },
+  { route: 'carnet', num: '07', label: 'Carnet', title: 'Progression et sauvegarde', icon: ICON_PATHS.carnet },
 ];
 
-const REV = 'RÉV. 2.0 · SPRINT 2';
+const REV = 'RÉV. 2.1 · SPRINT 2';
 const TOTAL = String(PLANCHES.length).padStart(2, '0');
 
 export function ModeSwitch({ compact = false }: { compact?: boolean }) {
@@ -103,7 +105,7 @@ export function Shell({ route, children, focus = false, hint, showBand = true }:
               <span>{hint}</span>
             </p>
           )}
-          {(route === 'calcul' || route === 'cockpit' || route === 'carte') && (
+          {(route === 'calcul' || route === 'cockpit' || route === 'carte' || route === 'hangar' || route === 'epreuves') && (
             <div className="band-mode">
               <ModeSwitch compact />
             </div>

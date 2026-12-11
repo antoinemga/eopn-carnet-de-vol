@@ -1,0 +1,108 @@
+{
+ "contenu": "eopn-contenu/1",
+ "id": "lecon-anglais-faux-amis",
+ "titre": "Les faux amis qui coûtent des points",
+ "domaine": "anglais",
+ "eopn": [
+  "EOPN-002"
+ ],
+ "niveau": 1,
+ "dureeMin": 5,
+ "objectifs": [
+  "Reconnaître 12 faux amis fréquents",
+  "Savoir le bon mot à la place"
+ ],
+ "prerequis": [],
+ "etapes": [
+  {
+   "type": "predis",
+   "question": "« Actually, the pilots are in Australia. » Que veut dire actually ?",
+   "choix": [
+    "Actuellement",
+    "En fait",
+    "Éventuellement"
+   ],
+   "revelation": "**En fait.** Actuellement se dit currently. C'est l'un des faux amis les plus piégeux, avec eventually (= finalement)."
+  },
+  {
+   "type": "cartes-memoire",
+   "cartes": [
+    {
+     "recto": "actually",
+     "verso": "en fait (actuellement = currently)"
+    },
+    {
+     "recto": "eventually",
+     "verso": "finalement (éventuellement = possibly)"
+    },
+    {
+     "recto": "library",
+     "verso": "bibliothèque (librairie = bookshop)"
+    },
+    {
+     "recto": "sensible",
+     "verso": "raisonnable (sensible = sensitive)"
+    },
+    {
+     "recto": "to attend",
+     "verso": "assister à (to assist = aider)"
+    },
+    {
+     "recto": "experience",
+     "verso": "vécu, savoir-faire (expérience scientifique = experiment)"
+    },
+    {
+     "recto": "to control",
+     "verso": "maîtriser (contrôler, vérifier = to check)"
+    },
+    {
+     "recto": "a stage",
+     "verso": "une étape, une scène (un stage = a training course)"
+    },
+    {
+     "recto": "to rest",
+     "verso": "se reposer (rester = to stay)"
+    },
+    {
+     "recto": "large",
+     "verso": "grand (large, en largeur = wide)"
+    },
+    {
+     "recto": "to pretend",
+     "verso": "faire semblant (prétendre = to claim)"
+    },
+    {
+     "recto": "a caution",
+     "verso": "prudence, avertissement (une caution = a deposit)"
+    }
+   ]
+  },
+  {
+   "type": "check",
+   "item": "ang-v-possibly"
+  },
+  {
+   "type": "check",
+   "item": "ang-v-attend"
+  },
+  {
+   "type": "check",
+   "item": "ang-v-wide"
+  },
+  {
+   "type": "resume",
+   "points": [
+    "Un mot anglais qui ressemble au français est suspect : vérifie son sens.",
+    "Les pires : actually, eventually, library, sensible, assist, control."
+   ]
+  }
+ ],
+ "competences": [
+  "anglais-vocabulaire"
+ ],
+ "verifie": {
+  "date": "2026-12-11",
+  "par": "fil Épreuves",
+  "pointsOuverts": []
+ }
+}

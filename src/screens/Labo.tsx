@@ -9,7 +9,7 @@ import { BanquePicker } from '../engine/banque';
 import { useCarnet } from '../engine/carnet';
 import { dueRevisions } from '../engine/state';
 import { localDay } from '../lib/day';
-import { go } from '../lib/router';
+import { go, type Route } from '../lib/router';
 import { Shell, SectionHead } from '../shell/Shell';
 import { Icon, ICON_PATHS } from '../shell/icons';
 import './calcul.css';
@@ -28,7 +28,7 @@ export function Labo() {
   for (const i of REGISTRE.items.values()) formats.set(i.format, (formats.get(i.format) ?? 0) + 1);
 
   return (
-    <Shell route="carnet" hint="Contenu livré par les fils Hangar et Épreuves, jouable tel quel avant son intégration aux parcours.">
+    <Shell route="labo" hint="Contenu livré par les fils Hangar et Épreuves, jouable tel quel avant son intégration aux parcours.">
       <div className="page labo">
         <div className="labo-stats mono">
           <span>{REGISTRE.items.size} ITEMS</span>
@@ -85,7 +85,7 @@ export function Labo() {
   );
 }
 
-function LeconRun({ id, onExit }: { id: string; onExit: () => void }) {
+export function LeconRun({ id, route = 'labo', onExit }: { id: string; route?: Route; onExit: () => void }) {
   const { startSeance, closeSeance } = useCarnet();
   useEffect(() => {
     startSeance('libre');
@@ -95,13 +95,13 @@ function LeconRun({ id, onExit }: { id: string; onExit: () => void }) {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
   return (
-    <Shell route="carnet" focus>
+    <Shell route={route} focus>
       <LeconView lecon={REGISTRE.lecons.get(id)!} onExit={onExit} />
     </Shell>
   );
 }
 
-export function BanqueRun({ competences, budget = 10, onExit }: { competences: string[]; budget?: number; onExit: () => void }) {
+export function BanqueRun({ competences, budget = 10, route = 'labo', onExit }: { competences: string[]; budget?: number; route?: Route; onExit: () => void }) {
   const { etats, record, startSeance, closeSeance } = useCarnet();
   const picker = useMemo(
     () => new BanquePicker(etats.banque, REGISTRE.items, competences, dueRevisions(etats.banque, localDay())),
@@ -136,7 +136,7 @@ export function BanqueRun({ competences, budget = 10, onExit }: { competences: s
   };
 
   return (
-    <Shell route="carnet" focus>
+    <Shell route={route} focus>
       <div className="vol labo-run">
         <div className="route">
           <button type="button" className="route-abort" aria-label="Terminer" onClick={finish}>

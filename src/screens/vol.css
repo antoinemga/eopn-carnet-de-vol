@@ -45,6 +45,8 @@
 .leg-intro-eopn { margin: 0 0 10px; font-size: 11px; letter-spacing: .14em; }
 
 .run-head { display: flex; justify-content: space-between; gap: 12px; font-size: 12px; letter-spacing: .1em; }
+.run-head > span:last-child:not(:first-child) { white-space: nowrap; }
+@media (max-width: 640px) { .run-head { font-size: 10.5px; letter-spacing: .06em; } }
 .run-score { font-size: 14px; color: var(--accent); }
 
 .run-calc { max-width: 560px; margin: 0 auto; display: flex; flex-direction: column; gap: 14px; }

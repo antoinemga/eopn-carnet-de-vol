@@ -1,0 +1,226 @@
+// Épreuves : raisonnement, anglais, psychotechnique. Contenu livré par le fil Épreuves (content/epreuves/),
+// plus les générateurs de l'appli (suites). Découvrir = leçons par épreuve ; S'entraîner = banques et générateurs.
+
+import { useState } from 'react';
+import { SkillChips, SkillTable } from '../components/Skills';
+import { REGISTRE } from '../content/registry';
+import type { TLecon } from '../content/schema';
+import { useCarnet } from '../engine/carnet';
+import { SUITE_SKILLS, type SuiteSkill } from '../gen/suites';
+import { Shell, SectionHead } from '../shell/Shell';
+import { Icon, ICON_PATHS } from '../shell/icons';
+import { BanqueRun, LeconRun } from './Labo';
+import { SuitesRun } from './Suites';
+import './calcul.css';
+import './cockpit.css';
+import './epreuves.css';
+import './labo.css';
+
+type Dom = 'raisonnement' | 'psychotechnique' | 'anglais';
+
+/** Ce que l'on sait officiellement de chaque épreuve (référentiel EOPN vérifié le 10/12/2026). */
+const EPREUVES: { dom: Dom; titre: string; eopn: string; cadre: string; officiel: string; methode: string[] }[] = [
+  {
+    dom: 'raisonnement',
+    titre: 'Raisonnement',
+    eopn: 'EOPN-001',
+    cadre: 'TAMI-C · PRÉSÉLECTION',
+    officiel: 'Le TAMI-C compte six tests. Leur contenu exact n’est pas publié : les exercices ici sont des approximations d’entraînement.',
+    methode: ['Écris les écarts avant de deviner.', 'Nomme la relation, puis vérifie-la sur tous les termes.', 'Une réponse qui « marche » sur deux termes seulement est un leurre.'],
+  },
+  {
+    dom: 'psychotechnique',
+    titre: 'Psychotechnique',
+    eopn: 'EOPN-001',
+    cadre: 'TAMI-C · PRÉSÉLECTION',
+    officiel: 'Vitesse et exactitude sous chrono. Contenu exact non publié : entraînement par approximation.',
+    methode: ['Nomme chaque symbole pour ne plus relire la clé.', 'Garde un rythme régulier plutôt que des pointes.', 'Une erreur coûte plus qu’une case sautée.'],
+  },
+  {
+    dom: 'anglais',
+    titre: 'Anglais',
+    eopn: 'EOPN-002',
+    cadre: 'TEST DE CHAMBÉRY · PRÉSÉLECTION',
+    officiel: '150 questions à choix multiple en 55 minutes, soit environ 22 secondes par question.',
+    methode: ['Lis la phrase entière avant les choix.', 'Repère le marqueur de temps : since, ago, yet, already.', 'Au-delà de 30 secondes, choisis et avance.'],
+  },
+];
+
+/** Générateurs de l'appli rattachés à une épreuve. */
+const GENERATEURS: Partial<Record<Dom, { skills: SuiteSkill[] }>> = {
+  raisonnement: { skills: ['suites-nombres', 'suites-lettres'] },
+};
+
+const nbItems = (c: string) => [...REGISTRE.items.values()].filter((i) => i.competence === c).length;
+const competencesDe = (d: Dom) => [...REGISTRE.competences.values()].filter((c) => c.domaine === d && nbItems(c.id) > 0);
+const leconsDe = (d: Dom) => [...REGISTRE.lecons.values()].filter((l) => l.domaine === d).sort((a, b) => a.niveau - b.niveau);
+
+type Run = { kind: 'banque'; c: string[]; n?: number } | { kind: 'suites'; s: SuiteSkill[] } | { kind: 'lecon'; id: string };
+
+export function Epreuves() {
+  const { mode } = useCarnet();
+  const quiz = mode === 'entrainer';
+  const [run, setRun] = useState<Run | null>(null);
+  const exit = () => setRun(null);
+  if (run?.kind === 'banque') return <BanqueRun competences={run.c} budget={run.n ?? 10} route="epreuves" onExit={exit} />;
+  if (run?.kind === 'suites') return <SuitesRun skills={run.s} route="epreuves" onExit={exit} />;
+  if (run?.kind === 'lecon') return <LeconRun id={run.id} route="epreuves" onExit={exit} />;
+  const presentes = EPREUVES.filter((e) => leconsDe(e.dom).length > 0 || competencesDe(e.dom).length > 0 || GENERATEURS[e.dom]);
+  return (
+    <Shell
+      route="epreuves"
+      hint={
+        quiz
+          ? 'Chaque série suit ton échelon. Une erreur revient dès le lendemain, puis à intervalles croissants.'
+          : 'Une leçon courte par piège : tu prédis, on vérifie, puis tu t’entraînes sur la compétence.'
+      }
+    >
+      <div className="page">
+        {quiz ? (
+          <Entrainer list={presentes} onRun={setRun} />
+        ) : (
+          <Decouvrir list={presentes} onLecon={(id) => setRun({ kind: 'lecon', id })} onTrain={(c) => setRun({ kind: 'banque', c })} />
+        )}
+      </div>
+    </Shell>
+  );
+}
+
+// ---------- Découvrir ----------
+
+function Decouvrir({ list, onLecon, onTrain }: { list: typeof EPREUVES; onLecon: (id: string) => void; onTrain: (c: string[]) => void }) {
+  return (
+    <>
+      {list.map((e, k) => {
+        const lecons = leconsDe(e.dom);
+        return (
+          <section key={e.dom} className={`ep-dossier rise d${Math.min(k + 1, 4)}`}>
+            <header className="ep-head">
+              <span className="serif ep-num">{String(k + 1).padStart(2, '0')}</span>
+              <div className="ep-head-t">
+                <span className="mono accent ep-cadre">
+                  {e.eopn} · {e.cadre}
+                </span>
+                <h2 className="serif ep-h">{e.titre}</h2>
+              </div>
+              <p className="ep-officiel">{e.officiel}</p>
+            </header>
+            {lecons.length > 0 ? (
+              <div className="labo-grid">
+                {lecons.map((l) => (
+                  <LeconCard key={l.id} l={l} onOpen={() => onLecon(l.id)} onTrain={l.competences.some((c) => nbItems(c) > 0) ? () => onTrain(l.competences.filter((c) => nbItems(c) > 0)) : undefined} />
+                ))}
+              </div>
+            ) : (
+              <p className="mono muted ep-vide">LEÇONS EN PRÉPARATION · L’ENTRAÎNEMENT EST DÉJÀ OUVERT</p>
+            )}
+          </section>
+        );
+      })}
+    </>
+  );
+}
+
+function LeconCard({ l, onOpen, onTrain }: { l: TLecon; onOpen: () => void; onTrain?: () => void }) {
+  return (
+    <div className="labo-card panel ep-lecon">
+      <span className="mono accent">
+        NIVEAU {l.niveau} · {l.dureeMin} MIN · {l.etapes.length} ÉTAPES
+      </span>
+      <button type="button" className="ep-lecon-open" onClick={onOpen}>
+        <span className="serif labo-t">{l.titre}</span>
+      </button>
+      <ul className="ep-obj">
+        {l.objectifs.map((o) => (
+          <li key={o}>{o}</li>
+        ))}
+      </ul>
+      <div className="ep-lecon-row">
+        <button type="button" className="btn small ep-btn" onClick={onOpen}>
+          Ouvrir la leçon
+          <Icon d={ICON_PATHS.fleche} size={16} width={2} />
+        </button>
+        {onTrain && (
+          <button type="button" className="ep-link mono" onClick={onTrain}>
+            S’ENTRAÎNER ENSUITE
+          </button>
+        )}
+      </div>
+    </div>
+  );
+}
+
+// ---------- S'entraîner ----------
+
+function Entrainer({ list, onRun }: { list: typeof EPREUVES; onRun: (r: Run) => void }) {
+  const { etats } = useCarnet();
+  const all = list.flatMap((e) => [
+    ...competencesDe(e.dom).map((c) => ({ id: c.id, name: c.nom })),
+    ...(GENERATEURS[e.dom]?.skills ?? []).filter((s) => !REGISTRE.competences.has(s) || nbItems(s) === 0).map((s) => ({ id: s, name: SUITE_SKILLS[s].name })),
+  ]);
+  const opts = all.filter((o, i) => all.findIndex((x) => x.id === o.id) === i);
+  return (
+    <>
+      <div className="ep-train">
+        {list.map((e, k) => (
+          <Lanceur key={e.dom} e={e} k={k} onRun={onRun} />
+        ))}
+      </div>
+      <SectionHead title="Niveau par compétence" caption="Échelon de 1 à 5, banques et générateurs" />
+      <div className="table-wrap rise d4">
+        <SkillTable
+          etat={etats.banque}
+          options={opts}
+          eopn={(id) => REGISTRE.competences.get(id)?.eopn.join(' · ') ?? SUITE_SKILLS[id as SuiteSkill]?.eopn.join(' · ') ?? ''}
+        />
+      </div>
+    </>
+  );
+}
+
+function Lanceur({ e, k, onRun }: { e: (typeof EPREUVES)[number]; k: number; onRun: (r: Run) => void }) {
+  const [skill, setSkill] = useState<string | null>(null);
+  const [gen, setGen] = useState<string | null>(null);
+  const comps = competencesDe(e.dom);
+  const opts = comps.map((c) => ({ id: c.id, name: c.nom }));
+  const total = skill ? nbItems(skill) : opts.reduce((s, o) => s + nbItems(o.id), 0);
+  const g = GENERATEURS[e.dom];
+  return (
+    <section className={`launch panel ep-launch rise d${Math.min(k + 1, 4)}`}>
+      <span className="mono accent launch-eopn">
+        {e.eopn} · {e.cadre}
+      </span>
+      <h2 className="serif launch-h">{e.titre}</h2>
+      {opts.length > 0 && (
+        <div className="ep-block">
+          <span className="mono muted ep-block-h">BANQUE SOURCÉE · {total} QUESTIONS</span>
+          <SkillChips options={opts} value={skill} onChange={setSkill} />
+          <div className="launch-row">
+            <button type="button" className="btn" onClick={() => onRun({ kind: 'banque', c: skill ? [skill] : opts.map((o) => o.id), n: Math.min(10, total) })}>
+              Lancer {Math.min(10, total)} question{Math.min(10, total) > 1 ? 's' : ''}
+              <Icon d={ICON_PATHS.fleche} size={20} width={2} />
+            </button>
+          </div>
+        </div>
+      )}
+      {g && (
+        <div className="ep-block ep-gen">
+          <span className="mono muted ep-block-h">GÉNÉRATEUR · SÉRIES INFINIES, SANS AMBIGUÏTÉ</span>
+          <p className="ep-gen-p">Trouve le terme manquant, puis nomme la règle. Une valeur juste avec une mauvaise règle compte comme une erreur : c’est le hasard, pas la méthode.</p>
+          <SkillChips options={g.skills.map((s) => ({ id: s, name: SUITE_SKILLS[s].name }))} value={gen} onChange={setGen} />
+          <div className="launch-row">
+            <button type="button" className="btn ghost" onClick={() => onRun({ kind: 'suites', s: gen ? [gen as SuiteSkill] : g.skills })}>
+              Lancer les suites
+              <Icon d={ICON_PATHS.fleche} size={20} width={2} />
+            </button>
+          </div>
+        </div>
+      )}
+      <ol className="howto ep-howto">
+        {e.methode.map((m) => (
+          <li key={m}>{m}</li>
+        ))}
+      </ol>
+    </section>
+  );
+}

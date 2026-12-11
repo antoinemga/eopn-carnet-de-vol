@@ -1,0 +1,219 @@
+{
+ "contenu": "eopn-contenu/1",
+ "competences": [
+  {
+   "id": "suites-nombres",
+   "nom": "Suites de nombres",
+   "domaine": "raisonnement",
+   "eopn": [
+    "EOPN-001"
+   ],
+   "description": "Trouver la règle d'une suite (écarts, rapports, alternance, entrelacement) et le terme manquant."
+  },
+  {
+   "id": "codage-symboles",
+   "nom": "Codage symbole-chiffre",
+   "domaine": "psychotechnique",
+   "eopn": [
+    "EOPN-001"
+   ],
+   "description": "Traduire vite et sans erreur des symboles en chiffres avec une clé, puis de mémoire."
+  }
+ ],
+ "items": [
+  {
+   "id": "suite-b-plus7",
+   "format": "nombre",
+   "competence": "suites-nombres",
+   "eopn": [
+    "EOPN-001"
+   ],
+   "niveau": 1,
+   "enonce": "Quel nombre suit ? 3, 10, 17, 24, 31, ?",
+   "reponse": 38,
+   "tolerance": 0,
+   "explication": "Écarts : +7, +7, +7, +7 → 31 + 7 = 38.",
+   "tempsCible": 25,
+   "pieges": []
+  },
+  {
+   "id": "suite-b-fois2",
+   "format": "nombre",
+   "competence": "suites-nombres",
+   "eopn": [
+    "EOPN-001"
+   ],
+   "niveau": 1,
+   "enonce": "Quel nombre suit ? 5, 10, 20, 40, 80, ?",
+   "reponse": 160,
+   "tolerance": 0,
+   "explication": "Rapports : ×2 à chaque fois → 80 × 2 = 160.",
+   "tempsCible": 25,
+   "pieges": []
+  },
+  {
+   "id": "suite-b-ecarts-plus2",
+   "format": "nombre",
+   "competence": "suites-nombres",
+   "eopn": [
+    "EOPN-001"
+   ],
+   "niveau": 3,
+   "enonce": "Quel nombre suit ? 4, 6, 10, 16, 24, ?",
+   "reponse": 34,
+   "tolerance": 0,
+   "explication": "Écarts : 2, 4, 6, 8 → ils augmentent de 2, le suivant est 10 → 24 + 10 = 34.",
+   "tempsCible": 35,
+   "pieges": [
+    "suite-ecart-repete"
+   ]
+  },
+  {
+   "id": "suite-b-alterne-plus3-fois2",
+   "format": "nombre",
+   "competence": "suites-nombres",
+   "eopn": [
+    "EOPN-001"
+   ],
+   "niveau": 4,
+   "enonce": "Quel nombre suit ? 1, 4, 8, 11, 22, 25, ?",
+   "reponse": 50,
+   "tolerance": 0,
+   "explication": "Deux opérations alternées : +3, ×2, +3, ×2, +3 → la suivante est ×2 → 25 × 2 = 50.",
+   "tempsCible": 40,
+   "pieges": [
+    "suite-alternance"
+   ]
+  },
+  {
+   "id": "suite-b-entrelacees",
+   "format": "nombre",
+   "competence": "suites-nombres",
+   "eopn": [
+    "EOPN-001"
+   ],
+   "niveau": 5,
+   "enonce": "Quel nombre suit ? 3, 20, 6, 17, 12, 14, 24, ?",
+   "reponse": 11,
+   "tolerance": 0,
+   "explication": "Deux suites entrelacées. Rangs impairs : 3, 6, 12, 24 (×2). Rangs pairs : 20, 17, 14 (−3) → 14 − 3 = 11.",
+   "tempsCible": 45,
+   "pieges": [
+    "suite-entrelacee"
+   ]
+  },
+  {
+   "id": "suite-b-somme-precedents",
+   "format": "nombre",
+   "competence": "suites-nombres",
+   "eopn": [
+    "EOPN-001"
+   ],
+   "niveau": 3,
+   "enonce": "Quel nombre suit ? 1, 1, 2, 3, 5, 8, ?",
+   "reponse": 13,
+   "tolerance": 0,
+   "explication": "Chaque terme est la somme des deux précédents : 5 + 8 = 13.",
+   "tempsCible": 35,
+   "pieges": []
+  },
+  {
+   "id": "suite-b-carres-plus1",
+   "format": "nombre",
+   "competence": "suites-nombres",
+   "eopn": [
+    "EOPN-001"
+   ],
+   "niveau": 2,
+   "enonce": "Quel nombre suit ? 2, 5, 10, 17, 26, ?",
+   "reponse": 37,
+   "tolerance": 0,
+   "explication": "Carrés plus 1 : 1²+1, 2²+1, … 6²+1 = 37. Les écarts (3, 5, 7, 9) mènent au même résultat : 26 + 11 = 37.",
+   "tempsCible": 30,
+   "pieges": []
+  },
+  {
+   "id": "suite-b-fois2-plus1",
+   "format": "nombre",
+   "competence": "suites-nombres",
+   "eopn": [
+    "EOPN-001"
+   ],
+   "niveau": 4,
+   "enonce": "Quel nombre suit ? 2, 5, 11, 23, 47, ?",
+   "reponse": 95,
+   "tolerance": 0,
+   "explication": "Chaque terme = double du précédent + 1 : 47 × 2 + 1 = 95. Indice : les écarts (3, 6, 12, 24) doublent.",
+   "tempsCible": 40,
+   "pieges": [
+    "suite-ecart-repete"
+   ]
+  },
+  {
+   "id": "suite-b-ecarts-negatifs",
+   "format": "nombre",
+   "competence": "suites-nombres",
+   "eopn": [
+    "EOPN-001"
+   ],
+   "niveau": 4,
+   "enonce": "Quel nombre suit ? 50, 47, 41, 32, 20, ?",
+   "reponse": 5,
+   "tolerance": 0,
+   "explication": "Écarts : −3, −6, −9, −12 → le suivant est −15 → 20 − 15 = 5.",
+   "tempsCible": 40,
+   "pieges": [
+    "suite-ecart-repete"
+   ]
+  },
+  {
+   "id": "suite-b-rapports-croissants",
+   "format": "nombre",
+   "competence": "suites-nombres",
+   "eopn": [
+    "EOPN-001"
+   ],
+   "niveau": 4,
+   "enonce": "Quel nombre suit ? 2, 6, 24, 120, ?",
+   "reponse": 720,
+   "tolerance": 0,
+   "explication": "Rapports : ×3, ×4, ×5 → ×6 → 120 × 6 = 720.",
+   "tempsCible": 40,
+   "pieges": []
+  },
+  {
+   "id": "codage-b-cle-exemple",
+   "format": "nombre",
+   "competence": "codage-symboles",
+   "eopn": [
+    "EOPN-001"
+   ],
+   "niveau": 3,
+   "enonce": "Clé : ◇=1 ⊥=2 Λ=3 ⊃=4 ==5 ×=6 ◁=7 ∩=8 ┤=9. Code « ⊃ × ◇ » ?",
+   "reponse": 461,
+   "tolerance": 0,
+   "explication": "⊃ = 4, × = 6, ◇ = 1 → 461.",
+   "tempsCible": 6,
+   "pieges": [
+    "codage-ordre"
+   ]
+  },
+  {
+   "id": "codage-b-cle-voisins",
+   "format": "nombre",
+   "competence": "codage-symboles",
+   "eopn": [
+    "EOPN-001"
+   ],
+   "niveau": 3,
+   "enonce": "Clé : ⊃=2 ⊂=7 ∩=4 ∪=9 Λ=1 V=6 ◁=3 ▷=8 ○=5. Code « ⊂ ∪ Λ » ?",
+   "reponse": 791,
+   "tolerance": 0,
+   "explication": "⊂ = 7 (ouvert à droite), ∪ = 9 (ouvert en haut), Λ = 1 → 791. Les paires en miroir sont le piège : nomme-les.",
+   "tempsCible": 6,
+   "pieges": [
+    "codage-voisin"
+   ]
+  }
+ ]
+}

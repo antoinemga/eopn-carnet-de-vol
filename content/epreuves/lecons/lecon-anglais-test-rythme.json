@@ -1,0 +1,101 @@
+{
+ "contenu": "eopn-contenu/1",
+ "id": "lecon-anglais-test-rythme",
+ "titre": "Le test d'anglais : tenir 22 secondes par question",
+ "domaine": "anglais",
+ "eopn": [
+  "EOPN-002"
+ ],
+ "niveau": 1,
+ "dureeMin": 5,
+ "objectifs": [
+  "Connaître le format officiel du test d'anglais",
+  "Savoir quel rythme tenir et quoi faire d'une question bloquante"
+ ],
+ "prerequis": [],
+ "etapes": [
+  {
+   "type": "predis",
+   "question": "Le test d'anglais de la présélection compte 150 questions en 55 minutes. Combien de secondes par question, environ ?",
+   "choix": [
+    "Environ 10 s",
+    "Environ 22 s",
+    "Environ 45 s",
+    "Environ 1 min"
+   ],
+   "revelation": "**Environ 22 secondes** : 55 × 60 = 3 300 secondes, divisées par 150 questions = 22 secondes. C'est très court : lire, choisir, passer.",
+   "sources": [
+    "devenir-aviateur-se-preparer-aux-tests"
+   ]
+  },
+  {
+   "type": "texte",
+   "texte": "**Ce qui est officiel.** Le test d'anglais (« test de Chambéry ») est un QCM sur ordinateur de **150 questions en 55 minutes**, qui évalue la compréhension écrite. Un rattrapage est possible.\n\n**Ce qui ne l'est pas.** Aucune source officielle ne publie les types de questions, le barème, un seuil ni la règle des réponses fausses. Les banques de l'appli sont donc un entraînement à la compréhension écrite et à la grammaire, pas une copie du test.",
+   "sources": [
+    "devenir-aviateur-se-preparer-aux-tests"
+   ]
+  },
+  {
+   "type": "exemple",
+   "enonce": "Une question de grammaire en 22 secondes : « I ____ in Lyon since 2019. »",
+   "etapes": [
+    {
+     "texte": "Repère le mot qui décide : **since** + une date.",
+     "resultat": "2 s"
+    },
+    {
+     "texte": "Règle : depuis + action toujours vraie → present perfect.",
+     "resultat": "4 s"
+    },
+    {
+     "texte": "Élimine les choix sans have : live, lived, am living.",
+     "resultat": "3 s"
+    },
+    {
+     "texte": "Valide **have lived** et passe à la suite.",
+     "resultat": "≈ 10 s au total"
+    }
+   ]
+  },
+  {
+   "type": "piege",
+   "texte": "Rester bloqué 1 minute sur une question coûte le temps de 3 autres. Règle d'entraînement : au-delà de 30 secondes, choisis ta meilleure option et avance. Que faire des questions sans réponse dépend du barème, inconnu : pose la question au Bureau Air."
+  },
+  {
+   "type": "check",
+   "item": "ang-t-since-2019"
+  },
+  {
+   "type": "check",
+   "item": "ang-s-dont-have-to"
+  },
+  {
+   "type": "check",
+   "item": "ang-v-currently"
+  },
+  {
+   "type": "resume",
+   "points": [
+    "150 questions en 55 minutes : environ 22 secondes chacune.",
+    "Repérer le mot qui décide (since, ago, if, look forward to…), puis éliminer.",
+    "Une question bloquante se lâche après 30 secondes.",
+    "Le barème n'est pas publié : ne jamais supposer qu'une réponse fausse ne coûte rien."
+   ],
+   "sources": [
+    "devenir-aviateur-se-preparer-aux-tests"
+   ]
+  }
+ ],
+ "competences": [
+  "anglais-temps",
+  "anglais-structures",
+  "anglais-vocabulaire"
+ ],
+ "verifie": {
+  "date": "2026-12-11",
+  "par": "fil Épreuves",
+  "pointsOuverts": [
+   "Types de questions, barème et pénalité des réponses fausses non publiés : à demander au Bureau Air."
+  ]
+ }
+}
