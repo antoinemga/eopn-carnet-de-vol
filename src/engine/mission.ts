@@ -5,6 +5,7 @@ import { MENTAL, PROBLEMS, SKILLS, makeMathItem, type MathItem, type MathSkill }
 import { INST_SKILLS, makeInstItem, type InstItem, type InstSkill } from '../gen/instruments';
 import { CARTE_SKILLS, type CarteSkill } from '../gen/carte';
 import { newSeed } from '../lib/rng';
+import { REGISTRE } from '../content/registry';
 import { dueRevisions, weakestSkill } from './state';
 import type { Etat, Module, Revision } from './types';
 
@@ -135,4 +136,6 @@ export function instItemFor(skill: InstSkill, echelon: number, seed: number): In
 }
 
 export const skillName = (module: Module, s: string) =>
-  module === 'maths' ? SKILLS[s as MathSkill]?.name ?? s : module === 'carte' ? CARTE_SKILLS[s as CarteSkill]?.name ?? s : INST_SKILLS[s as InstSkill]?.name ?? s;
+  module === 'banque'
+    ? REGISTRE.competences.get(s)?.nom ?? s
+    : module === 'maths' ? SKILLS[s as MathSkill]?.name ?? s : module === 'carte' ? CARTE_SKILLS[s as CarteSkill]?.name ?? s : INST_SKILLS[s as InstSkill]?.name ?? s;

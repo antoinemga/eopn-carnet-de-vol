@@ -3,8 +3,12 @@
 
 export const SCHEMA_VERSION = 1;
 
-export type Module = 'maths' | 'instruments' | 'carte';
-export const MODULES: Module[] = ['maths', 'instruments', 'carte'];
+/**
+ * Module de progression. « banque » regroupe les items livrés en contenu (content/),
+ * suivis par compétence comme les générateurs.
+ */
+export type Module = 'maths' | 'instruments' | 'carte' | 'banque';
+export const MODULES: Module[] = ['maths', 'instruments', 'carte', 'banque'];
 export type Contexte = 'mission' | 'libre' | 'revanche';
 export type Resultat = 'juste' | 'faux';
 
@@ -16,14 +20,37 @@ export interface Tentative {
   skill: string; // compétence (ex. « mul », « alt »)
   itemKey: string; // identifiant rejouable de l'item (générateur + échelon + graine)
   eopn: string[]; // épreuves servies
-  format: 'saisie' | 'qcm';
+  format: Format;
   echelon: number;
   seed: number;
   reponse: string;
   resultat: Resultat;
   tempsMs: number;
   revision: boolean; // vrai si l'item venait de la file de révision
+  // Champs facultatifs ajoutés sans changer de version : un journal ancien reste valide.
+  confiance?: Confiance; // déclarée avant la correction
+  piege?: string; // étiquette de l'erreur commise (leurre choisi), pour repérer les erreurs récurrentes
+  ecart?: number; // réponse continue (carte, estimation) : écart dans l'unité de l'item
+  auto?: { coches: number; total: number }; // oral : auto-évaluation sur la grille
 }
+
+/** Formats de réponse : ceux des générateurs, puis ceux des banques de contenu (src/content/schema.ts). */
+export type Format =
+  | 'saisie'
+  | 'qcm'
+  | 'multi'
+  | 'vrai-faux'
+  | 'nombre'
+  | 'trous'
+  | 'erreur'
+  | 'reperer'
+  | 'association'
+  | 'ordre'
+  | 'carte'
+  | 'lecture'
+  | 'oral';
+
+export type Confiance = 'sur' | 'hesitant' | 'hasard';
 
 /** Une séance : un document, écrit par un seul appareil, figé à la clôture. */
 export interface Seance {

@@ -1,0 +1,8 @@
+.labo-stats { display: flex; flex-wrap: wrap; gap: 8px 22px; margin-bottom: 22px; font-size: 11px; letter-spacing: .14em; color: var(--muted); }
+.labo-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 14px; margin: 14px 0 30px; }
+.labo-card { display: flex; flex-direction: column; gap: 6px; padding: 18px 20px; text-align: left; color: var(--text); cursor: pointer; border: 1px solid var(--rule2); transition: border-color .2s, transform .15s; }
+.labo-card:not(:disabled):hover { border-color: var(--accent); transform: translateY(-1px); }
+.labo-card:disabled { opacity: .5; cursor: default; }
+.labo-card .mono { font-size: 10.5px; letter-spacing: .12em; }
+.labo-t { font-size: 24px; line-height: 1.1; }
+.labo-run .item { max-width: 860px; margin: 0 auto; width: 100%; }

@@ -11,6 +11,10 @@ import { Panel } from '../instruments/Panel';
 import { CarteQuestion } from '../components/CarteQuestion';
 import { MapView } from '../components/MapView';
 import { CARTE_SKILLS, makeCarteItem, type CarteItem, type CarteSkill } from '../gen/carte';
+import { ItemView } from '../components/ItemView';
+import { plain } from '../components/RichText';
+import { REGISTRE } from '../content/registry';
+import { bonneReponse } from '../engine/banque';
 import { go } from '../lib/router';
 import { Shell, SectionHead } from '../shell/Shell';
 import { Icon, ICON_PATHS } from '../shell/icons';
@@ -36,6 +40,12 @@ function regen(t: Tentative): Regen {
   if (t.module === 'maths') {
     const it = makeMathItem(t.skill as MathSkill, t.echelon, t.seed);
     return { prompt: it.prompt, answer: it.answerText, why: it.why, skillName: SKILLS[t.skill as MathSkill]?.name ?? t.skill, carte: null };
+  }
+  if (t.module === 'banque') {
+    const it = REGISTRE.items.get(t.itemKey);
+    const skillName = REGISTRE.competences.get(t.skill)?.nom ?? t.skill;
+    if (!it) return { prompt: 'Item retiré du contenu', answer: '—', why: '', skillName, carte: null };
+    return { prompt: plain(it.enonce), answer: plain(bonneReponse(it)), why: plain(it.explication), skillName, carte: null };
   }
   if (t.module === 'carte') {
     const it = makeCarteItem(t.skill as CarteSkill, t.echelon, t.seed);
@@ -70,11 +80,13 @@ export function Debrief() {
     const cadrans = seance.tentatives.filter((t) => t.module === 'instruments');
     const probs = seance.tentatives.filter((t) => t.module === 'maths' && t.format === 'qcm');
     const carte = seance.tentatives.filter((t) => t.module === 'carte');
+    const banque = seance.tentatives.filter((t) => t.module === 'banque');
     return [
       { id: 'calcul', name: 'Sprint de calcul', eopn: 'EOPN-001', ts: mental },
       { id: 'cadrans', name: 'Lecture rapide', eopn: 'EOPN-010 · 011', ts: cadrans },
       { id: 'carte', name: 'Navigation', eopn: 'EOPN-012 · 019', ts: carte },
       { id: 'problemes', name: 'Problèmes de vol', eopn: 'EOPN-012', ts: probs },
+      { id: 'banque', name: 'Leçons et banques', eopn: [...new Set(banque.flatMap((t) => t.eopn))].map((e) => e.slice(5)).join(' · ') || 'EOPN', ts: banque },
     ].filter((b) => b.ts.length);
   }, [seance]);
 
@@ -255,6 +267,44 @@ function Revanche({ errors, onEnd }: { errors: Tentative[]; onEnd: () => void })
     setT0(Date.now());
   };
 
+  if (t.module === 'banque') {
+    const it = REGISTRE.items.get(t.itemKey);
+    if (!it)
+      return (
+        <Shell route="accueil" focus>
+          <div className="debrief revanche">
+            <SectionHead title="Item retiré du contenu" caption="Il ne peut plus être rejoué." />
+            <button type="button" className="btn" onClick={next}>
+              Suivant
+            </button>
+          </div>
+        </Shell>
+      );
+    return (
+      <Shell route="accueil" focus>
+        <div className="debrief revanche">
+          <div className="run-head revanche-head">
+            <span className="mono muted">
+              REVANCHE · {i + 1}/{errors.length}
+            </span>
+            <button type="button" className="route-abort" aria-label="Arrêter" onClick={onEnd}>
+              <Icon d={ICON_PATHS.fermer} size={14} />
+              <span>Arrêter</span>
+            </button>
+          </div>
+          <ItemView
+            key={t.id}
+            item={it}
+            seed={t.seed}
+            head={(REGISTRE.competences.get(it.competence)?.nom ?? it.competence).toUpperCase()}
+            onAnswer={(a) => record({ ...t, reponse: a.reponse, resultat: a.ok ? 'juste' : 'faux', tempsMs: a.ms, revision: true, ...(a.piege ? { piege: a.piege } : {}) })}
+            onNext={next}
+            nextLabel={i + 1 >= errors.length ? 'Terminer la revanche' : 'Suivant'}
+          />
+        </div>
+      </Shell>
+    );
+  }
   if (t.module === 'carte') {
     const it = makeCarteItem(t.skill as CarteSkill, t.echelon, t.seed);
     return (

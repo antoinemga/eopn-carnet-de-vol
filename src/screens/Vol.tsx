@@ -444,6 +444,7 @@ export function CarteLeg({ leg, onDone, skills = CARTE_MISSION }: { leg: LegPlan
       resultat: a.ok ? 'juste' : 'faux',
       tempsMs: a.ms,
       revision: item.review,
+      ...(a.ecart !== undefined ? { ecart: a.ecart } : {}),
     });
     picker.update(it.skill, a.ok, item.review);
   };
