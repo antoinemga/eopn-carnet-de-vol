@@ -1,0 +1,252 @@
+{
+ "contenu": "eopn-contenu/1",
+ "id": "hg-lecon-reconnaitre-chasse",
+ "titre": "Reconnaître un chasseur français en 5 secondes",
+ "domaine": "hangar",
+ "eopn": [
+  "EOPN-020"
+ ],
+ "niveau": 1,
+ "dureeMin": 6,
+ "objectifs": [
+  "Distinguer un Rafale d’un Mirage 2000 au premier coup d’œil",
+  "Distinguer Rafale B et C, 2000D, 2000-5F et 2000B"
+ ],
+ "etapes": [
+  {
+   "type": "predis",
+   "question": "Tu vois passer un avion à aile delta. Quel est l'indice le plus rapide pour savoir si c'est un Rafale ou un Mirage 2000 ?",
+   "choix": [
+    "La couleur",
+    "Les plans canard",
+    "La taille",
+    "Le bruit"
+   ],
+   "revelation": "Les **plans canard** : le Rafale en a, le Mirage 2000 non. Deuxième indice : deux tuyères pour le Rafale, une seule pour le Mirage.",
+   "sources": [
+    "hg-dassault-rafale-concevoir",
+    "hg-aviatechno-m2000"
+   ]
+  },
+  {
+   "type": "image",
+   "image": {
+    "fichier": "assets/appareils/rafale-b.webp",
+    "alt": "Rafale B de l'armée de l'Air en approche, train sorti, vu de profil, nez à gauche, détouré.",
+    "legende": "Rafale B (code 118) en approche, mai 2012. Détourage et étalonnage pour l'appli.",
+    "auteur": "Aldo Bidini",
+    "licence": "GFDL 1.2",
+    "url": "https://commons.wikimedia.org/wiki/File:Dassault_Rafale_B,_France_-_Air_Force_JP7401141.jpg",
+    "largeur": 937,
+    "hauteur": 316
+   },
+   "reperes": [
+    {
+     "id": "canard",
+     "nom": "Plan canard",
+     "x": 0.455,
+     "y": 0.255,
+     "court": "Petite aile mobile devant l’aile.",
+     "explication": "Les [[plan-canard|canards]] couplés à l'[[aile-delta|aile delta]] rendent le Rafale agile à basse vitesse et forte incidence.",
+     "termes": [
+      "plan-canard"
+     ],
+     "sources": [
+      "hg-dassault-rafale-concevoir"
+     ]
+    },
+    {
+     "id": "tuyeres",
+     "nom": "Deux réacteurs M88",
+     "x": 0.89,
+     "y": 0.66,
+     "court": "2 × 7,5 t avec postcombustion.",
+     "explication": "Deux Safran M88, 5 t à sec et 7,5 t avec [[postcombustion]] chacun.",
+     "termes": [
+      "postcombustion",
+      "poussee"
+     ],
+     "sources": [
+      "hg-dassault-rafale-concevoir",
+      "hg-aae-rafale-f4"
+     ]
+    },
+    {
+     "id": "verriere",
+     "nom": "Verrière biplace",
+     "x": 0.31,
+     "y": 0.24,
+     "court": "Pilote devant, NOSA derrière.",
+     "explication": "Deux places en tandem sous une verrière unique. Le [[viseur-de-casque|viseur de casque]] sert aux deux équipiers.",
+     "termes": [
+      "nosa",
+      "viseur-de-casque"
+     ],
+     "sources": [
+      "hg-dassault-rafale-concevoir",
+      "hg-dassault-rafale-detecter"
+     ]
+    }
+   ],
+   "sources": [
+    "hg-dassault-rafale-concevoir"
+   ]
+  },
+  {
+   "type": "image",
+   "image": {
+    "fichier": "assets/appareils/mirage-2000d.webp",
+    "alt": "Mirage 2000D de la 3e escadre au décollage, vu de profil, nez à droite, détouré.",
+    "legende": "Mirage 2000D 133-XZ au décollage, Salon-de-Provence, mai 2013. Détourage et étalonnage pour l'appli.",
+    "auteur": "Laurent Errera",
+    "licence": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Dassault_Mirage_2000D_Arm%C3%A9e_de_lAir_(FAF)_685_133-XZ_-_MSN_559_(9686851929).jpg",
+    "largeur": 1179,
+    "hauteur": 354
+   },
+   "reperes": [
+    {
+     "id": "aile",
+     "nom": "Aile delta",
+     "x": 0.4,
+     "y": 0.52,
+     "court": "Delta pur, sans canard.",
+     "explication": "Toute la famille Mirage 2000 a une [[aile-delta|aile delta]] sans plan canard : c'est ce qui la distingue du Rafale au premier coup d'œil.",
+     "termes": [
+      "aile-delta"
+     ],
+     "sources": [
+      "hg-aviatechno-m2000"
+     ]
+    },
+    {
+     "id": "tuyere",
+     "nom": "Tuyère du M53-P2",
+     "x": 0.05,
+     "y": 0.75,
+     "court": "Un seul réacteur, 9,7 t avec PC.",
+     "explication": "Un seul réacteur M53-P2, 9,7 t de poussée avec [[postcombustion]].",
+     "termes": [
+      "postcombustion"
+     ],
+     "sources": [
+      "hg-aae-mirage-2000d"
+     ]
+    },
+    {
+     "id": "verriere",
+     "nom": "Verrière biplace",
+     "x": 0.66,
+     "y": 0.12,
+     "court": "Pilote devant, NOSA derrière.",
+     "explication": "Deux places en tandem : le [[nosa|navigateur officier systèmes d'armes]] gère nacelle, navigation et armement.",
+     "termes": [
+      "nosa"
+     ],
+     "sources": [
+      "hg-aae-mirage-2000d"
+     ]
+    }
+   ],
+   "sources": [
+    "hg-aae-mirage-2000d"
+   ]
+  },
+  {
+   "type": "comparaison",
+   "titre": "La grille des indices",
+   "colonnes": [
+    "Canards",
+    "Tuyères",
+    "Places",
+    "Livrée"
+   ],
+   "lignes": [
+    {
+     "libelle": "Rafale C",
+     "cellules": [
+      "Oui",
+      "2",
+      "1",
+      "Gris"
+     ]
+    },
+    {
+     "libelle": "Rafale B",
+     "cellules": [
+      "Oui",
+      "2",
+      "2",
+      "Gris"
+     ]
+    },
+    {
+     "libelle": "Mirage 2000-5F",
+     "cellules": [
+      "Non",
+      "1",
+      "1",
+      "Bleu-gris"
+     ]
+    },
+    {
+     "libelle": "Mirage 2000B",
+     "cellules": [
+      "Non",
+      "1",
+      "2",
+      "Bleu-gris"
+     ]
+    },
+    {
+     "libelle": "Mirage 2000D",
+     "cellules": [
+      "Non",
+      "1",
+      "2",
+      "Vert-gris"
+     ]
+    }
+   ],
+   "sources": [
+    "hg-dassault-rafale-concevoir",
+    "hg-aviatechno-m2000"
+   ]
+  },
+  {
+   "type": "piege",
+   "texte": "Deux pièges : un Mirage biplace n'est pas forcément un 2000D (le 2000B l'est aussi) ; et les livrées spéciales de meeting peuvent tromper sur la couleur. Fie-toi d'abord à la forme.",
+   "sources": [
+    "hg-aviatechno-m2000"
+   ]
+  },
+  {
+   "type": "check",
+   "item": "hg-id-silhouette-rafale-c"
+  },
+  {
+   "type": "check",
+   "item": "hg-id-2000d-vs-5f-livree"
+  },
+  {
+   "type": "resume",
+   "points": [
+    "Canards + 2 tuyères = Rafale.",
+    "Pas de canard + 1 tuyère = Mirage 2000.",
+    "Mirage biplace vert-gris = 2000D ; bleu-gris = 2000B."
+   ],
+   "sources": [
+    "hg-dassault-rafale-concevoir",
+    "hg-aviatechno-m2000"
+   ]
+  }
+ ],
+ "competences": [
+  "hangar-identification"
+ ],
+ "verifie": {
+  "date": "2026-12-11",
+  "par": "fil Hangar",
+  "pointsOuverts": []
+ }
+}

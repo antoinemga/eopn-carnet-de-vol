@@ -1,0 +1,677 @@
+{
+ "contenu": "eopn-contenu/1",
+ "id": "rafale-c",
+ "nom": "Dassault Rafale C",
+ "nomCourt": "Rafale C",
+ "famille": "combat",
+ "constructeur": "Dassault Aviation",
+ "pays": "France",
+ "enService": true,
+ "service": {
+  "depuis": {
+   "valeur": 2006,
+   "precision": "exacte",
+   "statut": "constructeur",
+   "sources": [
+    "hg-dassault-dp-2023"
+   ],
+   "note": "Entrée en service du standard F2, premier standard de l'armée de l'Air (le F1 de 2004 équipait la Marine)."
+  },
+  "effectif": {
+   "valeur": null,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-chiffres-cles-2026"
+   ],
+   "unite": "unités",
+   "date": "2025-12-31",
+   "note": "Le ministère compte 112 Rafale toutes versions dans l'armée de l'Air et de l'Espace au 31/12/2025, sans publier la répartition entre B et C."
+  },
+  "unites": [
+   "ec-1-4-gascogne",
+   "ec-2-4-la-fayette",
+   "etr-3-4-aquitaine",
+   "ece-1-30-cote-d-argent",
+   "ec-2-30-normandie-niemen",
+   "ec-3-30-lorraine",
+   "ec-1-7-provence",
+   "ec-1-5-vendee"
+  ],
+  "remarques": "Unités équipées de Rafale selon Dassault : EC 1/4 Gascogne, EC 2/4 La Fayette et ETR 3/4 Aquitaine (Saint-Dizier), ECE 1/30 Côte d'Argent, EC 2/30 Normandie-Niémen et EC 3/30 Lorraine (Mont-de-Marsan), EC 1/7 Provence (Al Dhafra, Émirats arabes unis), EC 1/5 Vendée (Orange). La répartition B/C par unité n'est pas publiée."
+ },
+ "resume": "Version monoplace du Rafale, l'avion de combat **omnirôle** de l'armée de l'Air et de l'Espace : supériorité aérienne, frappe tout temps dans la profondeur, appui des troupes, reconnaissance et dissuasion nucléaire, parfois dans la même mission. Bimoteur à [[aile-delta|aile delta]] et [[plan-canard|canards]], il évolue par standards successifs (F4 aujourd'hui, F5 ensuite).",
+ "roles": [
+  "Supériorité aérienne et police du ciel",
+  "Frappe tout temps dans la profondeur",
+  "Appui aérien rapproché",
+  "Reconnaissance (nacelle Reco NG)",
+  "Dissuasion nucléaire (ASMP-A)"
+ ],
+ "specs": {
+  "envergure": {
+   "valeur": 10.9,
+   "precision": "exacte",
+   "statut": "constructeur",
+   "sources": [
+    "hg-dassault-rafale-carac"
+   ],
+   "unite": "m",
+   "note": "La page de l'armée de l'Air et de l'Espace indique 10,80 m : écart entre les deux sources, Dassault retenu.",
+   "libelle": "Envergure"
+  },
+  "longueur": {
+   "valeur": 15.3,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-rafale-f4",
+    "hg-dassault-rafale-carac"
+   ],
+   "unite": "m",
+   "libelle": "Longueur"
+  },
+  "hauteur": {
+   "valeur": 5.3,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-rafale-f4",
+    "hg-dassault-rafale-carac"
+   ],
+   "unite": "m",
+   "libelle": "Hauteur"
+  },
+  "masseVide": {
+   "valeur": 10000,
+   "precision": "environ",
+   "statut": "constructeur",
+   "sources": [
+    "hg-dassault-rafale-carac"
+   ],
+   "unite": "kg",
+   "note": "« Environ 10 t, suivant les versions » : pas de valeur séparée pour le B et le C.",
+   "libelle": "Masse à vide"
+  },
+  "masseMax": {
+   "valeur": 24500,
+   "precision": "exacte",
+   "statut": "constructeur",
+   "sources": [
+    "hg-dassault-rafale-carac"
+   ],
+   "unite": "kg",
+   "libelle": "Masse maximale au décollage"
+  },
+  "machMax": {
+   "valeur": 1.8,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-rafale-f4",
+    "hg-dassault-rafale-carac"
+   ],
+   "unite": "Mach",
+   "libelle": "Vitesse maximale"
+  },
+  "vitesseMaxKt": {
+   "valeur": 750,
+   "precision": "exacte",
+   "statut": "constructeur",
+   "sources": [
+    "hg-dassault-rafale-carac"
+   ],
+   "unite": "kt",
+   "note": "Valeur donnée par Dassault à côté de Mach 1,8, sans précision d’altitude.",
+   "libelle": "Vitesse maximale (nœuds)"
+  },
+  "plafond": {
+   "valeur": 50000,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-rafale-f4",
+    "hg-dassault-rafale-carac"
+   ],
+   "unite": "ft",
+   "libelle": "Plafond opérationnel"
+  },
+  "moteurs": {
+   "valeur": 2,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-rafale-f4"
+   ],
+   "unite": "unités",
+   "note": "Safran M88",
+   "libelle": "Nombre de moteurs"
+  },
+  "pousseeUnitaire": {
+   "valeur": 73.5,
+   "precision": "environ",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-rafale-f4",
+    "hg-dassault-rafale-carac"
+   ],
+   "unite": "kN",
+   "note": "Les sources donnent 7,5 t ; conversion 1 t ≈ 9,81 kN.",
+   "libelle": "Poussée par moteur (avec PC)"
+  },
+  "pousseePC": {
+   "valeur": 7.5,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-rafale-f4",
+    "hg-dassault-rafale-carac"
+   ],
+   "unite": "t",
+   "libelle": "Poussée par moteur avec postcombustion"
+  },
+  "pousseeSec": {
+   "valeur": 5,
+   "precision": "exacte",
+   "statut": "constructeur",
+   "sources": [
+    "hg-dassault-rafale-concevoir"
+   ],
+   "unite": "t",
+   "note": "Moteur M88-2",
+   "libelle": "Poussée par moteur à sec"
+  },
+  "equipage": {
+   "valeur": 1,
+   "precision": "exacte",
+   "statut": "constructeur",
+   "sources": [
+    "hg-dassault-rafale-concevoir"
+   ],
+   "unite": "personnes",
+   "libelle": "Équipage"
+  },
+  "carburantExterne": {
+   "valeur": 6.7,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-rafale-f4",
+    "hg-dassault-rafale-carac"
+   ],
+   "unite": "t",
+   "libelle": "Carburant externe (réservoirs largables)"
+  },
+  "chargeExterne": {
+   "valeur": 9.5,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-rafale-f4",
+    "hg-dassault-rafale-carac"
+   ],
+   "unite": "t",
+   "libelle": "Capacité d'emport externe"
+  },
+  "pointsEmport": {
+   "valeur": 14,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-rafale-f4",
+    "hg-dassault-rafale-carac"
+   ],
+   "unite": "unités",
+   "note": "Dont 5 pour charges lourdes ou réservoirs (Dassault).",
+   "libelle": "Points d'emport"
+  },
+  "facteurCharge": {
+   "valeur": "−3,2 g / +9 g",
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-rafale-f4",
+    "hg-dassault-rafale-carac"
+   ],
+   "libelle": "Facteur de charge"
+  },
+  "vitesseApproche": {
+   "valeur": 120,
+   "precision": "moins-de",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-rafale-f4",
+    "hg-dassault-rafale-carac"
+   ],
+   "unite": "kt",
+   "libelle": "Vitesse d'approche"
+  },
+  "distanceAtterrissage": {
+   "valeur": 450,
+   "precision": "exacte",
+   "statut": "constructeur",
+   "sources": [
+    "hg-dassault-rafale-carac"
+   ],
+   "unite": "m",
+   "libelle": "Distance d'atterrissage (sans parachute)"
+  },
+  "carburantInterne": {
+   "valeur": 4.7,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-rafale-f4",
+    "hg-dassault-rafale-carac"
+   ],
+   "unite": "t",
+   "note": "Valeur donnée pour « le Rafale », sans distinction de version.",
+   "libelle": "Carburant interne"
+  }
+ },
+ "sections": [
+  {
+   "titre": "Le Rafale C en bref",
+   "blocs": [
+    {
+     "texte": "« Omnirôle » veut dire qu'un même avion, dans une même sortie, peut combattre en l'air et frapper au sol. Le Rafale doit être à terme le seul avion de combat de l'armée de l'Air et de l'Espace et de la Marine nationale.",
+     "termes": [],
+     "sources": [
+      "hg-dassault-rafale-adapter",
+      "hg-dassault-rafale-evoluer"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Cellule et aérodynamique",
+   "blocs": [
+    {
+     "texte": "Le Rafale associe une [[aile-delta|aile delta]] et des [[plan-canard|plans canard]] couplés à l'aile. Résultat : un avion agile à forte incidence, avec un grand rayon d'action même lourdement chargé. Le B, le C et le Rafale M de la Marine partagent la **même cellule et le même système d'armes**.",
+     "termes": [
+      "aile-delta",
+      "plan-canard"
+     ],
+     "sources": [
+      "hg-dassault-rafale-concevoir"
+     ]
+    },
+    {
+     "texte": "Ses [[cdve|commandes de vol électriques]] numériques ont quatre chaînes (trois numériques, une analogique) et aucune liaison mécanique avec les gouvernes. Elles gèrent la [[stabilite-artificielle|stabilité]] de l'avion et ont dépassé le million d'heures de vol sans accident qui leur soit imputable.",
+     "termes": [
+      "cdve",
+      "stabilite-artificielle"
+     ],
+     "sources": [
+      "hg-dassault-rafale-concevoir",
+      "hg-dassault-dp-2023"
+     ]
+    },
+    {
+     "texte": "Les matériaux composites couvrent 70 % de la surface de l'avion en contact avec l'air. Ils améliorent de 40 % le rapport masse maximale / masse à vide par rapport à une cellule en aluminium et titane. La [[signature-radar|signature radar]] est très faible ; les « dents de requin » au bord de fuite des ailes et des canards en sont un signe visible.",
+     "termes": [
+      "signature-radar"
+     ],
+     "sources": [
+      "hg-dassault-rafale-concevoir"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Moteurs M88",
+   "blocs": [
+    {
+     "texte": "Deux Safran M88-2, réacteurs à [[double-flux|double flux]] : 5 t de [[poussee|poussée]] à sec et 7,5 t avec [[postcombustion]] chacun. Le moteur passe du ralenti à la pleine postcombustion en moins de trois secondes.",
+     "termes": [
+      "double-flux",
+      "poussee",
+      "postcombustion"
+     ],
+     "sources": [
+      "hg-dassault-rafale-concevoir",
+      "hg-aae-rafale-f4"
+     ]
+    },
+    {
+     "texte": "Architecture rapportée par des sources secondaires reprenant les données Safran : compresseur basse pression à 3 étages, haute pression à 6 étages, une turbine HP et une BP (deux corps), taux de dilution 0,3, environ 897 kg et 3,54 m de long.",
+     "termes": [
+      "double-flux"
+     ],
+     "sources": [
+      "hg-wiki-m88"
+     ]
+    },
+    {
+     "texte": "Conception entièrement modulaire : un M88 se dépose et se remonte en 1 h au maximum. Plus de 600 moteurs livrés et plus d'un million d'heures de vol cumulées. Pour le futur standard F5, Safran prépare le M88 T-REX : 9 t avec postcombustion, soit 20 % de plus.",
+     "termes": [],
+     "sources": [
+      "hg-safran-m88",
+      "hg-safran-m88-trex"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Capteurs et système",
+   "blocs": [
+    {
+     "texte": "**Radar RBE2 AESA** (Thales), à [[radar-aesa|antenne active]] : détection et poursuite de nombreuses cibles, cartes du sol en haute résolution et cartes 3D pour le [[suivi-de-terrain|suivi de terrain]] automatique. Premier Rafale équipé livré à l'armée de l'Air en octobre 2012.",
+     "termes": [
+      "radar-aesa",
+      "suivi-de-terrain"
+     ],
+     "sources": [
+      "hg-dassault-rafale-detecter",
+      "hg-dassault-dp-2023"
+     ]
+    },
+    {
+     "texte": "**[[osf|OSF]]** : détection passive dans le visible et l'infrarouge, avec télémètre laser. **[[spectra|SPECTRA]]** : alerte contre radars, missiles et lasers, brouillage et leurres, avec un détecteur de départ missile de nouvelle génération.",
+     "termes": [
+      "osf",
+      "spectra",
+      "guerre-electronique"
+     ],
+     "sources": [
+      "hg-dassault-rafale-detecter",
+      "hg-dassault-dp-2023"
+     ]
+    },
+    {
+     "texte": "**Fusion de données** : le calculateur modulaire EMTI combine radar, OSF, SPECTRA, IFF, autodirecteurs des MICA IR et informations reçues par [[liaison-16|liaison 16]] pour présenter une seule situation tactique. Interface [[hotas|HOTAS]], viseur tête haute large champ, visualisation tête moyenne et deux écrans tactiles latéraux.",
+     "termes": [
+      "liaison-16",
+      "hotas"
+     ],
+     "sources": [
+      "hg-dassault-rafale-synthetiser",
+      "hg-dassault-rafale-detecter"
+     ]
+    },
+    {
+     "texte": "[[agcas|Auto-GCAS]] : l'avion évite seul la collision avec le sol si l'équipage ne réagit plus.",
+     "termes": [
+      "agcas"
+     ],
+     "sources": [
+      "hg-dassault-rafale-concevoir"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Armement",
+   "blocs": [
+    {
+     "texte": "Air-air : [[meteor|Meteor]] (très longue portée), [[mica|MICA IR et EM]], canon interne KNDS 30M791 de 30 mm à 2 500 coups/min, présent sur le monoplace **et** sur le biplace.",
+     "termes": [
+      "meteor",
+      "mica",
+      "bvr"
+     ],
+     "sources": [
+      "hg-dassault-rafale-adapter",
+      "hg-mbda-meteor"
+     ]
+    },
+    {
+     "texte": "Air-sol : [[aasm|AASM Hammer]] de 250 kg et 1 000 kg, missile de croisière [[scalp|SCALP]], [[bombe-guidee|bombes guidées laser]], bombes lisses, nacelles Damoclès puis [[nacelle-designation|TALIOS]], nacelle de reconnaissance Reco NG. Dissuasion : [[asmp-a|ASMP-A]], dans le triptyque Rafale / Phénix / ASMP-A.",
+     "termes": [
+      "aasm",
+      "scalp",
+      "bombe-guidee",
+      "nacelle-designation",
+      "asmp-a"
+     ],
+     "sources": [
+      "hg-dassault-rafale-adapter",
+      "hg-aae-rafale-f4",
+      "hg-aae-dissuasion"
+     ]
+    },
+    {
+     "texte": "14 [[point-d-emport|points d'emport]], dont 5 pour charges lourdes ou réservoirs, et plus de 9 t de charges externes. Le Rafale peut ravitailler un autre Rafale grâce à une nacelle de [[ravitaillement-en-vol|ravitaillement]].",
+     "termes": [
+      "point-d-emport",
+      "ravitaillement-en-vol"
+     ],
+     "sources": [
+      "hg-dassault-rafale-adapter",
+      "hg-dassault-rafale-carac"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Standards : un avion qui évolue",
+   "blocs": [
+    {
+     "texte": "**F1** (2004, Marine) : air-air seulement. **F2** (2006) : air-air et air-sol, SCALP, AASM, liaison 16. **F3** (réceptionné en 2008) : toutes les missions, dont dissuasion (ASMP-A) et reconnaissance. **F4.1** : qualifié par la DGA en mars 2023, avec viseur de casque Scorpion, radar et OSF améliorés, TALIOS avec cartographie, AASM de 1 000 kg et SPECTRA amélioré.",
+     "termes": [
+      "standard",
+      "viseur-de-casque"
+     ],
+     "sources": [
+      "hg-dassault-dp-2023",
+      "hg-dassault-rafale-evoluer",
+      "hg-aae-rafale-f4"
+     ]
+    },
+    {
+     "texte": "**F5** : prévu pour la prochaine décennie, avec intelligence artificielle d'aide au pilote et travail en équipe avec un drone de combat furtif (UCAS) développé par Dassault depuis un contrat d'octobre 2024. Dassault vise des capacités robustes au-delà de 2060.",
+     "termes": [
+      "standard"
+     ],
+     "sources": [
+      "hg-dassault-rafale-evoluer"
+     ]
+    }
+   ]
+  }
+ ],
+ "differences": [
+  {
+   "avec": "rafale-b",
+   "sujet": "Une ou deux places",
+   "ici": "Une seule place : le pilote gère pilotage, capteurs et armement.",
+   "laBas": "Deux places : pilote et [[nosa|NOSA]] ; sert aussi d'avion de formation.",
+   "pourquoi": "La fusion de données et l'interface [[hotas|HOTAS]] sont conçues pour qu'un pilote seul tienne toute la mission. Le biplace ajoute un équipier quand la charge de travail ou l'instruction le justifient.",
+   "sources": [
+    "hg-dassault-rafale-concevoir",
+    "hg-dassault-rafale-synthetiser"
+   ]
+  },
+  {
+   "avec": "mirage-2000d",
+   "sujet": "Combien de moteurs ?",
+   "ici": "Deux réacteurs M88 de 7,5 t avec PC.",
+   "laBas": "Un seul M53-P2 de 9,7 t avec PC.",
+   "pourquoi": "Deux moteurs : plus de poussée totale (2 × 7,5 t contre 9,7 t) pour un avion plus lourd (24,5 t au maximum contre 16,5 t). Un seul moteur : un avion plus léger et plus compact.",
+   "sources": [
+    "hg-aae-rafale-f4",
+    "hg-aae-mirage-2000d"
+   ]
+  },
+  {
+   "avec": "mirage-2000-5f",
+   "sujet": "Vitesse maximale",
+   "ici": "Mach 1,8, entrées d’air sans souris visible.",
+   "laBas": "Mach 2,2, entrées d’air à souris mobiles.",
+   "pourquoi": "Le 2000-5F, intercepteur, atteint Mach 2,2 grâce à ses [[souris]] mobiles. Le Rafale, omnirôle, est donné pour Mach 1,8 : la vitesse maximale n'est pas le critère qui fait le meilleur avion de combat.",
+   "sources": [
+    "hg-aae-rafale-f4",
+    "hg-aae-mirage-2000-5f",
+    "hg-wiki-souris"
+   ]
+  }
+ ],
+ "reperes": [
+  {
+   "id": "radome",
+   "nom": "Radôme",
+   "x": 0.05,
+   "y": 0.06,
+   "court": "Il abrite le radar RBE2 AESA.",
+   "explication": "Pointe avant transparente aux ondes. Derrière se trouve l'antenne fixe du [[radar-aesa|RBE2 AESA]], dont le faisceau est orienté électroniquement.",
+   "termes": [
+    "radar-aesa"
+   ],
+   "sources": [
+    "hg-dassault-rafale-detecter"
+   ]
+  },
+  {
+   "id": "osf",
+   "nom": "OSF",
+   "x": 0.21,
+   "y": 0.09,
+   "court": "Capteur optronique passif.",
+   "explication": "Devant la verrière, l'[[osf|optronique de secteur frontal]] détecte et suit des cibles en visible et en infrarouge sans rien émettre.",
+   "termes": [
+    "osf"
+   ],
+   "sources": [
+    "hg-dassault-rafale-detecter"
+   ]
+  },
+  {
+   "id": "verriere",
+   "nom": "Verrière monoplace",
+   "x": 0.26,
+   "y": 0.05,
+   "court": "Une seule place.",
+   "explication": "Une seule place : la fusion de données et l'interface [[hotas|HOTAS]] permettent à un pilote seul de tenir toute la mission.",
+   "termes": [
+    "hotas"
+   ],
+   "sources": [
+    "hg-dassault-rafale-synthetiser"
+   ]
+  },
+  {
+   "id": "entree-air",
+   "nom": "Entrée d'air",
+   "x": 0.3,
+   "y": 0.33,
+   "court": "Alimente un réacteur M88.",
+   "explication": "Une [[entree-d-air|entrée d'air]] de chaque côté du fuselage, sous le canard. Aucun cône central n'y est visible, contrairement aux [[souris]] des Mirage.",
+   "termes": [
+    "entree-d-air"
+   ],
+   "sources": [
+    "hg-dassault-rafale-concevoir",
+    "hg-aae-rafale-f4"
+   ]
+  },
+  {
+   "id": "canard",
+   "nom": "Plan canard",
+   "x": 0.37,
+   "y": 0.21,
+   "court": "Petite aile mobile devant l’aile.",
+   "explication": "Les [[plan-canard|canards]], couplés à l'[[aile-delta|aile delta]], rendent l'avion très manœuvrant à basse vitesse et forte incidence.",
+   "termes": [
+    "plan-canard"
+   ],
+   "sources": [
+    "hg-dassault-rafale-concevoir"
+   ]
+  },
+  {
+   "id": "emport",
+   "nom": "Charges sous voilure",
+   "x": 0.6,
+   "y": 0.47,
+   "court": "14 points d'emport.",
+   "explication": "Missiles, bombes guidées, nacelles ou réservoirs : jusqu'à 9,5 t de charges externes.",
+   "termes": [
+    "point-d-emport"
+   ],
+   "sources": [
+    "hg-aae-rafale-f4",
+    "hg-dassault-rafale-adapter"
+   ]
+  },
+  {
+   "id": "aile",
+   "nom": "Aile delta",
+   "x": 0.64,
+   "y": 0.64,
+   "court": "Formule delta-canard.",
+   "explication": "Grande aile en triangle, avec les « dents de requin » au bord de fuite qui réduisent la [[signature-radar|signature radar]].",
+   "termes": [
+    "aile-delta",
+    "signature-radar"
+   ],
+   "sources": [
+    "hg-dassault-rafale-concevoir"
+   ]
+  },
+  {
+   "id": "derive",
+   "nom": "Dérive et SPECTRA",
+   "x": 0.9,
+   "y": 0.31,
+   "court": "Dérive unique, capteurs SPECTRA.",
+   "explication": "Pas de plan horizontal arrière. Au sommet, des capteurs du système de guerre électronique [[spectra|SPECTRA]].",
+   "termes": [
+    "spectra"
+   ],
+   "sources": [
+    "hg-dassault-rafale-concevoir",
+    "hg-dassault-rafale-detecter"
+   ]
+  },
+  {
+   "id": "tuyeres",
+   "nom": "Deux réacteurs M88",
+   "x": 0.85,
+   "y": 0.79,
+   "court": "2 × 7,5 t avec postcombustion.",
+   "explication": "Deux Safran M88-2 : 5 t à sec, 7,5 t avec [[postcombustion]] chacun.",
+   "termes": [
+    "postcombustion"
+   ],
+   "sources": [
+    "hg-dassault-rafale-concevoir",
+    "hg-aae-rafale-f4"
+   ]
+  }
+ ],
+ "anecdotes": [
+  {
+   "texte": "Plusieurs tranches de Rafale ont été commandées pour les forces françaises : 234 appareils au total pour l'armée de l'Air et de l'Espace et la Marine, selon Dassault.",
+   "sources": [
+    "hg-dassault-rafale-france"
+   ]
+  },
+  {
+   "texte": "Le M88 peut être déposé et remonté en une heure au maximum : un atout pour la disponibilité en opération.",
+   "sources": [
+    "hg-safran-m88"
+   ]
+  }
+ ],
+ "photo": {
+  "fichier": "assets/appareils/rafale-c.webp",
+  "alt": "Rafale C de l'armée de l'Air en montée, vu de profil, nez à gauche, détouré.",
+  "legende": "Rafale C (code 113) en montée, août 2010. Détourage et étalonnage pour l'appli.",
+  "auteur": "Aldo Bidini",
+  "licence": "GFDL 1.2",
+  "url": "https://commons.wikimedia.org/wiki/File:Dassault_Rafale_C,_France_-_Air_Force_JP6919856.jpg",
+  "largeur": 923,
+  "hauteur": 324
+ },
+ "photos": [],
+ "verifie": {
+  "date": "2026-12-11",
+  "par": "fil Hangar",
+  "pointsOuverts": [
+   "Envergure : 10,90 m (Dassault) contre 10,80 m (page AAE) ; écart à faire trancher par une autre source officielle.",
+   "Répartition B/C des 112 Rafale et par unité : non publiée.",
+   "Escadrons : ids d'unités à aligner sur content/epreuves/unites.json (fil Épreuves).",
+   "Repères placés à la main sur la photo détourée : à contrôler visuellement dans l’appli."
+  ]
+ }
+}

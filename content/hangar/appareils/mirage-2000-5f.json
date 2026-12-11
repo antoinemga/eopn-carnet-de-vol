@@ -1,0 +1,472 @@
+{
+ "contenu": "eopn-contenu/1",
+ "id": "mirage-2000-5f",
+ "nom": "Dassault Mirage 2000-5F",
+ "nomCourt": "Mirage 2000-5F",
+ "famille": "combat",
+ "constructeur": "Dassault Aviation",
+ "pays": "France",
+ "enService": true,
+ "service": {
+  "depuis": {
+   "valeur": 1999,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-mirage-2000-5f"
+   ],
+   "note": "Mise en service sur la base aérienne 102 de Dijon-Longvic."
+  },
+  "effectif": {
+   "valeur": 22,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-chiffres-cles-2026"
+   ],
+   "unite": "unités",
+   "date": "2025-12-31"
+  },
+  "unites": [
+   "ec-1-2-cigognes"
+  ],
+  "remarques": "Équipe le Groupe de chasse 1/2 « Cigognes », base aérienne 116 de Luxeuil-les-Bains, dernier escadron spécialisé dans la défense aérienne ; des avions sont aussi stationnés à Djibouti."
+ },
+ "resume": "Dernière version de **défense aérienne** du Mirage 2000 livrée à la France, monoplace. Premier chasseur français « [[fox-3|Fox 3]] » (tire et oublie) grâce au radar RDY et au missile [[mica|MICA]]. C'est le dernier avion **bisonique** (Mach 2,2) de l'armée de l'Air et de l'Espace.",
+ "roles": [
+  "Police du ciel",
+  "Supériorité aérienne",
+  "Protection aérienne de zone",
+  "Escorte de raid, y compris nucléaire"
+ ],
+ "specs": {
+  "envergure": {
+   "valeur": 9.13,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-mirage-2000-5f"
+   ],
+   "unite": "m",
+   "libelle": "Envergure"
+  },
+  "longueur": {
+   "valeur": 14.35,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-mirage-2000-5f"
+   ],
+   "unite": "m",
+   "libelle": "Longueur"
+  },
+  "hauteur": {
+   "valeur": 5.14,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-mirage-2000-5f"
+   ],
+   "unite": "m",
+   "libelle": "Hauteur"
+  },
+  "masseMax": {
+   "valeur": 17500,
+   "precision": "environ",
+   "statut": "constructeur",
+   "sources": [
+    "hg-dassault-mirage-2000"
+   ],
+   "unite": "kg",
+   "note": "38 500 lb pour la famille Mirage 2000, sans précision de version ; converti.",
+   "libelle": "Masse maximale au décollage"
+  },
+  "machMax": {
+   "valeur": 2.2,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-mirage-2000-5f"
+   ],
+   "unite": "Mach",
+   "libelle": "Vitesse maximale"
+  },
+  "plafond": {
+   "valeur": 50000,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-mirage-2000-5f"
+   ],
+   "unite": "ft",
+   "libelle": "Plafond opérationnel"
+  },
+  "moteurs": {
+   "valeur": 1,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-mirage-2000-5f"
+   ],
+   "unite": "unités",
+   "note": "M53-P2",
+   "libelle": "Nombre de moteurs"
+  },
+  "pousseePC": {
+   "valeur": 10,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-mirage-2000-5f"
+   ],
+   "unite": "t",
+   "note": "La page AAE du 2000D donne 9,7 t pour le même moteur M53-P2 : la valeur de 10 t est probablement arrondie.",
+   "libelle": "Poussée avec postcombustion"
+  },
+  "pousseeUnitaire": {
+   "valeur": 95.1,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-wiki-m53"
+   ],
+   "unite": "kN",
+   "libelle": "Poussée (avec PC)"
+  },
+  "equipage": {
+   "valeur": 1,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-mirage-2000-5f"
+   ],
+   "unite": "personnes",
+   "libelle": "Équipage"
+  },
+  "carburantInterne": {
+   "valeur": 3.1,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-mirage-2000-5f"
+   ],
+   "unite": "t",
+   "libelle": "Carburant interne"
+  },
+  "carburantExterne": {
+   "valeur": 4.2,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-mirage-2000-5f"
+   ],
+   "unite": "t",
+   "libelle": "Carburant externe"
+  },
+  "pointsEmport": {
+   "valeur": 9,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-mirage-2000-5f",
+    "hg-dassault-mirage-2000"
+   ],
+   "unite": "unités",
+   "libelle": "Points d'emport"
+  },
+  "facteurCharge": {
+   "valeur": "−3,2 g / +9 g",
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-mirage-2000-5f"
+   ],
+   "libelle": "Facteur de charge"
+  },
+  "vitesseApproche": {
+   "valeur": 160,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-mirage-2000-5f"
+   ],
+   "unite": "kt",
+   "note": "Dassault donne 140 kt pour la famille Mirage 2000.",
+   "libelle": "Vitesse d'approche"
+  },
+  "canon": {
+   "valeur": "2 × 30 mm internes",
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-mirage-2000-5f"
+   ],
+   "libelle": "Canons"
+  }
+ },
+ "sections": [
+  {
+   "titre": "L’héritier du 2000C",
+   "blocs": [
+    {
+     "texte": "Le système du Mirage 2000C a été entièrement repensé : cinq écrans remplacent les cadrans analogiques, le radar RDY remplace le RDI et offre une capacité multicible, les [[mica|MICA]] succèdent aux Magic et Super 530, et l'interface [[hotas|HOTAS]] permet de combattre sans lâcher les commandes.",
+     "termes": [
+      "mica",
+      "hotas"
+     ],
+     "sources": [
+      "hg-aae-mirage-2000-5f"
+     ]
+    },
+    {
+     "texte": "Avec le MICA EM à tête radar active, il devient en 1999 le premier chasseur français « [[fox-3|Fox 3]] » : le missile, une fois tiré, trouve seul sa cible. Cela a changé les tactiques de combat.",
+     "termes": [
+      "fox-3",
+      "bvr"
+     ],
+     "sources": [
+      "hg-aae-mirage-2000-5f"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Pourquoi il va à Mach 2,2",
+   "blocs": [
+    {
+     "texte": "Comme les autres Mirage de défense aérienne (2000C, 2000-5, 2000-9), il a des [[souris]] d'entrée d'air **mobiles**. En avançant ou en reculant, elles gardent les [[onde-de-choc|ondes de choc]] au bon endroit au-delà d'environ Mach 1,5 : l'air arrive ralenti et stable au compresseur, même à Mach 2,2.",
+     "termes": [
+      "souris",
+      "onde-de-choc",
+      "entree-d-air"
+     ],
+     "sources": [
+      "hg-wiki-souris",
+      "hg-aviatechno-m2000",
+      "hg-aae-mirage-2000-5f"
+     ]
+    },
+    {
+     "texte": "Un intercepteur doit pouvoir rejoindre vite une cible lointaine et haute : c'est pour cette mission que la vitesse pure compte.",
+     "termes": [
+      "police-du-ciel"
+     ],
+     "sources": [
+      "hg-aae-mirage-2000-5f"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Armement et autoprotection",
+   "blocs": [
+    {
+     "texte": "Radar RDY ; missiles [[mica|MICA IR et MICA EM]] ; deux canons de 30 mm internes. Autoprotection : détecteur d'alerte radar SERVAL, brouilleur SABRE, lance-[[leurre|leurres]] SPIRALE. [[liaison-16|Liaison 16]].",
+     "termes": [
+      "mica",
+      "guerre-electronique",
+      "leurre",
+      "liaison-16"
+     ],
+     "sources": [
+      "hg-aae-mirage-2000-5f"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Missions et engagements",
+   "blocs": [
+    {
+     "texte": "[[police-du-ciel|Police du ciel]] sur le territoire et chez des alliés, protection de zone, supériorité aérienne, escorte de bombardement ou de raid nucléaire. Engagé en Libye (Harmattan, 2011), au Levant (Hamilton, 2018), dans les pays baltes depuis 2016 (missions OTAN), au Soudan (évacuation Sagittaire) et, depuis fin 2023, avec l'opération européenne Aspides en mer Rouge.",
+     "termes": [
+      "police-du-ciel"
+     ],
+     "sources": [
+      "hg-aae-mirage-2000-5f"
+     ]
+    }
+   ]
+  }
+ ],
+ "differences": [
+  {
+   "avec": "mirage-2000d",
+   "sujet": "Souris d'entrée d'air",
+   "ici": "Souris mobiles : Mach 2,2.",
+   "laBas": "Souris fixes : Mach 1,4.",
+   "pourquoi": "La souris mobile ajuste la position des [[onde-de-choc|ondes de choc]] à haute vitesse ; c'est indispensable pour un intercepteur, inutile pour un avion d'attaque à basse altitude.",
+   "sources": [
+    "hg-aviatechno-m2000",
+    "hg-wiki-souris",
+    "hg-aae-mirage-2000-5f",
+    "hg-aae-mirage-2000d"
+   ]
+  },
+  {
+   "avec": "mirage-2000d",
+   "sujet": "Canons",
+   "ici": "Deux canons de 30 mm internes.",
+   "laBas": "Pas de canon interne ; nacelle canon de 30 mm ajoutée par la RMV.",
+   "pourquoi": "Dassault indique les deux canons internes pour le **monoplace** de la famille Mirage 2000. Le 2000D biplace n'en a pas : la rénovation à mi-vie lui a ajouté une nacelle canon pour l'appui feu rapproché.",
+   "sources": [
+    "hg-aae-mirage-2000-5f",
+    "hg-aae-mirage-2000d",
+    "hg-dassault-mirage-2000"
+   ]
+  },
+  {
+   "avec": "rafale-c",
+   "sujet": "Vitesse ou polyvalence",
+   "ici": "Mach 2,2, mission air-air.",
+   "laBas": "Mach 1,8, omnirôle.",
+   "pourquoi": "Le 2000-5F est un spécialiste de la défense aérienne ; le Rafale fait toutes les missions, air-air comme air-sol, avec une vitesse maximale officielle plus basse.",
+   "sources": [
+    "hg-aae-mirage-2000-5f",
+    "hg-aae-rafale-f4"
+   ]
+  }
+ ],
+ "reperes": [
+  {
+   "id": "radome",
+   "nom": "Radôme",
+   "x": 0.95,
+   "y": 0.42,
+   "court": "Il abrite le radar RDY.",
+   "explication": "Le radar RDY a remplacé le RDI du 2000C et suit plusieurs cibles à la fois.",
+   "termes": [],
+   "sources": [
+    "hg-aae-mirage-2000-5f"
+   ]
+  },
+  {
+   "id": "perche",
+   "nom": "Perche de ravitaillement",
+   "x": 0.86,
+   "y": 0.2,
+   "court": "Pour faire le plein en vol.",
+   "explication": "Perche fixe devant le cockpit, comme sur le 2000D.",
+   "termes": [
+    "ravitaillement-en-vol"
+   ],
+   "sources": [
+    "hg-dassault-mirage-2000"
+   ]
+  },
+  {
+   "id": "verriere",
+   "nom": "Verrière monoplace",
+   "x": 0.72,
+   "y": 0.27,
+   "court": "Une seule place.",
+   "explication": "Cockpit à cinq écrans et commandes [[hotas|HOTAS]].",
+   "termes": [
+    "hotas"
+   ],
+   "sources": [
+    "hg-aae-mirage-2000-5f"
+   ]
+  },
+  {
+   "id": "souris",
+   "nom": "Entrée d'air à souris mobile",
+   "x": 0.66,
+   "y": 0.33,
+   "court": "Souris mobile : Mach 2,2.",
+   "explication": "Dans l'[[entree-d-air|entrée d'air]], la [[souris]] avance ou recule pour placer les [[onde-de-choc|ondes de choc]] : c'est elle qui permet Mach 2,2.",
+   "termes": [
+    "souris",
+    "onde-de-choc"
+   ],
+   "sources": [
+    "hg-wiki-souris",
+    "hg-aviatechno-m2000"
+   ]
+  },
+  {
+   "id": "aile",
+   "nom": "Aile delta",
+   "x": 0.4,
+   "y": 0.55,
+   "court": "Delta pur.",
+   "explication": "[[aile-delta|Aile delta]] sans plan canard, signature de la famille Mirage.",
+   "termes": [
+    "aile-delta"
+   ],
+   "sources": [
+    "hg-aviatechno-m2000"
+   ]
+  },
+  {
+   "id": "emport",
+   "nom": "Charges sous le fuselage",
+   "x": 0.6,
+   "y": 0.66,
+   "court": "Réservoir ou missiles.",
+   "explication": "9 [[point-d-emport|points d'emport]] : réservoirs et [[mica|MICA]].",
+   "termes": [
+    "point-d-emport",
+    "mica"
+   ],
+   "sources": [
+    "hg-aae-mirage-2000-5f"
+   ]
+  },
+  {
+   "id": "derive",
+   "nom": "Dérive",
+   "x": 0.12,
+   "y": 0.2,
+   "court": "Dérive unique.",
+   "explication": "Pas de plan horizontal arrière. La cigogne peinte rappelle l'escadron « Cigognes ».",
+   "termes": [],
+   "sources": [
+    "hg-aae-mirage-2000-5f"
+   ]
+  },
+  {
+   "id": "postcombustion",
+   "nom": "Postcombustion",
+   "x": 0.05,
+   "y": 0.52,
+   "court": "Flamme dans la tuyère.",
+   "explication": "Le M53-P2 en [[postcombustion]] : la flamme est visible dans la tuyère.",
+   "termes": [
+    "postcombustion"
+   ],
+   "sources": [
+    "hg-aae-mirage-2000-5f"
+   ]
+  }
+ ],
+ "anecdotes": [
+  {
+   "texte": "Le Mirage 2000-5 a été exporté en Grèce, au Qatar et à Taïwan.",
+   "sources": [
+    "hg-aae-mirage-2000-5f"
+   ]
+  }
+ ],
+ "photo": {
+  "fichier": "assets/appareils/mirage-2000-5f.webp",
+  "alt": "Mirage 2000-5F en virage, postcombustion allumée, vu de dessous, nez à droite, détouré.",
+  "legende": "Mirage 2000-5F 2-FM en virage, postcombustion allumée, mars 2004. Détourage et étalonnage pour l'appli.",
+  "auteur": "Konstantin von Wedelstaedt",
+  "licence": "GFDL 1.2",
+  "url": "https://commons.wikimedia.org/wiki/File:Dassault_Mirage_2000-5F,_France_-_Air_Force_AN0536300.jpg",
+  "largeur": 792,
+  "hauteur": 309
+ },
+ "photos": [],
+ "verifie": {
+  "date": "2026-12-11",
+  "par": "fil Hangar",
+  "pointsOuverts": [
+   "Cessions à l'Ukraine : nombre et calendrier à sourcer (communiqué officiel) avant affichage chiffré.",
+   "Poussée : 10 t (page 2000-5F) contre 9,7 t (page 2000D, même moteur).",
+   "Masse maximale : seulement la valeur générique Dassault de la famille Mirage 2000.",
+   "Photo de 2004 : l'avion vu de dessous cache en partie l'entrée d'air."
+  ]
+ }
+}

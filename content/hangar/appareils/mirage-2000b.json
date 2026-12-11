@@ -1,0 +1,303 @@
+{
+ "contenu": "eopn-contenu/1",
+ "id": "mirage-2000b",
+ "nom": "Dassault Mirage 2000B",
+ "nomCourt": "Mirage 2000B",
+ "famille": "formation",
+ "constructeur": "Dassault Aviation",
+ "pays": "France",
+ "enService": true,
+ "service": {
+  "depuis": {
+   "valeur": 1983,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-traditions-2000b"
+   ],
+   "note": "Mise en service à l’été 1983 ; premier vol du prototype le 11 octobre 1980."
+  },
+  "effectif": {
+   "valeur": 7,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-chiffres-cles-2026"
+   ],
+   "unite": "unités",
+   "date": "2025-12-31"
+  },
+  "unites": [],
+  "remarques": "Biplace d'entraînement de la famille Mirage 2000. Après le retrait du Mirage 2000C le 23 juin 2022, les 2000B ont été rattachés à Nancy-Ochey pour transformer les équipages de 2000D et de 2000-5F (source secondaire de 2022, à reconfirmer)."
+ },
+ "resume": "Version **biplace d'entraînement** du Mirage 2000 de défense aérienne : un élève devant, un instructeur derrière. Il sert à former les équipages qui passent sur Mirage 2000, puisqu'il n'existe pas de 2000-5F biplace en France.",
+ "roles": [
+  "Transformation des équipages sur Mirage 2000",
+  "Entraînement"
+ ],
+ "specs": {
+  "machMax": {
+   "valeur": 2.2,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-aviatechno-m2000"
+   ],
+   "unite": "Mach",
+   "libelle": "Vitesse maximale"
+  },
+  "moteurs": {
+   "valeur": 1,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-aviatechno-m2000"
+   ],
+   "unite": "unités",
+   "note": "M53-5 sur les premiers, M53-P2 ensuite",
+   "libelle": "Nombre de moteurs"
+  },
+  "pousseePC": {
+   "valeur": 9.7,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-aviatechno-m2000"
+   ],
+   "unite": "t",
+   "note": "Valeur du M53-P2",
+   "libelle": "Poussée avec postcombustion"
+  },
+  "equipage": {
+   "valeur": 2,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-traditions-2000b",
+    "hg-aviatechno-m2000"
+   ],
+   "unite": "personnes",
+   "libelle": "Équipage"
+  },
+  "envergure": {
+   "valeur": null,
+   "precision": "exacte",
+   "statut": "incertain",
+   "sources": [],
+   "unite": "m",
+   "note": "Non publiée par une source officielle consultée.",
+   "libelle": "Envergure"
+  },
+  "longueur": {
+   "valeur": null,
+   "precision": "exacte",
+   "statut": "incertain",
+   "sources": [],
+   "unite": "m",
+   "note": "Non publiée par une source officielle consultée.",
+   "libelle": "Longueur"
+  }
+ },
+ "sections": [
+  {
+   "titre": "Un biplace pour apprendre",
+   "blocs": [
+    {
+     "texte": "Le 2000B reprend la cellule et le moteur du Mirage 2000 de défense aérienne, avec une seconde place pour l'instructeur. Il a servi à la défense aérienne, à la transformation et à l'assaut conventionnel.",
+     "termes": [],
+     "sources": [
+      "hg-traditions-2000b",
+      "hg-aviatechno-m2000"
+     ]
+    },
+    {
+     "texte": "Le 2000-5F n'existe pas en biplace dans l'armée de l'Air et de l'Espace : les pilotes de 2000-5F se forment donc d'abord sur 2000B. Les sept 2000B en service fin 2025 assurent ce rôle.",
+     "termes": [],
+     "sources": [
+      "hg-chiffres-cles-2026",
+      "hg-scramble-2000c-2022"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Entrées d’air",
+   "blocs": [
+    {
+     "texte": "Sur la photo, on voit nettement la [[souris]] au centre de l'entrée d'air. Le 2000B est donné pour Mach 2,2, comme le 2000C : cela correspond à des souris **mobiles**, contrairement au 2000D biplace d'attaque (souris fixes, Mach 1,4). Deux biplaces, deux entrées d'air différentes : la place arrière ne dit rien de la mission.",
+     "termes": [
+      "souris",
+      "onde-de-choc"
+     ],
+     "sources": [
+      "hg-aviatechno-m2000",
+      "hg-wiki-souris"
+     ]
+    }
+   ]
+  }
+ ],
+ "differences": [
+  {
+   "avec": "mirage-2000d",
+   "sujet": "Deux biplaces, deux missions",
+   "ici": "Biplace d'entraînement, livrée bleu et gris, souris mobiles, Mach 2,2.",
+   "laBas": "Biplace d'attaque, livrée vert et gris, souris fixes, Mach 1,4.",
+   "pourquoi": "Le 2000B dérive du Mirage de défense aérienne ; le 2000D dérive du 2000N d'attaque. Le nombre de places ne suffit pas à identifier un Mirage : regarde la livrée et la mission.",
+   "sources": [
+    "hg-aviatechno-m2000",
+    "hg-aae-mirage-2000d"
+   ]
+  }
+ ],
+ "reperes": [
+  {
+   "id": "nez",
+   "nom": "Nez",
+   "x": 0.05,
+   "y": 0.21,
+   "court": "Radôme du Mirage 2000.",
+   "explication": "Pointe avant de la famille Mirage 2000 de défense aérienne.",
+   "termes": [],
+   "sources": [
+    "hg-aviatechno-m2000"
+   ]
+  },
+  {
+   "id": "perche",
+   "nom": "Perche de ravitaillement",
+   "x": 0.18,
+   "y": 0.1,
+   "court": "Pour faire le plein en vol.",
+   "explication": "Perche fixe devant le pare-brise, commune à la famille Mirage 2000.",
+   "termes": [
+    "ravitaillement-en-vol"
+   ],
+   "sources": [
+    "hg-dassault-mirage-2000"
+   ]
+  },
+  {
+   "id": "verriere",
+   "nom": "Verrière biplace",
+   "x": 0.38,
+   "y": 0.16,
+   "court": "Élève devant, instructeur derrière.",
+   "explication": "Deux places en tandem pour l'instruction.",
+   "termes": [],
+   "sources": [
+    "hg-traditions-2000b"
+   ]
+  },
+  {
+   "id": "souris",
+   "nom": "Souris d’entrée d’air",
+   "x": 0.355,
+   "y": 0.39,
+   "court": "Le demi-cône, bien visible.",
+   "explication": "Le demi-cône au centre de l'[[entree-d-air|entrée d'air]] est la [[souris]]. Elle place les [[onde-de-choc|ondes de choc]] à haute vitesse.",
+   "termes": [
+    "souris",
+    "onde-de-choc"
+   ],
+   "sources": [
+    "hg-wiki-souris",
+    "hg-aviatechno-m2000"
+   ]
+  },
+  {
+   "id": "code",
+   "nom": "Code 115",
+   "x": 0.21,
+   "y": 0.32,
+   "court": "BA 115 Orange à l’époque.",
+   "explication": "Code peint 115 : avion alors basé à Orange (photo de 2010).",
+   "termes": [],
+   "sources": [
+    "hg-scramble-2000c-2022"
+   ]
+  },
+  {
+   "id": "aile",
+   "nom": "Aile delta",
+   "x": 0.65,
+   "y": 0.6,
+   "court": "Delta pur.",
+   "explication": "[[aile-delta|Aile delta]] sans plan canard.",
+   "termes": [
+    "aile-delta"
+   ],
+   "sources": [
+    "hg-aviatechno-m2000"
+   ]
+  },
+  {
+   "id": "emport",
+   "nom": "Réservoir et missiles",
+   "x": 0.5,
+   "y": 0.72,
+   "court": "Sous le fuselage.",
+   "explication": "Réservoir ventral et missiles d'entraînement ou réels.",
+   "termes": [
+    "point-d-emport"
+   ],
+   "sources": [
+    "hg-aviatechno-m2000"
+   ]
+  },
+  {
+   "id": "derive",
+   "nom": "Dérive",
+   "x": 0.89,
+   "y": 0.3,
+   "court": "Dérive unique.",
+   "explication": "Pas de plan horizontal arrière.",
+   "termes": [],
+   "sources": [
+    "hg-aviatechno-m2000"
+   ]
+  },
+  {
+   "id": "tuyere",
+   "nom": "Tuyère",
+   "x": 0.96,
+   "y": 0.68,
+   "court": "Un seul M53.",
+   "explication": "Un réacteur M53, avec [[postcombustion]].",
+   "termes": [
+    "postcombustion"
+   ],
+   "sources": [
+    "hg-aviatechno-m2000"
+   ]
+  }
+ ],
+ "anecdotes": [
+  {
+   "texte": "Le prototype 2000B-01 a volé pour la première fois le 11 octobre 1980.",
+   "sources": [
+    "hg-traditions-2000b"
+   ]
+  }
+ ],
+ "photo": {
+  "fichier": "assets/appareils/mirage-2000b.webp",
+  "alt": "Mirage 2000B biplace au roulage, vu de profil, nez à gauche, détouré.",
+  "legende": "Mirage 2000B 115-KS, juillet 2010. Détourage et étalonnage pour l'appli.",
+  "auteur": "Aldo Bidini",
+  "licence": "GFDL 1.2",
+  "url": "https://commons.wikimedia.org/wiki/File:Dassault_Mirage_2000B,_France_-_Air_Force_JP6906690.jpg",
+  "largeur": 949,
+  "hauteur": 296
+ },
+ "photos": [],
+ "verifie": {
+  "date": "2026-12-11",
+  "par": "fil Hangar",
+  "pointsOuverts": [
+   "Fiche courte : aucune page officielle AAE dédiée au 2000B ; base et unité actuelles à reconfirmer.",
+   "Dimensions : non publiées par une source officielle consultée.",
+   "Souris mobiles du 2000B : déduites de Mach 2,2 (source secondaire)."
+  ]
+ }
+}
