@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { useCarnet } from '../engine/carnet';
 import { allSeances, exportAll, importAll } from '../engine/db';
 import { dueRevisions, streak } from '../engine/state';
-import type { Seance } from '../engine/types';
+import { MODULES, type Seance } from '../engine/types';
 import { localDay } from '../lib/day';
 import { Shell, SectionHead } from '../shell/Shell';
 import './calcul.css';
@@ -26,11 +26,11 @@ export function Carnet() {
     allSeances().then((all) => setSeances(all.filter((s) => s.tentatives.length).sort((a, b) => b.debut - a.debut)));
   }, [etats]);
 
-  const jours = Array.from(new Set([...etats.maths.jours, ...etats.instruments.jours])).sort();
+  const jours = Array.from(new Set(MODULES.flatMap((m) => etats[m].jours))).sort();
   const tentatives = seances.flatMap((s) => s.tentatives);
   const justes = tentatives.filter((t) => t.resultat === 'juste').length;
-  const dues = dueRevisions(etats.maths, today).length + dueRevisions(etats.instruments, today).length;
-  const aVenir = Object.keys(etats.maths.revisions).length + Object.keys(etats.instruments.revisions).length - dues;
+  const dues = MODULES.reduce((n, m) => n + dueRevisions(etats[m], today).length, 0);
+  const aVenir = MODULES.reduce((n, m) => n + Object.keys(etats[m].revisions).length, 0) - dues;
 
   const doExport = async () => {
     const data = await exportAll();

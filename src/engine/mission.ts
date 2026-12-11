@@ -1,14 +1,15 @@
-// Composition de la Mission du jour (sprint 1 : maths et instruments).
+// Composition de la Mission du jour : calcul, cadrans, carte, problèmes.
 // Une mission = des étapes (legs) ; chaque étape tire ses items selon l'état, révisions dues en premier.
 
 import { MENTAL, PROBLEMS, SKILLS, makeMathItem, type MathItem, type MathSkill } from '../gen/maths';
 import { INST_SKILLS, makeInstItem, type InstItem, type InstSkill } from '../gen/instruments';
+import { CARTE_SKILLS, type CarteSkill } from '../gen/carte';
 import { newSeed } from '../lib/rng';
 import { dueRevisions, weakestSkill } from './state';
-import type { Etat, Revision } from './types';
+import type { Etat, Module, Revision } from './types';
 
 export type Duree = 8 | 15 | 25;
-export type LegKind = 'calcul' | 'cadrans' | 'problemes';
+export type LegKind = 'calcul' | 'cadrans' | 'carte' | 'problemes';
 
 export interface LegPlan {
   kind: LegKind;
@@ -25,13 +26,16 @@ export interface LegPlan {
 
 export const INST_ALL: InstSkill[] = ['alt', 'spd', 'hdg', 'vs', 'turn', 'att'];
 
-export function planMission(duree: Duree, maths: Etat, inst: Etat, today: string): LegPlan[] {
-  const dueM = dueRevisions(maths, today);
-  const dueI = dueRevisions(inst, today);
+export const CARTE_MISSION: CarteSkill[] = ['loc', 'ident', 'dist', 'cap', 'temps'];
+
+export function planMission(duree: Duree, etats: Record<Module, Etat>, today: string): LegPlan[] {
+  const dueM = dueRevisions(etats.maths, today);
+  const dueI = dueRevisions(etats.instruments, today);
+  const dueC = dueRevisions(etats.carte, today);
   const cfg = {
-    8: { sprint: 60, cadrans: 6, problemes: 2 },
-    15: { sprint: 90, cadrans: 10, problemes: 4 },
-    25: { sprint: 120, cadrans: 14, problemes: 8 },
+    8: { sprint: 60, cadrans: 5, carte: 3, problemes: 2 },
+    15: { sprint: 90, cadrans: 8, carte: 5, problemes: 4 },
+    25: { sprint: 120, cadrans: 12, carte: 8, problemes: 7 },
   }[duree];
   return [
     {
@@ -57,8 +61,19 @@ export function planMission(duree: Duree, maths: Etat, inst: Etat, today: string
       reviews: dueI,
     },
     {
+      kind: 'carte',
+      wp: 'WP3 · CARTE',
+      name: 'Navigation',
+      what: `${cfg.carte} exercices sur la carte : placer une base, estimer une route, une distance, un temps de vol.`,
+      pillar: 'Culture et maths',
+      eopn: ['EOPN-012', 'EOPN-019'],
+      minutes: Math.round(cfg.carte * 0.5) + 1,
+      budget: cfg.carte,
+      reviews: dueC,
+    },
+    {
       kind: 'problemes',
-      wp: 'WP3 · PROBLÈMES',
+      wp: 'WP4 · PROBLÈMES',
       name: 'Problèmes de vol',
       what: `${cfg.problemes} problèmes chiffrés : vitesse, carburant, conversions.`,
       pillar: 'Maths',
@@ -119,5 +134,5 @@ export function instItemFor(skill: InstSkill, echelon: number, seed: number): In
   return makeInstItem(skill, echelon, seed);
 }
 
-export const skillName = (module: 'maths' | 'instruments', s: string) =>
-  module === 'maths' ? SKILLS[s as MathSkill]?.name ?? s : INST_SKILLS[s as InstSkill]?.name ?? s;
+export const skillName = (module: Module, s: string) =>
+  module === 'maths' ? SKILLS[s as MathSkill]?.name ?? s : module === 'carte' ? CARTE_SKILLS[s as CarteSkill]?.name ?? s : INST_SKILLS[s as InstSkill]?.name ?? s;

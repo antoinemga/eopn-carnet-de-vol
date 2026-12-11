@@ -3,7 +3,8 @@
 
 export const SCHEMA_VERSION = 1;
 
-export type Module = 'maths' | 'instruments';
+export type Module = 'maths' | 'instruments' | 'carte';
+export const MODULES: Module[] = ['maths', 'instruments', 'carte'];
 export type Contexte = 'mission' | 'libre' | 'revanche';
 export type Resultat = 'juste' | 'faux';
 

@@ -1,0 +1,26 @@
+.map { position: relative; border: 1px solid var(--rule2); background: var(--stage); overflow: hidden; }
+.map svg { display: block; width: 100%; height: auto; max-height: calc(100vh - var(--head-h) - 170px); touch-action: manipulation; user-select: none; }
+.map.tappable svg { cursor: crosshair; }
+.map-grid { fill: none; stroke: var(--grid-major); stroke-width: 1; }
+.map-voisins { fill: var(--panel); stroke: var(--rule2); stroke-width: 1; stroke-linejoin: round; }
+.map-france { fill: var(--accent-soft); stroke: var(--accent); stroke-width: 1.8; stroke-linejoin: round; }
+.map-base circle { fill: var(--steel); stroke: var(--bg); stroke-width: 2; transition: r .2s; }
+.map-base.hi circle, .map-base.sel circle { fill: var(--accent); }
+.map-base .map-hit { fill: transparent; stroke: none; }
+.map-base.clickable { cursor: pointer; }
+.map-base.clickable:hover circle:not(.map-hit) { fill: var(--accent); }
+.map-ping { fill: none !important; stroke: var(--accent) !important; stroke-width: 2 !important; transform-box: fill-box; transform-origin: center; animation: ping 1.6s ease-out infinite; }
+.map-label { font: 500 17px var(--sans); fill: var(--text); paint-order: stroke; stroke: var(--bg); stroke-width: 4px; stroke-linejoin: round; }
+.map-route line { stroke: var(--accent); stroke-width: 3; stroke-linecap: round; }
+.map-route-a { fill: var(--bg); stroke: var(--accent); stroke-width: 3; }
+.map-route-b { fill: var(--accent); }
+.map-tag { font: 500 13px var(--mono); letter-spacing: .1em; fill: var(--accent); text-anchor: middle; paint-order: stroke; stroke: var(--bg); stroke-width: 4px; }
+.map-ring { fill: none; stroke: var(--ok); stroke-width: 2; stroke-dasharray: 6 6; }
+.map-pin path { stroke-width: 3; stroke-linecap: round; }
+.map-pin circle { fill: none; stroke-width: 3; }
+.map-pin.mine path, .map-pin.mine circle { stroke: var(--text); }
+.map-pin.target path, .map-pin.target circle { stroke: var(--ok); }
+.map-scale path { stroke: var(--text); stroke-width: 2; fill: none; }
+.map-scale text { font: 500 14px var(--mono); fill: var(--muted); text-anchor: middle; }
+.map-north path { fill: var(--accent); }
+.map-north text { font: 500 16px var(--mono); fill: var(--muted); text-anchor: middle; }

@@ -6,7 +6,7 @@ import { uid } from '../lib/rng';
 import { applyTheme } from '../theme/tokens';
 import { closeDangling, loadEtat, loadReglages, requestPersistence, saveReglages, saveSeance } from './db';
 import { emptyEtat, foldSeance } from './state';
-import { SCHEMA_VERSION, type Contexte, type Etat, type Module, type Reglages, type Seance, type Tentative } from './types';
+import { MODULES, SCHEMA_VERSION, type Contexte, type Etat, type Module, type Reglages, type Seance, type Tentative } from './types';
 import { DEFAULT_REGLAGES } from './types';
 
 export type Mode = 'decouvrir' | 'entrainer';
@@ -44,15 +44,15 @@ export function CarnetProvider({ children }: { children: ReactNode }) {
   const [ready, setReady] = useState(false);
   const [reglages, setReg] = useState<Reglages>(DEFAULT_REGLAGES);
   const [mode, setMode] = useState<Mode>('entrainer');
-  const [etats, setEtats] = useState<Record<Module, Etat>>({ maths: emptyEtat('maths'), instruments: emptyEtat('instruments') });
+  const [etats, setEtats] = useState<Record<Module, Etat>>(() => Object.fromEntries(MODULES.map((m) => [m, emptyEtat(m)])) as Record<Module, Etat>);
   const [seance, setSeance] = useState<Seance | null>(null);
   const [derniere, setDerniere] = useState<Seance | null>(null);
   const [persisted, setPersisted] = useState<boolean | null>(null);
   const seanceRef = useRef<Seance | null>(null);
 
   const reload = useCallback(async () => {
-    const [m, i] = await Promise.all([loadEtat('maths'), loadEtat('instruments')]);
-    setEtats({ maths: m, instruments: i });
+    const loaded = await Promise.all(MODULES.map((m) => loadEtat(m)));
+    setEtats(Object.fromEntries(MODULES.map((m, i) => [m, loaded[i]])) as Record<Module, Etat>);
   }, []);
 
   useEffect(() => {
@@ -119,7 +119,7 @@ export function CarnetProvider({ children }: { children: ReactNode }) {
     if (!cur.tentatives.length) return null;
     const closed: Seance = { ...cur, fin: Date.now() };
     await saveSeance(closed);
-    setEtats((prev) => ({ maths: foldSeance(prev.maths, closed), instruments: foldSeance(prev.instruments, closed) }));
+    setEtats((prev) => Object.fromEntries(MODULES.map((m) => [m, foldSeance(prev[m], closed)])) as Record<Module, Etat>);
     if (closed.contexte !== 'revanche') setDerniere(closed);
     return closed;
   }, []);

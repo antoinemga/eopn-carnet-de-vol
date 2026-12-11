@@ -3,6 +3,7 @@ import { useRoute } from './lib/router';
 import { Accueil } from './screens/Accueil';
 import { Calcul } from './screens/Calcul';
 import { Carnet } from './screens/Carnet';
+import { Carte } from './screens/Carte';
 import { Cockpit } from './screens/Cockpit';
 import { Debrief } from './screens/Debrief';
 import { Vol } from './screens/Vol';
@@ -20,6 +21,8 @@ function Router() {
       return <Calcul />;
     case 'cockpit':
       return <Cockpit />;
+    case 'carte':
+      return <Carte />;
     case 'carnet':
       return <Carnet />;
     default:

@@ -1,0 +1,61 @@
+.carte-explore { max-width: 1400px; margin: 0 auto; padding: 22px 30px 40px; display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(320px, 1fr); gap: 28px; align-items: start; }
+.carte-stage { display: flex; flex-direction: column; gap: 10px; position: sticky; top: calc(var(--head-h) + 16px); }
+.carte-stage .map svg { max-height: calc(100vh - var(--head-h) - 120px); }
+.carte-legend { margin: 0; font-size: 10.5px; letter-spacing: .14em; }
+
+.carte-side { display: flex; flex-direction: column; gap: 16px; }
+.carte-fiche-head { display: flex; align-items: baseline; gap: 14px; }
+.carte-num { font-size: 56px; line-height: .9; color: var(--accent); }
+.carte-dl { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin: 4px 0 0; border: 1px solid var(--rule2); }
+.carte-dl div { padding: 8px 12px; }
+.carte-dl div + div { border-left: 1px solid var(--rule); }
+.carte-dl dt { font-size: 10px; letter-spacing: .14em; color: var(--muted); }
+.carte-dl dd { margin: 4px 0 0; font-size: 14px; color: var(--text); white-space: nowrap; }
+.carte-sub { font-size: 10.5px; letter-spacing: .14em; margin-top: 6px; }
+.carte-near { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; }
+.carte-near li { display: flex; justify-content: space-between; gap: 12px; padding: 7px 0; border-bottom: 1px solid var(--rule); font-size: 14px; }
+.carte-near li .mono { color: var(--muted); white-space: nowrap; font-size: 13px; }
+
+.carte-leg { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; color: var(--accent); }
+.carte-leg .info-h { color: var(--text); }
+.carte-big { display: grid; grid-template-columns: 1fr 1fr; gap: 0; border: 1px solid var(--rule2); background: var(--panel); }
+.carte-big div { display: flex; flex-direction: column; gap: 4px; padding: 12px 16px 10px; }
+.carte-big div + div { border-left: 1px solid var(--rule); }
+.carte-big-v { font-size: 44px; line-height: 1; color: var(--accent); }
+
+.carte-index { padding: 14px 0 6px; }
+.carte-index .info-kick { padding: 0 18px; }
+.carte-index ul { list-style: none; margin: 8px 0 0; padding: 0; columns: 2; column-gap: 0; }
+.carte-row {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 38px minmax(0, 1fr) auto;
+  gap: 8px;
+  align-items: baseline;
+  padding: 8px 18px;
+  border: 0;
+  background: transparent;
+  color: var(--text);
+  font: 400 14px var(--sans);
+  text-align: left;
+  cursor: pointer;
+  break-inside: avoid;
+  transition: background .15s, color .15s;
+}
+.carte-row:hover { background: var(--accent-soft); }
+.carte-row.on { color: var(--accent); background: var(--accent-soft); }
+.carte-row-num { font-size: 13px; color: var(--accent); }
+.carte-row-nom { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.carte-row-oaci { font-size: 11px; }
+
+@media (max-width: 1100px) {
+  .carte-explore { grid-template-columns: 1fr; }
+  .carte-stage { position: static; }
+}
+@media (max-width: 820px) {
+  .carte-explore { padding: 12px 12px 24px; gap: 14px; }
+  .carte-num { font-size: 44px; }
+  .carte-big-v { font-size: 34px; }
+  .carte-index ul { columns: 1; }
+  .carte-dl dd { font-size: 13px; }
+}

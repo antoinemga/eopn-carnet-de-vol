@@ -2,6 +2,7 @@ import { useMemo, useState } from 'react';
 import { useCarnet } from '../engine/carnet';
 import { planMission, type Duree } from '../engine/mission';
 import { dueRevisions, streak } from '../engine/state';
+import { MODULES } from '../engine/types';
 import { localDay, longDate } from '../lib/day';
 import { go } from '../lib/router';
 import { ModeSwitch, Shell, SectionHead } from '../shell/Shell';
@@ -16,9 +17,9 @@ export function Accueil() {
   const quiz = mode === 'entrainer';
   const [duree, setDuree] = useState<Duree>(reglages.dureeDefaut);
   const today = localDay();
-  const plan = useMemo(() => planMission(duree, etats.maths, etats.instruments, today), [duree, etats, today]);
-  const due = dueRevisions(etats.maths, today).length + dueRevisions(etats.instruments, today).length;
-  const jours = Array.from(new Set([...etats.maths.jours, ...etats.instruments.jours])).sort();
+  const plan = useMemo(() => planMission(duree, etats, today), [duree, etats, today]);
+  const due = MODULES.reduce((n, m) => n + dueRevisions(etats[m], today).length, 0);
+  const jours = Array.from(new Set(MODULES.flatMap((m) => etats[m].jours))).sort();
   const serie = streak(jours, today);
   const doneToday = jours.includes(today);
   const exportAge = reglages.dernierExport ? Math.floor((Date.now() - reglages.dernierExport) / 86_400_000) : null;
@@ -146,6 +147,7 @@ export function Accueil() {
               <Level label="Calcul mental" etat={etats.maths} skills={['add', 'mul', 'div', 'frac', 'pct']} />
               <Level label="Problèmes" etat={etats.maths} skills={['conv', 'vdt', 'r3', 'multi']} />
               <Level label="Cadrans" etat={etats.instruments} skills={['alt', 'spd', 'hdg', 'vs', 'turn', 'att']} />
+              <Level label="Carte" etat={etats.carte} skills={['loc', 'ident', 'dist', 'cap', 'temps']} />
               {needExport && (
                 <a className="levels-save" href="#carnet">
                   <span className="cap accent">Sauvegarde</span>

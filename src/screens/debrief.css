@@ -10,7 +10,7 @@
 
 .debrief-route { display: block; width: 100%; height: 40px; margin: 18px 0 8px; }
 
-.blocs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-bottom: 30px; }
+.blocs { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 16px; margin-bottom: 30px; }
 .bloc { position: relative; padding: 18px 20px 16px; display: flex; flex-direction: column; gap: 6px; }
 .bloc::before { content: ''; position: absolute; left: 0; top: 0; width: 34px; height: 2px; background: var(--accent); }
 .bloc-eopn { font-size: 11px; letter-spacing: .14em; }
@@ -57,4 +57,14 @@
   .stat { flex: 1; min-width: 0; padding: 12px 12px 10px; }
   .stat-v { font-size: 28px; }
   .revanche-q { font-size: 24px; }
+}
+
+/* Erreurs sur la carte : la question est rejouée avec sa carte en vignette */
+.error-body { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.error.has-map { display: grid; grid-template-columns: minmax(0, 1fr) 132px; gap: 14px; align-items: start; }
+.error-map .map { border-color: var(--rule); }
+.error-map .map svg { max-height: none; }
+.revanche-head { margin-bottom: 14px; }
+@media (max-width: 820px) {
+  .error.has-map { grid-template-columns: minmax(0, 1fr) 96px; }
 }

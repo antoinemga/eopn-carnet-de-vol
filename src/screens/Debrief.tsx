@@ -8,6 +8,9 @@ import type { Seance, Tentative } from '../engine/types';
 import { SKILLS, isCorrect, makeMathItem, type MathSkill } from '../gen/maths';
 import { INST_SKILLS, makeInstItem, type InstSkill } from '../gen/instruments';
 import { Panel } from '../instruments/Panel';
+import { CarteQuestion } from '../components/CarteQuestion';
+import { MapView } from '../components/MapView';
+import { CARTE_SKILLS, makeCarteItem, type CarteItem, type CarteSkill } from '../gen/carte';
 import { go } from '../lib/router';
 import { Shell, SectionHead } from '../shell/Shell';
 import { Icon, ICON_PATHS } from '../shell/icons';
@@ -20,13 +23,27 @@ interface Bloc {
   ts: Tentative[];
 }
 
-function regen(t: Tentative) {
+interface Regen {
+  prompt: string;
+  answer: string;
+  why: string;
+  skillName: string;
+  carte: CarteItem | null;
+}
+
+/** Recrée l'item d'une tentative à partir de sa graine : le journal ne stocke pas les énoncés. */
+function regen(t: Tentative): Regen {
   if (t.module === 'maths') {
     const it = makeMathItem(t.skill as MathSkill, t.echelon, t.seed);
-    return { prompt: it.prompt, answer: it.answerText, why: it.why, skillName: SKILLS[t.skill as MathSkill]?.name ?? t.skill, inst: null };
+    return { prompt: it.prompt, answer: it.answerText, why: it.why, skillName: SKILLS[t.skill as MathSkill]?.name ?? t.skill, carte: null };
+  }
+  if (t.module === 'carte') {
+    const it = makeCarteItem(t.skill as CarteSkill, t.echelon, t.seed);
+    const prompt = it.skill === 'ident' && it.target ? 'Quelle base était signalée sur la carte ?' : it.prompt;
+    return { prompt, answer: it.answerText, why: it.why, skillName: CARTE_SKILLS[t.skill as CarteSkill]?.name ?? t.skill, carte: it };
   }
   const it = makeInstItem(t.skill as InstSkill, t.echelon, t.seed);
-  return { prompt: it.prompt, answer: it.answerText, why: it.why, skillName: INST_SKILLS[t.skill as InstSkill]?.name ?? t.skill, inst: it };
+  return { prompt: it.prompt, answer: it.answerText, why: it.why, skillName: INST_SKILLS[t.skill as InstSkill]?.name ?? t.skill, carte: null };
 }
 
 const s1 = (ms: number) => (ms / 1000).toLocaleString('fr-FR', { maximumFractionDigits: 1 });
@@ -52,9 +69,11 @@ export function Debrief() {
     const mental = seance.tentatives.filter((t) => t.module === 'maths' && t.format === 'saisie');
     const cadrans = seance.tentatives.filter((t) => t.module === 'instruments');
     const probs = seance.tentatives.filter((t) => t.module === 'maths' && t.format === 'qcm');
+    const carte = seance.tentatives.filter((t) => t.module === 'carte');
     return [
       { id: 'calcul', name: 'Sprint de calcul', eopn: 'EOPN-001', ts: mental },
       { id: 'cadrans', name: 'Lecture rapide', eopn: 'EOPN-010 · 011', ts: cadrans },
+      { id: 'carte', name: 'Navigation', eopn: 'EOPN-012 · 019', ts: carte },
       { id: 'problemes', name: 'Problèmes de vol', eopn: 'EOPN-012', ts: probs },
     ].filter((b) => b.ts.length);
   }, [seance]);
@@ -142,15 +161,22 @@ export function Debrief() {
           {errors.map((t) => {
             const r = regen(t);
             return (
-              <li key={t.id} className="error">
-                <span className="mono faint error-skill">{r.skillName.toUpperCase()}</span>
-                <span className="error-q">{r.prompt}</span>
-                <span className="error-a">
-                  <span className="bad-txt mono">{t.reponse || '—'}</span>
-                  <Icon d={ICON_PATHS.fleche} size={14} />
-                  <span className="ok-txt mono">{r.answer}</span>
-                </span>
-                <span className="error-why">{r.why}</span>
+              <li key={t.id} className={`error${r.carte ? ' has-map' : ''}`}>
+                <div className="error-body">
+                  <span className="mono faint error-skill">{r.skillName.toUpperCase()}</span>
+                  <span className="error-q">{r.prompt}</span>
+                  <span className="error-a">
+                    <span className="bad-txt mono">{t.reponse || '—'}</span>
+                    <Icon d={ICON_PATHS.fleche} size={14} />
+                    <span className="ok-txt mono">{r.answer}</span>
+                  </span>
+                  <span className="error-why">{r.why}</span>
+                </div>
+                {r.carte && (
+                  <div className="error-map">
+                    <MapView dots={false} highlight={r.carte.show.route ? undefined : r.carte.target?.id} route={r.carte.show.route} scale={false} compass={false} />
+                  </div>
+                )}
               </li>
             );
           })}
@@ -219,8 +245,7 @@ function Revanche({ errors, onEnd }: { errors: Tentative[]; onEnd: () => void })
     const ok = math ? isCorrect(math, given) : given === answer;
     record({ ...t, reponse: given, resultat: ok ? 'juste' : 'faux', tempsMs: Date.now() - t0, revision: true });
     setRes(ok ? 'ok' : 'bad');
-    if (!math?.choices && math) setChosen(given);
-    else setChosen(given);
+    setChosen(given);
   };
   const next = () => {
     setI(i + 1);
@@ -230,6 +255,32 @@ function Revanche({ errors, onEnd }: { errors: Tentative[]; onEnd: () => void })
     setT0(Date.now());
   };
 
+  if (t.module === 'carte') {
+    const it = makeCarteItem(t.skill as CarteSkill, t.echelon, t.seed);
+    return (
+      <Shell route="accueil" focus>
+        <div className="debrief">
+          <div className="run-head revanche-head">
+            <span className="mono muted">
+              REVANCHE · {i + 1}/{errors.length}
+            </span>
+            <button type="button" className="route-abort" aria-label="Arrêter" onClick={onEnd}>
+              <Icon d={ICON_PATHS.fermer} size={14} />
+              <span>Arrêter</span>
+            </button>
+          </div>
+          <CarteQuestion
+            key={t.id}
+            it={it}
+            head={CARTE_SKILLS[it.skill].name.toUpperCase()}
+            onAnswer={(a) => record({ ...t, reponse: a.reponse, resultat: a.ok ? 'juste' : 'faux', tempsMs: a.ms, revision: true })}
+            onNext={next}
+            nextLabel={i + 1 >= errors.length ? 'Terminer la revanche' : 'Suivant'}
+          />
+        </div>
+      </Shell>
+    );
+  }
   return (
     <Shell route="accueil" focus>
       <div className="debrief revanche">

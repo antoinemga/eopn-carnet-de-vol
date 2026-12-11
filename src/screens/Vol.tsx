@@ -2,10 +2,12 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Choices } from '../components/Choices';
 import { NumberEntry } from '../components/NumberEntry';
 import { useCarnet } from '../engine/carnet';
-import { INST_ALL, Picker, planMission, type Duree, type LegPlan } from '../engine/mission';
+import { CARTE_MISSION, INST_ALL, Picker, planMission, type Duree, type LegPlan } from '../engine/mission';
 import { MENTAL, PROBLEMS, SKILLS, isCorrect, makeMathItem, type MathItem, type MathSkill } from '../gen/maths';
 import { INST_SKILLS, makeInstItem, type InstItem, type InstSkill } from '../gen/instruments';
 import { Panel } from '../instruments/Panel';
+import { CarteQuestion, type CarteAnswer } from '../components/CarteQuestion';
+import { CARTE_SKILLS, makeCarteItem, type CarteItem, type CarteSkill } from '../gen/carte';
 import { localDay } from '../lib/day';
 import { go } from '../lib/router';
 import { Shell } from '../shell/Shell';
@@ -21,7 +23,7 @@ type Phase = 'decollage' | 'intro' | 'run' | 'atterrissage';
 
 export function Vol() {
   const { etats, startSeance, closeSeance, seance } = useCarnet();
-  const [plan] = useState<LegPlan[]>(() => planMission(pendingDuree, etats.maths, etats.instruments, localDay()));
+  const [plan] = useState<LegPlan[]>(() => planMission(pendingDuree, etats, localDay()));
   const [legIdx, setLegIdx] = useState(0);
   const [phase, setPhase] = useState<Phase>('decollage');
   const started = useRef(false);
@@ -101,6 +103,7 @@ export function Vol() {
 
         {phase === 'run' && leg?.kind === 'calcul' && <CalcSprint key={legIdx} leg={leg} onDone={finishLeg} />}
         {phase === 'run' && leg?.kind === 'cadrans' && <Cadrans key={legIdx} leg={leg} onDone={finishLeg} />}
+        {phase === 'run' && leg?.kind === 'carte' && <CarteLeg key={legIdx} leg={leg} onDone={finishLeg} />}
         {phase === 'run' && leg?.kind === 'problemes' && <Problemes key={legIdx} leg={leg} onDone={finishLeg} />}
 
         {phase === 'atterrissage' && (
@@ -403,5 +406,63 @@ export function Problemes({ leg, onDone, skills = PROBLEMS }: { leg: LegPlan; on
         </div>
       )}
     </div>
+  );
+}
+
+// ---------- Étape carte : localiser, reconnaître, naviguer ----------
+
+export function CarteLeg({ leg, onDone, skills = CARTE_MISSION }: { leg: LegPlan; onDone: () => void; skills?: CarteSkill[] }) {
+  const { etats, record } = useCarnet();
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  const picker = useMemo(() => new Picker<CarteSkill>(etats.carte, skills, leg.reviews), [leg.reviews]);
+  const [item, setItem] = useState<{ it: CarteItem; review: boolean } | null>(null);
+  const [count, setCount] = useState(0);
+
+  const nextItem = useCallback(() => {
+    const p = picker.next();
+    setItem({ it: makeCarteItem(p.skill, p.echelon, p.seed), review: p.review });
+  }, [picker]);
+
+  useEffect(() => {
+    nextItem();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
+  if (!item) return null;
+  const it = item.it;
+
+  const onAnswer = (a: CarteAnswer) => {
+    record({
+      module: 'carte',
+      skill: it.skill,
+      itemKey: it.key,
+      eopn: CARTE_SKILLS[it.skill].eopn,
+      format: a.format,
+      echelon: it.echelon,
+      seed: it.seed,
+      reponse: a.reponse,
+      resultat: a.ok ? 'juste' : 'faux',
+      tempsMs: a.ms,
+      revision: item.review,
+    });
+    picker.update(it.skill, a.ok, item.review);
+  };
+
+  const next = () => {
+    const n = count + 1;
+    setCount(n);
+    if (n >= leg.budget) onDone();
+    else nextItem();
+  };
+
+  return (
+    <CarteQuestion
+      key={it.key + count}
+      it={it}
+      head={`${CARTE_SKILLS[it.skill].name.toUpperCase()} · ${Math.min(count + 1, leg.budget)}/${leg.budget}${item.review ? ' · REVANCHE' : ''}`}
+      onAnswer={onAnswer}
+      onNext={next}
+      nextLabel={count + 1 >= leg.budget ? 'Terminer l’étape' : 'Suivant'}
+    />
   );
 }
