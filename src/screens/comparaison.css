@@ -1,7 +1,7 @@
 /* Sprint de comparaison de chaînes.
    Les chaînes sont posées en cases de largeur fixe, dans la police du texte (Jost) plutôt qu'en IBM Plex Mono :
    le zéro pointé de Plex Mono trahirait les sosies O/0, que l'exercice doit justement entraîner à voir. */
-.cmp { max-width: 860px; }
+.cmp-run { max-width: 860px; }
 .cmp-pret { display: flex; flex-direction: column; gap: 16px; margin-top: 18px; }
 .cmp-ex { display: flex; flex-direction: column; gap: 6px; align-items: flex-start; padding: 16px 18px; border: 1px solid var(--rule2); background: var(--panel); }
 .cmp-ex .mono { font-size: 10px; letter-spacing: .12em; margin-top: 4px; }
@@ -28,7 +28,7 @@
 .cmp-q { font-size: 10.5px; letter-spacing: .14em; text-align: center; }
 .cmp-pad { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 8px; max-width: 520px; width: 100%; align-self: center; }
 
-.cmp .cod-kpi { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.cmp-run .cod-kpi { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 .cmp-types { display: flex; flex-direction: column; gap: 8px; }
 .cmp-type { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr) auto; gap: 14px; align-items: center; font-size: 14px; padding: 6px 0; }
 .cmp-type.pire > span:first-child { color: var(--bad); }
@@ -58,7 +58,7 @@
   .cmp-liste li { grid-template-columns: 14px auto; gap: 4px 10px; }
   .cmp-liste li > :nth-child(3) { grid-column: 2; }
   .cmp-liste .cmp-ch.petite .cmp-c { font-size: 21px; }
-  .cmp .cod-kpi { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .cmp-run .cod-kpi { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .cmp-type { grid-template-columns: 1fr auto; }
   .cmp-jauge { grid-column: 1 / -1; grid-row: 2; }
   .cmp-btn { height: 66px; font-size: 13px; }

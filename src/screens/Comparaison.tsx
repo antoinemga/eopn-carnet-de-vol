@@ -141,7 +141,7 @@ export function ComparaisonRun({ route, onExit, dureeS = 60 }: { route: Route; o
 
   return (
     <Shell route={route} focus>
-      <div className={`vol cmp${phase === 'go' ? ' chrono' : ''}`}>
+      <div className={`vol cmp-run${phase === 'go' ? ' chrono' : ''}`}>
         <div className="route">
           <button type="button" className="route-abort" aria-label="Terminer" onClick={() => (phase === 'go' ? terminer(essais) : fermer())}>
             <Icon d={ICON_PATHS.retour} size={16} />

@@ -129,7 +129,7 @@ function Etape({ e, onDone }: { e: TEtape; onDone: () => void }) {
                 <tr key={l.libelle}>
                   <th>{l.libelle}</th>
                   {l.cellules.map((c, i) => (
-                    <td key={i}>
+                    <td key={i} data-col={e.colonnes[i]}>
                       <RichText text={c} />
                     </td>
                   ))}
