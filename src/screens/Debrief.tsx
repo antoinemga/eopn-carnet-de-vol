@@ -18,6 +18,7 @@ import { bonneReponse } from '../engine/banque';
 import { SUITE_SKILLS, lettre, makeSuiteItem, type SuiteSkill } from '../gen/suites';
 import { SuiteQuestion } from './Suites';
 import { CODAGE_SKILLS, type CodageSkill } from '../gen/codage';
+import { COMPARAISON_SKILLS } from '../gen/comparaison';
 import { go } from '../lib/router';
 import { Shell, SectionHead } from '../shell/Shell';
 import { Icon, ICON_PATHS } from '../shell/icons';
@@ -49,7 +50,7 @@ function regen(t: Tentative): Regen {
       prompt: `Sprint · échelon ${t.echelon}`,
       answer: `${t.sprint.justes}/${t.sprint.tentes} justes · ${Math.round(t.sprint.debit)} par min`,
       why: 'Débit et précision du sprint : le détail des confusions est affiché à la fin du sprint.',
-      skillName: CODAGE_SKILLS[t.skill as CodageSkill]?.name ?? REGISTRE.competences.get(t.skill)?.nom ?? t.skill,
+      skillName: CODAGE_SKILLS[t.skill as CodageSkill]?.name ?? COMPARAISON_SKILLS[t.skill]?.name ?? REGISTRE.competences.get(t.skill)?.nom ?? t.skill,
       carte: null,
     };
   }
