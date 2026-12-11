@@ -21,12 +21,15 @@
 .cmp-btn:active { background: var(--accent-soft); border-color: var(--accent); }
 
 .cmp-liste { list-style: none; margin: 0; padding: 14px 18px; display: flex; flex-direction: column; border: 1px solid var(--rule2); background: var(--panel); }
-.cmp-liste li { display: grid; grid-template-columns: 24px auto auto; gap: 40px; align-items: center; justify-content: start; padding: 9px 0; border-bottom: 1px solid var(--rule); }
+.cmp-liste li { border-bottom: 1px solid var(--rule); }
 .cmp-liste li:last-child { border-bottom: 0; }
+.cmp-ligne { width: 100%; display: grid; grid-template-columns: 24px auto auto 1fr; gap: 40px; align-items: center; justify-content: start; padding: 9px 8px; border: 1px solid transparent; background: none; color: inherit; text-align: left; cursor: pointer; touch-action: manipulation; user-select: none; }
+.cmp-ligne.on { border-color: var(--accent); background: var(--accent-soft); }
+.cmp-marque { justify-self: end; font-size: 10px; letter-spacing: .14em; color: var(--accent); }
+.cmp-valider { justify-content: center; }
+.cmp-f-l { font-size: 10px; letter-spacing: .1em; margin-top: 2px; }
 .cmp-liste .cmp-ch.petite .cmp-c { font-size: 26px; }
 .cmp-n { font-size: 11px; }
-.cmp-q { font-size: 10.5px; letter-spacing: .14em; text-align: center; }
-.cmp-pad { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 8px; max-width: 520px; width: 100%; align-self: center; }
 
 .cmp-run .cod-kpi { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 .cmp-types { display: flex; flex-direction: column; gap: 8px; }
@@ -55,8 +58,10 @@
   .cmp-paire { padding: 24px 8px; }
   .cmp-ch { gap: 1px; }
   .cmp-liste { padding: 8px 10px; }
-  .cmp-liste li { grid-template-columns: 14px auto; gap: 4px 10px; }
-  .cmp-liste li > :nth-child(3) { grid-column: 2; }
+  .cmp-ligne { grid-template-columns: 14px auto; gap: 4px 10px; padding: 8px 6px; }
+  .cmp-ligne > :nth-child(3) { grid-column: 2; }
+  .cmp-marque { grid-column: 2; justify-self: start; }
+  .cmp-ligne:not(.on) .cmp-marque { display: none; }
   .cmp-liste .cmp-ch.petite .cmp-c { font-size: 21px; }
   .cmp-run .cod-kpi { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .cmp-type { grid-template-columns: 1fr auto; }

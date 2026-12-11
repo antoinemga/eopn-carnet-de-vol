@@ -4,7 +4,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { signal } from '../../design/stark/feedback';
 import { useCarnet } from '../engine/carnet';
-import { COMPARAISON_SKILL, COMPARAISON_SKILLS, bilan, makeSprint, piege, tiers, type CompItem, type CompSprint, type DiffType, type Paire } from '../gen/comparaison';
+import { COMPARAISON_SKILL, COMPARAISON_SKILLS, bilan, justeListe, makeSprint, piege, piegeListe, tiers, type CompItem, type CompSprint, type DiffType, type Paire } from '../gen/comparaison';
 import { newSeed } from '../lib/rng';
 import type { Route } from '../lib/router';
 import { Shell } from '../shell/Shell';
@@ -16,6 +16,7 @@ import './vol.css';
 interface Essai {
   it: CompItem;
   rep: string;
+  sel?: number[]; // mode liste : paires touchées
   ok: boolean;
   t: number;
   piege?: string;
@@ -110,15 +111,21 @@ export function ComparaisonRun({ route, onExit, dureeS = 60 }: { route: Route; o
     if (phase === 'go' && reste <= 0) terminer(essais);
   }, [phase, reste, essais, terminer]);
 
+  const [sel, setSel] = useState<number[]>([]);
   const repondre = useCallback(
     (rep: string) => {
       if (phase !== 'go') return;
-      const e: Essai = { it, rep, ok: rep === it.reponse, t: (Date.now() - t0.current) / 1000, piege: piege(it, rep) };
+      const t = (Date.now() - t0.current) / 1000;
+      const e: Essai = liste
+        ? { it, rep: String(sel.length), sel, ok: justeListe(it, sel), t, piege: piegeListe(it, sel) }
+        : { it, rep, ok: rep === it.reponse, t, piege: piege(it, rep) };
       setEssais((l) => [...l, e]);
+      setSel([]);
       setI((k) => k + 1);
     },
-    [phase, it],
+    [phase, it, liste, sel],
   );
+  const basculer = useCallback((k: number) => setSel((x) => (x.includes(k) ? x.filter((y) => y !== k) : [...x, k])), []);
 
   useEffect(() => {
     const on = (e: KeyboardEvent) => {
@@ -126,13 +133,14 @@ export function ComparaisonRun({ route, onExit, dureeS = 60 }: { route: Route; o
       if (phase !== 'go' || e.repeat) return;
       if (!liste && e.key === 'ArrowLeft') repondre('identiques');
       else if (!liste && e.key === 'ArrowRight') repondre('differentes');
-      else if (liste && /^[0-5]$/.test(e.key)) repondre(e.key);
+      else if (liste && /^[1-5]$/.test(e.key)) basculer(Number(e.key) - 1);
+      else if (liste && e.key === 'Enter') repondre('');
       else return;
       e.preventDefault();
     };
     window.addEventListener('keydown', on);
     return () => window.removeEventListener('keydown', on);
-  }, [phase, liste, repondre]);
+  }, [phase, liste, repondre, basculer]);
 
   const fermer = async () => {
     await closeSeance();
@@ -153,10 +161,10 @@ export function ComparaisonRun({ route, onExit, dureeS = 60 }: { route: Route; o
 
         {phase === 'pret' && (
           <div className="cmp-pret rise">
-            <h2 className="serif run-q">{liste ? 'Compte les paires différentes.' : 'Identiques ou différentes ?'}</h2>
+            <h2 className="serif run-q">{liste ? 'Touche les paires différentes.' : 'Identiques ou différentes ?'}</h2>
             <p className="feedback-text">
               {liste
-                ? 'Cinq paires par écran. Tape le nombre de paires qui ne sont pas exactement identiques, de 0 à 5.'
+                ? 'Cinq paires par écran. Touche chaque paire qui n’est pas exactement identique, puis valide. Aucune, c’est possible.'
                 : 'Une paire à la fois. Une seule différence suffit : un caractère sosie (O et 0), deux caractères inversés, un caractère en trop ou en moins.'}{' '}
               Aucun retour pendant {dureeS} secondes.
             </p>
@@ -171,7 +179,7 @@ export function ComparaisonRun({ route, onExit, dureeS = 60 }: { route: Route; o
                 <Icon d={ICON_PATHS.fleche} size={20} width={2} />
               </button>
             </div>
-            <p className="mono muted cmp-touches">{liste ? 'CLAVIER : 0 À 5' : 'CLAVIER : ← IDENTIQUES · → DIFFÉRENTES'}</p>
+            <p className="mono muted cmp-touches">{liste ? 'CLAVIER : 1 À 5 POUR MARQUER UNE PAIRE · ENTRÉE POUR VALIDER' : 'CLAVIER : ← IDENTIQUES · → DIFFÉRENTES'}</p>
           </div>
         )}
 
@@ -200,19 +208,19 @@ export function ComparaisonRun({ route, onExit, dureeS = 60 }: { route: Route; o
             <ol className="cmp-liste">
               {it.paires.map((p, k) => (
                 <li key={k}>
-                  <span className="mono muted cmp-n">{k + 1}</span>
-                  <Chaine s={p.a} petite />
-                  <Chaine s={p.b} petite />
+                  <button type="button" className={`cmp-ligne${sel.includes(k) ? ' on' : ''}`} aria-pressed={sel.includes(k)} onPointerDown={(e) => (e.preventDefault(), basculer(k))}>
+                    <span className="mono muted cmp-n">{k + 1}</span>
+                    <Chaine s={p.a} petite />
+                    <Chaine s={p.b} petite />
+                    <span className="mono cmp-marque">{sel.includes(k) ? 'DIFFÉRENTE' : ''}</span>
+                  </button>
                 </li>
               ))}
             </ol>
-            <span className="mono muted cmp-q">COMBIEN DE PAIRES DIFFÉRENTES ?</span>
-            <div className="cmp-pad">
-              {['0', '1', '2', '3', '4', '5'].map((c) => (
-                <button key={c} type="button" className="cod-k mono" onPointerDown={(e) => (e.preventDefault(), repondre(c))}>
-                  {c}
-                </button>
-              ))}
+            <div className="launch-row cmp-valider">
+              <button type="button" className="btn" onPointerDown={(e) => (e.preventDefault(), repondre(''))}>
+                Valider · {sel.length} marquée{sel.length > 1 ? 's' : ''}
+              </button>
             </div>
             <p className="mono muted cod-note">AUCUN RETOUR PENDANT LE SPRINT · {essais.length} LISTE{essais.length > 1 ? 'S' : ''}</p>
           </div>
@@ -236,24 +244,28 @@ function Bilan({ essais, sp, dureeS, onFin }: { essais: Essai[]; sp: CompSprint;
   const b = bilan(sp.p, essais.length, justes, dureeS);
   const liste = sp.p.mode === 'liste';
   const fmt = (n: number) => n.toLocaleString('fr-FR', { maximumFractionDigits: 1 });
-  const fa = essais.filter((e) => e.piege === 'comparaison-fausse-alarme').length;
-  const om = essais.filter((e) => !e.ok && e.piege !== 'comparaison-fausse-alarme').length;
-
-  // Par type de différence : vues / ratées (mode paire, attribution exacte)
+  // Paire par paire (exact dans les deux modes) : touchée = jugée différente
+  const touchee = (e: Essai, k: number) => (liste ? !!e.sel?.includes(k) : e.rep === 'differentes');
   const parType = new Map<DiffType, { n: number; rate: number }>();
   const parTiers = [0, 0, 0];
-  if (!liste)
-    for (const e of essais) {
-      const p = e.it.paires[0];
-      if (!p.diff) continue;
+  let fa = 0;
+  let om = 0;
+  for (const e of essais)
+    e.it.paires.forEach((p, k) => {
+      const t = touchee(e, k);
+      if (!p.diff) {
+        if (t) fa++;
+        return;
+      }
       const x = parType.get(p.diff.type) ?? { n: 0, rate: 0 };
       x.n++;
-      if (!e.ok) {
+      if (!t) {
         x.rate++;
+        om++;
         parTiers[tiers(p)]++;
       }
       parType.set(p.diff.type, x);
-    }
+    });
   const pire = [...parType.entries()].filter(([, v]) => v.rate > 0).sort((x, y) => y[1].rate / y[1].n - x[1].rate / x[1].n)[0];
   const fautes = essais.filter((e) => !e.ok);
   const totTiers = parTiers.reduce((a, c) => a + c, 0);
@@ -265,7 +277,7 @@ function Bilan({ essais, sp, dureeS, onFin }: { essais: Essai[]; sp: CompSprint;
         <div>
           <span className="mono muted">DÉBIT</span>
           <b className="serif">{fmt(b.debit)}</b>
-          <span className="mono muted">{liste ? 'LISTES' : 'PAIRES'} JUSTES / MIN · CIBLE {fmt(b.seuil)}</span>
+          <span className="mono muted">{liste ? 'LISTES EXACTES' : 'PAIRES JUSTES'} / MIN · CIBLE {fmt(b.seuil)}</span>
         </div>
         <div>
           <span className="mono muted">PRÉCISION</span>
@@ -275,14 +287,14 @@ function Bilan({ essais, sp, dureeS, onFin }: { essais: Essai[]; sp: CompSprint;
           </span>
         </div>
         <div>
-          <span className="mono muted">{liste ? 'COMPTE TROP HAUT' : 'FAUSSES ALARMES'}</span>
+          <span className="mono muted">FAUSSES ALARMES</span>
           <b className="serif">{fa}</b>
-          <span className="mono muted">{liste ? 'TU AS VU DES DIFFÉRENCES EN TROP' : '« DIFFÉRENTES » À TORT'}</span>
+          <span className="mono muted">{liste ? 'PAIRES IDENTIQUES TOUCHÉES' : '« DIFFÉRENTES » À TORT'}</span>
         </div>
         <div>
-          <span className="mono muted">{liste ? 'COMPTE TROP BAS' : 'DIFFÉRENCES RATÉES'}</span>
+          <span className="mono muted">DIFFÉRENCES RATÉES</span>
           <b className="serif">{om}</b>
-          <span className="mono muted">{liste ? 'DES DIFFÉRENCES T’ONT ÉCHAPPÉ' : '« IDENTIQUES » À TORT'}</span>
+          <span className="mono muted">{liste ? 'PAIRES DIFFÉRENTES NON TOUCHÉES' : '« IDENTIQUES » À TORT'}</span>
         </div>
       </div>
 
@@ -321,33 +333,30 @@ function Bilan({ essais, sp, dureeS, onFin }: { essais: Essai[]; sp: CompSprint;
 
       {fautes.length > 0 && (
         <>
-          <span className="mono muted cod-sub">{liste ? 'TES LISTES FAUSSES, DIFFÉRENCES SURLIGNÉES' : 'TES ERREURS, DIFFÉRENCE SURLIGNÉE'}</span>
+          <span className="mono muted cod-sub">{liste ? 'LES PAIRES MAL JUGÉES, DIFFÉRENCE SURLIGNÉE' : 'TES ERREURS, DIFFÉRENCE SURLIGNÉE'}</span>
           <ul className="cmp-fautes">
-            {fautes.slice(0, liste ? 2 : 6).map((e, k) => (
+            {fautes.slice(0, liste ? 4 : 6).map((e, k) => (
               <li key={k}>
                 <div className={`cmp-f-paires${liste ? ' grille' : ''}`}>
                   {e.it.paires.map((p, j) => {
+                    const t = touchee(e, j);
+                    if (liste && !!p.diff === t) return null; // en liste, seules les paires mal jugées
                     const m = marques(p);
                     return (
-                      <div key={j} className={`cmp-f-p${liste && !p.diff ? ' egal' : ''}`}>
+                      <div key={j} className="cmp-f-p">
                         <Chaine s={p.a} marque={m.a} petite />
                         <Chaine s={p.b} marque={m.b} petite />
+                        {liste && <span className="mono muted cmp-f-l">{p.diff ? `RATÉE · ${TYPE_NOM[p.diff.type].toUpperCase()}` : 'IDENTIQUES, TOUCHÉE À TORT'}</span>}
                       </div>
                     );
                   })}
                 </div>
-                <span className="mono">
-                  {liste ? (
-                    <>
-                      tu as dit <b className="bad">{e.rep}</b>, il y en avait <b className="ok">{e.it.reponse}</b>
-                    </>
-                  ) : (
-                    <>
-                      tu as dit <b className="bad">{e.rep === 'differentes' ? 'différentes' : 'identiques'}</b>
-                      {e.it.paires[0].diff ? ` · ${TYPE_NOM[e.it.paires[0].diff.type].toLowerCase()}` : ' · elles étaient identiques'}
-                    </>
-                  )}
-                </span>
+                {!liste && (
+                  <span className="mono">
+                    tu as dit <b className="bad">{e.rep === 'differentes' ? 'différentes' : 'identiques'}</b>
+                    {e.it.paires[0].diff ? ` · ${TYPE_NOM[e.it.paires[0].diff.type].toLowerCase()}` : ' · elles étaient identiques'}
+                  </span>
+                )}
               </li>
             ))}
           </ul>

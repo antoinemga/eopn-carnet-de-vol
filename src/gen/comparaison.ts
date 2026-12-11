@@ -162,6 +162,18 @@ export function piege(it: CompItem, rep: string): string | undefined {
   return DIFF_PIEGE[ordre.find((t) => types.includes(t)) ?? 'tres'];
 }
 
+/** Mode liste par toucher : réponse exacte si les paires touchées sont exactement les paires différentes. */
+export const justeListe = (it: CompItem, sel: number[]) =>
+  it.paires.every((p, k) => !!p.diff === sel.includes(k));
+
+/** Étiquette d'une liste fausse en mode toucher : la fausse alarme d'abord, sinon le type de la différence ratée. */
+export function piegeListe(it: CompItem, sel: number[]): string | undefined {
+  if (justeListe(it, sel)) return undefined;
+  if (it.paires.some((p, k) => !p.diff && sel.includes(k))) return 'comparaison-fausse-alarme';
+  const ratee = it.paires.find((p, k) => p.diff && !sel.includes(k));
+  return ratee?.diff ? DIFF_PIEGE[ratee.diff.type] : undefined;
+}
+
 /** Tiers de la chaîne où se trouve la différence : début, milieu, fin. */
 export const tiers = (p: Paire) => (p.diff ? Math.min(2, Math.floor((3 * p.diff.pos) / Math.max(1, p.a.length))) : -1);
 
