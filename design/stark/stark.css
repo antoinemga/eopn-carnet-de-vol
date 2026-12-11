@@ -304,3 +304,59 @@
 .holo-body > p { margin: 0 0 .7em; }
 .holo-body > :last-child { margin-bottom: 0; }
 .holo-body > .src-tag { margin-top: 4px; }
+
+/* Verrouiller au survol : quatre crochets se referment sur l'objet visé (souris ou clavier).
+   Ajouter la classe .lock-hover à toute carte cliquable. Rien sur écran tactile, rien en chrono. */
+:root {
+  --lock-c: var(--accent);
+  --lock-bg:
+    linear-gradient(var(--lock-c), var(--lock-c)) top left / 10px 1.5px,
+    linear-gradient(var(--lock-c), var(--lock-c)) top left / 1.5px 10px,
+    linear-gradient(var(--lock-c), var(--lock-c)) top right / 10px 1.5px,
+    linear-gradient(var(--lock-c), var(--lock-c)) top right / 1.5px 10px,
+    linear-gradient(var(--lock-c), var(--lock-c)) bottom left / 10px 1.5px,
+    linear-gradient(var(--lock-c), var(--lock-c)) bottom left / 1.5px 10px,
+    linear-gradient(var(--lock-c), var(--lock-c)) bottom right / 10px 1.5px,
+    linear-gradient(var(--lock-c), var(--lock-c)) bottom right / 1.5px 10px;
+}
+.lock-hover { position: relative; }
+.lock-hover::after {
+  content: '';
+  position: absolute;
+  inset: -5px;
+  pointer-events: none;
+  background: var(--lock-bg);
+  background-repeat: no-repeat;
+  opacity: 0;
+  transform: scale(1.08);
+  transition: opacity var(--t-quick) var(--ease), transform var(--t-quick) var(--ease-spring, var(--ease));
+}
+@media (hover: hover) {
+  .lock-hover:hover:not(:disabled)::after { opacity: 1; transform: none; }
+}
+.lock-hover:focus-visible::after { opacity: 1; transform: none; }
+.chrono .lock-hover::after { display: none; }
+
+/* Séquence de pré-vol */
+.prevol {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: grid;
+  place-items: center;
+  background: var(--bg);
+  transition: opacity 400ms var(--ease), clip-path 400ms var(--ease-in-out);
+  clip-path: inset(0 0 0 0);
+}
+.prevol.out { opacity: 0; clip-path: inset(0 0 100% 0); pointer-events: none; }
+.prevol-box { width: min(520px, calc(100vw - 48px)); display: grid; gap: 16px; }
+.prevol-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; font-size: 13px; letter-spacing: .08em; }
+.prevol-list li { display: grid; grid-template-columns: auto minmax(20px, 1fr) auto; gap: 10px; align-items: baseline; color: var(--faint); opacity: .25; transition: opacity var(--t-instant), color var(--t-instant); }
+.prevol-list li.on { opacity: 1; color: var(--muted); }
+.prevol-dots { border-bottom: 1px dotted var(--rule2); transform: translateY(-3px); }
+.prevol-list b { font-weight: 500; color: var(--holo); }
+.prevol-list b.att { color: var(--accent); }
+.prevol-go { margin: 6px 0 0; font-size: 44px; font-style: italic; color: var(--text); opacity: 0; transform: translateY(6px); transition: opacity var(--t-quick), transform var(--t-quick) var(--ease); }
+.prevol-go.on { opacity: 1; transform: none; }
+.prevol-skip { font-size: 11px; color: var(--faint); letter-spacing: .08em; }
+@media (prefers-reduced-motion: reduce) { .prevol { display: none; } }

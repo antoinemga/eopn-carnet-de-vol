@@ -7,3 +7,4 @@ export { Verdict, type Issue } from './Verdict';
 export { Stepper } from './Stepper';
 export { HoloRange } from './HoloRange';
 export { CommandPalette, type Commande } from './CommandPalette';
+export { PreVol, type LignePreVol } from './PreVol';

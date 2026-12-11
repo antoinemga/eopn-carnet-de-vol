@@ -1,21 +1,31 @@
 import { useEffect, useMemo, useState } from 'react';
 import { applyTheme, type ThemeName } from '../../src/theme/tokens';
 import { Icon, ICON_PATHS } from '../../src/shell/icons';
-import { CommandPalette, type Commande } from '../stark/components';
+import { CommandPalette, PreVol, type Commande, type LignePreVol } from '../stark/components';
+import { BASES } from '../../src/geo/carte-data';
 import { getPrefs, onPrefs, setPrefs, signal } from '../stark/feedback';
 import { Ouverture } from './screens/Ouverture';
+import { Mission } from './screens/Mission';
 import { Decouverte } from './screens/Decouverte';
 import { Entrainement, type ExoId } from './screens/Entrainement';
 import { Patrons } from './screens/Patrons';
 import { Systeme } from './screens/Systeme';
 
-export type Vue = 'ouverture' | 'decouverte' | 'entrainement' | 'patrons' | 'systeme';
+export type Vue = 'ouverture' | 'mission' | 'decouverte' | 'entrainement' | 'patrons' | 'systeme';
 
 const VUES: { id: Vue; num: string; label: string; titre: string; aide: string; icon: string }[] = [
-  { id: 'ouverture', num: '00', label: 'Ouverture', titre: 'Système Stark', aide: '', icon: ICON_PATHS.accueil },
+  { id: 'ouverture', num: '00', label: 'Cockpit', titre: 'Système Stark', aide: '', icon: ICON_PATHS.cockpit },
+  {
+    id: 'mission',
+    num: '01',
+    label: 'Mission',
+    titre: 'Table de mission',
+    aide: 'Trace une route entre deux bases : route vraie, distance, temps de vol. Puis estime-les avant de les voir.',
+    icon: ICON_PATHS.carte,
+  },
   {
     id: 'decouverte',
-    num: '01',
+    num: '02',
     label: 'Découvrir',
     titre: 'Leçon : l’altimètre',
     aide: 'Une leçon type en cinq étapes : tu prédis, tu démontes, tu manipules, tu vérifies, tu retiens.',
@@ -23,7 +33,7 @@ const VUES: { id: Vue; num: string; label: string; titre: string; aide: string; 
   },
   {
     id: 'entrainement',
-    num: '02',
+    num: '03',
     label: 'S’entraîner',
     titre: 'Exercices',
     aide: 'Trois formats du moteur, version Stark. Ta confiance est demandée avant la correction.',
@@ -31,7 +41,7 @@ const VUES: { id: Vue; num: string; label: string; titre: string; aide: string; 
   },
   {
     id: 'patrons',
-    num: '03',
+    num: '04',
     label: 'Patrons',
     titre: 'Catalogue des patrons',
     aide: 'Chaque format de leçon et d’exercice, son rendu Stark et la raison pédagogique.',
@@ -39,11 +49,11 @@ const VUES: { id: Vue; num: string; label: string; titre: string; aide: string; 
   },
   {
     id: 'systeme',
-    num: '04',
+    num: '05',
     label: 'Système',
     titre: 'Système de design',
     aide: 'Matières, mouvement, son, composants. Tout ce que le fil Plateforme intègre.',
-    icon: ICON_PATHS.cockpit,
+    icon: ICON_PATHS.calcul,
   },
 ];
 
@@ -51,6 +61,16 @@ const lireVue = (): Vue => {
   const h = location.hash.replace('#', '');
   return (VUES.find((v) => v.id === h)?.id ?? 'ouverture') as Vue;
 };
+
+// Maquette : états lus dans la maquette elle-même. Dans l'appli, révisions dues, données hors ligne
+// et dernière synchro viennent de la base locale.
+const lignesPreVol = (son: boolean, haptique: boolean): LignePreVol[] => [
+  { label: 'CARTE · LAMBERT-93', etat: `${BASES.length} BASES` },
+  { label: 'INSTRUMENTS', etat: 'HUD · ALTIMÈTRE' },
+  { label: 'SOURCES', etat: 'STATUT SUR CHAQUE CHIFFRE' },
+  { label: 'SON · VIBRATION', etat: `${son ? 'ACTIF' : 'COUPÉ'} · ${haptique ? 'ACTIVE' : 'COUPÉE'}`, attention: son || haptique },
+  { label: 'RÉVISIONS DU JOUR', etat: 'MAQUETTE : AUCUNE', attention: true },
+];
 
 export function App() {
   const [vue, setVue] = useState<Vue>(lireVue);
@@ -77,6 +97,8 @@ export function App() {
 
   const commandes: Commande[] = useMemo(
     () => [
+      { id: 'm-hud', groupe: 'Cockpit', label: 'Piloter le HUD', mots: 'collimateur tete haute hud symbologie chasseur', hint: 'cockpit', run: () => aller('ouverture') },
+      { id: 'm-table', groupe: 'Cockpit', label: 'Table de mission : tracer une route', mots: 'carte route cap distance temps navigation', hint: 'mission', run: () => aller('mission') },
       { id: 'l-alti', groupe: 'Leçons', label: 'L’altimètre, éclaté', mots: 'instrument calage qnh qfe pieds', hint: '6 min', run: () => aller('decouverte') },
       { id: 'e-carte', groupe: 'Exercices', label: 'Pose la base sur la carte', mots: 'france base aerienne localisation', hint: 'carte', run: () => (setExo('carte'), aller('entrainement')) },
       { id: 'e-assoc', groupe: 'Exercices', label: 'Relie l’escadron à sa base', mots: 'escadron chasse association rafale mirage', hint: 'association', run: () => (setExo('assoc'), aller('entrainement')) },
@@ -90,6 +112,7 @@ export function App() {
     [theme, son],
   );
 
+  const [preVol] = useState(() => lignesPreVol(getPrefs().son, getPrefs().haptique));
   const cur = VUES.find((v) => v.id === vue)!;
 
   return (
@@ -156,7 +179,8 @@ export function App() {
       )}
 
       <main className="main">
-        {vue === 'ouverture' && <Ouverture aller={aller} ouvrirCmd={() => setCmd(true)} />}
+        {vue === 'ouverture' && <Ouverture aller={aller} />}
+        {vue === 'mission' && <Mission />}
         {vue === 'decouverte' && <Decouverte allerEntrainement={() => (setExo('estim'), aller('entrainement'))} />}
         {vue === 'entrainement' && <Entrainement exo={exo} setExo={setExo} />}
         {vue === 'patrons' && <Patrons />}
@@ -174,15 +198,16 @@ export function App() {
 
       <footer className="foot mono">
         <span>
-          <span className="accent">■</span>&nbsp; PLANCHE {cur.num} / 04 · {cur.label.toUpperCase()}
+          <span className="accent">■</span>&nbsp; PLANCHE {cur.num} / 05 · {cur.label.toUpperCase()}
         </span>
         <span className="foot-mid">EOPN · SYSTÈME STARK · MAQUETTE DE DESIGN, NON OFFICIELLE</span>
-        <span className="foot-right">RÉV. S-1 · DA V4 + COUCHE HOLO</span>
+        <span className="foot-right">RÉV. S-2 · DA V4 + COUCHE HOLO</span>
       </footer>
       <svg className="corners" aria-hidden="true" viewBox="0 0 100 100" preserveAspectRatio="none">
         <path d="M0.8 2.4 V0.8 H2.4 M97.6 0.8 H99.2 V2.4 M0.8 97.6 V99.2 H2.4 M97.6 99.2 H99.2 V97.6" vectorEffect="non-scaling-stroke" />
       </svg>
       <CommandPalette commandes={commandes} open={cmd} setOpen={setCmd} />
+      <PreVol titre="Pré-vol · système Stark" lignes={preVol} />
     </div>
   );
 }
