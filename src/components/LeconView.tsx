@@ -10,6 +10,8 @@ import { Icon, ICON_PATHS } from '../shell/icons';
 import { Stepper } from '../../design/stark/components';
 import { ItemView, SourceLine } from './ItemView';
 import { MapView } from './MapView';
+import { BarrageEssai, CodageEssai } from './widgets/Essais';
+import { EntreeAir } from './widgets/EntreeAir';
 import { RichText } from './RichText';
 import './lecon.css';
 
@@ -89,7 +91,7 @@ export function LeconView({ lecon, onExit }: { lecon: TLecon; onExit: () => void
 }
 
 /** Widgets du contenu déjà disponibles dans l'appli ; un widget inconnu n'est montré qu'en développement. */
-const WIDGETS = new Set(['planche', 'carte']);
+const WIDGETS = new Set(['planche', 'carte', 'codage-sprint', 'barrage-planche', 'entree-air-mach']);
 
 function Etape({ e, onDone }: { e: TEtape; onDone: () => void }) {
   switch (e.type) {
@@ -280,6 +282,12 @@ function Widget({ e }: { e: Extract<TEtape, { type: 'widget' }> }) {
         <Panel st={{ alt: p.alt ?? 3500, spd: p.spd ?? 140, hdg: p.hdg ?? 0, vs: p.vs ?? 0, bank: p.bank ?? 0, pitch: p.pitch ?? 0 }} />
       ) : e.widget === 'carte' ? (
         <MapView dots />
+      ) : e.widget === 'codage-sprint' ? (
+        <CodageEssai echelon={p.echelon} dureeS={p.dureeS} retourImmediat={(e.params as { retourImmediat?: boolean }).retourImmediat !== false} />
+      ) : e.widget === 'barrage-planche' ? (
+        <BarrageEssai echelon={p.echelon} dureeS={p.dureeS} />
+      ) : e.widget === 'entree-air-mach' ? (
+        <EntreeAir machMin={p.machMin} machMax={p.machMax} seuilReglage={p.seuilReglage} />
       ) : (
         <p className="item-noimg mono faint">WIDGET « {e.widget.toUpperCase()} » À CODER · VISIBLE EN DÉVELOPPEMENT SEULEMENT</p>
       )}
