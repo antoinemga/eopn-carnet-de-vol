@@ -27,7 +27,10 @@ const FAMILLES: Record<TAppareil['famille'], string> = {
   liaison: 'Liaison',
 };
 
-const appareils = () => [...REGISTRE.appareils.values()].filter((a) => a.enService);
+const appareils = () => {
+  const ordre = Object.keys(FAMILLES);
+  return [...REGISTRE.appareils.values()].filter((a) => a.enService).sort((x, y) => ordre.indexOf(x.famille) - ordre.indexOf(y.famille));
+};
 
 export function Hangar() {
   const { mode, setMode } = useCarnet();
@@ -191,6 +194,8 @@ function Fiche({ a, b, cmp, setCmp, others, onOpen }: { a: TAppareil; b?: TAppar
               </p>
               <SourceLine ids={r.sources} />
             </div>
+          ) : a.reperes.length === 0 ? (
+            <p className="sim-note">Pas de repères sur cette photo : la seule image libre disponible ne permet pas de les placer avec certitude.</p>
           ) : (
             <div className="fiche-legend">
               {a.reperes.map((x, i) => (
