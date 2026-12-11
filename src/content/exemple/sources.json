@@ -1,0 +1,15 @@
+{
+  "contenu": "eopn-contenu/1",
+  "sources": [
+    {
+      "id": "exemple-source",
+      "titre": "Titre exact du document",
+      "editeur": "Ministère des Armées",
+      "url": "https://www.defense.gouv.fr/",
+      "type": "primaire",
+      "publie": null,
+      "consulte": "2026-12-11",
+      "note": "page ou onglet précis"
+    }
+  ]
+}

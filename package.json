@@ -7,7 +7,9 @@
     "dev": "vite",
     "build": "tsc -b && vite build",
     "lint": "oxlint",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "contenu": "vitest run src/content",
+    "contenu:schema": "node --experimental-strip-types --no-warnings scripts/schema-json.ts"
   },
   "dependencies": {
     "@fontsource/bodoni-moda": "^5.3.1",
@@ -27,6 +29,7 @@
     "typescript": "~7.0.2",
     "vite": "^8.4.0",
     "vite-plugin-pwa": "^2.0.0",
-    "vitest": "^5.1.2"
+    "vitest": "^5.1.2",
+    "zod": "^4.6.7"
   }
 }

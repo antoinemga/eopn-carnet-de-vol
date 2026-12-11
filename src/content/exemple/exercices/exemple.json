@@ -1,0 +1,33 @@
+{
+  "contenu": "eopn-contenu/1",
+  "competences": [
+    { "id": "exemple-competence", "nom": "Compétence d'exemple", "domaine": "culture-aae", "eopn": ["EOPN-020"], "description": "Ce que la compétence entraîne." }
+  ],
+  "items": [
+    {
+      "id": "exemple-qcm", "format": "qcm", "competence": "exemple-competence", "eopn": ["EOPN-020"], "niveau": 2,
+      "enonce": "Question ?", "explication": "Méthode.", "tempsCible": 12,
+      "choix": [
+        { "texte": "Bonne réponse", "juste": true },
+        { "texte": "Leurre A", "juste": false, "pourquoi": "Pourquoi c'est faux.", "piege": "confusion-exemple" },
+        { "texte": "Leurre B", "juste": false, "pourquoi": "Pourquoi c'est faux." }
+      ],
+      "sources": ["exemple-source"], "verifie": { "date": "2026-12-11", "statut": "officiel" }
+    },
+    {
+      "id": "exemple-trous", "format": "trous", "competence": "exemple-competence", "eopn": ["EOPN-002"], "niveau": 1,
+      "enonce": "Complète.", "explication": "Règle.", "tempsCible": 15,
+      "texte": "She {{1}} to Sydney last year.",
+      "trous": [{ "acceptees": ["went"], "choix": ["go", "went", "has gone"], "piege": "present-perfect" }]
+    },
+    {
+      "id": "exemple-carte", "format": "carte", "mode": "placer", "base": "ba705", "toleranceKm": 50,
+      "competence": "loc", "eopn": ["EOPN-020"], "niveau": 2, "enonce": "Place la base du CSSA.", "explication": "Tours.", "tempsCible": 10
+    },
+    {
+      "id": "exemple-oral", "format": "oral", "competence": "exemple-competence", "eopn": ["EOPN-019"], "niveau": 3,
+      "enonce": "Pourquoi pilote dans l'armée de l'Air et de l'Espace ?", "explication": "Ce que le jury cherche.", "tempsCible": 120,
+      "preparationS": 30, "paroleS": 90, "criteres": ["Structure", "Exemples concrets"], "attendus": ["Une motivation personnelle", "La connaissance du métier"]
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "contenu": "eopn-contenu/1",
+  "unites": [
+    { "id": "unite-exemple", "designation": "EC 0/0 Exemple", "type": "chasse", "base": "ba118", "appareils": ["appareil-exemple"], "missions": ["Exemple de mission"], "statut": "officiel", "sources": ["exemple-source"], "verifie": "2026-12-11" }
+  ]
+}

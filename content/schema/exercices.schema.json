@@ -1,0 +1,3104 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "contenu": {
+      "type": "string",
+      "const": "eopn-contenu/1"
+    },
+    "competences": {
+      "default": [],
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          "nom": {
+            "type": "string",
+            "minLength": 1
+          },
+          "domaine": {
+            "type": "string",
+            "enum": [
+              "maths",
+              "raisonnement",
+              "psychotechnique",
+              "anglais",
+              "instruments",
+              "navigation",
+              "aeronautique",
+              "culture-aae",
+              "hangar",
+              "oral",
+              "physique"
+            ]
+          },
+          "eopn": {
+            "minItems": 1,
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^EOPN-0(0[1-9]|1\\d|20)$"
+            }
+          },
+          "description": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "id",
+          "nom",
+          "domaine",
+          "eopn",
+          "description"
+        ]
+      }
+    },
+    "items": {
+      "minItems": 1,
+      "type": "array",
+      "items": {
+        "oneOf": [
+          {
+            "type": "object",
+            "properties": {
+              "format": {
+                "type": "string",
+                "const": "qcm"
+              },
+              "choix": {
+                "minItems": 3,
+                "maxItems": 5,
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "texte": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "juste": {
+                      "type": "boolean"
+                    },
+                    "pourquoi": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "piege": {
+                      "type": "string",
+                      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+                    }
+                  },
+                  "required": [
+                    "texte",
+                    "juste"
+                  ]
+                }
+              },
+              "id": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+              },
+              "competence": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+              },
+              "eopn": {
+                "minItems": 1,
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^EOPN-0(0[1-9]|1\\d|20)$"
+                }
+              },
+              "niveau": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 5
+              },
+              "enonce": {
+                "type": "string",
+                "minLength": 1
+              },
+              "media": {
+                "default": [],
+                "maxItems": 2,
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "image": {
+                      "type": "object",
+                      "properties": {
+                        "fichier": {
+                          "type": "string",
+                          "pattern": "^assets\\/[a-z0-9-/]+\\.(webp|jpg|png|svg)$"
+                        },
+                        "alt": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "legende": {
+                          "type": "string"
+                        },
+                        "auteur": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "licence": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "url": {
+                          "type": "string",
+                          "format": "uri"
+                        },
+                        "largeur": {
+                          "type": "integer",
+                          "exclusiveMinimum": 0,
+                          "maximum": 9007199254740991
+                        },
+                        "hauteur": {
+                          "type": "integer",
+                          "exclusiveMinimum": 0,
+                          "maximum": 9007199254740991
+                        }
+                      },
+                      "required": [
+                        "fichier",
+                        "alt",
+                        "auteur",
+                        "licence",
+                        "url",
+                        "largeur",
+                        "hauteur"
+                      ]
+                    },
+                    "recadrage": {
+                      "type": "object",
+                      "properties": {
+                        "x": {
+                          "type": "number",
+                          "minimum": 0,
+                          "maximum": 1
+                        },
+                        "y": {
+                          "type": "number",
+                          "minimum": 0,
+                          "maximum": 1
+                        },
+                        "l": {
+                          "type": "number",
+                          "exclusiveMinimum": 0,
+                          "maximum": 1
+                        },
+                        "h": {
+                          "type": "number",
+                          "exclusiveMinimum": 0,
+                          "maximum": 1
+                        }
+                      },
+                      "required": [
+                        "x",
+                        "y",
+                        "l",
+                        "h"
+                      ]
+                    },
+                    "silhouette": {
+                      "type": "boolean"
+                    },
+                    "appareil": {
+                      "type": "string",
+                      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+                    },
+                    "carte": {
+                      "type": "object",
+                      "properties": {
+                        "bases": {
+                          "default": [],
+                          "type": "array",
+                          "items": {
+                            "type": "string"
+                          }
+                        },
+                        "route": {
+                          "type": "array",
+                          "prefixItems": [
+                            {
+                              "type": "string"
+                            },
+                            {
+                              "type": "string"
+                            }
+                          ],
+                          "items": false,
+                          "minItems": 2,
+                          "maxItems": 2
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "explication": {
+                "type": "string",
+                "minLength": 1
+              },
+              "attention": {
+                "type": "string",
+                "minLength": 1
+              },
+              "pieges": {
+                "default": [],
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+                }
+              },
+              "tempsCible": {
+                "type": "integer",
+                "minimum": 3,
+                "maximum": 600
+              },
+              "sources": {
+                "default": [],
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+                }
+              },
+              "verifie": {
+                "type": "object",
+                "properties": {
+                  "date": {
+                    "type": "string",
+                    "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                  },
+                  "statut": {
+                    "type": "string",
+                    "enum": [
+                      "officiel",
+                      "constructeur",
+                      "secondaire",
+                      "incertain"
+                    ]
+                  }
+                },
+                "required": [
+                  "date",
+                  "statut"
+                ]
+              },
+              "termes": {
+                "default": [],
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+                }
+              }
+            },
+            "required": [
+              "format",
+              "choix",
+              "id",
+              "competence",
+              "eopn",
+              "niveau",
+              "enonce",
+              "explication",
+              "tempsCible"
+            ]
+          },
+          {
+            "type": "object",
+            "properties": {
+              "format": {
+                "type": "string",
+                "const": "multi"
+              },
+              "choix": {
+                "minItems": 3,
+                "maxItems": 6,
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "texte": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "juste": {
+                      "type": "boolean"
+                    },
+                    "pourquoi": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "piege": {
+                      "type": "string",
+                      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+                    }
+                  },
+                  "required": [
+                    "texte",
+                    "juste"
+                  ]
+                }
+              },
+              "id": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+              },
+              "competence": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+              },
+              "eopn": {
+                "minItems": 1,
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^EOPN-0(0[1-9]|1\\d|20)$"
+                }
+              },
+              "niveau": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 5
+              },
+              "enonce": {
+                "type": "string",
+                "minLength": 1
+              },
+              "media": {
+                "default": [],
+                "maxItems": 2,
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "image": {
+                      "type": "object",
+                      "properties": {
+                        "fichier": {
+                          "type": "string",
+                          "pattern": "^assets\\/[a-z0-9-/]+\\.(webp|jpg|png|svg)$"
+                        },
+                        "alt": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "legende": {
+                          "type": "string"
+                        },
+                        "auteur": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "licence": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "url": {
+                          "type": "string",
+                          "format": "uri"
+                        },
+                        "largeur": {
+                          "type": "integer",
+                          "exclusiveMinimum": 0,
+                          "maximum": 9007199254740991
+                        },
+                        "hauteur": {
+                          "type": "integer",
+                          "exclusiveMinimum": 0,
+                          "maximum": 9007199254740991
+                        }
+                      },
+                      "required": [
+                        "fichier",
+                        "alt",
+                        "auteur",
+                        "licence",
+                        "url",
+                        "largeur",
+                        "hauteur"
+                      ]
+                    },
+                    "recadrage": {
+                      "type": "object",
+                      "properties": {
+                        "x": {
+                          "type": "number",
+                          "minimum": 0,
+                          "maximum": 1
+                        },
+                        "y": {
+                          "type": "number",
+                          "minimum": 0,
+                          "maximum": 1
+                        },
+                        "l": {
+                          "type": "number",
+                          "exclusiveMinimum": 0,
+                          "maximum": 1
+                        },
+                        "h": {
+                          "type": "number",
+                          "exclusiveMinimum": 0,
+                          "maximum": 1
+                        }
+                      },
+                      "required": [
+                        "x",
+                        "y",
+                        "l",
+                        "h"
+                      ]
+                    },
+                    "silhouette": {
+                      "type": "boolean"
+                    },
+                    "appareil": {
+                      "type": "string",
+                      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+                    },
+                    "carte": {
+                      "type": "object",
+                      "properties": {
+                        "bases": {
+                          "default": [],
+                          "type": "array",
+                          "items": {
+                            "type": "string"
+                          }
+                        },
+                        "route": {
+                          "type": "array",
+                          "prefixItems": [
+                            {
+                              "type": "string"
+                            },
+                            {
+                              "type": "string"
+                            }
+                          ],
+                          "items": false,
+                          "minItems": 2,
+                          "maxItems": 2
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "explication": {
+                "type": "string",
+                "minLength": 1
+              },
+              "attention": {
+                "type": "string",
+                "minLength": 1
+              },
+              "pieges": {
+                "default": [],
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+                }
+              },
+              "tempsCible": {
+                "type": "integer",
+                "minimum": 3,
+                "maximum": 600
+              },
+              "sources": {
+                "default": [],
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+                }
+              },
+              "verifie": {
+                "type": "object",
+                "properties": {
+                  "date": {
+                    "type": "string",
+                    "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                  },
+                  "statut": {
+                    "type": "string",
+                    "enum": [
+                      "officiel",
+                      "constructeur",
+                      "secondaire",
+                      "incertain"
+                    ]
+                  }
+                },
+                "required": [
+                  "date",
+                  "statut"
+                ]
+              },
+              "termes": {
+                "default": [],
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+                }
+              }
+            },
+            "required": [
+              "format",
+              "choix",
+              "id",
+              "competence",
+              "eopn",
+              "niveau",
+              "enonce",
+              "explication",
+              "tempsCible"
+            ]
+          },
+          {
+            "type": "object",
+            "properties": {
+              "format": {
+                "type": "string",
+                "const": "vrai-faux"
+              },
+              "reponse": {
+                "type": "boolean"
+              },
+              "justification": {
+                "type": "string",
+                "minLength": 1
+              },
+              "id": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+              },
+              "competence": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+              },
+              "eopn": {
+                "minItems": 1,
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^EOPN-0(0[1-9]|1\\d|20)$"
+                }
+              },
+              "niveau": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 5
+              },
+              "enonce": {
+                "type": "string",
+                "minLength": 1
+              },
+              "media": {
+                "default": [],
+                "maxItems": 2,
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "image": {
+                      "type": "object",
+                      "properties": {
+                        "fichier": {
+                          "type": "string",
+                          "pattern": "^assets\\/[a-z0-9-/]+\\.(webp|jpg|png|svg)$"
+                        },
+                        "alt": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "legende": {
+                          "type": "string"
+                        },
+                        "auteur": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "licence": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "url": {
+                          "type": "string",
+                          "format": "uri"
+                        },
+                        "largeur": {
+                          "type": "integer",
+                          "exclusiveMinimum": 0,
+                          "maximum": 9007199254740991
+                        },
+                        "hauteur": {
+                          "type": "integer",
+                          "exclusiveMinimum": 0,
+                          "maximum": 9007199254740991
+                        }
+                      },
+                      "required": [
+                        "fichier",
+                        "alt",
+                        "auteur",
+                        "licence",
+                        "url",
+                        "largeur",
+                        "hauteur"
+                      ]
+                    },
+                    "recadrage": {
+                      "type": "object",
+                      "properties": {
+                        "x": {
+                          "type": "number",
+                          "minimum": 0,
+                          "maximum": 1
+                        },
+                        "y": {
+                          "type": "number",
+                          "minimum": 0,
+                          "maximum": 1
+                        },
+                        "l": {
+                          "type": "number",
+                          "exclusiveMinimum": 0,
+                          "maximum": 1
+                        },
+                        "h": {
+                          "type": "number",
+                          "exclusiveMinimum": 0,
+                          "maximum": 1
+                        }
+                      },
+                      "required": [
+                        "x",
+                        "y",
+                        "l",
+                        "h"
+                      ]
+                    },
+                    "silhouette": {
+                      "type": "boolean"
+                    },
+                    "appareil": {
+                      "type": "string",
+                      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+                    },
+                    "carte": {
+                      "type": "object",
+                      "properties": {
+                        "bases": {
+                          "default": [],
+                          "type": "array",
+                          "items": {
+                            "type": "string"
+                          }
+                        },
+                        "route": {
+                          "type": "array",
+                          "prefixItems": [
+                            {
+                              "type": "string"
+                            },
+                            {
+                              "type": "string"
+                            }
+                          ],
+                          "items": false,
+                          "minItems": 2,
+                          "maxItems": 2
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "explication": {
+                "type": "string",
+                "minLength": 1
+              },
+              "attention": {
+                "type": "string",
+                "minLength": 1
+              },
+              "pieges": {
+                "default": [],
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+                }
+              },
+              "tempsCible": {
+                "type": "integer",
+                "minimum": 3,
+                "maximum": 600
+              },
+              "sources": {
+                "default": [],
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+                }
+              },
+              "verifie": {
+                "type": "object",
+                "properties": {
+                  "date": {
+                    "type": "string",
+                    "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                  },
+                  "statut": {
+                    "type": "string",
+                    "enum": [
+                      "officiel",
+                      "constructeur",
+                      "secondaire",
+                      "incertain"
+                    ]
+                  }
+                },
+                "required": [
+                  "date",
+                  "statut"
+                ]
+              },
+              "termes": {
+                "default": [],
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+                }
+              }
+            },
+            "required": [
+              "format",
+              "reponse",
+              "justification",
+              "id",
+              "competence",
+              "eopn",
+              "niveau",
+              "enonce",
+              "explication",
+              "tempsCible"
+            ]
+          },
+          {
+            "type": "object",
+            "properties": {
+              "format": {
+                "type": "string",
+                "const": "nombre"
+              },
+              "reponse": {
+                "type": "number"
+              },
+              "unite": {
+                "type": "string"
+              },
+              "tolerance": {
+                "default": 0,
+                "type": "number",
+                "minimum": 0
+              },
+              "id": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+              },
+              "competence": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+              },
+              "eopn": {
+                "minItems": 1,
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^EOPN-0(0[1-9]|1\\d|20)$"
+                }
+              },
+              "niveau": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 5
+              },
+              "enonce": {
+                "type": "string",
+                "minLength": 1
+              },
+              "media": {
+                "default": [],
+                "maxItems": 2,
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "image": {
+                      "type": "object",
+                      "properties": {
+                        "fichier": {
+                          "type": "string",
+                          "pattern": "^assets\\/[a-z0-9-/]+\\.(webp|jpg|png|svg)$"
+                        },
+                        "alt": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "legende": {
+                          "type": "string"
+                        },
+                        "auteur": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "licence": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "url": {
+                          "type": "string",
+                          "format": "uri"
+                        },
+                        "largeur": {
+                          "type": "integer",
+                          "exclusiveMinimum": 0,
+                          "maximum": 9007199254740991
+                        },
+                        "hauteur": {
+                          "type": "integer",
+                          "exclusiveMinimum": 0,
+                          "maximum": 9007199254740991
+                        }
+                      },
+                      "required": [
+                        "fichier",
+                        "alt",
+                        "auteur",
+                        "licence",
+                        "url",
+                        "largeur",
+                        "hauteur"
+                      ]
+                    },
+                    "recadrage": {
+                      "type": "object",
+                      "properties": {
+                        "x": {
+                          "type": "number",
+                          "minimum": 0,
+                          "maximum": 1
+                        },
+                        "y": {
+                          "type": "number",
+                          "minimum": 0,
+                          "maximum": 1
+                        },
+                        "l": {
+                          "type": "number",
+                          "exclusiveMinimum": 0,
+                          "maximum": 1
+                        },
+                        "h": {
+                          "type": "number",
+                          "exclusiveMinimum": 0,
+                          "maximum": 1
+                        }
+                      },
+                      "required": [
+                        "x",
+                        "y",
+                        "l",
+                        "h"
+                      ]
+                    },
+                    "silhouette": {
+                      "type": "boolean"
+                    },
+                    "appareil": {
+                      "type": "string",
+                      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+                    },
+                    "carte": {
+                      "type": "object",
+                      "properties": {
+                        "bases": {
+                          "default": [],
+                          "type": "array",
+                          "items": {
+                            "type": "string"
+                          }
+                        },
+                        "route": {
+                          "type": "array",
+                          "prefixItems": [
+                            {
+                              "type": "string"
+                            },
+                            {
+                              "type": "string"
+                            }
+                          ],
+                          "items": false,
+                          "minItems": 2,
+                          "maxItems": 2
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "explication": {
+                "type": "string",
+                "minLength": 1
+              },
+              "attention": {
+                "type": "string",
+                "minLength": 1
+              },
+              "pieges": {
+                "default": [],
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+                }
+              },
+              "tempsCible": {
+                "type": "integer",
+                "minimum": 3,
+                "maximum": 600
+              },
+              "sources": {
+                "default": [],
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+                }
+              },
+              "verifie": {
+                "type": "object",
+                "properties": {
+                  "date": {
+                    "type": "string",
+                    "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                  },
+                  "statut": {
+                    "type": "string",
+                    "enum": [
+                      "officiel",
+                      "constructeur",
+                      "secondaire",
+                      "incertain"
+                    ]
+                  }
+                },
+                "required": [
+                  "date",
+                  "statut"
+                ]
+              },
+              "termes": {
+                "default": [],
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+                }
+              }
+            },
+            "required": [
+              "format",
+              "reponse",
+              "id",
+              "competence",
+              "eopn",
+              "niveau",
+              "enonce",
+              "explication",
+              "tempsCible"
+            ]
+          },
+          {
+            "type": "object",
+            "properties": {
+              "format": {
+                "type": "string",
+                "const": "trous"
+              },
+              "texte": {
+                "type": "string",
+                "minLength": 1
+              },
+              "trous": {
+                "minItems": 1,
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "acceptees": {
+                      "minItems": 1,
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "minLength": 1
+                      }
+                    },
+                    "choix": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "minLength": 1
+                      }
+                    },
+                    "piege": {
+                      "type": "string",
+                      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+                    }
+                  },
+                  "required": [
+                    "acceptees"
+                  ]
+                }
+              },
+              "id": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+              },
+              "competence": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+              },
+              "eopn": {
+                "minItems": 1,
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^EOPN-0(0[1-9]|1\\d|20)$"
+                }
+              },
+              "niveau": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 5
+              },
+              "enonce": {
+                "type": "string",
+                "minLength": 1
+              },
+              "media": {
+                "default": [],
+                "maxItems": 2,
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "image": {
+                      "type": "object",
+                      "properties": {
+                        "fichier": {
+                          "type": "string",
+                          "pattern": "^assets\\/[a-z0-9-/]+\\.(webp|jpg|png|svg)$"
+                        },
+                        "alt": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "legende": {
+                          "type": "string"
+                        },
+                        "auteur": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "licence": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "url": {
+                          "type": "string",
+                          "format": "uri"
+                        },
+                        "largeur": {
+                          "type": "integer",
+                          "exclusiveMinimum": 0,
+                          "maximum": 9007199254740991
+                        },
+                        "hauteur": {
+                          "type": "integer",
+                          "exclusiveMinimum": 0,
+                          "maximum": 9007199254740991
+                        }
+                      },
+                      "required": [
+                        "fichier",
+                        "alt",
+                        "auteur",
+                        "licence",
+                        "url",
+                        "largeur",
+                        "hauteur"
+                      ]
+                    },
+                    "recadrage": {
+                      "type": "object",
+                      "properties": {
+                        "x": {
+                          "type": "number",
+                          "minimum": 0,
+                          "maximum": 1
+                        },
+                        "y": {
+                          "type": "number",
+                          "minimum": 0,
+                          "maximum": 1
+                        },
+                        "l": {
+                          "type": "number",
+                          "exclusiveMinimum": 0,
+                          "maximum": 1
+                        },
+                        "h": {
+                          "type": "number",
+                          "exclusiveMinimum": 0,
+                          "maximum": 1
+                        }
+                      },
+                      "required": [
+                        "x",
+                        "y",
+                        "l",
+                        "h"
+                      ]
+                    },
+                    "silhouette": {
+                      "type": "boolean"
+                    },
+                    "appareil": {
+                      "type": "string",
+                      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+                    },
+                    "carte": {
+                      "type": "object",
+                      "properties": {
+                        "bases": {
+                          "default": [],
+                          "type": "array",
+                          "items": {
+                            "type": "string"
+                          }
+                        },
+                        "route": {
+                          "type": "array",
+                          "prefixItems": [
+                            {
+                              "type": "string"
+                            },
+                            {
+                              "type": "string"
+                            }
+                          ],
+                          "items": false,
+                          "minItems": 2,
+                          "maxItems": 2
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "explication": {
+                "type": "string",
+                "minLength": 1
+              },
+              "attention": {
+                "type": "string",
+                "minLength": 1
+              },
+              "pieges": {
+                "default": [],
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+                }
+              },
+              "tempsCible": {
+                "type": "integer",
+                "minimum": 3,
+                "maximum": 600
+              },
+              "sources": {
+                "default": [],
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+                }
+              },
+              "verifie": {
+                "type": "object",
+                "properties": {
+                  "date": {
+                    "type": "string",
+                    "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                  },
+                  "statut": {
+                    "type": "string",
+                    "enum": [
+                      "officiel",
+                      "constructeur",
+                      "secondaire",
+                      "incertain"
+                    ]
+                  }
+                },
+                "required": [
+                  "date",
+                  "statut"
+                ]
+              },
+              "termes": {
+                "default": [],
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+                }
+              }
+            },
+            "required": [
+              "format",
+              "texte",
+              "trous",
+              "id",
+              "competence",
+              "eopn",
+              "niveau",
+              "enonce",
+              "explication",
+              "tempsCible"
+            ]
+          },
+          {
+            "type": "object",
+            "properties": {
+              "format": {
+                "type": "string",
+                "const": "erreur"
+              },
+              "segments": {
+                "minItems": 3,
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "fautif": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              },
+              "correction": {
+                "type": "string",
+                "minLength": 1
+              },
+              "id": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+              },
+              "competence": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+              },
+              "eopn": {
+                "minItems": 1,
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^EOPN-0(0[1-9]|1\\d|20)$"
+                }
+              },
+              "niveau": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 5
+              },
+              "enonce": {
+                "type": "string",
+                "minLength": 1
+              },
+              "media": {
+                "default": [],
+                "maxItems": 2,
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "image": {
+                      "type": "object",
+                      "properties": {
+                        "fichier": {
+                          "type": "string",
+                          "pattern": "^assets\\/[a-z0-9-/]+\\.(webp|jpg|png|svg)$"
+                        },
+                        "alt": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "legende": {
+                          "type": "string"
+                        },
+                        "auteur": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "licence": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "url": {
+                          "type": "string",
+                          "format": "uri"
+                        },
+                        "largeur": {
+                          "type": "integer",
+                          "exclusiveMinimum": 0,
+                          "maximum": 9007199254740991
+                        },
+                        "hauteur": {
+                          "type": "integer",
+                          "exclusiveMinimum": 0,
+                          "maximum": 9007199254740991
+                        }
+                      },
+                      "required": [
+                        "fichier",
+                        "alt",
+                        "auteur",
+                        "licence",
+                        "url",
+                        "largeur",
+                        "hauteur"
+                      ]
+                    },
+                    "recadrage": {
+                      "type": "object",
+                      "properties": {
+                        "x": {
+                          "type": "number",
+                          "minimum": 0,
+                          "maximum": 1
+                        },
+                        "y": {
+                          "type": "number",
+                          "minimum": 0,
+                          "maximum": 1
+                        },
+                        "l": {
+                          "type": "number",
+                          "exclusiveMinimum": 0,
+                          "maximum": 1
+                        },
+                        "h": {
+                          "type": "number",
+                          "exclusiveMinimum": 0,
+                          "maximum": 1
+                        }
+                      },
+                      "required": [
+                        "x",
+                        "y",
+                        "l",
+                        "h"
+                      ]
+                    },
+                    "silhouette": {
+                      "type": "boolean"
+                    },
+                    "appareil": {
+                      "type": "string",
+                      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+                    },
+                    "carte": {
+                      "type": "object",
+                      "properties": {
+                        "bases": {
+                          "default": [],
+                          "type": "array",
+                          "items": {
+                            "type": "string"
+                          }
+                        },
+                        "route": {
+                          "type": "array",
+                          "prefixItems": [
+                            {
+                              "type": "string"
+                            },
+                            {
+                              "type": "string"
+                            }
+                          ],
+                          "items": false,
+                          "minItems": 2,
+                          "maxItems": 2
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "explication": {
+                "type": "string",
+                "minLength": 1
+              },
+              "attention": {
+                "type": "string",
+                "minLength": 1
+              },
+              "pieges": {
+                "default": [],
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+                }
+              },
+              "tempsCible": {
+                "type": "integer",
+                "minimum": 3,
+                "maximum": 600
+              },
+              "sources": {
+                "default": [],
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+                }
+              },
+              "verifie": {
+                "type": "object",
+                "properties": {
+                  "date": {
+                    "type": "string",
+                    "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                  },
+                  "statut": {
+                    "type": "string",
+                    "enum": [
+                      "officiel",
+                      "constructeur",
+                      "secondaire",
+                      "incertain"
+                    ]
+                  }
+                },
+                "required": [
+                  "date",
+                  "statut"
+                ]
+              },
+              "termes": {
+                "default": [],
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+                }
+              }
+            },
+            "required": [
+              "format",
+              "segments",
+              "fautif",
+              "correction",
+              "id",
+              "competence",
+              "eopn",
+              "niveau",
+              "enonce",
+              "explication",
+              "tempsCible"
+            ]
+          },
+          {
+            "type": "object",
+            "properties": {
+              "format": {
+                "type": "string",
+                "const": "reperer"
+              },
+              "cible": {
+                "type": "object",
+                "properties": {
+                  "x": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 1
+                  },
+                  "y": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 1
+                  },
+                  "rayon": {
+                    "type": "number",
+                    "exclusiveMinimum": 0,
+                    "maximum": 0.5
+                  }
+                },
+                "required": [
+                  "x",
+                  "y",
+                  "rayon"
+                ]
+              },
+              "repere": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+              },
+              "id": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+              },
+              "competence": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+              },
+              "eopn": {
+                "minItems": 1,
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^EOPN-0(0[1-9]|1\\d|20)$"
+                }
+              },
+              "niveau": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 5
+              },
+              "enonce": {
+                "type": "string",
+                "minLength": 1
+              },
+              "media": {
+                "default": [],
+                "maxItems": 2,
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "image": {
+                      "type": "object",
+                      "properties": {
+                        "fichier": {
+                          "type": "string",
+                          "pattern": "^assets\\/[a-z0-9-/]+\\.(webp|jpg|png|svg)$"
+                        },
+                        "alt": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "legende": {
+                          "type": "string"
+                        },
+                        "auteur": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "licence": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "url": {
+                          "type": "string",
+                          "format": "uri"
+                        },
+                        "largeur": {
+                          "type": "integer",
+                          "exclusiveMinimum": 0,
+                          "maximum": 9007199254740991
+                        },
+                        "hauteur": {
+                          "type": "integer",
+                          "exclusiveMinimum": 0,
+                          "maximum": 9007199254740991
+                        }
+                      },
+                      "required": [
+                        "fichier",
+                        "alt",
+                        "auteur",
+                        "licence",
+                        "url",
+                        "largeur",
+                        "hauteur"
+                      ]
+                    },
+                    "recadrage": {
+                      "type": "object",
+                      "properties": {
+                        "x": {
+                          "type": "number",
+                          "minimum": 0,
+                          "maximum": 1
+                        },
+                        "y": {
+                          "type": "number",
+                          "minimum": 0,
+                          "maximum": 1
+                        },
+                        "l": {
+                          "type": "number",
+                          "exclusiveMinimum": 0,
+                          "maximum": 1
+                        },
+                        "h": {
+                          "type": "number",
+                          "exclusiveMinimum": 0,
+                          "maximum": 1
+                        }
+                      },
+                      "required": [
+                        "x",
+                        "y",
+                        "l",
+                        "h"
+                      ]
+                    },
+                    "silhouette": {
+                      "type": "boolean"
+                    },
+                    "appareil": {
+                      "type": "string",
+                      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+                    },
+                    "carte": {
+                      "type": "object",
+                      "properties": {
+                        "bases": {
+                          "default": [],
+                          "type": "array",
+                          "items": {
+                            "type": "string"
+                          }
+                        },
+                        "route": {
+                          "type": "array",
+                          "prefixItems": [
+                            {
+                              "type": "string"
+                            },
+                            {
+                              "type": "string"
+                            }
+                          ],
+                          "items": false,
+                          "minItems": 2,
+                          "maxItems": 2
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "explication": {
+                "type": "string",
+                "minLength": 1
+              },
+              "attention": {
+                "type": "string",
+                "minLength": 1
+              },
+              "pieges": {
+                "default": [],
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+                }
+              },
+              "tempsCible": {
+                "type": "integer",
+                "minimum": 3,
+                "maximum": 600
+              },
+              "sources": {
+                "default": [],
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+                }
+              },
+              "verifie": {
+                "type": "object",
+                "properties": {
+                  "date": {
+                    "type": "string",
+                    "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                  },
+                  "statut": {
+                    "type": "string",
+                    "enum": [
+                      "officiel",
+                      "constructeur",
+                      "secondaire",
+                      "incertain"
+                    ]
+                  }
+                },
+                "required": [
+                  "date",
+                  "statut"
+                ]
+              },
+              "termes": {
+                "default": [],
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+                }
+              }
+            },
+            "required": [
+              "format",
+              "cible",
+              "id",
+              "competence",
+              "eopn",
+              "niveau",
+              "enonce",
+              "explication",
+              "tempsCible"
+            ]
+          },
+          {
+            "type": "object",
+            "properties": {
+              "format": {
+                "type": "string",
+                "const": "association"
+              },
+              "paires": {
+                "minItems": 3,
+                "maxItems": 6,
+                "type": "array",
+                "items": {
+                  "type": "array",
+                  "prefixItems": [
+                    {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  ],
+                  "items": false,
+                  "minItems": 2,
+                  "maxItems": 2
+                }
+              },
+              "id": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+              },
+              "competence": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+              },
+              "eopn": {
+                "minItems": 1,
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^EOPN-0(0[1-9]|1\\d|20)$"
+                }
+              },
+              "niveau": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 5
+              },
+              "enonce": {
+                "type": "string",
+                "minLength": 1
+              },
+              "media": {
+                "default": [],
+                "maxItems": 2,
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "image": {
+                      "type": "object",
+                      "properties": {
+                        "fichier": {
+                          "type": "string",
+                          "pattern": "^assets\\/[a-z0-9-/]+\\.(webp|jpg|png|svg)$"
+                        },
+                        "alt": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "legende": {
+                          "type": "string"
+                        },
+                        "auteur": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "licence": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "url": {
+                          "type": "string",
+                          "format": "uri"
+                        },
+                        "largeur": {
+                          "type": "integer",
+                          "exclusiveMinimum": 0,
+                          "maximum": 9007199254740991
+                        },
+                        "hauteur": {
+                          "type": "integer",
+                          "exclusiveMinimum": 0,
+                          "maximum": 9007199254740991
+                        }
+                      },
+                      "required": [
+                        "fichier",
+                        "alt",
+                        "auteur",
+                        "licence",
+                        "url",
+                        "largeur",
+                        "hauteur"
+                      ]
+                    },
+                    "recadrage": {
+                      "type": "object",
+                      "properties": {
+                        "x": {
+                          "type": "number",
+                          "minimum": 0,
+                          "maximum": 1
+                        },
+                        "y": {
+                          "type": "number",
+                          "minimum": 0,
+                          "maximum": 1
+                        },
+                        "l": {
+                          "type": "number",
+                          "exclusiveMinimum": 0,
+                          "maximum": 1
+                        },
+                        "h": {
+                          "type": "number",
+                          "exclusiveMinimum": 0,
+                          "maximum": 1
+                        }
+                      },
+                      "required": [
+                        "x",
+                        "y",
+                        "l",
+                        "h"
+                      ]
+                    },
+                    "silhouette": {
+                      "type": "boolean"
+                    },
+                    "appareil": {
+                      "type": "string",
+                      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+                    },
+                    "carte": {
+                      "type": "object",
+                      "properties": {
+                        "bases": {
+                          "default": [],
+                          "type": "array",
+                          "items": {
+                            "type": "string"
+                          }
+                        },
+                        "route": {
+                          "type": "array",
+                          "prefixItems": [
+                            {
+                              "type": "string"
+                            },
+                            {
+                              "type": "string"
+                            }
+                          ],
+                          "items": false,
+                          "minItems": 2,
+                          "maxItems": 2
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "explication": {
+                "type": "string",
+                "minLength": 1
+              },
+              "attention": {
+                "type": "string",
+                "minLength": 1
+              },
+              "pieges": {
+                "default": [],
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+                }
+              },
+              "tempsCible": {
+                "type": "integer",
+                "minimum": 3,
+                "maximum": 600
+              },
+              "sources": {
+                "default": [],
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+                }
+              },
+              "verifie": {
+                "type": "object",
+                "properties": {
+                  "date": {
+                    "type": "string",
+                    "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                  },
+                  "statut": {
+                    "type": "string",
+                    "enum": [
+                      "officiel",
+                      "constructeur",
+                      "secondaire",
+                      "incertain"
+                    ]
+                  }
+                },
+                "required": [
+                  "date",
+                  "statut"
+                ]
+              },
+              "termes": {
+                "default": [],
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+                }
+              }
+            },
+            "required": [
+              "format",
+              "paires",
+              "id",
+              "competence",
+              "eopn",
+              "niveau",
+              "enonce",
+              "explication",
+              "tempsCible"
+            ]
+          },
+          {
+            "type": "object",
+            "properties": {
+              "format": {
+                "type": "string",
+                "const": "ordre"
+              },
+              "ordre": {
+                "minItems": 3,
+                "maxItems": 7,
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "id": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+              },
+              "competence": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+              },
+              "eopn": {
+                "minItems": 1,
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^EOPN-0(0[1-9]|1\\d|20)$"
+                }
+              },
+              "niveau": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 5
+              },
+              "enonce": {
+                "type": "string",
+                "minLength": 1
+              },
+              "media": {
+                "default": [],
+                "maxItems": 2,
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "image": {
+                      "type": "object",
+                      "properties": {
+                        "fichier": {
+                          "type": "string",
+                          "pattern": "^assets\\/[a-z0-9-/]+\\.(webp|jpg|png|svg)$"
+                        },
+                        "alt": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "legende": {
+                          "type": "string"
+                        },
+                        "auteur": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "licence": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "url": {
+                          "type": "string",
+                          "format": "uri"
+                        },
+                        "largeur": {
+                          "type": "integer",
+                          "exclusiveMinimum": 0,
+                          "maximum": 9007199254740991
+                        },
+                        "hauteur": {
+                          "type": "integer",
+                          "exclusiveMinimum": 0,
+                          "maximum": 9007199254740991
+                        }
+                      },
+                      "required": [
+                        "fichier",
+                        "alt",
+                        "auteur",
+                        "licence",
+                        "url",
+                        "largeur",
+                        "hauteur"
+                      ]
+                    },
+                    "recadrage": {
+                      "type": "object",
+                      "properties": {
+                        "x": {
+                          "type": "number",
+                          "minimum": 0,
+                          "maximum": 1
+                        },
+                        "y": {
+                          "type": "number",
+                          "minimum": 0,
+                          "maximum": 1
+                        },
+                        "l": {
+                          "type": "number",
+                          "exclusiveMinimum": 0,
+                          "maximum": 1
+                        },
+                        "h": {
+                          "type": "number",
+                          "exclusiveMinimum": 0,
+                          "maximum": 1
+                        }
+                      },
+                      "required": [
+                        "x",
+                        "y",
+                        "l",
+                        "h"
+                      ]
+                    },
+                    "silhouette": {
+                      "type": "boolean"
+                    },
+                    "appareil": {
+                      "type": "string",
+                      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+                    },
+                    "carte": {
+                      "type": "object",
+                      "properties": {
+                        "bases": {
+                          "default": [],
+                          "type": "array",
+                          "items": {
+                            "type": "string"
+                          }
+                        },
+                        "route": {
+                          "type": "array",
+                          "prefixItems": [
+                            {
+                              "type": "string"
+                            },
+                            {
+                              "type": "string"
+                            }
+                          ],
+                          "items": false,
+                          "minItems": 2,
+                          "maxItems": 2
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "explication": {
+                "type": "string",
+                "minLength": 1
+              },
+              "attention": {
+                "type": "string",
+                "minLength": 1
+              },
+              "pieges": {
+                "default": [],
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+                }
+              },
+              "tempsCible": {
+                "type": "integer",
+                "minimum": 3,
+                "maximum": 600
+              },
+              "sources": {
+                "default": [],
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+                }
+              },
+              "verifie": {
+                "type": "object",
+                "properties": {
+                  "date": {
+                    "type": "string",
+                    "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                  },
+                  "statut": {
+                    "type": "string",
+                    "enum": [
+                      "officiel",
+                      "constructeur",
+                      "secondaire",
+                      "incertain"
+                    ]
+                  }
+                },
+                "required": [
+                  "date",
+                  "statut"
+                ]
+              },
+              "termes": {
+                "default": [],
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+                }
+              }
+            },
+            "required": [
+              "format",
+              "ordre",
+              "id",
+              "competence",
+              "eopn",
+              "niveau",
+              "enonce",
+              "explication",
+              "tempsCible"
+            ]
+          },
+          {
+            "type": "object",
+            "properties": {
+              "format": {
+                "type": "string",
+                "const": "carte"
+              },
+              "mode": {
+                "type": "string",
+                "enum": [
+                  "placer",
+                  "retrouver"
+                ]
+              },
+              "base": {
+                "type": "string",
+                "minLength": 1
+              },
+              "toleranceKm": {
+                "default": 60,
+                "type": "number",
+                "exclusiveMinimum": 0
+              },
+              "id": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+              },
+              "competence": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+              },
+              "eopn": {
+                "minItems": 1,
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^EOPN-0(0[1-9]|1\\d|20)$"
+                }
+              },
+              "niveau": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 5
+              },
+              "enonce": {
+                "type": "string",
+                "minLength": 1
+              },
+              "media": {
+                "default": [],
+                "maxItems": 2,
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "image": {
+                      "type": "object",
+                      "properties": {
+                        "fichier": {
+                          "type": "string",
+                          "pattern": "^assets\\/[a-z0-9-/]+\\.(webp|jpg|png|svg)$"
+                        },
+                        "alt": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "legende": {
+                          "type": "string"
+                        },
+                        "auteur": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "licence": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "url": {
+                          "type": "string",
+                          "format": "uri"
+                        },
+                        "largeur": {
+                          "type": "integer",
+                          "exclusiveMinimum": 0,
+                          "maximum": 9007199254740991
+                        },
+                        "hauteur": {
+                          "type": "integer",
+                          "exclusiveMinimum": 0,
+                          "maximum": 9007199254740991
+                        }
+                      },
+                      "required": [
+                        "fichier",
+                        "alt",
+                        "auteur",
+                        "licence",
+                        "url",
+                        "largeur",
+                        "hauteur"
+                      ]
+                    },
+                    "recadrage": {
+                      "type": "object",
+                      "properties": {
+                        "x": {
+                          "type": "number",
+                          "minimum": 0,
+                          "maximum": 1
+                        },
+                        "y": {
+                          "type": "number",
+                          "minimum": 0,
+                          "maximum": 1
+                        },
+                        "l": {
+                          "type": "number",
+                          "exclusiveMinimum": 0,
+                          "maximum": 1
+                        },
+                        "h": {
+                          "type": "number",
+                          "exclusiveMinimum": 0,
+                          "maximum": 1
+                        }
+                      },
+                      "required": [
+                        "x",
+                        "y",
+                        "l",
+                        "h"
+                      ]
+                    },
+                    "silhouette": {
+                      "type": "boolean"
+                    },
+                    "appareil": {
+                      "type": "string",
+                      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+                    },
+                    "carte": {
+                      "type": "object",
+                      "properties": {
+                        "bases": {
+                          "default": [],
+                          "type": "array",
+                          "items": {
+                            "type": "string"
+                          }
+                        },
+                        "route": {
+                          "type": "array",
+                          "prefixItems": [
+                            {
+                              "type": "string"
+                            },
+                            {
+                              "type": "string"
+                            }
+                          ],
+                          "items": false,
+                          "minItems": 2,
+                          "maxItems": 2
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "explication": {
+                "type": "string",
+                "minLength": 1
+              },
+              "attention": {
+                "type": "string",
+                "minLength": 1
+              },
+              "pieges": {
+                "default": [],
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+                }
+              },
+              "tempsCible": {
+                "type": "integer",
+                "minimum": 3,
+                "maximum": 600
+              },
+              "sources": {
+                "default": [],
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+                }
+              },
+              "verifie": {
+                "type": "object",
+                "properties": {
+                  "date": {
+                    "type": "string",
+                    "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                  },
+                  "statut": {
+                    "type": "string",
+                    "enum": [
+                      "officiel",
+                      "constructeur",
+                      "secondaire",
+                      "incertain"
+                    ]
+                  }
+                },
+                "required": [
+                  "date",
+                  "statut"
+                ]
+              },
+              "termes": {
+                "default": [],
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+                }
+              }
+            },
+            "required": [
+              "format",
+              "mode",
+              "base",
+              "id",
+              "competence",
+              "eopn",
+              "niveau",
+              "enonce",
+              "explication",
+              "tempsCible"
+            ]
+          },
+          {
+            "type": "object",
+            "properties": {
+              "format": {
+                "type": "string",
+                "const": "lecture"
+              },
+              "texte": {
+                "type": "string",
+                "minLength": 1
+              },
+              "questions": {
+                "minItems": 2,
+                "maxItems": 6,
+                "type": "array",
+                "items": {
+                  "oneOf": [
+                    {
+                      "type": "object",
+                      "properties": {
+                        "format": {
+                          "type": "string",
+                          "const": "qcm"
+                        },
+                        "enonce": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "choix": {
+                          "minItems": 3,
+                          "maxItems": 5,
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "texte": {
+                                "type": "string",
+                                "minLength": 1
+                              },
+                              "juste": {
+                                "type": "boolean"
+                              },
+                              "pourquoi": {
+                                "type": "string",
+                                "minLength": 1
+                              },
+                              "piege": {
+                                "type": "string",
+                                "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+                              }
+                            },
+                            "required": [
+                              "texte",
+                              "juste"
+                            ]
+                          }
+                        },
+                        "explication": {
+                          "type": "string",
+                          "minLength": 1
+                        }
+                      },
+                      "required": [
+                        "format",
+                        "enonce",
+                        "choix",
+                        "explication"
+                      ]
+                    },
+                    {
+                      "type": "object",
+                      "properties": {
+                        "format": {
+                          "type": "string",
+                          "const": "vrai-faux"
+                        },
+                        "enonce": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "reponse": {
+                          "type": "boolean"
+                        },
+                        "explication": {
+                          "type": "string",
+                          "minLength": 1
+                        }
+                      },
+                      "required": [
+                        "format",
+                        "enonce",
+                        "reponse",
+                        "explication"
+                      ]
+                    }
+                  ]
+                }
+              },
+              "id": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+              },
+              "competence": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+              },
+              "eopn": {
+                "minItems": 1,
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^EOPN-0(0[1-9]|1\\d|20)$"
+                }
+              },
+              "niveau": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 5
+              },
+              "enonce": {
+                "type": "string",
+                "minLength": 1
+              },
+              "media": {
+                "default": [],
+                "maxItems": 2,
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "image": {
+                      "type": "object",
+                      "properties": {
+                        "fichier": {
+                          "type": "string",
+                          "pattern": "^assets\\/[a-z0-9-/]+\\.(webp|jpg|png|svg)$"
+                        },
+                        "alt": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "legende": {
+                          "type": "string"
+                        },
+                        "auteur": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "licence": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "url": {
+                          "type": "string",
+                          "format": "uri"
+                        },
+                        "largeur": {
+                          "type": "integer",
+                          "exclusiveMinimum": 0,
+                          "maximum": 9007199254740991
+                        },
+                        "hauteur": {
+                          "type": "integer",
+                          "exclusiveMinimum": 0,
+                          "maximum": 9007199254740991
+                        }
+                      },
+                      "required": [
+                        "fichier",
+                        "alt",
+                        "auteur",
+                        "licence",
+                        "url",
+                        "largeur",
+                        "hauteur"
+                      ]
+                    },
+                    "recadrage": {
+                      "type": "object",
+                      "properties": {
+                        "x": {
+                          "type": "number",
+                          "minimum": 0,
+                          "maximum": 1
+                        },
+                        "y": {
+                          "type": "number",
+                          "minimum": 0,
+                          "maximum": 1
+                        },
+                        "l": {
+                          "type": "number",
+                          "exclusiveMinimum": 0,
+                          "maximum": 1
+                        },
+                        "h": {
+                          "type": "number",
+                          "exclusiveMinimum": 0,
+                          "maximum": 1
+                        }
+                      },
+                      "required": [
+                        "x",
+                        "y",
+                        "l",
+                        "h"
+                      ]
+                    },
+                    "silhouette": {
+                      "type": "boolean"
+                    },
+                    "appareil": {
+                      "type": "string",
+                      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+                    },
+                    "carte": {
+                      "type": "object",
+                      "properties": {
+                        "bases": {
+                          "default": [],
+                          "type": "array",
+                          "items": {
+                            "type": "string"
+                          }
+                        },
+                        "route": {
+                          "type": "array",
+                          "prefixItems": [
+                            {
+                              "type": "string"
+                            },
+                            {
+                              "type": "string"
+                            }
+                          ],
+                          "items": false,
+                          "minItems": 2,
+                          "maxItems": 2
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "explication": {
+                "type": "string",
+                "minLength": 1
+              },
+              "attention": {
+                "type": "string",
+                "minLength": 1
+              },
+              "pieges": {
+                "default": [],
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+                }
+              },
+              "tempsCible": {
+                "type": "integer",
+                "minimum": 3,
+                "maximum": 600
+              },
+              "sources": {
+                "default": [],
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+                }
+              },
+              "verifie": {
+                "type": "object",
+                "properties": {
+                  "date": {
+                    "type": "string",
+                    "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                  },
+                  "statut": {
+                    "type": "string",
+                    "enum": [
+                      "officiel",
+                      "constructeur",
+                      "secondaire",
+                      "incertain"
+                    ]
+                  }
+                },
+                "required": [
+                  "date",
+                  "statut"
+                ]
+              },
+              "termes": {
+                "default": [],
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+                }
+              }
+            },
+            "required": [
+              "format",
+              "texte",
+              "questions",
+              "id",
+              "competence",
+              "eopn",
+              "niveau",
+              "enonce",
+              "explication",
+              "tempsCible"
+            ]
+          },
+          {
+            "type": "object",
+            "properties": {
+              "format": {
+                "type": "string",
+                "const": "oral"
+              },
+              "preparationS": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 600
+              },
+              "paroleS": {
+                "type": "integer",
+                "minimum": 15,
+                "maximum": 900
+              },
+              "criteres": {
+                "minItems": 2,
+                "maxItems": 8,
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "attendus": {
+                "minItems": 1,
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "id": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+              },
+              "competence": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+              },
+              "eopn": {
+                "minItems": 1,
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^EOPN-0(0[1-9]|1\\d|20)$"
+                }
+              },
+              "niveau": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 5
+              },
+              "enonce": {
+                "type": "string",
+                "minLength": 1
+              },
+              "media": {
+                "default": [],
+                "maxItems": 2,
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "image": {
+                      "type": "object",
+                      "properties": {
+                        "fichier": {
+                          "type": "string",
+                          "pattern": "^assets\\/[a-z0-9-/]+\\.(webp|jpg|png|svg)$"
+                        },
+                        "alt": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "legende": {
+                          "type": "string"
+                        },
+                        "auteur": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "licence": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "url": {
+                          "type": "string",
+                          "format": "uri"
+                        },
+                        "largeur": {
+                          "type": "integer",
+                          "exclusiveMinimum": 0,
+                          "maximum": 9007199254740991
+                        },
+                        "hauteur": {
+                          "type": "integer",
+                          "exclusiveMinimum": 0,
+                          "maximum": 9007199254740991
+                        }
+                      },
+                      "required": [
+                        "fichier",
+                        "alt",
+                        "auteur",
+                        "licence",
+                        "url",
+                        "largeur",
+                        "hauteur"
+                      ]
+                    },
+                    "recadrage": {
+                      "type": "object",
+                      "properties": {
+                        "x": {
+                          "type": "number",
+                          "minimum": 0,
+                          "maximum": 1
+                        },
+                        "y": {
+                          "type": "number",
+                          "minimum": 0,
+                          "maximum": 1
+                        },
+                        "l": {
+                          "type": "number",
+                          "exclusiveMinimum": 0,
+                          "maximum": 1
+                        },
+                        "h": {
+                          "type": "number",
+                          "exclusiveMinimum": 0,
+                          "maximum": 1
+                        }
+                      },
+                      "required": [
+                        "x",
+                        "y",
+                        "l",
+                        "h"
+                      ]
+                    },
+                    "silhouette": {
+                      "type": "boolean"
+                    },
+                    "appareil": {
+                      "type": "string",
+                      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+                    },
+                    "carte": {
+                      "type": "object",
+                      "properties": {
+                        "bases": {
+                          "default": [],
+                          "type": "array",
+                          "items": {
+                            "type": "string"
+                          }
+                        },
+                        "route": {
+                          "type": "array",
+                          "prefixItems": [
+                            {
+                              "type": "string"
+                            },
+                            {
+                              "type": "string"
+                            }
+                          ],
+                          "items": false,
+                          "minItems": 2,
+                          "maxItems": 2
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "explication": {
+                "type": "string",
+                "minLength": 1
+              },
+              "attention": {
+                "type": "string",
+                "minLength": 1
+              },
+              "pieges": {
+                "default": [],
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+                }
+              },
+              "tempsCible": {
+                "type": "integer",
+                "minimum": 3,
+                "maximum": 600
+              },
+              "sources": {
+                "default": [],
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+                }
+              },
+              "verifie": {
+                "type": "object",
+                "properties": {
+                  "date": {
+                    "type": "string",
+                    "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                  },
+                  "statut": {
+                    "type": "string",
+                    "enum": [
+                      "officiel",
+                      "constructeur",
+                      "secondaire",
+                      "incertain"
+                    ]
+                  }
+                },
+                "required": [
+                  "date",
+                  "statut"
+                ]
+              },
+              "termes": {
+                "default": [],
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+                }
+              }
+            },
+            "required": [
+              "format",
+              "preparationS",
+              "paroleS",
+              "criteres",
+              "attendus",
+              "id",
+              "competence",
+              "eopn",
+              "niveau",
+              "enonce",
+              "explication",
+              "tempsCible"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "required": [
+    "contenu",
+    "items"
+  ]
+}

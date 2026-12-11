@@ -1,0 +1,100 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "contenu": {
+      "type": "string",
+      "const": "eopn-contenu/1"
+    },
+    "termes": {
+      "minItems": 1,
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          "terme": {
+            "type": "string",
+            "minLength": 1
+          },
+          "definition": {
+            "type": "string",
+            "minLength": 1
+          },
+          "utile": {
+            "type": "string",
+            "minLength": 1
+          },
+          "image": {
+            "type": "object",
+            "properties": {
+              "fichier": {
+                "type": "string",
+                "pattern": "^assets\\/[a-z0-9-/]+\\.(webp|jpg|png|svg)$"
+              },
+              "alt": {
+                "type": "string",
+                "minLength": 1
+              },
+              "legende": {
+                "type": "string"
+              },
+              "auteur": {
+                "type": "string",
+                "minLength": 1
+              },
+              "licence": {
+                "type": "string",
+                "minLength": 1
+              },
+              "url": {
+                "type": "string",
+                "format": "uri"
+              },
+              "largeur": {
+                "type": "integer",
+                "exclusiveMinimum": 0,
+                "maximum": 9007199254740991
+              },
+              "hauteur": {
+                "type": "integer",
+                "exclusiveMinimum": 0,
+                "maximum": 9007199254740991
+              }
+            },
+            "required": [
+              "fichier",
+              "alt",
+              "auteur",
+              "licence",
+              "url",
+              "largeur",
+              "hauteur"
+            ]
+          },
+          "sources": {
+            "minItems": 1,
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+            }
+          }
+        },
+        "required": [
+          "id",
+          "terme",
+          "definition",
+          "sources"
+        ]
+      }
+    }
+  },
+  "required": [
+    "contenu",
+    "termes"
+  ]
+}

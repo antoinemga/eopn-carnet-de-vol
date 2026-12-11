@@ -1,0 +1,6 @@
+{
+  "contenu": "eopn-contenu/1",
+  "termes": [
+    { "id": "plafond", "terme": "Plafond", "definition": "Altitude maximale à laquelle l'avion peut voler en palier.", "utile": "Revient dans les comparaisons d'appareils.", "sources": ["exemple-source"] }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "contenu": "eopn-contenu/1",
+  "id": "exemple-lecon", "titre": "Leçon d'exemple", "domaine": "navigation", "eopn": ["EOPN-012"], "niveau": 1, "dureeMin": 5,
+  "objectifs": ["Savoir faire quelque chose"],
+  "etapes": [
+    { "type": "predis", "question": "Que se passe-t-il si… ?", "choix": ["A", "B"], "revelation": "Il se passe B." },
+    { "type": "exemple", "enonce": "300 kt pendant 20 min ?", "etapes": [{ "texte": "300 kt = 5 NM par minute", "resultat": "5" }, { "texte": "5 × 20", "resultat": "100 NM" }] },
+    { "type": "widget", "widget": "horizon", "params": { "inclinaison": 30 }, "consigne": "Incline à 30° à droite." },
+    { "type": "carte", "bases": ["ba705"], "legende": "Le CSSA est à Tours." },
+    { "type": "check", "item": "exemple-qcm" },
+    { "type": "resume", "points": ["Point 1"] }
+  ],
+  "competences": ["exemple-competence"],
+  "verifie": { "date": "2026-12-11", "par": "fil Épreuves" }
+}

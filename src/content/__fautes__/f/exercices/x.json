@@ -1,0 +1,6 @@
+{ "contenu": "eopn-contenu/1", "competences": [{ "id": "c", "nom": "c", "domaine": "maths", "eopn": ["EOPN-001"], "description": "c" }],
+  "items": [
+    { "id": "q", "format": "qcm", "competence": "c", "eopn": ["EOPN-001"], "niveau": 1, "enonce": "?", "explication": "!", "tempsCible": 5,
+      "choix": [{ "texte": "a", "juste": true }, { "texte": "b", "juste": true }, { "texte": "c", "juste": false }], "sources": ["inconnue"], "verifie": { "date": "2026-12-11", "statut": "officiel" } },
+    { "id": "k", "format": "carte", "mode": "placer", "base": "ba999", "competence": "loc", "eopn": ["EOPN-020"], "niveau": 1, "enonce": "?", "explication": "!", "tempsCible": 5 }
+  ] }
