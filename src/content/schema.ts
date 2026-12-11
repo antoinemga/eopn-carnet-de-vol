@@ -81,7 +81,7 @@ export const Terme = z.object({
 // ---------- Valeur sourcée ----------
 
 export const Unite = z.enum([
-  'm', 'km', 'NM', 'ft', 'kg', 't', 'kN', 'daN', 'L', 'kt', 'km/h', 'Mach', 'ft/min', 'min', 'h', '%', '°', 'personnes', 'unités', 'ans',
+  'm', 'km', 'NM', 'ft', 'kg', 't', 'kN', 'daN', 'L', 'kt', 'km/h', 'Mach', 'ft/min', 'min', 'h', '%', '°', 'personnes', 'unités', 'ans', 'kW', 'shp', 'm³',
 ]);
 
 export const Valeur = z
