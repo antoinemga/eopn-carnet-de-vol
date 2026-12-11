@@ -2,16 +2,17 @@ import { signal } from '../feedback';
 
 export type Confiance = 'sur' | 'hesitant' | 'hasard';
 
-const OPTS: { v: Confiance; label: string; key: string }[] = [
-  { v: 'sur', label: 'Sûr', key: '1' },
-  { v: 'hesitant', label: 'Hésitant', key: '2' },
-  { v: 'hasard', label: 'Au hasard', key: '3' },
+const OPTS: { v: Confiance; label: string }[] = [
+  { v: 'sur', label: 'Sûr' },
+  { v: 'hesitant', label: 'Hésitant' },
+  { v: 'hasard', label: 'Au hasard' },
 ];
 
 /**
  * Confiance déclarée AVANT de voir la correction. Elle sert deux fois :
  * le débriefing de calibration (« sûr mais faux » = priorité n° 1)
  * et l'ordonnanceur (un « juste au hasard » revient vite).
+ * Pas de raccourci chiffré : les chiffres 1 à 4 choisissent déjà les réponses des QCM.
  */
 export function ConfidencePicker({ value, onChange }: { value: Confiance | null; onChange: (c: Confiance) => void }) {
   return (
@@ -29,7 +30,6 @@ export function ConfidencePicker({ value, onChange }: { value: Confiance | null;
             onChange(o.v);
           }}
         >
-          <span className="mono conf-k">{o.key}</span>
           {o.label}
         </button>
       ))}

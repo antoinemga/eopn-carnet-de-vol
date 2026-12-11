@@ -36,7 +36,7 @@ La maquette importe en lecture seule `src/theme/global.css`, `src/theme/tokens.t
    |---|---|---|
    | `HoloPanel` | panneau qui se déplie depuis l'objet touché (`from`), tons `holo`, `ok`, `bad`, `accent` | — |
    | `Verdict` | correction dans un ordre fixe : verdict, bonne réponse, écart, pourquoi, source, actions | `issue` juste / proche / faux. « Proche » est calculé (écart ≤ 2 × tolérance), jamais stocké |
-   | `ConfidencePicker` | Sûr, Hésitant, Au hasard, déclaré avant la correction (touches 1 à 3 affichées) | `Tentative.confiance` |
+   | `ConfidencePicker` | Sûr, Hésitant, Au hasard, déclaré avant la correction (sans raccourci chiffré, réservé aux QCM) | `Tentative.confiance` |
    | `SourceTag` | statut, sources et date | `officiel`, `constructeur`, `secondaire`, `incertain`, plus `calcule`. Reçoit des sources déjà résolues `{titre, editeur, url}` : la résolution des ids du registre reste côté Plateforme |
    | `Stepper` | fil d'une leçon, étapes cliquables une fois franchies, libellé compact sur iPhone | `Lecon.etapes` |
    | `RingGauge` | anneau gradué : mission, progression, score | — |

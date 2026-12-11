@@ -12,7 +12,7 @@ export function Stepper({ steps, current, onPick, done = current }: Props) {
     <div className="stepper-wrap">
     <ol className="stepper" style={{ ['--n' as string]: steps.length, ['--k' as string]: current }}>
       {steps.map((s, i) => (
-        <li key={s} className={i === current ? 'on' : i <= done ? 'done' : ''}>
+        <li key={i} className={i === current ? 'on' : i <= done ? 'done' : ''}>
           <button type="button" disabled={i > done || !onPick} onClick={() => onPick?.(i)} aria-current={i === current ? 'step' : undefined}>
             <span className="mono step-n">{String(i + 1).padStart(2, '0')}</span>
             <span className="step-l">{s}</span>
