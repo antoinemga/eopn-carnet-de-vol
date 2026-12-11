@@ -3,6 +3,7 @@ import { CommandPalette, type Commande } from '../../design/stark/components';
 import { getPrefs, setPrefs } from '../../design/stark/feedback';
 import { REGISTRE } from '../content/registry';
 import { SUITE_SKILLS } from '../gen/suites';
+import { CODAGE_SKILLS } from '../gen/codage';
 import { useCarnet } from '../engine/carnet';
 import { stockageEnMemoire } from '../engine/db';
 import { go, type Route } from '../lib/router';
@@ -212,6 +213,8 @@ function Recherche() {
     for (const [id, s] of Object.entries(SUITE_SKILLS))
       if (!nb.get(id))
         c.push({ id: `g:${id}`, label: s.name, groupe: 'S’entraîner', hint: 'GÉNÉRATEUR', mots: 'suites logique', run: () => (setMode('entrainer'), go('epreuves', { train: id })) });
+    for (const [id, k] of Object.entries(CODAGE_SKILLS))
+      c.push({ id: `g:${id}`, label: `Sprint · ${k.name}`, groupe: 'S’entraîner', hint: '90 S', mots: 'codage psychotechnique vitesse', run: () => (setMode('entrainer'), go('epreuves', { train: id })) });
     for (const a of REGISTRE.appareils.values())
       c.push({
         id: `a:${a.id}`,

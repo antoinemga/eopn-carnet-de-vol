@@ -15,6 +15,8 @@ import { Shell, SectionHead } from '../shell/Shell';
 import { Icon, ICON_PATHS } from '../shell/icons';
 import { BanqueRun, LeconRun } from './Labo';
 import { SuitesRun } from './Suites';
+import { CodageRun } from './Codage';
+import { CODAGE_SKILLS, type CodageSkill } from '../gen/codage';
 import './calcul.css';
 import './cockpit.css';
 import './epreuves.css';
@@ -75,7 +77,7 @@ const nbItems = (c: string) => [...REGISTRE.items.values()].filter((i) => i.comp
 const competencesDe = (d: Dom) => [...REGISTRE.competences.values()].filter((c) => c.domaine === d && nbItems(c.id) > 0);
 const leconsDe = (d: Dom) => [...REGISTRE.lecons.values()].filter((l) => l.domaine === d).sort((a, b) => a.niveau - b.niveau);
 
-type Run = { kind: 'banque'; c: string[]; n?: number } | { kind: 'suites'; s: SuiteSkill[] } | { kind: 'lecon'; id: string };
+type Run = { kind: 'banque'; c: string[]; n?: number } | { kind: 'suites'; s: SuiteSkill[] } | { kind: 'codage'; s: CodageSkill } | { kind: 'lecon'; id: string };
 
 export function Epreuves() {
   const { mode } = useCarnet();
@@ -85,12 +87,14 @@ export function Epreuves() {
     if (l && REGISTRE.lecons.has(l)) return { kind: 'lecon', id: l };
     const t = consumeParam('train');
     if (t && t in SUITE_SKILLS) return { kind: 'suites', s: [t as SuiteSkill] };
+    if (t && t in CODAGE_SKILLS) return { kind: 'codage', s: t as CodageSkill };
     if (t && nbItems(t) > 0) return { kind: 'banque', c: [t], n: Math.min(10, nbItems(t)) };
     return null;
   });
   const exit = () => setRun(null);
   if (run?.kind === 'banque') return <BanqueRun competences={run.c} budget={run.n ?? 10} route="epreuves" onExit={exit} />;
   if (run?.kind === 'suites') return <SuitesRun skills={run.s} route="epreuves" onExit={exit} />;
+  if (run?.kind === 'codage') return <CodageRun skill={run.s} route="epreuves" onExit={exit} />;
   if (run?.kind === 'lecon') return <LeconRun id={run.id} route="epreuves" onExit={exit} />;
   const presentes = EPREUVES.filter((e) => leconsDe(e.dom).length > 0 || competencesDe(e.dom).length > 0 || GENERATEURS[e.dom] || (e.dom === 'culture-aae' && REGISTRE.unites.size > 0));
   return (
@@ -186,6 +190,7 @@ function Entrainer({ list, onRun }: { list: typeof EPREUVES; onRun: (r: Run) => 
   const all = list.flatMap((e) => [
     ...competencesDe(e.dom).map((c) => ({ id: c.id, name: c.nom })),
     ...(GENERATEURS[e.dom]?.skills ?? []).filter((s) => !REGISTRE.competences.has(s) || nbItems(s) === 0).map((s) => ({ id: s, name: SUITE_SKILLS[s].name })),
+    ...(e.dom === 'psychotechnique' ? (Object.keys(CODAGE_SKILLS) as CodageSkill[]).filter((s) => nbItems(s) === 0).map((s) => ({ id: s, name: CODAGE_SKILLS[s].name })) : []),
   ]);
   const opts = all.filter((o, i) => all.findIndex((x) => x.id === o.id) === i);
   return (
@@ -200,7 +205,7 @@ function Entrainer({ list, onRun }: { list: typeof EPREUVES; onRun: (r: Run) => 
         <SkillTable
           etat={etats.banque}
           options={opts}
-          eopn={(id) => REGISTRE.competences.get(id)?.eopn.join(' · ') ?? SUITE_SKILLS[id as SuiteSkill]?.eopn.join(' · ') ?? ''}
+          eopn={(id) => REGISTRE.competences.get(id)?.eopn.join(' · ') ?? SUITE_SKILLS[id as SuiteSkill]?.eopn.join(' · ') ?? CODAGE_SKILLS[id as CodageSkill]?.eopn.join(' · ') ?? ''}
         />
       </div>
     </>
@@ -245,6 +250,7 @@ function Lanceur({ e, k, onRun }: { e: (typeof EPREUVES)[number]; k: number; onR
           </div>
         </div>
       )}
+      {e.dom === 'psychotechnique' && <CodageBloc onRun={onRun} />}
       <ol className="howto ep-howto">
         {e.methode.map((m) => (
           <li key={m}>{m}</li>
@@ -287,6 +293,31 @@ function QuiVoleOu() {
           {ouvert ? 'RÉDUIRE' : `VOIR LES ${cartes.length} BASES`}
         </button>
       )}
+    </div>
+  );
+}
+
+function CodageBloc({ onRun }: { onRun: (r: Run) => void }) {
+  const { etats } = useCarnet();
+  const [s, setS] = useState<CodageSkill>('codage-symboles');
+  const ech = (k: CodageSkill) => Math.floor(etats.banque.skills[k]?.echelon ?? 1);
+  return (
+    <div className="ep-block ep-gen">
+      <span className="mono muted ep-block-h">GÉNÉRATEUR · SPRINT DE 90 S</span>
+      <p className="ep-gen-p">Traduire le plus de codes possible, sans retour pendant l’effort. Aux échelons 4 et 5, la clé se mémorise puis se cache.</p>
+      <div className="chips" role="radiogroup" aria-label="Sprint">
+        {(Object.keys(CODAGE_SKILLS) as CodageSkill[]).map((k) => (
+          <button key={k} type="button" role="radio" aria-checked={s === k} className={`chip${s === k ? ' on' : ''}`} onClick={() => setS(k)}>
+            {k === 'codage-symboles' ? 'Symboles' : 'Mots'} · éch. {ech(k)}
+          </button>
+        ))}
+      </div>
+      <div className="launch-row">
+        <button type="button" className="btn ghost" onClick={() => onRun({ kind: 'codage', s })}>
+          Lancer le sprint
+          <Icon d={ICON_PATHS.fleche} size={20} width={2} />
+        </button>
+      </div>
     </div>
   );
 }

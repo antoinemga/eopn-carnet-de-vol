@@ -7,6 +7,7 @@ import { CARTE_SKILLS, type CarteSkill } from '../gen/carte';
 import { newSeed } from '../lib/rng';
 import { REGISTRE } from '../content/registry';
 import { SUITE_SKILLS, type SuiteSkill } from '../gen/suites';
+import { CODAGE_SKILLS, type CodageSkill } from '../gen/codage';
 import { dueRevisions, weakestSkill } from './state';
 import type { Etat, Module, Revision } from './types';
 
@@ -138,5 +139,5 @@ export function instItemFor(skill: InstSkill, echelon: number, seed: number): In
 
 export const skillName = (module: Module, s: string) =>
   module === 'banque'
-    ? REGISTRE.competences.get(s)?.nom ?? SUITE_SKILLS[s as SuiteSkill]?.name ?? s
+    ? REGISTRE.competences.get(s)?.nom ?? SUITE_SKILLS[s as SuiteSkill]?.name ?? CODAGE_SKILLS[s as CodageSkill]?.name ?? s
     : module === 'maths' ? SKILLS[s as MathSkill]?.name ?? s : module === 'carte' ? CARTE_SKILLS[s as CarteSkill]?.name ?? s : INST_SKILLS[s as InstSkill]?.name ?? s;
