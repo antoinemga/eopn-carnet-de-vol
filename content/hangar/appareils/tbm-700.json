@@ -1,0 +1,277 @@
+{
+ "contenu": "eopn-contenu/1",
+ "id": "tbm-700",
+ "nom": "SOCATA TBM 700",
+ "nomCourt": "TBM 700",
+ "famille": "liaison",
+ "constructeur": "SOCATA (aujourd’hui Daher)",
+ "pays": "France",
+ "enService": true,
+ "service": {
+  "depuis": {
+   "valeur": null,
+   "precision": "exacte",
+   "statut": "incertain",
+   "sources": [],
+   "note": "Date d'entrée en service dans l'armée de l'Air non trouvée dans les sources consultées."
+  },
+  "effectif": {
+   "valeur": 16,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-chiffres-2025"
+   ],
+   "unite": "unités",
+   "date": "2025-01-01",
+   "note": "TBM 700 et Twin Otter comptés ensemble au 31/12/2025 : 21 (Chiffres clés de la Défense 2026)."
+  },
+  "unites": [
+   "et-41-verdun",
+   "et-43-medoc",
+   "ece-1-30-cote-d-argent"
+  ],
+  "remarques": "Escadrons de transport 41 Verdun (Villacoublay) et 43 Médoc (Bordeaux-Mérignac), et escadron de chasse et d'expérimentation 1/30 Côte d'Argent (Mont-de-Marsan) (synthèse 2025)."
+ },
+ "resume": "Un petit avion monomoteur à turbopropulseur, rapide, pour les liaisons de l'armée de l'Air et de l'Espace : 16 avions dans trois escadrons.",
+ "roles": [
+  "Liaison",
+  "Transport de personnel"
+ ],
+ "specs": {
+  "envergure": {
+   "valeur": 12.86,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-flugzeuginfo-tbm700"
+   ],
+   "unite": "m",
+   "libelle": "Envergure"
+  },
+  "longueur": {
+   "valeur": 10.64,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-flugzeuginfo-tbm700"
+   ],
+   "unite": "m",
+   "libelle": "Longueur"
+  },
+  "hauteur": {
+   "valeur": 4.35,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-flugzeuginfo-tbm700"
+   ],
+   "unite": "m",
+   "libelle": "Hauteur"
+  },
+  "masseVide": {
+   "valeur": 1860,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-flugzeuginfo-tbm700"
+   ],
+   "unite": "kg",
+   "libelle": "Masse à vide"
+  },
+  "masseMax": {
+   "valeur": 2984,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-flugzeuginfo-tbm700"
+   ],
+   "unite": "kg",
+   "libelle": "Masse maximale au décollage"
+  },
+  "moteurs": {
+   "valeur": 1,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-flugzeuginfo-tbm700"
+   ],
+   "unite": "unités",
+   "note": "Turbopropulseur Pratt & Whitney Canada PT6A-64.",
+   "libelle": "Nombre de moteurs"
+  },
+  "puissanceUnitaire": {
+   "valeur": 552,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-flugzeuginfo-tbm700"
+   ],
+   "unite": "kW",
+   "note": "740 shp.",
+   "libelle": "Puissance"
+  },
+  "vitesse": {
+   "valeur": 556,
+   "precision": "exacte",
+   "statut": "incertain",
+   "sources": [
+    "hg-flugzeuginfo-tbm700"
+   ],
+   "unite": "km/h",
+   "note": "300 kt ; la source ne précise pas s’il s’agit de la croisière maximale.",
+   "libelle": "Vitesse annoncée"
+  },
+  "distanceFranchissable": {
+   "valeur": 3032,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-flugzeuginfo-tbm700"
+   ],
+   "unite": "km",
+   "libelle": "Distance franchissable"
+  },
+  "plafond": {
+   "valeur": 31000,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-flugzeuginfo-tbm700"
+   ],
+   "unite": "ft",
+   "libelle": "Plafond pratique"
+  },
+  "passagers": {
+   "valeur": 6,
+   "precision": "jusqua",
+   "statut": "secondaire",
+   "sources": [
+    "hg-flugzeuginfo-tbm700"
+   ],
+   "unite": "personnes",
+   "note": "5 ou 6.",
+   "libelle": "Passagers"
+  }
+ },
+ "sections": [
+  {
+   "titre": "Le taxi rapide",
+   "blocs": [
+    {
+     "texte": "Au 1er janvier 2025, 16 TBM 700 volaient dans trois escadrons : 41 Verdun à Villacoublay, 43 Médoc à Bordeaux et 1/30 Côte d'Argent à Mont-de-Marsan.",
+     "termes": [],
+     "sources": [
+      "hg-aae-chiffres-2025"
+     ]
+    },
+    {
+     "texte": "Un seul [[turbopropulseur]] Pratt & Whitney Canada PT6A-64 de 552 kW, 1 ou 2 pilotes et 5 ou 6 passagers ; plafond de 31 000 ft et distance franchissable d'environ 3 000 km (source secondaire).",
+     "termes": [
+      "turbopropulseur"
+     ],
+     "sources": [
+      "hg-flugzeuginfo-tbm700"
+     ]
+    }
+   ]
+  }
+ ],
+ "differences": [
+  {
+   "avec": "dhc-6-twin-otter",
+   "sujet": "Liaison rapide ou utilitaire",
+   "ici": "1 moteur, aile basse, train rentrant, 5 ou 6 passagers.",
+   "laBas": "2 moteurs, aile haute, train fixe, 20 sièges.",
+   "pourquoi": "Le TBM va vite d'une base à l'autre ; le Twin Otter transporte plus de monde sur des terrains sommaires.",
+   "sources": [
+    "hg-flugzeuginfo-tbm700",
+    "hg-wiki-dhc6-en"
+   ]
+  }
+ ],
+ "reperes": [
+  {
+   "id": "helice",
+   "nom": "Hélice",
+   "x": 0.04,
+   "y": 0.62,
+   "court": "PT6A-64, 552 kW.",
+   "explication": "Hélice entraînée par un [[turbopropulseur]] Pratt & Whitney Canada PT6A-64.",
+   "termes": [
+    "turbopropulseur"
+   ],
+   "sources": [
+    "hg-flugzeuginfo-tbm700"
+   ]
+  },
+  {
+   "id": "cockpit",
+   "nom": "Poste de pilotage",
+   "x": 0.37,
+   "y": 0.5,
+   "court": "1 ou 2 pilotes.",
+   "explication": "Un ou deux pilotes.",
+   "termes": [],
+   "sources": [
+    "hg-flugzeuginfo-tbm700"
+   ]
+  },
+  {
+   "id": "porte",
+   "nom": "Porte cabine",
+   "x": 0.53,
+   "y": 0.55,
+   "court": "5 ou 6 passagers.",
+   "explication": "Cabine pour 5 ou 6 passagers.",
+   "termes": [],
+   "sources": [
+    "hg-flugzeuginfo-tbm700"
+   ]
+  },
+  {
+   "id": "aile",
+   "nom": "Aile basse",
+   "x": 0.62,
+   "y": 0.72,
+   "court": "12,86 m d’envergure.",
+   "explication": "Aile basse de 12,86 m d'envergure.",
+   "termes": [],
+   "sources": [
+    "hg-flugzeuginfo-tbm700"
+   ]
+  },
+  {
+   "id": "train",
+   "nom": "Train rentrant",
+   "x": 0.5,
+   "y": 0.93,
+   "court": "Ici sorti.",
+   "explication": "Train d'atterrissage, sorti au roulage.",
+   "termes": [],
+   "sources": [
+    "hg-flugzeuginfo-tbm700"
+   ]
+  }
+ ],
+ "anecdotes": [],
+ "photo": {
+  "fichier": "assets/appareils/tbm-700.webp",
+  "alt": "TBM 700 blanc de l'armée de l'Air au roulage, vu de profil, nez à gauche, détouré.",
+  "legende": "TBM 700 (code XI) à la base aérienne 118 de Mont-de-Marsan, 2012. Détourage pour l'appli.",
+  "auteur": "happy days photos and art",
+  "licence": "CC BY 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Socata_TBM_700_French_Air_Force_(7177613331).jpg",
+  "largeur": 1251,
+  "hauteur": 469
+ },
+ "photos": [],
+ "verifie": {
+  "date": "2026-12-11",
+  "par": "fil Hangar",
+  "pointsOuverts": [
+   "Caractéristiques d'une source secondaire ; pas de fiche officielle trouvée.",
+   "Repères placés à la main : à contrôler visuellement."
+  ]
+ }
+}

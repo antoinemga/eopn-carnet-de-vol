@@ -1,0 +1,358 @@
+{
+ "contenu": "eopn-contenu/1",
+ "id": "e-3f-sdca",
+ "nom": "Boeing E-3F SDCA",
+ "nomCourt": "E-3F",
+ "famille": "renseignement",
+ "constructeur": "Boeing",
+ "pays": "États-Unis",
+ "enService": true,
+ "service": {
+  "depuis": {
+   "valeur": null,
+   "precision": "exacte",
+   "statut": "incertain",
+   "sources": [],
+   "note": "Livrés à l'armée de l'Air « au début des années 1990 » (fiche du ministère, 2019) ; année exacte non trouvée."
+  },
+  "retrait": {
+   "valeur": 2035,
+   "precision": "environ",
+   "statut": "secondaire",
+   "sources": [
+    "hg-ifri-aew-2026"
+   ],
+   "note": "« D'ici 2035 » (Ifri, octobre 2026). Remplacement par le GlobalEye de Saab : commande ferme le 30/12/2025 ; l'actualisation de la LPM (août 2026) prévoit 4 avions à l'horizon 2035."
+  },
+  "effectif": {
+   "valeur": 4,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-chiffres-cles-2026",
+    "hg-sirpa-e3f-2019"
+   ],
+   "unite": "unités",
+   "date": "2025-12-31"
+  },
+  "unites": [
+   "edca-36-berry"
+  ],
+  "remarques": "36e escadre de commandement et de conduite aéroportés, base aérienne 702 d'Avord (Cher)."
+ },
+ "resume": "L'avion radar de l'armée de l'Air et de l'Espace : un poste de commandement volant qui surveille le ciel à plus de 400 km et dirige les avions amis. Quatre exemplaires à Avord, qui doivent être remplacés par le GlobalEye suédois d'ici 2035.",
+ "roles": [
+  "Surveillance et contrôle de l’espace aérien",
+  "Commandement des opérations aériennes",
+  "Dissuasion et protection de l’espace aérien",
+  "Coordination du sauvetage au combat",
+  "Relais radio"
+ ],
+ "specs": {
+  "envergure": {
+   "valeur": 44.4,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-e3f-2019"
+   ],
+   "unite": "m",
+   "libelle": "Envergure"
+  },
+  "longueur": {
+   "valeur": 46.6,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-e3f-2019"
+   ],
+   "unite": "m",
+   "libelle": "Longueur"
+  },
+  "hauteur": {
+   "valeur": 12.6,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-e3f-2019"
+   ],
+   "unite": "m",
+   "libelle": "Hauteur"
+  },
+  "diametreRotodome": {
+   "valeur": 9.1,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-e3f-2019"
+   ],
+   "unite": "m",
+   "note": "1,8 m d’épaisseur au centre ; 6 tours par minute.",
+   "libelle": "Diamètre du rotodome"
+  },
+  "masseVide": {
+   "valeur": 85.6,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-e3f-2019"
+   ],
+   "unite": "t",
+   "libelle": "Masse à vide"
+  },
+  "masseMax": {
+   "valeur": 152,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-e3f-2019"
+   ],
+   "unite": "t",
+   "libelle": "Masse maximale au décollage"
+  },
+  "moteurs": {
+   "valeur": 4,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-e3f-2019"
+   ],
+   "unite": "unités",
+   "note": "Réacteurs CFM 56-2-A3 ; la fiche ne donne pas leur poussée.",
+   "libelle": "Nombre de moteurs"
+  },
+  "machMax": {
+   "valeur": 0.78,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-e3f-2019"
+   ],
+   "unite": "Mach",
+   "libelle": "Vitesse maximale"
+  },
+  "vitesseTravail": {
+   "valeur": 360,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-e3f-2019"
+   ],
+   "unite": "kt",
+   "note": "± 50 kt.",
+   "libelle": "Vitesse de travail"
+  },
+  "plafond": {
+   "valeur": 10000,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-e3f-2019"
+   ],
+   "unite": "m",
+   "libelle": "Plafond opérationnel"
+  },
+  "endurance": {
+   "valeur": 10,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-e3f-2019"
+   ],
+   "unite": "h",
+   "libelle": "Endurance sans ravitaillement"
+  },
+  "enduranceRavitaille": {
+   "valeur": 18,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-e3f-2019"
+   ],
+   "unite": "h",
+   "libelle": "Endurance avec ravitaillement en vol"
+  },
+  "porteeRadar": {
+   "valeur": 400,
+   "precision": "plus-de",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-e3f-2019"
+   ],
+   "unite": "km",
+   "libelle": "Portée du radar (mode air)"
+  },
+  "equipage": {
+   "valeur": 18,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-e3f-2019"
+   ],
+   "unite": "personnes",
+   "note": "4 navigants (2 pilotes, 1 navigateur, 1 mécanicien navigant) et 14 membres d’équipage de mission.",
+   "libelle": "Équipage"
+  }
+ },
+ "sections": [
+  {
+   "titre": "Un poste de commandement volant",
+   "blocs": [
+    {
+     "texte": "L'E-3F est un [[sdca|système de détection et de commandement aéroporté]] (SDCA, ou AWACS en anglais). Il voit très loin grâce à son radar, puis contrôle les missions offensives et défensives, les ravitaillements en vol et le sauvetage au combat, diffuse les menaces et gère l'espace aérien.",
+     "termes": [
+      "sdca",
+      "resco"
+     ],
+     "sources": [
+      "hg-sirpa-e3f-2019"
+     ]
+    },
+    {
+     "texte": "Ses missions prioritaires : la dissuasion et la protection de l'espace aérien. Il surveille aussi les grands événements et participe à la lutte contre la piraterie et le narcotrafic en mer.",
+     "termes": [
+      "police-du-ciel"
+     ],
+     "sources": [
+      "hg-sirpa-e3f-2019"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Le radar dans le rotodome",
+   "blocs": [
+    {
+     "texte": "Le [[rotodome]], disque de 9,10 m au-dessus du fuselage, abrite l'antenne du radar AN/APY-2 et tourne à 6 tours par minute. En mode air, le radar porte à plus de 400 km. Un interrogateur IFF (AN/UPX-40) demande aux avions détectés s'ils sont amis.",
+     "termes": [
+      "rotodome"
+     ],
+     "sources": [
+      "hg-sirpa-e3f-2019"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Dix-huit à bord",
+   "blocs": [
+    {
+     "texte": "4 navigants pour faire voler l'avion (2 pilotes, 1 navigateur, 1 mécanicien navigant) et 14 contrôleurs, opérateurs et techniciens pour la mission. Endurance : 10 h, et 18 h avec [[ravitaillement-en-vol|ravitaillement en vol]].",
+     "termes": [
+      "ravitaillement-en-vol"
+     ],
+     "sources": [
+      "hg-sirpa-e3f-2019"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Modernisé, puis remplacé",
+   "blocs": [
+    {
+     "texte": "Premier avion de l'armée de l'Air équipé de la [[liaison-16|Liaison 16]]. Modernisations : détection passive (2001), radar (2006), communications (2012), systèmes de mission en 2015 (de 10 à 14 postes d'opérateurs), cockpit lancé en 2017 pour voler jusqu'en 2035.",
+     "termes": [
+      "liaison-16"
+     ],
+     "sources": [
+      "hg-sirpa-e3f-2019"
+     ]
+    },
+    {
+     "texte": "Son successeur est le GlobalEye de Saab : lettre d'intention le 18 juin 2025, commande ferme le 30 décembre 2025, 4 avions prévus à l'horizon 2035 par l'actualisation de la LPM (août 2026), selon l'Ifri.",
+     "termes": [],
+     "sources": [
+      "hg-ifri-aew-2026"
+     ]
+    }
+   ]
+  }
+ ],
+ "differences": [
+  {
+   "avec": "a330-mrtt-phenix",
+   "sujet": "Rester en l’air",
+   "ici": "10 h de vol sans ravitaillement.",
+   "laBas": "Le Phénix peut le ravitailler en vol.",
+   "pourquoi": "Avec un ravitaillement, l'E-3F tient 18 h : le Phénix allonge la durée de surveillance.",
+   "sources": [
+    "hg-sirpa-e3f-2019"
+   ]
+  }
+ ],
+ "reperes": [
+  {
+   "id": "rotodome",
+   "nom": "Rotodome",
+   "x": 0.4,
+   "y": 0.2,
+   "court": "9,10 m, 6 tours/min.",
+   "explication": "Le [[rotodome]] abrite l'antenne du radar AN/APY-2, qui porte à plus de 400 km.",
+   "termes": [
+    "rotodome"
+   ],
+   "sources": [
+    "hg-sirpa-e3f-2019"
+   ]
+  },
+  {
+   "id": "reacteurs",
+   "nom": "Réacteurs CFM 56",
+   "x": 0.6,
+   "y": 0.75,
+   "court": "4 réacteurs.",
+   "explication": "Quatre réacteurs CFM 56-2-A3.",
+   "termes": [],
+   "sources": [
+    "hg-sirpa-e3f-2019"
+   ]
+  },
+  {
+   "id": "cockpit",
+   "nom": "Poste de pilotage",
+   "x": 0.95,
+   "y": 0.65,
+   "court": "4 navigants.",
+   "explication": "2 pilotes, 1 navigateur et 1 mécanicien navigant.",
+   "termes": [],
+   "sources": [
+    "hg-sirpa-e3f-2019"
+   ]
+  },
+  {
+   "id": "cabine",
+   "nom": "Cabine de mission",
+   "x": 0.72,
+   "y": 0.62,
+   "court": "14 postes.",
+   "explication": "14 contrôleurs, opérateurs et techniciens depuis la modernisation de 2015.",
+   "termes": [
+    "sdca"
+   ],
+   "sources": [
+    "hg-sirpa-e3f-2019"
+   ]
+  }
+ ],
+ "anecdotes": [],
+ "photo": {
+  "fichier": "assets/appareils/e-3f-sdca.webp",
+  "alt": "E-3F gris de l'armée de l'Air au sol, vu de profil, nez à droite, rotodome au-dessus du fuselage, détouré.",
+  "legende": "E-3F n° 201 (code 36-CA) de l'escadron 1/36, Fairford (Royaume-Uni), 20 juillet 2025. Détourage pour l'appli.",
+  "auteur": "Colin Cooke",
+  "licence": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:201_36-CA_Boeing_E-3F_French_Air_Force_EDCA01.036_SAL58_RAF_Fairford_20.7.25_(55039726644).jpg",
+  "largeur": 1246,
+  "hauteur": 339
+ },
+ "photos": [],
+ "verifie": {
+  "date": "2026-12-11",
+  "par": "fil Hangar",
+  "pointsOuverts": [
+   "Fiche officielle de 2019 : modernisations après 2019 et calendrier du GlobalEye d'après l'Ifri (secondaire).",
+   "Repères placés à la main : à contrôler visuellement."
+  ]
+ }
+}

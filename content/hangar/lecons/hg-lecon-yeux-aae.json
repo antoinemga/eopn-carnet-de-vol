@@ -1,0 +1,328 @@
+{
+ "contenu": "eopn-contenu/1",
+ "id": "hg-lecon-yeux-aae",
+ "titre": "Les yeux de l'armée de l'Air : E-3F, Reaper, Vador",
+ "domaine": "hangar",
+ "eopn": [
+  "EOPN-020",
+  "EOPN-017"
+ ],
+ "niveau": 2,
+ "dureeMin": 8,
+ "objectifs": [
+  "Expliquer ce que fait un avion radar (SDCA)",
+  "Décrire l'équipage et les capteurs d'un drone MALE",
+  "Situer Avord et Cognac"
+ ],
+ "etapes": [
+  {
+   "type": "predis",
+   "question": "Combien de personnes faut-il pour faire voler un drone Reaper ?",
+   "choix": [
+    "Aucune, il est autonome",
+    "1 pilote",
+    "2",
+    "4"
+   ],
+   "revelation": "**Quatre**, au sol : un pilote, un opérateur capteurs, un coordinateur tactique et un opérateur image.",
+   "sources": [
+    "hg-sirpa-reaper-2019"
+   ]
+  },
+  {
+   "type": "texte",
+   "texte": "Le Reaper est un [[drone-male|drone MALE]] : il vole plus de 24 heures. Son équipage travaille dans deux cockpits au sol : l'un pour **piloter**, l'autre pour **exploiter le renseignement**.",
+   "sources": [
+    "hg-sirpa-reaper-2019",
+    "hg-minarm-reaper-lpm"
+   ]
+  },
+  {
+   "type": "image",
+   "image": {
+    "fichier": "assets/appareils/mq-9-reaper.webp",
+    "alt": "Drone MQ-9 Reaper de l'US Air Force en vol, train sorti, vu de trois quarts avant, détouré.",
+    "legende": "MQ-9 Reaper de l'US Air Force en approche, Afghanistan, décembre 2007 : même modèle que les Reaper français, mais aucune photo libre d'un Reaper français n'a été trouvée. Détourage pour l'appli.",
+    "auteur": "Staff Sgt. Brian Ferguson, US Air Force",
+    "licence": "Domaine public (armée américaine)",
+    "url": "https://commons.wikimedia.org/wiki/File:MQ-9_Reaper_in_flight_(2007).jpg",
+    "largeur": 1280,
+    "hauteur": 488
+   },
+   "reperes": [
+    {
+     "id": "boule",
+     "nom": "Boule optronique",
+     "x": 0.57,
+     "y": 0.58,
+     "court": "Caméras jour et infrarouge, laser.",
+     "explication": "La [[boule-optronique|boule optronique]] tourne pour garder la cible dans l'image ; son désignateur laser guide les bombes.",
+     "termes": [
+      "boule-optronique"
+     ],
+     "sources": [
+      "hg-sirpa-reaper-2019",
+      "hg-minarm-reaper-lpm"
+     ]
+    },
+    {
+     "id": "armement",
+     "nom": "Armement sous l’aile",
+     "x": 0.29,
+     "y": 0.7,
+     "court": "Ici, un drone américain armé.",
+     "explication": "Sur cette photo de l'US Air Force, des missiles sont accrochés sous l'aile. Les Reaper français emportent des bombes guidées laser GBU-12.",
+     "termes": [
+      "bombe-guidee"
+     ],
+     "sources": [
+      "hg-minarm-reaper-lpm"
+     ]
+    },
+    {
+     "id": "aile",
+     "nom": "Aile",
+     "x": 0.85,
+     "y": 0.22,
+     "court": "20 m d’envergure.",
+     "explication": "Une aile longue et fine de 20 m d'envergure, pour un drone de 11 m de long.",
+     "termes": [
+      "drone-male"
+     ],
+     "sources": [
+      "hg-sirpa-reaper-2019"
+     ]
+    }
+   ],
+   "sources": [
+    "hg-sirpa-reaper-2019",
+    "hg-minarm-reaper-lpm"
+   ]
+  },
+  {
+   "type": "texte",
+   "texte": "L'E-3F voit le ciel plutôt que le sol. C'est un [[sdca|SDCA]] : son radar, dans le [[rotodome]], porte à plus de 400 km, et 14 opérateurs à bord dirigent les avions amis. C'est un poste de commandement qui vole.",
+   "sources": [
+    "hg-sirpa-e3f-2019"
+   ]
+  },
+  {
+   "type": "image",
+   "image": {
+    "fichier": "assets/appareils/e-3f-sdca.webp",
+    "alt": "E-3F gris de l'armée de l'Air au sol, vu de profil, nez à droite, rotodome au-dessus du fuselage, détouré.",
+    "legende": "E-3F n° 201 (code 36-CA) de l'escadron 1/36, Fairford (Royaume-Uni), 20 juillet 2025. Détourage pour l'appli.",
+    "auteur": "Colin Cooke",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:201_36-CA_Boeing_E-3F_French_Air_Force_EDCA01.036_SAL58_RAF_Fairford_20.7.25_(55039726644).jpg",
+    "largeur": 1246,
+    "hauteur": 339
+   },
+   "reperes": [
+    {
+     "id": "rotodome",
+     "nom": "Rotodome",
+     "x": 0.4,
+     "y": 0.2,
+     "court": "9,10 m, 6 tours/min.",
+     "explication": "Le [[rotodome]] abrite l'antenne du radar AN/APY-2, qui porte à plus de 400 km.",
+     "termes": [
+      "rotodome"
+     ],
+     "sources": [
+      "hg-sirpa-e3f-2019"
+     ]
+    },
+    {
+     "id": "cabine",
+     "nom": "Cabine de mission",
+     "x": 0.72,
+     "y": 0.62,
+     "court": "14 postes.",
+     "explication": "14 contrôleurs, opérateurs et techniciens depuis la modernisation de 2015.",
+     "termes": [
+      "sdca"
+     ],
+     "sources": [
+      "hg-sirpa-e3f-2019"
+     ]
+    },
+    {
+     "id": "cockpit",
+     "nom": "Poste de pilotage",
+     "x": 0.95,
+     "y": 0.65,
+     "court": "4 navigants.",
+     "explication": "2 pilotes, 1 navigateur et 1 mécanicien navigant.",
+     "termes": [],
+     "sources": [
+      "hg-sirpa-e3f-2019"
+     ]
+    }
+   ],
+   "sources": [
+    "hg-sirpa-e3f-2019"
+   ]
+  },
+  {
+   "type": "exemple",
+   "enonce": "Un E-3F décolle d'Avord à 8 h pour surveiller un grand événement. Jusqu'à quand peut-il rester en l'air ?",
+   "etapes": [
+    {
+     "texte": "1. Sans ravitaillement, son endurance est de 10 h.",
+     "resultat": "Retour vers 18 h"
+    },
+    {
+     "texte": "2. Avec ravitaillement en vol (par un Phénix), elle passe à 18 h.",
+     "resultat": "Jusque vers 2 h du matin"
+    },
+    {
+     "texte": "3. Conclusion : le ravitaillement permet de couvrir toute la soirée sans relève.",
+     "resultat": "+ 8 h de surveillance"
+    }
+   ],
+   "sources": [
+    "hg-sirpa-e3f-2019"
+   ]
+  },
+  {
+   "type": "comparaison",
+   "titre": "Trois façons de voir",
+   "colonnes": [
+    "E-3F",
+    "Reaper",
+    "Vador"
+   ],
+   "lignes": [
+    {
+     "libelle": "Ce qu’il regarde",
+     "cellules": [
+      "Le ciel, à plus de 400 km",
+      "Le sol, jour et nuit",
+      "Le sol et les émissions adverses"
+     ]
+    },
+    {
+     "libelle": "Équipage",
+     "cellules": [
+      "18 à bord",
+      "4 au sol",
+      "2 pilotes et 3 opérateurs à bord"
+     ]
+    },
+    {
+     "libelle": "Armé",
+     "cellules": [
+      "Non",
+      "Oui (GBU-12)",
+      "Non, mais désigne au laser"
+     ]
+    },
+    {
+     "libelle": "Base",
+     "cellules": [
+      "Avord",
+      "Cognac",
+      "Cognac"
+     ]
+    },
+    {
+     "libelle": "Nombre (31/12/2025)",
+     "cellules": [
+      "4",
+      "12",
+      "2"
+     ]
+    }
+   ],
+   "sources": [
+    "hg-sirpa-e3f-2019",
+    "hg-sirpa-reaper-2019",
+    "hg-minarm-reaper-lpm",
+    "hg-minarm-alsr-lpm",
+    "hg-scramble-perigord-2023",
+    "hg-chiffres-cles-2026"
+   ]
+  },
+  {
+   "type": "carte",
+   "bases": [
+    "ba702",
+    "ba709"
+   ],
+   "legende": "**Avord** (E-3F) au centre de la France, **Cognac** (Reaper et Vador) en Charente.",
+   "sources": [
+    "hg-sirpa-e3f-2019",
+    "hg-aae-chiffres-2025",
+    "hg-scramble-perigord-2023"
+   ]
+  },
+  {
+   "type": "piege",
+   "texte": "« Un drone vole sans équipage » : faux. Il n'y a personne **à bord**, mais quatre aviateurs le mettent en œuvre. Et l'E-3F n'est pas un avion de chasse : il ne tire pas, il **dirige**.",
+   "sources": [
+    "hg-sirpa-reaper-2019",
+    "hg-sirpa-e3f-2019"
+   ]
+  },
+  {
+   "type": "check",
+   "item": "hg-diff-vador-reaper"
+  },
+  {
+   "type": "check",
+   "item": "hg-tech-capteurs"
+  },
+  {
+   "type": "cartes-memoire",
+   "cartes": [
+    {
+     "recto": "E-3F",
+     "verso": "Avion radar (SDCA), rotodome de 9,10 m, radar à plus de 400 km, 18 à bord, Avord ; remplacé par le GlobalEye d’ici 2035."
+    },
+    {
+     "recto": "Reaper",
+     "verso": "Drone MALE, plus de 24 h, 4 aviateurs au sol, boule optronique et radar SAR-GMTI, GBU-12 ; 12 à Cognac."
+    },
+    {
+     "recto": "Vador",
+     "verso": "King Air 350 modifié : renseignement image et électromagnétique, désignation laser ; 2 à Cognac."
+    }
+   ],
+   "sources": [
+    "hg-sirpa-e3f-2019",
+    "hg-ifri-aew-2026",
+    "hg-sirpa-reaper-2019",
+    "hg-minarm-reaper-lpm",
+    "hg-minarm-alsr-lpm",
+    "hg-chiffres-cles-2026",
+    "hg-scramble-perigord-2023"
+   ]
+  },
+  {
+   "type": "resume",
+   "points": [
+    "E-3F : voir le ciel et commander, depuis Avord.",
+    "Reaper : voir et frapper au sol, plus de 24 h, piloté depuis le sol.",
+    "Vador : avion léger de renseignement avec ses spécialistes à bord."
+   ],
+   "sources": [
+    "hg-sirpa-e3f-2019",
+    "hg-sirpa-reaper-2019",
+    "hg-minarm-alsr-lpm"
+   ]
+  }
+ ],
+ "competences": [
+  "hangar-technique",
+  "hangar-differences"
+ ],
+ "verifie": {
+  "date": "2026-12-11",
+  "par": "fil Hangar",
+  "pointsOuverts": [
+   "Photo du Reaper : drone américain, même modèle.",
+   "Équipage du Vador : rôles détaillés par la fiche LPM, nombre exact à confirmer."
+  ]
+ }
+}

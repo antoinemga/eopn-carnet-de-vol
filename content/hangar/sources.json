@@ -672,6 +672,123 @@
    "publie": null,
    "consulte": "2026-12-11",
    "note": "Données de la version AS 555N"
+  },
+  {
+   "id": "hg-sirpa-e3f-2019",
+   "titre": "Fiche technique E-3F SDCA",
+   "editeur": "Ministère des Armées, Sirpa Air",
+   "url": "https://archives.defense.gouv.fr/content/download/601064/10128922/fiche_technique_E3F_BD.pdf",
+   "type": "primaire",
+   "publie": null,
+   "consulte": "2026-12-11",
+   "note": "Édition 2019 ; mentionne encore le C-135 comme ravitailleur"
+  },
+  {
+   "id": "hg-sirpa-reaper-2019",
+   "titre": "Fiche technique Reaper et mini-drones",
+   "editeur": "Ministère des Armées, Sirpa Air",
+   "url": "https://archives.defense.gouv.fr/content/download/559584/9683737/fiche_technique_Reaper_mini_drones_BD.pdf",
+   "type": "primaire",
+   "publie": "2019-06-01",
+   "consulte": "2026-12-11",
+   "note": "Édition de juin 2019 (Block 1, flotte et déploiements dépassés)"
+  },
+  {
+   "id": "hg-minarm-reaper-lpm",
+   "titre": "Fiche LPM : drone MALE Reaper",
+   "editeur": "Ministère des Armées",
+   "url": "https://archives.defense.gouv.fr/content/download/561999/9709871/S%20-%20Fiche%20LPM%20-%20REAPER.pdf",
+   "type": "primaire",
+   "publie": null,
+   "consulte": "2026-12-11",
+   "note": "Fiche de la LPM 2019-2025"
+  },
+  {
+   "id": "hg-minarm-alsr-lpm",
+   "titre": "Fiche LPM : avion léger de surveillance et de reconnaissance (ALSR)",
+   "editeur": "Ministère des Armées",
+   "url": "https://archives.defense.gouv.fr/content/download/600535/10123231/S%20-%20Fiche%20LPM%20-%20ALSR.pdf",
+   "type": "primaire",
+   "publie": null,
+   "consulte": "2026-12-11",
+   "note": "Fiche rédigée en 2020 (arrivée du premier avion à Évreux)"
+  },
+  {
+   "id": "hg-dassault-falcon-famille",
+   "titre": "Falcon Family of Business Jets at a glance",
+   "editeur": "Dassault Aviation",
+   "url": "https://www.dassault-aviation.com/wp-content/blogs.dir/2/files/2013/05/Falcon_Family_of_Business_Jets_-_at_a_glance.pdf",
+   "type": "primaire",
+   "publie": null,
+   "consulte": "2026-12-11",
+   "note": "Document non daté (mis en ligne en 2013) : Falcon 7X, 900LX, 2000LX et 2000S"
+  },
+  {
+   "id": "hg-airbus-a330-200",
+   "titre": "A330-200",
+   "editeur": "Airbus",
+   "url": "https://aircraft.airbus.com/en/aircraft/a330/a330-200",
+   "type": "primaire",
+   "publie": null,
+   "consulte": "2026-12-11",
+   "note": "Chiffres de la version actuelle de l'A330-200"
+  },
+  {
+   "id": "hg-ifri-aew-2026",
+   "titre": "L'avenir de la fonction de détection aéroportée (AEW)",
+   "editeur": "Ifri, Centre des études de sécurité (A. Gorremans, avec V. Coquel)",
+   "url": "https://www.ifri.org/sites/default/files/2026-10/ifri_gorremans_coquel_avenir_fonction_aew_2026.pdf",
+   "type": "secondaire",
+   "publie": "2026-10-28",
+   "consulte": "2026-12-11"
+  },
+  {
+   "id": "hg-scramble-reaper-b5-2025",
+   "titre": "France completes transition to MQ-9A Reaper Block 5",
+   "editeur": "Scramble (Dutch Aviation Society)",
+   "url": "https://www.scramble.nl/military-news/france-completes-transition-to-mq-9a-reaper-block-5",
+   "type": "secondaire",
+   "publie": "2025-01-01",
+   "consulte": "2026-12-11",
+   "note": "Article de janvier 2025"
+  },
+  {
+   "id": "hg-scramble-vador-2020",
+   "titre": "Second VADOR for Armée de l'Air",
+   "editeur": "Scramble (Dutch Aviation Society)",
+   "url": "https://scramble.nl/military-news/second-vador-for-armee-de-l-air",
+   "type": "secondaire",
+   "publie": "2020-12-02",
+   "consulte": "2026-12-11"
+  },
+  {
+   "id": "hg-scramble-perigord-2023",
+   "titre": "New French unit activated at Cognac",
+   "editeur": "Scramble (Dutch Aviation Society)",
+   "url": "https://www.scramble.nl/military-news/new-french-unit-activated-at-cognac",
+   "type": "secondaire",
+   "publie": "2023-08-21",
+   "consulte": "2026-12-11"
+  },
+  {
+   "id": "hg-flugzeuginfo-tbm700",
+   "titre": "SOCATA TBM 700 / TBM 850 / TBM 900",
+   "editeur": "flugzeuginfo.net",
+   "url": "https://www.flugzeuginfo.net/acdata_php/acdata_tbm700_en.php",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-11",
+   "note": "Données de la version EADS SOCATA TBM 700"
+  },
+  {
+   "id": "hg-wiki-dhc6-en",
+   "titre": "De Havilland Canada DHC-6 Twin Otter",
+   "editeur": "Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/De_Havilland_Canada_DHC-6_Twin_Otter",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-11",
+   "note": "Colonne « Series 300 » du tableau de caractéristiques"
   }
  ]
 }

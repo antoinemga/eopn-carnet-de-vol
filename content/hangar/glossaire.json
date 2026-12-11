@@ -630,6 +630,50 @@
     "hg-an-helicopteres-2020"
    ],
    "utile": "Le futur Guépard est prévu pour intercepter les aéronefs lents volant à basse altitude, avec une capacité de tireur d'élite."
+  },
+  {
+   "id": "sdca",
+   "terme": "SDCA (système de détection et de commandement aéroporté)",
+   "definition": "Avion radar qui surveille le ciel très loin autour de lui et dirige les avions amis : c'est un poste de commandement volant. En anglais, AWACS. En France, c'est l'E-3F.",
+   "sources": [
+    "hg-sirpa-e3f-2019"
+   ],
+   "utile": "Son radar principal porte à plus de 400 km selon le ministère."
+  },
+  {
+   "id": "rotodome",
+   "terme": "Rotodome",
+   "definition": "Grand disque fixé au-dessus du fuselage d'un avion radar, qui abrite l'antenne et tourne sur lui-même. Celui de l'E-3F mesure 9,10 m de diamètre et fait 6 tours par minute.",
+   "sources": [
+    "hg-sirpa-e3f-2019"
+   ]
+  },
+  {
+   "id": "drone-male",
+   "terme": "Drone MALE",
+   "definition": "Drone « moyenne altitude, longue endurance » : il vole des heures, voire plus d'une journée, à plusieurs milliers de mètres, piloté à distance par un équipage au sol. Le Reaper en est un.",
+   "sources": [
+    "hg-minarm-reaper-lpm",
+    "hg-sirpa-reaper-2019"
+   ],
+   "utile": "Un drone n'est pas sans équipage : celui du Reaper compte 4 personnes, dans un poste de pilotage au sol."
+  },
+  {
+   "id": "boule-optronique",
+   "terme": "Boule optronique",
+   "definition": "Tourelle sphérique placée sous un avion ou un drone, qui contient des caméras de jour et infrarouges (et parfois un désignateur laser). Elle tourne pour garder une cible dans l'image.",
+   "sources": [
+    "hg-sirpa-reaper-2019",
+    "hg-minarm-reaper-lpm"
+   ]
+  },
+  {
+   "id": "radar-sar-gmti",
+   "terme": "Radar SAR et GMTI",
+   "definition": "Deux modes d'un radar qui regarde le sol. **SAR** (radar à synthèse d'ouverture) : une image du terrain, de jour comme de nuit et à travers les nuages. **GMTI** : détection des véhicules qui roulent.",
+   "sources": [
+    "hg-minarm-reaper-lpm"
+   ]
   }
  ]
 }

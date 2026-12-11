@@ -1,0 +1,146 @@
+{
+ "contenu": "eopn-contenu/1",
+ "id": "alsr-vador",
+ "nom": "ALSR « Vador » (Beechcraft King Air 350)",
+ "nomCourt": "Vador",
+ "famille": "renseignement",
+ "constructeur": "Beechcraft (avion civil King Air 350 modifié)",
+ "pays": "États-Unis",
+ "enService": true,
+ "service": {
+  "depuis": {
+   "valeur": 2020,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-minarm-alsr-lpm"
+   ],
+   "note": "Premier avion reçu par la DGA le 31 juillet 2020, accueilli à Évreux le 6 août 2020 ; mise en service opérationnelle prévue à l’été 2021."
+  },
+  "effectif": {
+   "valeur": 2,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-chiffres-cles-2026"
+   ],
+   "unite": "unités",
+   "date": "2025-12-31",
+   "note": "La LPM 2019-2025 prévoyait 8 ALSR en 2030 ; un troisième était attendu « d'ici 2026 » (source secondaire, 2023)."
+  },
+  "unites": [],
+  "remarques": "Escadron de reconnaissance 4/33 Périgord, réactivé le 21 août 2023 à la base aérienne 709 de Cognac, au sein de la 33e escadre (source secondaire) ; auparavant escadron électronique aéroporté 1/54 Dunkerque, à Évreux. Identifiant d'unité à créer."
+ },
+ "resume": "Un avion d'affaires King Air 350 transformé en avion espion léger : discret, rapide à déployer, il observe, écoute et désigne des cibles au laser pour le renseignement militaire. Deux avions fin 2025, basés à Cognac.",
+ "roles": [
+  "Renseignement (image et électromagnétique)",
+  "Désignation laser",
+  "Suivi de cibles mobiles"
+ ],
+ "specs": {
+  "envergure": {
+   "valeur": 17,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-minarm-alsr-lpm"
+   ],
+   "unite": "m",
+   "libelle": "Envergure"
+  },
+  "longueur": {
+   "valeur": 14,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-minarm-alsr-lpm"
+   ],
+   "unite": "m",
+   "libelle": "Longueur"
+  },
+  "hauteur": {
+   "valeur": 4.3,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-minarm-alsr-lpm"
+   ],
+   "unite": "m",
+   "libelle": "Hauteur"
+  },
+  "moteurs": {
+   "valeur": 2,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-minarm-alsr-lpm"
+   ],
+   "unite": "unités",
+   "note": "Bimoteur à turbopropulseurs.",
+   "libelle": "Nombre de moteurs"
+  }
+ },
+ "sections": [
+  {
+   "titre": "Un avion espion léger",
+   "blocs": [
+    {
+     "texte": "VADOR signifie « vecteur aéroporté de désignation, d'observation et de reconnaissance ». C'est un King Air 350 civil modifié : discret, peu de logistique, déployable partout dans le monde à court préavis. Il identifie et suit des cibles fugaces ou mobiles, intercepte des émissions ([[roem|ROEM]]), désigne des cibles au laser et transmet ses données en temps réel.",
+     "termes": [
+      "roem",
+      "boule-optronique"
+     ],
+     "sources": [
+      "hg-minarm-alsr-lpm"
+     ]
+    },
+    {
+     "texte": "À bord : 2 pilotes, un officier renseignement coordinateur de mission, un opérateur d'écoute et un opérateur de [[boule-optronique|boule optronique]]. Il travaille au profit du renseignement militaire, en complément des drones, du Rafale et d'autres capteurs.",
+     "termes": [
+      "boule-optronique"
+     ],
+     "sources": [
+      "hg-minarm-alsr-lpm"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Une commande accélérée",
+   "blocs": [
+    {
+     "texte": "Le 9 juin 2020, la ministre des Armées a avancé la livraison de 2027 à 2023 pour soutenir l'industrie. Premier avion reçu le 31 juillet 2020, deuxième le 2 décembre 2020 (source secondaire). En août 2023, l'escadron de reconnaissance 4/33 Périgord est réactivé à Cognac pour les mettre en œuvre (source secondaire).",
+     "termes": [],
+     "sources": [
+      "hg-minarm-alsr-lpm",
+      "hg-scramble-vador-2020",
+      "hg-scramble-perigord-2023"
+     ]
+    }
+   ]
+  }
+ ],
+ "differences": [],
+ "reperes": [],
+ "anecdotes": [],
+ "photo": {
+  "fichier": "assets/appareils/alsr-vador.webp",
+  "alt": "ALSR Vador blanc vu de dessous en vol, ailes et empennage en T visibles, image floue, détouré.",
+  "legende": "ALSR Vador F-RACG survolant la Dordogne, 21 avril 2026, vu de dessous. Détourage pour l'appli.",
+  "auteur": "Cjp24",
+  "licence": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Beechcraft_Super_King_Air_350_ALSR_Vador,_F-RACG.jpg",
+  "largeur": 606,
+  "hauteur": 607
+ },
+ "photos": [],
+ "verifie": {
+  "date": "2026-12-11",
+  "par": "fil Hangar",
+  "pointsOuverts": [
+   "Seule photo libre trouvée : vue de dessous, floue ; aucun repère placé.",
+   "Performances (vitesse, endurance, masse) non publiées dans les sources officielles consultées.",
+   "Unité ER 4/33 Périgord : source secondaire, absente du fichier des unités."
+  ]
+ }
+}
