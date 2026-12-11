@@ -1,0 +1,1310 @@
+{
+ "contenu": "eopn-contenu/1",
+ "competences": [
+  {
+   "id": "hangar-identification",
+   "nom": "Reconnaître un appareil",
+   "domaine": "hangar",
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "description": "Identifier un appareil de l'AAE sur une photo, une silhouette ou un détail, à partir d'indices fiables (canards, nombre de tuyères, places, livrée)."
+  },
+  {
+   "id": "hangar-reperes",
+   "nom": "Situer les éléments d'un appareil",
+   "domaine": "hangar",
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "description": "Toucher sur la photo l'élément demandé (entrée d'air, souris, perche, canard…) et savoir à quoi il sert."
+  },
+  {
+   "id": "hangar-chiffres",
+   "nom": "Chiffres clés de la flotte",
+   "domaine": "hangar",
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "description": "Retenir les ordres de grandeur sourcés (vitesse, poussée, effectifs, dates) et savoir de quelle source ils viennent."
+  },
+  {
+   "id": "hangar-differences",
+   "nom": "Différences entre versions",
+   "domaine": "hangar",
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "description": "Expliquer ce qui distingue deux versions proches (2000D / 2000-5F, Rafale B / C) et pourquoi."
+  },
+  {
+   "id": "hangar-technique",
+   "nom": "Comprendre la technique",
+   "domaine": "aeronautique",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "description": "Expliquer simplement un principe technique (souris et ondes de choc, postcombustion, radar à antenne active…)."
+  },
+  {
+   "id": "hangar-oral",
+   "nom": "Présenter un appareil au jury",
+   "domaine": "oral",
+   "eopn": [
+    "EOPN-017",
+    "EOPN-019"
+   ],
+   "description": "Présenter en une minute un appareil, sa mission et ce qui le distingue, avec des faits exacts."
+  }
+ ],
+ "items": [
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [
+    {
+     "image": {
+      "fichier": "assets/appareils/rafale-c.webp",
+      "alt": "Rafale C de l'armée de l'Air en montée, vu de profil, nez à gauche, détouré.",
+      "legende": "Rafale C (code 113) en montée, août 2010. Détourage et étalonnage pour l'appli.",
+      "auteur": "Aldo Bidini",
+      "licence": "GFDL 1.2",
+      "url": "https://commons.wikimedia.org/wiki/File:Dassault_Rafale_C,_France_-_Air_Force_JP6919856.jpg",
+      "largeur": 923,
+      "hauteur": 324
+     },
+     "silhouette": true
+    }
+   ],
+   "pieges": [],
+   "sources": [
+    "hg-dassault-rafale-concevoir"
+   ],
+   "termes": [
+    "plan-canard",
+    "aile-delta"
+   ],
+   "id": "hg-id-silhouette-rafale-c",
+   "format": "qcm",
+   "competence": "hangar-identification",
+   "niveau": 1,
+   "tempsCible": 8,
+   "enonce": "Quel appareil a cette silhouette ?",
+   "choix": [
+    {
+     "texte": "Rafale",
+     "juste": true,
+     "pourquoi": "Aile delta **avec plans canard** devant l’aile et deux tuyères : c’est la signature du Rafale."
+    },
+    {
+     "texte": "Mirage 2000",
+     "juste": false,
+     "pourquoi": "Le Mirage 2000 a une aile delta mais **pas de canards**, et un seul réacteur.",
+     "piege": "confusion-rafale-mirage"
+    },
+    {
+     "texte": "Mirage 2000D",
+     "juste": false,
+     "pourquoi": "Même famille que le Mirage 2000 : pas de canards, une seule tuyère.",
+     "piege": "confusion-rafale-mirage"
+    },
+    {
+     "texte": "Alphajet",
+     "juste": false,
+     "pourquoi": "L'Alphajet a une aile en flèche classique avec un empennage horizontal arrière."
+    }
+   ],
+   "explication": "Méthode en 3 secondes : 1) canards devant l'aile ? 2) une ou deux tuyères ? Canards + deux tuyères = Rafale.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [
+    {
+     "image": {
+      "fichier": "assets/appareils/mirage-2000d.webp",
+      "alt": "Mirage 2000D de la 3e escadre au décollage, vu de profil, nez à droite, détouré.",
+      "legende": "Mirage 2000D 133-XZ au décollage, Salon-de-Provence, mai 2013. Détourage et étalonnage pour l'appli.",
+      "auteur": "Laurent Errera",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Dassault_Mirage_2000D_Arm%C3%A9e_de_lAir_(FAF)_685_133-XZ_-_MSN_559_(9686851929).jpg",
+      "largeur": 1179,
+      "hauteur": 354
+     }
+    }
+   ],
+   "pieges": [],
+   "sources": [
+    "hg-aviatechno-m2000",
+    "hg-aae-mirage-2000d"
+   ],
+   "termes": [
+    "nosa"
+   ],
+   "id": "hg-id-2000d-vs-5f-livree",
+   "format": "qcm",
+   "competence": "hangar-identification",
+   "niveau": 2,
+   "tempsCible": 10,
+   "enonce": "Biplace, livrée vert et gris, perche de ravitaillement, code 133 : quel Mirage ?",
+   "choix": [
+    {
+     "texte": "Mirage 2000D",
+     "juste": true,
+     "pourquoi": "Biplace d'attaque, camouflage vert et gris, basé à Nancy-Ochey (BA 133)."
+    },
+    {
+     "texte": "Mirage 2000B",
+     "juste": false,
+     "pourquoi": "Le 2000B est aussi biplace, mais en livrée bleu et gris de défense aérienne.",
+     "piege": "biplace-donc-2000b"
+    },
+    {
+     "texte": "Mirage 2000-5F",
+     "juste": false,
+     "pourquoi": "Le 2000-5F est monoplace."
+    },
+    {
+     "texte": "Rafale B",
+     "juste": false,
+     "pourquoi": "Le Rafale a des canards et deux tuyères."
+    }
+   ],
+   "explication": "Deux biplaces Mirage existent : le **2000B** (entraînement, bleu-gris) et le **2000D** (attaque, vert-gris). Le nombre de places ne suffit pas : regarde la livrée et le code de base.",
+   "attention": "« Biplace » ne veut pas dire « 2000B ».",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "secondaire"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [
+    {
+     "image": {
+      "fichier": "assets/appareils/mirage-2000b.webp",
+      "alt": "Mirage 2000B biplace au roulage, vu de profil, nez à gauche, détouré.",
+      "legende": "Mirage 2000B 115-KS, juillet 2010. Détourage et étalonnage pour l'appli.",
+      "auteur": "Aldo Bidini",
+      "licence": "GFDL 1.2",
+      "url": "https://commons.wikimedia.org/wiki/File:Dassault_Mirage_2000B,_France_-_Air_Force_JP6906690.jpg",
+      "largeur": 949,
+      "hauteur": 296
+     },
+     "recadrage": {
+      "x": 0.28,
+      "y": 0.25,
+      "l": 0.2,
+      "h": 0.35
+     }
+    }
+   ],
+   "pieges": [],
+   "sources": [
+    "hg-wiki-souris"
+   ],
+   "termes": [
+    "souris"
+   ],
+   "id": "hg-id-detail-souris",
+   "format": "qcm",
+   "competence": "hangar-identification",
+   "niveau": 3,
+   "tempsCible": 12,
+   "enonce": "Ce détail zoomé est le demi-cône au centre d'une entrée d'air de Mirage 2000. Comment l'appelle-t-on ?",
+   "choix": [
+    {
+     "texte": "Une souris",
+     "juste": true,
+     "pourquoi": "C’est son nom dans le jargon : il rappelle une tête de souris qui sort de son trou."
+    },
+    {
+     "texte": "Un radôme",
+     "juste": false,
+     "pourquoi": "Le radôme est la pointe avant qui abrite le radar."
+    },
+    {
+     "texte": "Une perche",
+     "juste": false,
+     "pourquoi": "La perche sert au ravitaillement en vol, devant le pare-brise."
+    },
+    {
+     "texte": "Un plan canard",
+     "juste": false,
+     "pourquoi": "Le Mirage 2000 n'a pas de canards ; c'est une petite aile, pas un cône.",
+     "piege": "confusion-rafale-mirage"
+    }
+   ],
+   "explication": "La [[souris]] place les ondes de choc à l'entrée d'air quand l'avion vole vite en supersonique.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "secondaire"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [
+    {
+     "image": {
+      "fichier": "assets/appareils/mirage-2000d.webp",
+      "alt": "Mirage 2000D de la 3e escadre au décollage, vu de profil, nez à droite, détouré.",
+      "legende": "Mirage 2000D 133-XZ au décollage, Salon-de-Provence, mai 2013. Détourage et étalonnage pour l'appli.",
+      "auteur": "Laurent Errera",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Dassault_Mirage_2000D_Arm%C3%A9e_de_lAir_(FAF)_685_133-XZ_-_MSN_559_(9686851929).jpg",
+      "largeur": 1179,
+      "hauteur": 354
+     },
+     "appareil": "mirage-2000d"
+    }
+   ],
+   "pieges": [],
+   "sources": [
+    "hg-aviatechno-m2000",
+    "hg-wiki-souris",
+    "hg-aae-mirage-2000d"
+   ],
+   "termes": [
+    "souris",
+    "onde-de-choc",
+    "entree-d-air"
+   ],
+   "id": "hg-rep-mirage-2000d-souris",
+   "format": "reperer",
+   "competence": "hangar-reperes",
+   "niveau": 3,
+   "tempsCible": 8,
+   "enonce": "Touche l'entrée d'air, là où se trouve la souris fixe du 2000D.",
+   "cible": {
+    "x": 0.645,
+    "y": 0.38,
+    "rayon": 0.06
+   },
+   "repere": "souris",
+   "explication": "Dans chaque [[entree-d-air|entrée d'air]], un demi-cône, la [[souris]]. Sur le 2000D elle est **fixe** : elle ne peut pas suivre les [[onde-de-choc|ondes de choc]] à haute vitesse, d'où Mach 1,4 au lieu de Mach 2,2 pour le 2000-5F.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "secondaire"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [
+    {
+     "image": {
+      "fichier": "assets/appareils/mirage-2000b.webp",
+      "alt": "Mirage 2000B biplace au roulage, vu de profil, nez à gauche, détouré.",
+      "legende": "Mirage 2000B 115-KS, juillet 2010. Détourage et étalonnage pour l'appli.",
+      "auteur": "Aldo Bidini",
+      "licence": "GFDL 1.2",
+      "url": "https://commons.wikimedia.org/wiki/File:Dassault_Mirage_2000B,_France_-_Air_Force_JP6906690.jpg",
+      "largeur": 949,
+      "hauteur": 296
+     },
+     "appareil": "mirage-2000b"
+    }
+   ],
+   "pieges": [],
+   "sources": [
+    "hg-wiki-souris",
+    "hg-aviatechno-m2000"
+   ],
+   "termes": [
+    "souris",
+    "onde-de-choc"
+   ],
+   "id": "hg-rep-mirage-2000b-souris",
+   "format": "reperer",
+   "competence": "hangar-reperes",
+   "niveau": 2,
+   "tempsCible": 8,
+   "enonce": "Touche la souris.",
+   "cible": {
+    "x": 0.355,
+    "y": 0.39,
+    "rayon": 0.06
+   },
+   "repere": "souris",
+   "explication": "Le demi-cône au centre de l'[[entree-d-air|entrée d'air]] est la [[souris]]. Elle place les [[onde-de-choc|ondes de choc]] à haute vitesse.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "secondaire"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [
+    {
+     "image": {
+      "fichier": "assets/appareils/rafale-b.webp",
+      "alt": "Rafale B de l'armée de l'Air en approche, train sorti, vu de profil, nez à gauche, détouré.",
+      "legende": "Rafale B (code 118) en approche, mai 2012. Détourage et étalonnage pour l'appli.",
+      "auteur": "Aldo Bidini",
+      "licence": "GFDL 1.2",
+      "url": "https://commons.wikimedia.org/wiki/File:Dassault_Rafale_B,_France_-_Air_Force_JP7401141.jpg",
+      "largeur": 937,
+      "hauteur": 316
+     },
+     "appareil": "rafale-b"
+    }
+   ],
+   "pieges": [],
+   "sources": [
+    "hg-dassault-rafale-concevoir"
+   ],
+   "termes": [
+    "plan-canard"
+   ],
+   "id": "hg-rep-rafale-b-canard",
+   "format": "reperer",
+   "competence": "hangar-reperes",
+   "niveau": 1,
+   "tempsCible": 8,
+   "enonce": "Touche un plan canard.",
+   "cible": {
+    "x": 0.455,
+    "y": 0.255,
+    "rayon": 0.06
+   },
+   "repere": "canard",
+   "explication": "Les [[plan-canard|canards]] couplés à l'[[aile-delta|aile delta]] rendent le Rafale agile à basse vitesse et forte incidence.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [
+    {
+     "image": {
+      "fichier": "assets/appareils/rafale-b.webp",
+      "alt": "Rafale B de l'armée de l'Air en approche, train sorti, vu de profil, nez à gauche, détouré.",
+      "legende": "Rafale B (code 118) en approche, mai 2012. Détourage et étalonnage pour l'appli.",
+      "auteur": "Aldo Bidini",
+      "licence": "GFDL 1.2",
+      "url": "https://commons.wikimedia.org/wiki/File:Dassault_Rafale_B,_France_-_Air_Force_JP7401141.jpg",
+      "largeur": 937,
+      "hauteur": 316
+     },
+     "appareil": "rafale-b"
+    }
+   ],
+   "pieges": [],
+   "sources": [
+    "hg-dassault-rafale-adapter"
+   ],
+   "termes": [
+    "ravitaillement-en-vol"
+   ],
+   "id": "hg-rep-rafale-b-perche",
+   "format": "reperer",
+   "competence": "hangar-reperes",
+   "niveau": 1,
+   "tempsCible": 8,
+   "enonce": "Touche la perche de ravitaillement en vol.",
+   "cible": {
+    "x": 0.12,
+    "y": 0.22,
+    "rayon": 0.06
+   },
+   "repere": "perche",
+   "explication": "Perche fixe sur le côté droit du nez, qui se branche dans le panier d'un ravitailleur comme l'A330 Phénix.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [
+    {
+     "image": {
+      "fichier": "assets/appareils/rafale-c.webp",
+      "alt": "Rafale C de l'armée de l'Air en montée, vu de profil, nez à gauche, détouré.",
+      "legende": "Rafale C (code 113) en montée, août 2010. Détourage et étalonnage pour l'appli.",
+      "auteur": "Aldo Bidini",
+      "licence": "GFDL 1.2",
+      "url": "https://commons.wikimedia.org/wiki/File:Dassault_Rafale_C,_France_-_Air_Force_JP6919856.jpg",
+      "largeur": 923,
+      "hauteur": 324
+     },
+     "appareil": "rafale-c"
+    }
+   ],
+   "pieges": [],
+   "sources": [
+    "hg-dassault-rafale-detecter"
+   ],
+   "termes": [
+    "osf"
+   ],
+   "id": "hg-rep-rafale-c-osf",
+   "format": "reperer",
+   "competence": "hangar-reperes",
+   "niveau": 4,
+   "tempsCible": 8,
+   "enonce": "Touche l'OSF, le capteur optronique qui détecte sans émettre.",
+   "cible": {
+    "x": 0.21,
+    "y": 0.09,
+    "rayon": 0.06
+   },
+   "repere": "osf",
+   "explication": "Devant la verrière, l'[[osf|optronique de secteur frontal]] détecte et suit des cibles en visible et en infrarouge sans rien émettre.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [
+    {
+     "image": {
+      "fichier": "assets/appareils/mirage-2000d.webp",
+      "alt": "Mirage 2000D de la 3e escadre au décollage, vu de profil, nez à droite, détouré.",
+      "legende": "Mirage 2000D 133-XZ au décollage, Salon-de-Provence, mai 2013. Détourage et étalonnage pour l'appli.",
+      "auteur": "Laurent Errera",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Dassault_Mirage_2000D_Arm%C3%A9e_de_lAir_(FAF)_685_133-XZ_-_MSN_559_(9686851929).jpg",
+      "largeur": 1179,
+      "hauteur": 354
+     },
+     "appareil": "mirage-2000d"
+    }
+   ],
+   "pieges": [],
+   "sources": [
+    "hg-aae-mirage-2000d"
+   ],
+   "termes": [
+    "postcombustion"
+   ],
+   "id": "hg-rep-mirage-2000d-tuyere",
+   "format": "reperer",
+   "competence": "hangar-reperes",
+   "niveau": 1,
+   "tempsCible": 8,
+   "enonce": "Touche la tuyère de l'unique réacteur.",
+   "cible": {
+    "x": 0.05,
+    "y": 0.75,
+    "rayon": 0.06
+   },
+   "repere": "tuyere",
+   "explication": "Un seul réacteur M53-P2, 9,7 t de poussée avec [[postcombustion]].",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-aae-mirage-2000-5f",
+    "hg-aae-rafale-f4",
+    "hg-aae-mirage-2000d"
+   ],
+   "termes": [
+    "mach"
+   ],
+   "id": "hg-ch-mach-2000-5f",
+   "format": "qcm",
+   "competence": "hangar-chiffres",
+   "niveau": 2,
+   "tempsCible": 8,
+   "enonce": "Vitesse maximale officielle du Mirage 2000-5F ?",
+   "choix": [
+    {
+     "texte": "Mach 2,2",
+     "juste": true,
+     "pourquoi": "Page officielle de l’AAE : Mach 2,2. C’est le dernier chasseur bisonique de l’AAE."
+    },
+    {
+     "texte": "Mach 1,8",
+     "juste": false,
+     "pourquoi": "C’est la vitesse maximale du Rafale.",
+     "piege": "confusion-rafale-mirage"
+    },
+    {
+     "texte": "Mach 1,4",
+     "juste": false,
+     "pourquoi": "C’est celle du Mirage 2000D, à souris fixes.",
+     "piege": "confusion-2000d-5f"
+    },
+    {
+     "texte": "Mach 2,5",
+     "juste": false,
+     "pourquoi": "Aucun avion en service dans l’AAE n’atteint Mach 2,5."
+    }
+   ],
+   "explication": "Trio à retenir : 2000-5F Mach 2,2 ; Rafale Mach 1,8 ; 2000D Mach 1,4.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-aae-mirage-2000d"
+   ],
+   "termes": [
+    "mach",
+    "souris"
+   ],
+   "id": "hg-ch-mach-2000d",
+   "format": "nombre",
+   "competence": "hangar-chiffres",
+   "niveau": 2,
+   "tempsCible": 10,
+   "enonce": "Vitesse maximale officielle du Mirage 2000D, en Mach ?",
+   "reponse": 1.4,
+   "unite": "Mach",
+   "tolerance": 0,
+   "explication": "Mach 1,4 : ses souris d’entrée d’air sont fixes.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-aae-rafale-f4",
+    "hg-dassault-rafale-concevoir",
+    "hg-safran-m88-trex"
+   ],
+   "termes": [
+    "poussee",
+    "postcombustion"
+   ],
+   "id": "hg-ch-poussee-rafale",
+   "format": "qcm",
+   "competence": "hangar-chiffres",
+   "niveau": 2,
+   "tempsCible": 10,
+   "enonce": "Poussée maximale d’un Rafale (les deux moteurs, avec postcombustion) ?",
+   "choix": [
+    {
+     "texte": "2 × 7,5 t",
+     "juste": true,
+     "pourquoi": "Deux M88, 7,5 t chacun avec PC (5 t à sec)."
+    },
+    {
+     "texte": "2 × 5 t",
+     "juste": false,
+     "pourquoi": "5 t, c’est la poussée **à sec** d’un M88, sans postcombustion.",
+     "piege": "sec-ou-pc"
+    },
+    {
+     "texte": "1 × 9,7 t",
+     "juste": false,
+     "pourquoi": "C’est le M53-P2 unique du Mirage 2000.",
+     "piege": "confusion-rafale-mirage"
+    },
+    {
+     "texte": "2 × 9 t",
+     "juste": false,
+     "pourquoi": "9 t est la cible du futur M88 T-REX pour le standard F5, pas le moteur actuel.",
+     "piege": "futur-pour-present"
+    }
+   ],
+   "explication": "Poussée à sec ≠ poussée avec postcombustion : vérifie toujours laquelle on te demande.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-dga-2000d-rmv-2026"
+   ],
+   "termes": [
+    "rmv"
+   ],
+   "id": "hg-ch-effectif-2000d",
+   "format": "nombre",
+   "competence": "hangar-chiffres",
+   "niveau": 3,
+   "tempsCible": 12,
+   "enonce": "Combien de Mirage 2000D rénovés à mi-vie la DGA a-t-elle livrés à l’AAE (programme terminé le 16 juin 2026) ?",
+   "reponse": 50,
+   "unite": "avions",
+   "tolerance": 0,
+   "explication": "50 avions de l’AAE (plus 2 avions d’essais de la DGA). Le 50e a été livré le 16 juin 2026.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-chiffres-cles-2026",
+    "hg-dassault-rafale-france"
+   ],
+   "termes": [],
+   "id": "hg-ch-effectif-rafale",
+   "format": "qcm",
+   "competence": "hangar-chiffres",
+   "niveau": 3,
+   "tempsCible": 12,
+   "enonce": "Combien de Rafale (toutes versions) l'AAE comptait-elle au 31 décembre 2025, selon le ministère ?",
+   "choix": [
+    {
+     "texte": "112",
+     "juste": true,
+     "pourquoi": "Chiffres clés de la Défense 2026 : 112 Rafale, toutes versions."
+    },
+    {
+     "texte": "234",
+     "juste": false,
+     "pourquoi": "234, c’est le total **commandé** pour l’AAE **et** la Marine, selon Dassault.",
+     "piege": "commande-vs-parc"
+    },
+    {
+     "texte": "50",
+     "juste": false,
+     "pourquoi": "C’est le nombre de Mirage 2000D."
+    },
+    {
+     "texte": "184",
+     "juste": false,
+     "pourquoi": "184, c'est le total des avions de combat de l'AAE (Rafale + 2000D + 2000-5F).",
+     "piege": "total-vs-type"
+    }
+   ],
+   "explication": "Parc en service ≠ avions commandés. Cite toujours la date : « au 31/12/2025 ».",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-aae-mirage-2000d",
+    "hg-aae-mirage-2000-5f",
+    "hg-dassault-dp-2023"
+   ],
+   "termes": [],
+   "id": "hg-ch-mise-en-service",
+   "format": "association",
+   "competence": "hangar-chiffres",
+   "niveau": 3,
+   "tempsCible": 25,
+   "enonce": "Associe chaque appareil à son année de mise en service.",
+   "paires": [
+    [
+     "Mirage 2000D",
+     "1993"
+    ],
+    [
+     "Mirage 2000-5F",
+     "1999"
+    ],
+    [
+     "Rafale (standard F2, AAE)",
+     "2006"
+    ]
+   ],
+   "explication": "Repère chronologique : 2000D (1993), 2000-5F (1999), Rafale dans l’AAE (2006).",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [
+    {
+     "image": {
+      "fichier": "assets/appareils/mirage-2000d.webp",
+      "alt": "Mirage 2000D de la 3e escadre au décollage, vu de profil, nez à droite, détouré.",
+      "legende": "Mirage 2000D 133-XZ au décollage, Salon-de-Provence, mai 2013. Détourage et étalonnage pour l'appli.",
+      "auteur": "Laurent Errera",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Dassault_Mirage_2000D_Arm%C3%A9e_de_lAir_(FAF)_685_133-XZ_-_MSN_559_(9686851929).jpg",
+      "largeur": 1179,
+      "hauteur": 354
+     },
+     "appareil": "mirage-2000d"
+    },
+    {
+     "image": {
+      "fichier": "assets/appareils/mirage-2000-5f.webp",
+      "alt": "Mirage 2000-5F en virage, postcombustion allumée, vu de dessous, nez à droite, détouré.",
+      "legende": "Mirage 2000-5F 2-FM en virage, postcombustion allumée, mars 2004. Détourage et étalonnage pour l'appli.",
+      "auteur": "Konstantin von Wedelstaedt",
+      "licence": "GFDL 1.2",
+      "url": "https://commons.wikimedia.org/wiki/File:Dassault_Mirage_2000-5F,_France_-_Air_Force_AN0536300.jpg",
+      "largeur": 792,
+      "hauteur": 309
+     },
+     "appareil": "mirage-2000-5f"
+    }
+   ],
+   "pieges": [],
+   "sources": [
+    "hg-aviatechno-m2000",
+    "hg-wiki-souris",
+    "hg-aae-mirage-2000d",
+    "hg-aae-mirage-2000-5f"
+   ],
+   "termes": [
+    "souris",
+    "onde-de-choc"
+   ],
+   "id": "hg-diff-souris-pourquoi",
+   "format": "qcm",
+   "competence": "hangar-differences",
+   "niveau": 3,
+   "tempsCible": 20,
+   "enonce": "Le 2000D et le 2000-5F ont le même réacteur M53-P2. Pourquoi le 2000D est-il limité à Mach 1,4 et le 2000-5F monte-t-il à Mach 2,2 ?",
+   "choix": [
+    {
+     "texte": "Ses souris d'entrée d'air sont fixes",
+     "juste": true,
+     "pourquoi": "Sans souris mobile, l'entrée d'air ne peut pas placer les ondes de choc au-delà d'environ Mach 1,5."
+    },
+    {
+     "texte": "Son moteur est bridé",
+     "juste": false,
+     "pourquoi": "Même moteur, M53-P2 : la différence ne vient pas de la poussée.",
+     "piege": "cause-moteur"
+    },
+    {
+     "texte": "La place arrière crée trop de traînée",
+     "juste": false,
+     "pourquoi": "Le 2000B est biplace aussi et il est donné pour Mach 2,2.",
+     "piege": "cause-biplace"
+    },
+    {
+     "texte": "Il est trop lourd",
+     "juste": false,
+     "pourquoi": "Sa masse maximale est de 16,5 t ; la limite de vitesse vient de l'entrée d'air, pas du poids."
+    }
+   ],
+   "explication": "Au-delà d'environ Mach 1,5, la [[souris]] doit bouger pour garder les [[onde-de-choc|ondes de choc]] au bon endroit. Fixe sur le 2000D, mobile sur le 2000-5F.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "secondaire"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-aae-mirage-2000-5f",
+    "hg-aae-mirage-2000d",
+    "hg-dga-2000d-rmv-2026"
+   ],
+   "termes": [],
+   "id": "hg-diff-canons",
+   "format": "vrai-faux",
+   "competence": "hangar-differences",
+   "niveau": 3,
+   "tempsCible": 12,
+   "enonce": "Le Mirage 2000D a deux canons de 30 mm internes, comme le 2000-5F.",
+   "reponse": false,
+   "justification": "Faux. Seul le 2000-5F monoplace a deux canons internes. Le 2000D a reçu une **nacelle** canon de 30 mm avec sa rénovation à mi-vie.",
+   "explication": "Monoplace de défense aérienne : canons internes. Biplace d’attaque : nacelle canon (RMV).",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [
+    "transposition-mirage"
+   ],
+   "sources": [
+    "hg-dassault-rafale-adapter"
+   ],
+   "termes": [],
+   "id": "hg-diff-rafale-b-canon",
+   "format": "vrai-faux",
+   "competence": "hangar-differences",
+   "niveau": 2,
+   "tempsCible": 10,
+   "enonce": "Le Rafale B, biplace, n’a pas de canon.",
+   "reponse": false,
+   "justification": "Faux : Dassault précise que le canon 30M791 est disponible sur le monoplace **et** sur le biplace.",
+   "explication": "Ne transpose pas le cas des Mirage au Rafale : le B et le C partagent le même système d'armes.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-aae-mirage-2000d",
+    "hg-aae-guepe-2026",
+    "hg-aae-dissuasion",
+    "hg-aae-mirage-2000-5f"
+   ],
+   "termes": [],
+   "id": "hg-diff-missions-multi",
+   "format": "multi",
+   "competence": "hangar-differences",
+   "niveau": 2,
+   "tempsCible": 20,
+   "enonce": "Coche les missions du Mirage 2000D.",
+   "choix": [
+    {
+     "texte": "Appui aérien rapproché",
+     "juste": true,
+     "pourquoi": "Oui : il est devenu expert du CAS."
+    },
+    {
+     "texte": "Renseignement d'origine électromagnétique",
+     "juste": true,
+     "pourquoi": "Oui : nacelle ASTAC, et système GUEPE depuis la RMV."
+    },
+    {
+     "texte": "Frappe dans la profondeur",
+     "juste": true,
+     "pourquoi": "Oui : SCALP notamment."
+    },
+    {
+     "texte": "Police du ciel",
+     "juste": false,
+     "pourquoi": "C'est la mission du 2000-5F et du Rafale, pas celle du 2000D.",
+     "piege": "confusion-2000d-5f"
+    },
+    {
+     "texte": "Dissuasion nucléaire",
+     "juste": false,
+     "pourquoi": "La dissuasion aéroportée repose sur le triptyque Rafale / Phénix / ASMP-A."
+    }
+   ],
+   "explication": "Le 2000D est un avion d’attaque conventionnelle ; le 2000-5F défend l’espace aérien.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [
+    "souris-trou-d-air"
+   ],
+   "sources": [
+    "hg-wiki-souris",
+    "hg-aviatechno-m2000"
+   ],
+   "termes": [
+    "souris",
+    "onde-de-choc"
+   ],
+   "id": "hg-tech-souris-erreur",
+   "format": "erreur",
+   "competence": "hangar-technique",
+   "niveau": 3,
+   "tempsCible": 20,
+   "enonce": "Une phrase contient une erreur. Touche-la.",
+   "segments": [
+    "La souris est un demi-cône placé dans l'entrée d'air ;",
+    "elle sert à casser le trou d'air qui se forme à haute vitesse ;",
+    "elle est mobile sur le 2000-5F et fixe sur le 2000D."
+   ],
+   "fautif": 1,
+   "correction": "Elle sert à placer les ondes de choc à l'entrée d'air pour ralentir l'air supersonique avant le compresseur.",
+   "explication": "L'idée du « trou d'air » est une idée reçue. Le vrai rôle : positionner les [[onde-de-choc|ondes de choc]].",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "secondaire"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-dassault-rafale-concevoir"
+   ],
+   "termes": [
+    "postcombustion"
+   ],
+   "id": "hg-tech-pc",
+   "format": "qcm",
+   "competence": "hangar-technique",
+   "niveau": 2,
+   "tempsCible": 15,
+   "enonce": "Que fait la postcombustion ?",
+   "choix": [
+    {
+     "texte": "Elle brûle du carburant en plus derrière la turbine pour augmenter la poussée",
+     "juste": true,
+     "pourquoi": "Les gaz contiennent encore de l'oxygène : on y réinjecte du carburant."
+    },
+    {
+     "texte": "Elle refroidit le moteur à pleine puissance",
+     "juste": false,
+     "pourquoi": "C'est l'inverse : elle produit une flamme très chaude dans la tuyère."
+    },
+    {
+     "texte": "Elle réduit la consommation en croisière",
+     "juste": false,
+     "pourquoi": "Elle consomme énormément : on ne l’utilise que pour de courtes phases.",
+     "piege": "pc-economique"
+    },
+    {
+     "texte": "Elle ralentit l'air avant le compresseur",
+     "juste": false,
+     "pourquoi": "C'est le rôle de l'entrée d'air et de la souris.",
+     "piege": "confusion-entree-pc"
+    }
+   ],
+   "explication": "Repère : M88 du Rafale, 5 t à sec, 7,5 t avec PC.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-dassault-rafale-detecter"
+   ],
+   "termes": [
+    "radar-aesa"
+   ],
+   "id": "hg-tech-aesa",
+   "format": "vrai-faux",
+   "competence": "hangar-technique",
+   "niveau": 2,
+   "tempsCible": 12,
+   "enonce": "L'antenne du radar RBE2 AESA du Rafale pivote mécaniquement pour balayer le ciel.",
+   "reponse": false,
+   "justification": "Faux : l'antenne active est fixe ; le faisceau est orienté électroniquement, ce qui permet de suivre de nombreuses cibles très vite.",
+   "explication": "AESA = antenne active à balayage électronique.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-mbda-meteor"
+   ],
+   "termes": [
+    "meteor",
+    "bvr"
+   ],
+   "id": "hg-tech-meteor",
+   "format": "qcm",
+   "competence": "hangar-technique",
+   "niveau": 4,
+   "tempsCible": 20,
+   "enonce": "Qu'est-ce qui donne au Meteor une très grande « no escape zone » ?",
+   "choix": [
+    {
+     "texte": "Son statoréacteur qui pousse jusqu'à l'interception",
+     "juste": true,
+     "pourquoi": "Il ne plane pas en fin de course : il garde de l’énergie pour suivre une cible qui manœuvre."
+    },
+    {
+     "texte": "Sa tête infrarouge",
+     "juste": false,
+     "pourquoi": "Le Meteor a une tête radar active, pas infrarouge.",
+     "piege": "confusion-guidage"
+    },
+    {
+     "texte": "Le fait qu'il soit tiré à vue",
+     "juste": false,
+     "pourquoi": "C'est un missile au-delà de la portée visuelle (BVR)."
+    },
+    {
+     "texte": "Sa charge nucléaire",
+     "juste": false,
+     "pourquoi": "Le missile nucléaire aéroporté français est l'ASMP-A, pas le Meteor."
+    }
+   ],
+   "explication": "« No escape zone » : zone où la cible ne peut plus échapper au missile une fois tiré.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-dassault-dp-2023",
+    "hg-dassault-rafale-evoluer",
+    "hg-aae-rafale-f4"
+   ],
+   "termes": [
+    "standard"
+   ],
+   "id": "hg-tech-ordre-standards",
+   "format": "ordre",
+   "competence": "hangar-technique",
+   "niveau": 3,
+   "tempsCible": 25,
+   "enonce": "Remets les standards du Rafale dans l’ordre chronologique.",
+   "ordre": [
+    "F1 : air-air seulement (2004, Marine)",
+    "F2 : air-air et air-sol (2006)",
+    "F3 : dissuasion et reconnaissance (2008)",
+    "F4.1 : viseur de casque Scorpion (qualifié en 2023)",
+    "F5 : avec un drone de combat (prochaine décennie)"
+   ],
+   "explication": "Chaque standard ajoute des capacités sans changer d’avion : c’est la logique « par standards successifs ».",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-nasa-mach"
+   ],
+   "termes": [
+    "mach",
+    "onde-de-choc"
+   ],
+   "id": "hg-tech-trous-mach",
+   "format": "trous",
+   "competence": "hangar-technique",
+   "niveau": 2,
+   "tempsCible": 20,
+   "enonce": "Complète.",
+   "texte": "Mach 1 correspond à la vitesse du {{1}}. Au-delà, l'avion est {{2}} et des {{3}} se forment.",
+   "trous": [
+    {
+     "acceptees": [
+      "son"
+     ],
+     "choix": [
+      "son",
+      "vent",
+      "moteur"
+     ]
+    },
+    {
+     "acceptees": [
+      "supersonique"
+     ],
+     "choix": [
+      "subsonique",
+      "supersonique",
+      "transsonique"
+     ],
+     "piege": "regimes-mach"
+    },
+    {
+     "acceptees": [
+      "ondes de choc"
+     ],
+     "choix": [
+      "ondes de choc",
+      "trous d’air",
+      "tourbillons"
+     ]
+    }
+   ],
+   "explication": "Le nombre de Mach compare la vitesse de l’avion à celle du son dans l’air qui l’entoure.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-017",
+    "EOPN-019"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-aae-mirage-2000d",
+    "hg-dga-2000d-rmv-2026"
+   ],
+   "termes": [
+    "nosa",
+    "rmv"
+   ],
+   "id": "hg-oral-2000d",
+   "format": "oral",
+   "competence": "hangar-oral",
+   "niveau": 3,
+   "tempsCible": 120,
+   "preparationS": 45,
+   "paroleS": 60,
+   "enonce": "Le jury : « Présentez-moi le Mirage 2000D en une minute. »",
+   "criteres": [
+    "Mission claire dès la première phrase",
+    "Deux ou trois faits exacts et datés",
+    "Une différence avec un autre appareil, expliquée",
+    "Pas de chiffre approximatif ni inventé",
+    "Lien avec le métier de pilote ou de navigateur"
+   ],
+   "attendus": [
+    "Biplace d'attaque au sol, pilote et navigateur officier systèmes d'armes, 3e escadre de chasse à Nancy-Ochey",
+    "En service depuis 1993, de toutes les opérations françaises depuis 1995",
+    "Rénovation à mi-vie terminée en juin 2026 : nacelle canon, MICA IR, système ouvert",
+    "Différence avec le 2000-5F : air-sol contre défense aérienne, Mach 1,4 contre 2,2 (souris fixes)"
+   ],
+   "explication": "Un jury retient la précision et la capacité à expliquer, pas la quantité de chiffres. Mieux vaut trois faits sûrs qu'un catalogue.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-017",
+    "EOPN-019"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-dassault-rafale-adapter",
+    "hg-dassault-rafale-synthetiser",
+    "hg-aae-rafale-f4"
+   ],
+   "termes": [
+    "standard"
+   ],
+   "id": "hg-oral-rafale",
+   "format": "oral",
+   "competence": "hangar-oral",
+   "niveau": 4,
+   "tempsCible": 150,
+   "preparationS": 60,
+   "paroleS": 90,
+   "enonce": "Le jury : « Pourquoi dit-on que le Rafale est omnirôle ? Donnez un exemple concret. »",
+   "criteres": [
+    "Définition juste du mot omnirôle",
+    "Exemple de mission mêlant air-air et air-sol",
+    "Capteurs ou armements cités correctement",
+    "Évolution par standards mentionnée"
+   ],
+   "attendus": [
+    "Même avion, même mission : combat aérien et frappe au sol",
+    "Exemple : Meteor et MICA pour se défendre, SCALP ou AASM pour frapper",
+    "Fusion de données (radar AESA, OSF, SPECTRA)",
+    "Standards F1 à F4, F5 à venir"
+   ],
+   "explication": "« Omnirôle » ne veut pas seulement dire « fait tout » : c'est faire plusieurs types de mission **dans la même sortie**.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  }
+ ]
+}

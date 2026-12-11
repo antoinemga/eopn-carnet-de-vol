@@ -1,0 +1,323 @@
+{
+ "contenu": "eopn-contenu/1",
+ "sources": [
+  {
+   "id": "hg-aae-rafale-f4",
+   "titre": "Rafale F4",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace",
+   "url": "https://www.defense.gouv.fr/air/nos-aeronefs/nos-avions/rafale-f4",
+   "type": "primaire",
+   "publie": "2023-06-13",
+   "consulte": "2026-12-11",
+   "note": "Rubriques Description, Atouts, Caractéristiques"
+  },
+  {
+   "id": "hg-aae-mirage-2000d",
+   "titre": "Mirage 2000 D",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace",
+   "url": "https://www.defense.gouv.fr/air/nos-aeronefs/nos-avions/mirage-2000",
+   "type": "primaire",
+   "publie": "2023-06-13",
+   "consulte": "2026-12-11",
+   "note": "Page mise en ligne en 2023 ; la mention de Barkhane est datée"
+  },
+  {
+   "id": "hg-aae-mirage-2000-5f",
+   "titre": "Mirage 2000-5F",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace",
+   "url": "https://www.defense.gouv.fr/air/nos-aeronefs/nos-avions/mirage-2000-5f",
+   "type": "primaire",
+   "publie": null,
+   "consulte": "2026-12-11",
+   "note": "Texte postérieur à fin 2023 (mention de l’opération Aspides)"
+  },
+  {
+   "id": "hg-aae-dissuasion",
+   "titre": "Dissuasion",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace",
+   "url": "https://www.defense.gouv.fr/air/nos-missions/dissuasion",
+   "type": "primaire",
+   "publie": null,
+   "consulte": "2026-12-11"
+  },
+  {
+   "id": "hg-aae-guepe-2026",
+   "titre": "Système GUEPE : « game changer » pour le renseignement électromagnétique",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace",
+   "url": "https://www.defense.gouv.fr/air/actualites/systeme-guepe-game-changer-renseignement-electromagnetique",
+   "type": "primaire",
+   "publie": "2026-12-09",
+   "consulte": "2026-12-11"
+  },
+  {
+   "id": "hg-dga-2000d-rmv-2026",
+   "titre": "La DGA livre à l'armée de l'air et de l'espace le dernier avion Mirage 2000D rénové à mi-vie",
+   "editeur": "Ministère des Armées, Direction générale de l'armement",
+   "url": "https://www.defense.gouv.fr/dga/actualites/dga-livre-larmee-lair-lespace-dernier-avion-mirage-2000d-renove-mi-vie",
+   "type": "primaire",
+   "publie": "2026-07-01",
+   "consulte": "2026-12-11"
+  },
+  {
+   "id": "hg-sirpa-2000d-2019",
+   "titre": "Fiche technique Mirage 2000D",
+   "editeur": "Ministère des Armées, Sirpa Air",
+   "url": "https://archives.defense.gouv.fr/content/download/559579/9683699/fiche_technique_Mirage_2000D_BD.pdf",
+   "type": "primaire",
+   "publie": "2019-06-01",
+   "consulte": "2026-12-11",
+   "note": "Fiche de juin 2019, en partie dépassée (effectifs, opérations)"
+  },
+  {
+   "id": "hg-chiffres-cles-2026",
+   "titre": "Les chiffres clés de la Défense 2026",
+   "editeur": "Ministère des Armées",
+   "url": "https://www.union-ihedn.org/wp-content/uploads/2026/09/20260902-chiffres-cles-de-la-defense-2026.pdf",
+   "type": "primaire",
+   "publie": "2026-09-02",
+   "consulte": "2026-12-11",
+   "note": "Copie du document ministériel hébergée par l'Union-IHEDN ; parc de l'AAE au 31/12/2025"
+  },
+  {
+   "id": "hg-lecornu-fas-2024",
+   "titre": "Discours de Sébastien Lecornu aux Forces aériennes stratégiques, 8 octobre 2024",
+   "editeur": "Vie-publique.fr (Direction de l’information légale et administrative)",
+   "url": "https://www.vie-publique.fr/discours/295687-sebastien-lecornu-08102024-forces-aeriennes-strategiques",
+   "type": "primaire",
+   "publie": "2024-10-08",
+   "consulte": "2026-12-11"
+  },
+  {
+   "id": "hg-dassault-rafale-carac",
+   "titre": "Rafale : caractéristiques et performances",
+   "editeur": "Dassault Aviation",
+   "url": "https://www.dassault-aviation.com/fr/defense/rafale/caracteristiques-et-performances/",
+   "type": "primaire",
+   "publie": null,
+   "consulte": "2026-12-11"
+  },
+  {
+   "id": "hg-dassault-rafale-concevoir",
+   "titre": "Rafale : concevoir et optimiser",
+   "editeur": "Dassault Aviation",
+   "url": "https://www.dassault-aviation.com/fr/defense/rafale/concevoir-et-optimiser/",
+   "type": "primaire",
+   "publie": null,
+   "consulte": "2026-12-11"
+  },
+  {
+   "id": "hg-dassault-rafale-detecter",
+   "titre": "Rafale : détecter et poursuivre",
+   "editeur": "Dassault Aviation",
+   "url": "https://www.dassault-aviation.com/fr/defense/rafale/detecter-et-poursuivre/",
+   "type": "primaire",
+   "publie": null,
+   "consulte": "2026-12-11"
+  },
+  {
+   "id": "hg-dassault-rafale-synthetiser",
+   "titre": "Rafale : synthétiser et faciliter",
+   "editeur": "Dassault Aviation",
+   "url": "https://www.dassault-aviation.com/fr/defense/rafale/synthetiser-et-faciliter/",
+   "type": "primaire",
+   "publie": null,
+   "consulte": "2026-12-11"
+  },
+  {
+   "id": "hg-dassault-rafale-adapter",
+   "titre": "Rafale : s’adapter et délivrer",
+   "editeur": "Dassault Aviation",
+   "url": "https://www.dassault-aviation.com/fr/defense/rafale/adapter-et-delivrer/",
+   "type": "primaire",
+   "publie": null,
+   "consulte": "2026-12-11"
+  },
+  {
+   "id": "hg-dassault-rafale-evoluer",
+   "titre": "Rafale : évoluer et innover",
+   "editeur": "Dassault Aviation",
+   "url": "https://www.dassault-aviation.com/fr/defense/rafale/evoluer-et-innover/",
+   "type": "primaire",
+   "publie": null,
+   "consulte": "2026-12-11"
+  },
+  {
+   "id": "hg-dassault-rafale-france",
+   "titre": "Le Rafale dans l'Armée de l'air et de l'espace et dans la Marine nationale",
+   "editeur": "Dassault Aviation",
+   "url": "https://www.dassault-aviation.com/fr/defense/rafale/le-rafale-dans-larmee-de-lair-et-de-lespace-et-dans-la-marine-nationale/",
+   "type": "primaire",
+   "publie": null,
+   "consulte": "2026-12-11"
+  },
+  {
+   "id": "hg-dassault-dp-2023",
+   "titre": "Rafale, dossier de presse, Le Bourget, juin 2023",
+   "editeur": "Dassault Aviation",
+   "url": "https://www.dassault-aviation.com/wp-content/blogs.dir/1/files/2023/06/RAFALE-Dossier-de-Presse-Juin-2023-Le-Bourget.pdf",
+   "type": "primaire",
+   "publie": "2023-06-01",
+   "consulte": "2026-12-11",
+   "note": "Section IX (caractéristiques) et annexe (standards, commandes)"
+  },
+  {
+   "id": "hg-dassault-mirage-2000",
+   "titre": "Mirage 2000 (support client, avions opérationnels)",
+   "editeur": "Dassault Aviation",
+   "url": "https://www.dassault-aviation.com/en/defense/customer-support/operational-aircraft/mirage-2000/",
+   "type": "primaire",
+   "publie": null,
+   "consulte": "2026-12-11",
+   "note": "Page en anglais, données génériques de la famille Mirage 2000"
+  },
+  {
+   "id": "hg-dassault-frise",
+   "titre": "L’aventure Dassault : la frise historique (période « Un socle pour le futur »)",
+   "editeur": "Dassault Aviation",
+   "url": "https://timeline.dassault-aviation.com/fr/un-socle-pour-le-futur/",
+   "type": "primaire",
+   "publie": null,
+   "consulte": "2026-12-11"
+  },
+  {
+   "id": "hg-safran-m88",
+   "titre": "Moteur M88 pour avions de combat",
+   "editeur": "Safran",
+   "url": "https://www.safran-group.com/fr/produits-services/m88-performances-fiabilite-operation",
+   "type": "primaire",
+   "publie": null,
+   "consulte": "2026-12-11"
+  },
+  {
+   "id": "hg-safran-m88-trex",
+   "titre": "Safran unveils higher-thrust version of M88 for future Rafale upgrades",
+   "editeur": "Safran",
+   "url": "https://www.safran-group.com/pressroom/safran-unveils-higher-thrust-version-m88-future-rafale-upgrades-2025-06-17",
+   "type": "primaire",
+   "publie": "2025-06-17",
+   "consulte": "2026-12-11"
+  },
+  {
+   "id": "hg-mbda-meteor",
+   "titre": "METEOR",
+   "editeur": "MBDA",
+   "url": "https://www.mbda-systems.com/product/meteor/",
+   "type": "primaire",
+   "publie": null,
+   "consulte": "2026-12-11"
+  },
+  {
+   "id": "hg-nasa-mach",
+   "titre": "Mach Number",
+   "editeur": "NASA Glenn Research Center",
+   "url": "https://www.grc.nasa.gov/www/k-12/airplane/mach.html",
+   "type": "primaire",
+   "publie": null,
+   "consulte": "2026-12-11",
+   "note": "Page pédagogique"
+  },
+  {
+   "id": "hg-nasa-inlet",
+   "titre": "Inlet Performance",
+   "editeur": "NASA Glenn Research Center",
+   "url": "https://www.grc.nasa.gov/www/k-12/airplane/inleth.html",
+   "type": "primaire",
+   "publie": null,
+   "consulte": "2026-12-11",
+   "note": "Page pédagogique"
+  },
+  {
+   "id": "hg-aviatechno-m2000",
+   "titre": "Dassault Mirage 2000 (guide d’identification)",
+   "editeur": "Aviatechno (FAQ fr.rec.aviation)",
+   "url": "https://faq-fra.aviatechno.net/guide/m2000.php",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-11",
+   "note": "Cite World Air Power Journal n° 37 et O. Kleine / Dassault Aviation, « Mirage 2000 », Lavauzelle, 1992"
+  },
+  {
+   "id": "hg-wiki-souris",
+   "titre": "Souris (aéronautique)",
+   "editeur": "Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Souris_(a%C3%A9ronautique)",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-11"
+  },
+  {
+   "id": "hg-wiki-m88",
+   "titre": "Snecma M88",
+   "editeur": "Wikipedia (en)",
+   "url": "https://en.wikipedia.org/wiki/Snecma_M88",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-11",
+   "note": "Fiche technique attribuée aux données Safran Aircraft Engines (2025)"
+  },
+  {
+   "id": "hg-wiki-m53",
+   "titre": "Snecma M53",
+   "editeur": "Wikipedia (en)",
+   "url": "https://en.wikipedia.org/wiki/Snecma_M53",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-11"
+  },
+  {
+   "id": "hg-wiki-2000n-2000d",
+   "titre": "Dassault Mirage 2000N/2000D",
+   "editeur": "Wikipedia (en)",
+   "url": "https://en.wikipedia.org/wiki/Dassault_Mirage_2000N/2000D",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-11",
+   "note": "Dates de premier vol marquées « citation needed » sur la page"
+  },
+  {
+   "id": "hg-scramble-2000c-2022",
+   "titre": "French Air and Space Force retired Mirage 2000C",
+   "editeur": "Scramble (Dutch Aviation Society)",
+   "url": "https://scramble.nl/military-news/french-air-and-space-force-retired-mirage-2000c",
+   "type": "secondaire",
+   "publie": "2022-06-23",
+   "consulte": "2026-12-11"
+  },
+  {
+   "id": "hg-traditions-2000b",
+   "titre": "Fiche Mirage 2000 B",
+   "editeur": "Traditions-air.fr",
+   "url": "https://www.traditions-air.fr/texte/documents_pdf/CP_Mirage2000B.pdf",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-11"
+  },
+  {
+   "id": "hg-opex360-c130h-2025",
+   "titre": "L'armée de l'Air va retirer ses avions C-130H Hercules du service",
+   "editeur": "Zone Militaire (opex360.com)",
+   "url": "https://www.opex360.com/2025/10/27/larmee-de-lair-va-retirer-ses-avions-c-130h-hercules-du-service-faute-de-pouvoir-assurer-leur-entretien/",
+   "type": "secondaire",
+   "publie": "2025-10-27",
+   "consulte": "2026-12-11"
+  },
+  {
+   "id": "hg-ain-pc7mkx-2026",
+   "titre": "French Air Force PC-7 MKX makes first flight",
+   "editeur": "AIN Online",
+   "url": "https://www.ainonline.com/aviation-news/defense/2026-10-15/french-air-force-pc-7-mkx-makes-first-flight",
+   "type": "secondaire",
+   "publie": "2026-10-15",
+   "consulte": "2026-12-11"
+  },
+  {
+   "id": "hg-aviationnews-puma-guyane-2026",
+   "titre": "French Air Force Retires Legendary Puma Helicopter in French Guiana After 47 Years of Service",
+   "editeur": "Aviation News (aviationnews.eu)",
+   "url": "https://aviationnews.eu/news/2026/08/french-air-force-retires-legendary-puma-helicopter-in-french-guiana-after-47-years-of-service/",
+   "type": "secondaire",
+   "publie": "2026-08-13",
+   "consulte": "2026-12-11"
+  }
+ ]
+}

@@ -1,0 +1,221 @@
+{
+ "contenu": "eopn-contenu/1",
+ "id": "hg-lecon-souris",
+ "titre": "Pourquoi le 2000D ne dépasse pas Mach 1,4",
+ "domaine": "hangar",
+ "eopn": [
+  "EOPN-020",
+  "EOPN-017"
+ ],
+ "niveau": 2,
+ "dureeMin": 7,
+ "objectifs": [
+  "Expliquer ce qu'est une onde de choc et le nombre de Mach",
+  "Dire à quoi sert la souris d'entrée d'air",
+  "Expliquer la différence de vitesse entre 2000D et 2000-5F"
+ ],
+ "etapes": [
+  {
+   "type": "predis",
+   "question": "Le Mirage 2000D et le Mirage 2000-5F ont exactement le même réacteur, le M53-P2. Pourtant le 2000D plafonne à Mach 1,4 et le 2000-5F monte à Mach 2,2. Selon toi, pourquoi ?",
+   "choix": [
+    "Le moteur du 2000D est bridé",
+    "La place arrière freine le 2000D",
+    "L'entrée d'air n'est pas la même",
+    "Le 2000D est trop lourd"
+   ],
+   "revelation": "C'est l'**entrée d'air**. Celle du 2000-5F a une [[souris]] mobile ; celle du 2000D une souris fixe. Voyons pourquoi ça change tout.",
+   "sources": [
+    "hg-aviatechno-m2000",
+    "hg-aae-mirage-2000d",
+    "hg-aae-mirage-2000-5f"
+   ]
+  },
+  {
+   "type": "texte",
+   "texte": "Un réacteur ne sait pas avaler de l'air supersonique : avant le compresseur, l'air doit être ralenti **sous Mach 1**. À vitesse supersonique, l'entrée d'air fait ce travail grâce à des [[onde-de-choc|ondes de choc]] : à chaque onde, l'air ralentit brutalement.",
+   "sources": [
+    "hg-nasa-inlet",
+    "hg-nasa-mach"
+   ]
+  },
+  {
+   "type": "image",
+   "image": {
+    "fichier": "assets/appareils/mirage-2000b.webp",
+    "alt": "Mirage 2000B biplace au roulage, vu de profil, nez à gauche, détouré.",
+    "legende": "Mirage 2000B 115-KS, juillet 2010. Détourage et étalonnage pour l'appli.",
+    "auteur": "Aldo Bidini",
+    "licence": "GFDL 1.2",
+    "url": "https://commons.wikimedia.org/wiki/File:Dassault_Mirage_2000B,_France_-_Air_Force_JP6906690.jpg",
+    "largeur": 949,
+    "hauteur": 296
+   },
+   "reperes": [
+    {
+     "id": "souris",
+     "nom": "Souris d’entrée d’air",
+     "x": 0.355,
+     "y": 0.39,
+     "court": "Le demi-cône, bien visible.",
+     "explication": "Le demi-cône au centre de l'[[entree-d-air|entrée d'air]] est la [[souris]]. Elle place les [[onde-de-choc|ondes de choc]] à haute vitesse.",
+     "termes": [
+      "souris",
+      "onde-de-choc"
+     ],
+     "sources": [
+      "hg-wiki-souris",
+      "hg-aviatechno-m2000"
+     ]
+    }
+   ],
+   "sources": [
+    "hg-wiki-souris"
+   ]
+  },
+  {
+   "type": "texte",
+   "texte": "La [[souris]], c'est ce demi-cône au centre de l'entrée d'air. Quand la vitesse change, les ondes de choc se déplacent. Une souris **mobile** avance ou recule pour les garder au bon endroit : l'air arrive ralenti et stable, même à Mach 2,2. Ce réglage devient nécessaire au-delà d'environ Mach 1,5.",
+   "sources": [
+    "hg-wiki-souris"
+   ]
+  },
+  {
+   "type": "widget",
+   "widget": "entree-air-mach",
+   "consigne": "Fais monter la vitesse de Mach 0,8 à Mach 2,2. Avec la souris fixe, regarde l’onde de choc sortir de l’entrée d’air ; avec la souris mobile, recule le cône pour la garder en place.",
+   "params": {
+    "description": "Widget à créer par le fil Plateforme : coupe schématique d'une entrée d'air de Mirage, curseur de Mach (0,8 à 2,2), bascule « souris fixe / mobile », onde de choc oblique qui se déplace avec le Mach, cône déplaçable à la main en mode mobile, jauge « efficacité de l'entrée d'air » qualitative (bonne / dégradée), sans valeurs chiffrées inventées.",
+    "machMin": 0.8,
+    "machMax": 2.2,
+    "seuilReglage": 1.5
+   },
+   "sources": [
+    "hg-wiki-souris",
+    "hg-nasa-inlet"
+   ]
+  },
+  {
+   "type": "comparaison",
+   "titre": "Trois Mirage, deux entrées d’air",
+   "colonnes": [
+    "Mirage 2000D",
+    "Mirage 2000-5F",
+    "Mirage 2000B"
+   ],
+   "lignes": [
+    {
+     "libelle": "Mission",
+     "cellules": [
+      "Attaque au sol",
+      "Défense aérienne",
+      "Entraînement"
+     ]
+    },
+    {
+     "libelle": "Places",
+     "cellules": [
+      "2",
+      "1",
+      "2"
+     ]
+    },
+    {
+     "libelle": "Souris",
+     "cellules": [
+      "Fixes",
+      "Mobiles",
+      "Mobiles (déduit de Mach 2,2)"
+     ]
+    },
+    {
+     "libelle": "Vitesse maximale",
+     "cellules": [
+      "Mach 1,4",
+      "Mach 2,2",
+      "Mach 2,2"
+     ]
+    },
+    {
+     "libelle": "Canons internes",
+     "cellules": [
+      "Non (nacelle 30 mm depuis la RMV)",
+      "2 × 30 mm",
+      "—"
+     ]
+    }
+   ],
+   "sources": [
+    "hg-aae-mirage-2000d",
+    "hg-aae-mirage-2000-5f",
+    "hg-aviatechno-m2000",
+    "hg-dga-2000d-rmv-2026"
+   ]
+  },
+  {
+   "type": "piege",
+   "texte": "Idée reçue fréquente : « la souris sert à casser le trou d'air qui se forme à haute vitesse ». Non : elle **positionne les ondes de choc** pour ralentir l'air supersonique avant le compresseur. Et « biplace » ne veut pas dire « lent » : le 2000B biplace va à Mach 2,2.",
+   "sources": [
+    "hg-wiki-souris",
+    "hg-aviatechno-m2000"
+   ]
+  },
+  {
+   "type": "check",
+   "item": "hg-diff-souris-pourquoi"
+  },
+  {
+   "type": "check",
+   "item": "hg-tech-souris-erreur"
+  },
+  {
+   "type": "cartes-memoire",
+   "cartes": [
+    {
+     "recto": "Souris",
+     "verso": "Demi-cône d'entrée d'air qui place les ondes de choc. Mobile = Mach 2,2 ; fixe = Mach 1,4."
+    },
+    {
+     "recto": "Mach 1",
+     "verso": "Vitesse du son dans l'air ambiant ; elle baisse quand l'air se refroidit."
+    },
+    {
+     "recto": "Trio des vitesses",
+     "verso": "2000-5F Mach 2,2 · Rafale Mach 1,8 · 2000D Mach 1,4"
+    }
+   ],
+   "sources": [
+    "hg-wiki-souris",
+    "hg-nasa-mach",
+    "hg-aae-mirage-2000-5f",
+    "hg-aae-rafale-f4",
+    "hg-aae-mirage-2000d"
+   ]
+  },
+  {
+   "type": "resume",
+   "points": [
+    "Un réacteur veut de l'air subsonique : l'entrée d'air le ralentit avec des ondes de choc.",
+    "La souris mobile garde les ondes de choc en place au-delà de Mach 1,5 environ.",
+    "2000-5F : souris mobiles, Mach 2,2. 2000D : souris fixes, Mach 1,4. Même moteur."
+   ],
+   "sources": [
+    "hg-wiki-souris",
+    "hg-aae-mirage-2000d",
+    "hg-aae-mirage-2000-5f"
+   ]
+  }
+ ],
+ "competences": [
+  "hangar-technique",
+  "hangar-differences"
+ ],
+ "verifie": {
+  "date": "2026-12-11",
+  "par": "fil Hangar",
+  "pointsOuverts": [
+   "Souris fixes / mobiles : sources secondaires ; chercher une confirmation Dassault ou AAE.",
+   "Widget entree-air-mach à créer côté Plateforme."
+  ]
+ }
+}

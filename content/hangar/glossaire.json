@@ -1,0 +1,391 @@
+{
+ "contenu": "eopn-contenu/1",
+ "termes": [
+  {
+   "id": "mach",
+   "terme": "Nombre de Mach",
+   "definition": "Rapport entre la vitesse de l'avion et la vitesse du son dans l'air qui l'entoure. Mach 1 = vitesse du son ; au-delà de Mach 1, on est **supersonique**. La vitesse du son baisse quand l'air se refroidit, donc Mach 1 ne correspond pas toujours au même nombre de km/h.",
+   "sources": [
+    "hg-nasa-mach"
+   ],
+   "utile": "C'est pourquoi les fiches donnent la vitesse maximale en Mach et pas en km/h : le chiffre en km/h dépend de l'altitude."
+  },
+  {
+   "id": "onde-de-choc",
+   "terme": "Onde de choc",
+   "definition": "Zone très mince où l'air passe brutalement d'une vitesse supersonique à une vitesse plus faible, avec une hausse soudaine de pression et de température. Elle apparaît dès qu'un objet vole au-delà de [[mach|Mach 1]].",
+   "sources": [
+    "hg-nasa-mach",
+    "hg-nasa-inlet"
+   ],
+   "utile": "Un réacteur ne supporte pas de l'air supersonique devant son compresseur : l'entrée d'air utilise des ondes de choc pour le ralentir."
+  },
+  {
+   "id": "entree-d-air",
+   "terme": "Entrée d'air",
+   "definition": "Conduit qui amène l'air jusqu'au réacteur. À vitesse supersonique, elle doit aussi ralentir l'air en dessous de Mach 1 avant le compresseur, en perdant le moins d'énergie possible.",
+   "sources": [
+    "hg-nasa-inlet"
+   ],
+   "utile": "Sa forme limite souvent la vitesse maximale d'un avion plus que la puissance du moteur."
+  },
+  {
+   "id": "souris",
+   "terme": "Souris (cône d’entrée d’air)",
+   "definition": "Demi-cône placé au centre de chaque [[entree-d-air|entrée d'air]] des Mirage. Sur les versions à souris **mobiles**, le cône avance ou recule pour garder les [[onde-de-choc|ondes de choc]] au bon endroit par rapport à l'entrée, réglage nécessaire au-delà d'environ Mach 1,5. Une souris **fixe** ne peut pas suivre ces changements, d'où une vitesse maximale plus basse.",
+   "sources": [
+    "hg-wiki-souris",
+    "hg-aviatechno-m2000"
+   ],
+   "utile": "Le nom vient de la forme : on dirait une tête de souris qui sort de son trou. Ce n'est pas un dispositif pour « casser un trou d'air » : son rôle est de placer les ondes de choc."
+  },
+  {
+   "id": "postcombustion",
+   "terme": "Postcombustion (PC)",
+   "definition": "Injection de carburant supplémentaire derrière la turbine du réacteur, dans les gaz encore riches en oxygène. Elle augmente fortement la poussée, au prix d'une très forte consommation. On la voit comme une flamme dans la tuyère.",
+   "sources": [
+    "hg-dassault-rafale-concevoir",
+    "hg-aae-mirage-2000-5f"
+   ],
+   "utile": "Les fiches donnent souvent deux poussées : « à sec » (sans PC) et « avec PC »."
+  },
+  {
+   "id": "poussee",
+   "terme": "Poussée",
+   "definition": "Force qui pousse l'avion vers l'avant, produite par le réacteur. Les fiches françaises l'expriment souvent en tonnes (t) : 1 t de poussée vaut environ 9,8 kilonewtons (kN).",
+   "sources": [
+    "hg-dassault-rafale-carac"
+   ],
+   "utile": "Repère utile : le Rafale a 2 × 7,5 t avec postcombustion ; le Mirage 2000 a un seul réacteur de 9,7 t."
+  },
+  {
+   "id": "double-flux",
+   "terme": "Réacteur à double flux",
+   "definition": "Réacteur dont une partie de l'air contourne le cœur chaud du moteur (flux froid) avant de rejoindre les gaz chauds. Le **taux de dilution** compare ce flux froid au flux chaud. Sur un avion de combat, il est faible (autour de 0,3) pour garder un moteur fin et réactif.",
+   "sources": [
+    "hg-wiki-m88",
+    "hg-wiki-m53"
+   ],
+   "utile": "Les avions de ligne ont des taux de dilution de 5 à 12 : c'est ce qui les rend économes, mais gros."
+  },
+  {
+   "id": "aile-delta",
+   "terme": "Aile delta",
+   "definition": "Aile en forme de triangle, très en flèche, sans empennage horizontal à l'arrière. Elle offre beaucoup de volume pour le carburant, une structure solide et de bonnes performances à grande vitesse.",
+   "sources": [
+    "hg-dassault-rafale-concevoir",
+    "hg-aviatechno-m2000"
+   ],
+   "utile": "Signe de reconnaissance de toute la famille Mirage et du Rafale."
+  },
+  {
+   "id": "plan-canard",
+   "terme": "Plan canard",
+   "definition": "Petite aile mobile placée devant l'aile principale. Sur le Rafale, les canards sont couplés à l'aile delta : ils améliorent la manœuvrabilité, surtout à basse vitesse et à forte incidence.",
+   "sources": [
+    "hg-dassault-rafale-concevoir"
+   ],
+   "utile": "Le moyen le plus rapide de distinguer un Rafale d'un Mirage 2000 : le Mirage n'a pas de canards."
+  },
+  {
+   "id": "cdve",
+   "terme": "Commandes de vol électriques (CDVE)",
+   "definition": "Le manche n'est pas relié mécaniquement aux gouvernes : il envoie des ordres à des calculateurs, qui commandent les gouvernes. Cela permet de piloter un avion volontairement instable, donc plus agile. Sur le Rafale, le système est numérique.",
+   "sources": [
+    "hg-dassault-rafale-concevoir",
+    "hg-dassault-dp-2023"
+   ],
+   "utile": "Dassault indique plus d'un million d'heures de vol sans accident imputable aux CDVE du Rafale."
+  },
+  {
+   "id": "radar-aesa",
+   "terme": "Radar à antenne active (AESA)",
+   "definition": "Radar dont l'antenne est fixe et formée de nombreux petits modules émetteurs-récepteurs. Le faisceau est orienté électroniquement, sans pièce mobile, ce qui permet de suivre de nombreuses cibles très vite. Celui du Rafale s'appelle **RBE2 AESA** (Thales).",
+   "sources": [
+    "hg-dassault-rafale-detecter",
+    "hg-dassault-dp-2023"
+   ]
+  },
+  {
+   "id": "osf",
+   "terme": "Optronique de secteur frontal (OSF)",
+   "definition": "Capteur placé devant la verrière du Rafale, qui détecte et suit des cibles dans le visible et l'infrarouge, sans émettre. Il est donc discret et insensible au brouillage radar.",
+   "sources": [
+    "hg-dassault-rafale-detecter"
+   ],
+   "utile": "Détecter sans émettre, c'est ne pas révéler sa présence."
+  },
+  {
+   "id": "spectra",
+   "terme": "SPECTRA",
+   "definition": "Système interne de guerre électronique du Rafale (Thales et MBDA). Il détecte et localise les radars, missiles et lasers adverses, puis aide à réagir : brouillage, leurres, manœuvre.",
+   "sources": [
+    "hg-dassault-rafale-detecter"
+   ]
+  },
+  {
+   "id": "guerre-electronique",
+   "terme": "Guerre électronique",
+   "definition": "Ensemble des moyens qui exploitent ou perturbent les ondes de l'adversaire : écouter ses émissions, le détecter, brouiller ses radars ou leurrer ses missiles.",
+   "sources": [
+    "hg-dassault-rafale-detecter",
+    "hg-aae-mirage-2000-5f"
+   ]
+  },
+  {
+   "id": "leurre",
+   "terme": "Leurre",
+   "definition": "Objet largué pour tromper un missile : paillettes contre un radar, cartouches infrarouges (« flares ») contre une tête chercheuse thermique. Le lance-leurres du Mirage 2000-5F s'appelle SPIRALE.",
+   "sources": [
+    "hg-aae-mirage-2000-5f",
+    "hg-dassault-rafale-detecter"
+   ]
+  },
+  {
+   "id": "liaison-16",
+   "terme": "Liaison 16 (L16)",
+   "definition": "Liaison de données tactiques de l'OTAN : les avions, navires et centres de commandement partagent en temps réel les positions et informations, comme un réseau.",
+   "sources": [
+    "hg-aae-rafale-f4",
+    "hg-aae-mirage-2000d"
+   ],
+   "utile": "Un avion connecté voit aussi ce que voient les autres."
+  },
+  {
+   "id": "hotas",
+   "terme": "HOTAS",
+   "definition": "« Hands On Throttle And Stick » : toutes les commandes essentielles sont sur la manette des gaz et le manche, pour combattre sans lâcher les commandes.",
+   "sources": [
+    "hg-aae-mirage-2000-5f",
+    "hg-dassault-rafale-synthetiser"
+   ]
+  },
+  {
+   "id": "viseur-de-casque",
+   "terme": "Viseur de casque",
+   "definition": "Affichage projeté devant l'œil du pilote : il voit les informations tactiques en regardant dehors et peut désigner une cible en tournant la tête. Celui du Rafale F4.1 s'appelle **Scorpion**.",
+   "sources": [
+    "hg-aae-rafale-f4",
+    "hg-dassault-rafale-detecter"
+   ]
+  },
+  {
+   "id": "nacelle-designation",
+   "terme": "Nacelle de désignation laser",
+   "definition": "Boule optique accrochée sous l'avion qui permet de voir une cible au sol de jour comme de nuit et de l'éclairer au laser pour guider une bombe. Exemples : Damoclès, ATLIS, PDL-CTS, TALIOS.",
+   "sources": [
+    "hg-aae-mirage-2000d",
+    "hg-dassault-rafale-detecter"
+   ]
+  },
+  {
+   "id": "bombe-guidee",
+   "terme": "Bombe guidée (GBU)",
+   "definition": "Bombe munie d'un kit de guidage : laser (elle suit la tache laser sur la cible), GPS, ou les deux. « GBU » vient de l'anglais Guided Bomb Unit.",
+   "sources": [
+    "hg-aae-mirage-2000d"
+   ]
+  },
+  {
+   "id": "aasm",
+   "terme": "AASM Hammer",
+   "definition": "Armement air-sol modulaire : une bombe équipée d'un kit de guidage (GPS/inertiel, infrarouge ou laser) et d'un propulseur qui augmente sa portée. Versions de 250 kg et de 1 000 kg.",
+   "sources": [
+    "hg-dassault-rafale-adapter",
+    "hg-aae-rafale-f4"
+   ]
+  },
+  {
+   "id": "scalp",
+   "terme": "SCALP",
+   "definition": "Missile de croisière tiré à longue distance contre des cibles fixes très protégées. Il est emporté par le Rafale et le Mirage 2000D.",
+   "sources": [
+    "hg-aae-rafale-f4",
+    "hg-aae-mirage-2000d"
+   ]
+  },
+  {
+   "id": "asmp-a",
+   "terme": "ASMP-A",
+   "definition": "Missile nucléaire aéroporté français (air-sol moyenne portée amélioré), emporté par le Rafale. Sa version rénovée a été mise en service dans les Forces aériennes stratégiques en 2024. Son successeur prévu, l'ASN4G, est annoncé à l'horizon 2035.",
+   "sources": [
+    "hg-lecornu-fas-2024",
+    "hg-aae-rafale-f4"
+   ]
+  },
+  {
+   "id": "meteor",
+   "terme": "Meteor",
+   "definition": "Missile air-air à très longue portée (MBDA) à guidage radar actif. Son moteur est un statoréacteur : il garde de la poussée jusqu'à l'interception au lieu de planer, ce qui laisse moins de chance à la cible d'échapper.",
+   "sources": [
+    "hg-mbda-meteor",
+    "hg-dassault-rafale-adapter"
+   ]
+  },
+  {
+   "id": "mica",
+   "terme": "MICA",
+   "definition": "Missile d'interception, de combat et d'autodéfense. Deux versions : **MICA IR** (tête infrarouge) et **MICA EM** (tête radar). Utilisable à vue et au-delà de la portée visuelle.",
+   "sources": [
+    "hg-aae-mirage-2000-5f",
+    "hg-dassault-rafale-adapter"
+   ]
+  },
+  {
+   "id": "fox-3",
+   "terme": "Fox 3 (tire et oublie)",
+   "definition": "Code OTAN pour le tir d'un missile à guidage radar actif : une fois tiré, le missile trouve seul sa cible et le pilote peut manœuvrer. Le Mirage 2000-5F a été le premier chasseur français « Fox 3 ».",
+   "sources": [
+    "hg-aae-mirage-2000-5f"
+   ]
+  },
+  {
+   "id": "bvr",
+   "terme": "BVR / WVR",
+   "definition": "BVR : combat au-delà de la portée visuelle (Beyond Visual Range). WVR : combat à vue (Within Visual Range).",
+   "sources": [
+    "hg-dassault-rafale-adapter"
+   ]
+  },
+  {
+   "id": "facteur-de-charge",
+   "terme": "Facteur de charge (g)",
+   "definition": "Rapport entre la force que subit l'avion en manœuvre et son poids. À +9 g, le pilote « pèse » neuf fois son poids. Une valeur négative (−3,2 g) correspond à une manœuvre où le pilote est poussé vers la verrière, comme suspendu à ses sangles.",
+   "sources": [
+    "hg-aae-rafale-f4",
+    "hg-aae-mirage-2000-5f"
+   ]
+  },
+  {
+   "id": "plafond",
+   "terme": "Plafond",
+   "definition": "Altitude maximale à laquelle l'avion peut voler en service. 50 000 ft (pieds) font environ 15 000 m.",
+   "sources": [
+    "hg-aae-rafale-f4",
+    "hg-aae-mirage-2000d"
+   ]
+  },
+  {
+   "id": "noeud",
+   "terme": "Nœud (kt)",
+   "definition": "Unité de vitesse de l'aviation : 1 nœud = 1 mille nautique par heure, soit 1,852 km/h.",
+   "sources": [
+    "hg-dassault-rafale-carac"
+   ],
+   "utile": "Calcul rapide : nœuds × 2, moins 10 % environ, donne des km/h (120 kt ≈ 222 km/h)."
+  },
+  {
+   "id": "point-d-emport",
+   "terme": "Point d'emport",
+   "definition": "Point d'accrochage sous les ailes ou le fuselage pour une charge : missile, bombe, nacelle ou réservoir. Certains acceptent des charges lourdes.",
+   "sources": [
+    "hg-dassault-rafale-adapter"
+   ]
+  },
+  {
+   "id": "ravitaillement-en-vol",
+   "terme": "Ravitaillement en vol",
+   "definition": "Transfert de carburant d'un avion à un autre en vol. Les chasseurs français ont une **perche** qui vient se brancher dans le panier du ravitailleur (A330 Phénix). Le Rafale peut aussi ravitailler un autre Rafale grâce à une nacelle de ravitaillement.",
+   "sources": [
+    "hg-dassault-rafale-adapter",
+    "hg-aae-mirage-2000d"
+   ]
+  },
+  {
+   "id": "cas",
+   "terme": "Appui aérien rapproché (CAS)",
+   "definition": "Frappe au profit de troupes amies au contact de l'ennemi, coordonnée avec elles. Demande une grande précision, car les amis sont proches de la cible.",
+   "sources": [
+    "hg-aae-mirage-2000d"
+   ]
+  },
+  {
+   "id": "roem",
+   "terme": "Renseignement d’origine électromagnétique (ROEM)",
+   "definition": "Renseignement tiré de l'écoute des émissions adverses (radars, communications). Le Mirage 2000D l'assure avec la nacelle ASTAC, exploitée en vol depuis le système GUEPE.",
+   "sources": [
+    "hg-aae-mirage-2000d",
+    "hg-aae-guepe-2026"
+   ]
+  },
+  {
+   "id": "suivi-de-terrain",
+   "terme": "Suivi de terrain",
+   "definition": "Vol automatique très près du sol, qui suit le relief pour rester sous la couverture des radars adverses. Le Mirage 2000D et le Rafale le pratiquent de jour comme de nuit.",
+   "sources": [
+    "hg-aae-mirage-2000d",
+    "hg-dassault-rafale-concevoir"
+   ]
+  },
+  {
+   "id": "rmv",
+   "terme": "Rénovation à mi-vie (RMV)",
+   "definition": "Modernisation d'un avion au milieu de sa vie pour le garder efficace plus longtemps : nouveaux équipements, armements, logiciels. Le Mirage 2000D RMV en est l'exemple.",
+   "sources": [
+    "hg-dga-2000d-rmv-2026"
+   ]
+  },
+  {
+   "id": "standard",
+   "terme": "Standard (F1, F2, F3, F4, F5)",
+   "definition": "Niveau de capacité d'un Rafale. Chaque standard ajoute des fonctions et des armements : F1 air-air seulement, F2 polyvalent, F3 nucléaire et reconnaissance, F4 combat connecté, F5 prévu pour la prochaine décennie.",
+   "sources": [
+    "hg-aae-rafale-f4",
+    "hg-dassault-dp-2023",
+    "hg-dassault-rafale-evoluer"
+   ]
+  },
+  {
+   "id": "signature-radar",
+   "terme": "Signature radar",
+   "definition": "Ce qu'un avion renvoie comme écho vers un radar. Plus elle est faible, plus l'avion est détecté tard. Les « dents de requin » au bord des ailes et des canards du Rafale y contribuent.",
+   "sources": [
+    "hg-dassault-rafale-concevoir"
+   ]
+  },
+  {
+   "id": "agcas",
+   "terme": "Auto-GCAS",
+   "definition": "Système automatique d'évitement de collision avec le sol : si le pilote fonce vers le sol sans réagir (perte de connaissance, désorientation), l'avion redresse seul.",
+   "sources": [
+    "hg-dassault-rafale-concevoir"
+   ]
+  },
+  {
+   "id": "nosa",
+   "terme": "Navigateur officier systèmes d’armes (NOSA)",
+   "definition": "Membre d'équipage assis à l'arrière d'un biplace de combat. Il gère la navigation, les capteurs et l'armement pendant que le pilote pilote.",
+   "sources": [
+    "hg-dassault-rafale-detecter",
+    "hg-wiki-2000n-2000d"
+   ],
+   "utile": "Les sélections EOPN orientent vers pilote, navigateur ou pilote à distance."
+  },
+  {
+   "id": "police-du-ciel",
+   "terme": "Police du ciel",
+   "definition": "Surveillance permanente de l'espace aérien : des chasseurs en alerte décollent en quelques minutes pour identifier et, si besoin, intercepter un avion suspect.",
+   "sources": [
+    "hg-aae-mirage-2000-5f"
+   ]
+  },
+  {
+   "id": "fas",
+   "terme": "Forces aériennes stratégiques (FAS)",
+   "definition": "Commandement de l'armée de l'Air et de l'Espace chargé de la composante aéroportée de la dissuasion nucléaire, en alerte permanente depuis 1964.",
+   "sources": [
+    "hg-aae-dissuasion",
+    "hg-lecornu-fas-2024"
+   ]
+  },
+  {
+   "id": "stabilite-artificielle",
+   "terme": "Stabilité artificielle",
+   "definition": "Un avion naturellement un peu instable est plus agile, mais impossible à piloter à la main. Des [[cdve|commandes de vol électriques]] corrigent en permanence sa trajectoire : c'est la stabilité artificielle, utilisée par le Mirage 2000 puis le Rafale.",
+   "sources": [
+    "hg-dassault-rafale-concevoir",
+    "hg-dassault-frise"
+   ]
+  }
+ ]
+}

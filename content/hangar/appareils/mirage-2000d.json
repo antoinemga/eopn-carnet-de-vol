@@ -1,0 +1,525 @@
+{
+ "contenu": "eopn-contenu/1",
+ "id": "mirage-2000d",
+ "nom": "Dassault Mirage 2000D",
+ "nomCourt": "Mirage 2000D",
+ "famille": "combat",
+ "constructeur": "Dassault Aviation",
+ "pays": "France",
+ "enService": true,
+ "service": {
+  "depuis": {
+   "valeur": 1993,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-mirage-2000d"
+   ]
+  },
+  "effectif": {
+   "valeur": 50,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-chiffres-cles-2026",
+    "hg-dga-2000d-rmv-2026"
+   ],
+   "unite": "unités",
+   "date": "2025-12-31",
+   "note": "50 au 31/12/2025 ; le 16/06/2026, la DGA a livré le 50e et dernier Mirage 2000D rénové à mi-vie."
+  },
+  "unites": [
+   "3e-escadre-de-chasse",
+   "ec-3-11-corse"
+  ],
+  "remarques": "Mis en œuvre par la 3e escadre de chasse, base aérienne 133 de Nancy-Ochey. L'escadron 3/11 Corse vole sur Mirage 2000D (légende officielle, décembre 2026). Liste complète des escadrons : fil Épreuves."
+ },
+ "resume": "Biplace d'**attaque au sol** tout temps, de jour comme de nuit : un pilote et un [[nosa|navigateur officier systèmes d'armes]]. Il frappe avec précision à très basse altitude et grande vitesse grâce au [[suivi-de-terrain|suivi de terrain]]. Rénové à mi-vie (RMV), il reste en service au-delà de 2030.",
+ "roles": [
+  "Appui aérien rapproché (CAS)",
+  "Frappe dans la profondeur",
+  "Bombardement conventionnel",
+  "Renseignement d'origine électromagnétique (nacelle ASTAC)"
+ ],
+ "specs": {
+  "envergure": {
+   "valeur": 9.13,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-mirage-2000d",
+    "hg-sirpa-2000d-2019"
+   ],
+   "unite": "m",
+   "libelle": "Envergure"
+  },
+  "longueur": {
+   "valeur": 14.55,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-mirage-2000d",
+    "hg-sirpa-2000d-2019"
+   ],
+   "unite": "m",
+   "libelle": "Longueur"
+  },
+  "hauteur": {
+   "valeur": 5.15,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-mirage-2000d",
+    "hg-sirpa-2000d-2019"
+   ],
+   "unite": "m",
+   "libelle": "Hauteur"
+  },
+  "masseMax": {
+   "valeur": 16500,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-mirage-2000d",
+    "hg-sirpa-2000d-2019"
+   ],
+   "unite": "kg",
+   "libelle": "Masse maximale au décollage"
+  },
+  "machMax": {
+   "valeur": 1.4,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-mirage-2000d",
+    "hg-sirpa-2000d-2019"
+   ],
+   "unite": "Mach",
+   "libelle": "Vitesse maximale"
+  },
+  "plafond": {
+   "valeur": 49200,
+   "precision": "environ",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-mirage-2000d",
+    "hg-sirpa-2000d-2019"
+   ],
+   "unite": "ft",
+   "note": "La source donne 15 000 m ; conversion en pieds.",
+   "libelle": "Plafond opérationnel"
+  },
+  "moteurs": {
+   "valeur": 1,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-mirage-2000d"
+   ],
+   "unite": "unités",
+   "note": "Safran (ex-Snecma) M53-P2",
+   "libelle": "Nombre de moteurs"
+  },
+  "pousseeUnitaire": {
+   "valeur": 95.1,
+   "precision": "environ",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-mirage-2000d",
+    "hg-sirpa-2000d-2019"
+   ],
+   "unite": "kN",
+   "note": "La source donne 9,7 t ; conversion 1 t ≈ 9,81 kN.",
+   "libelle": "Poussée (avec PC)"
+  },
+  "pousseePC": {
+   "valeur": 9.7,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-mirage-2000d",
+    "hg-sirpa-2000d-2019"
+   ],
+   "unite": "t",
+   "libelle": "Poussée avec postcombustion"
+  },
+  "pousseeSec": {
+   "valeur": 6.6,
+   "precision": "environ",
+   "statut": "secondaire",
+   "sources": [
+    "hg-wiki-m53"
+   ],
+   "unite": "t",
+   "note": "64,7 kN selon la source.",
+   "libelle": "Poussée à sec"
+  },
+  "equipage": {
+   "valeur": 2,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-mirage-2000d"
+   ],
+   "unite": "personnes",
+   "note": "Un pilote et un navigateur officier systèmes d’armes.",
+   "libelle": "Équipage"
+  },
+  "carburant": {
+   "valeur": 6.2,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-mirage-2000d",
+    "hg-sirpa-2000d-2019"
+   ],
+   "unite": "t",
+   "note": "Libellé officiel sans distinction interne / externe.",
+   "libelle": "Capacité d'emport de carburant"
+  },
+  "ravitaillementEnVol": {
+   "valeur": "oui (perche fixe)",
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-mirage-2000d"
+   ],
+   "libelle": "Ravitaillement en vol"
+  },
+  "canon": {
+   "valeur": "30 mm DEFA 550 F3 en nacelle (RMV)",
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-mirage-2000d",
+    "hg-dga-2000d-rmv-2026"
+   ],
+   "note": "Pas de canon interne : la RMV ajoute une nacelle canon au point de fuselage latéral avant gauche.",
+   "libelle": "Canon"
+  }
+ },
+ "sections": [
+  {
+   "titre": "Un avion d’attaque à deux",
+   "blocs": [
+    {
+     "texte": "Le 2000D est la version d'attaque conventionnelle de la famille Mirage 2000. Il participe depuis 1995 à tous les engagements français : ex-Yougoslavie, Kosovo, Afghanistan, Libye, Centrafrique, Irak, Syrie, bande sahélo-saharienne.",
+     "termes": [],
+     "sources": [
+      "hg-aae-mirage-2000d"
+     ]
+    },
+    {
+     "texte": "Spécialiste de la frappe air-sol de précision par tous les temps, il s'appuie sur le [[suivi-de-terrain|suivi de terrain]] à très basse altitude et très grande vitesse. Il est devenu expert de l'[[cas|appui aérien rapproché]] au profit des troupes au sol.",
+     "termes": [
+      "suivi-de-terrain",
+      "cas"
+     ],
+     "sources": [
+      "hg-aae-mirage-2000d"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Moteur et entrées d’air : pourquoi Mach 1,4",
+   "blocs": [
+    {
+     "texte": "Un seul réacteur Safran M53-P2 : 9,7 t de [[poussee|poussée]] avec [[postcombustion]]. Selon des sources secondaires, c'est un double flux à faible dilution (0,36) et à **un seul corps** : un seul arbre relie compresseur (8 étages) et turbine (2 étages).",
+     "termes": [
+      "poussee",
+      "postcombustion",
+      "double-flux"
+     ],
+     "sources": [
+      "hg-aae-mirage-2000d",
+      "hg-wiki-m53"
+     ]
+    },
+    {
+     "texte": "Ses entrées d'air ont des [[souris]] **fixes**, comme celles du 2000N dont il dérive, alors que les Mirage de défense aérienne ont des souris **mobiles**. Sans réglage possible de la position des [[onde-de-choc|ondes de choc]], l'entrée d'air perd en efficacité à haute vitesse : la vitesse maximale officielle est Mach 1,4, contre Mach 2,2 pour le 2000-5F.",
+     "termes": [
+      "souris",
+      "onde-de-choc",
+      "entree-d-air"
+     ],
+     "sources": [
+      "hg-aviatechno-m2000",
+      "hg-wiki-souris",
+      "hg-aae-mirage-2000d",
+      "hg-aae-mirage-2000-5f"
+     ]
+    },
+    {
+     "texte": "Ce choix colle à sa mission : un avion d'attaque vole surtout bas et vite en subsonique, où la très haute vitesse en altitude apporte peu. Statut : la mention « souris fixes » vient de sources spécialisées secondaires ; aucune source officielle consultée ne la confirme mot pour mot.",
+     "termes": [
+      "souris"
+     ],
+     "sources": [
+      "hg-aviatechno-m2000",
+      "hg-aae-mirage-2000d"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Armement et capteurs",
+   "blocs": [
+    {
+     "texte": "Bombes guidées laser GBU-12, 16, 22 et 24, bombe Mk 82, missile de croisière [[scalp|SCALP]], bombes à guidage laser et GPS GBU-48, 49 et 50 (GBU-48 et 50 depuis février 2021). Désignation laser avec les nacelles ATLIS, PDL-CTS et Damoclès.",
+     "termes": [
+      "bombe-guidee",
+      "scalp",
+      "nacelle-designation"
+     ],
+     "sources": [
+      "hg-aae-mirage-2000d"
+     ]
+    },
+    {
+     "texte": "Pour l'appui des troupes : [[liaison-16|liaison 16]], radio VHF-FM, ROVER (vidéo partagée avec les soldats au sol) et SCARABEE, un écran tactile d'aide à la gestion de mission.",
+     "termes": [
+      "liaison-16",
+      "cas"
+     ],
+     "sources": [
+      "hg-aae-mirage-2000d"
+     ]
+    },
+    {
+     "texte": "Renseignement : la nacelle ASTAC écoute les émissions électromagnétiques depuis 2014. Avec la RMV, le système GUEPE, fondé sur l'intelligence artificielle, permet de capter, localiser et classifier ces signaux **en vol** en quelques minutes, au lieu d'attendre le retour au sol. Premier emploi en mission réelle en mer Noire, sous commandement de l'OTAN.",
+     "termes": [
+      "roem",
+      "guerre-electronique"
+     ],
+     "sources": [
+      "hg-aae-mirage-2000d",
+      "hg-aae-guepe-2026"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "La rénovation à mi-vie (RMV)",
+   "blocs": [
+    {
+     "texte": "Programme lancé en 2015 pour prolonger l'avion au-delà de 2030. Il a porté sur 50 avions de l'armée de l'Air et de l'Espace et 2 avions d'essais de la DGA. Dassault a rénové les deux premiers, puis le SIAé (AIA de Clermont-Ferrand) les suivants. Le 50e et dernier a été livré le 16 juin 2026.",
+     "termes": [
+      "rmv"
+     ],
+     "sources": [
+      "hg-dga-2000d-rmv-2026"
+     ]
+    },
+    {
+     "texte": "Contenu : nacelle canon de 30 mm pour l'appui feu rapproché, missile [[mica|MICA IR]] à la place du Magic II, modernisation de toute l'électronique avec un « cœur système » ouvert à des logiciels développés par l'armée de l'Air et de l'Espace, simulateurs et préparation de mission mis à niveau.",
+     "termes": [
+      "mica",
+      "rmv"
+     ],
+     "sources": [
+      "hg-dga-2000d-rmv-2026",
+      "hg-aae-mirage-2000d"
+     ]
+    }
+   ]
+  }
+ ],
+ "differences": [
+  {
+   "avec": "mirage-2000-5f",
+   "sujet": "Souris d'entrée d'air",
+   "ici": "[[souris|Souris]] fixes : vitesse maximale Mach 1,4.",
+   "laBas": "Souris mobiles : vitesse maximale Mach 2,2.",
+   "pourquoi": "Au-delà d'environ Mach 1,5, il faut déplacer le cône pour garder les [[onde-de-choc|ondes de choc]] au bon endroit. Un avion d'attaque qui vole bas n'en a pas besoin ; un intercepteur, si.",
+   "sources": [
+    "hg-aviatechno-m2000",
+    "hg-wiki-souris",
+    "hg-aae-mirage-2000d",
+    "hg-aae-mirage-2000-5f"
+   ]
+  },
+  {
+   "avec": "mirage-2000-5f",
+   "sujet": "Mission et armement",
+   "ici": "Air-sol : bombes guidées, SCALP, nacelles de désignation ; MICA IR pour se défendre.",
+   "laBas": "Air-air : MICA IR et EM, radar RDY multicible, deux canons de 30 mm internes.",
+   "pourquoi": "Le 2000D frappe au sol ; le 2000-5F défend l'espace aérien. Leurs emports et leurs capteurs suivent leur mission.",
+   "sources": [
+    "hg-aae-mirage-2000d",
+    "hg-aae-mirage-2000-5f"
+   ]
+  },
+  {
+   "avec": "mirage-2000-5f",
+   "sujet": "Équipage",
+   "ici": "Biplace : pilote et NOSA.",
+   "laBas": "Monoplace.",
+   "pourquoi": "La frappe de précision demande de gérer navigation, nacelle et armement en même temps : un second équipier s'en charge.",
+   "sources": [
+    "hg-aae-mirage-2000d",
+    "hg-aae-mirage-2000-5f"
+   ]
+  }
+ ],
+ "reperes": [
+  {
+   "id": "nez",
+   "nom": "Nez et radar",
+   "x": 0.96,
+   "y": 0.2,
+   "court": "Radar de navigation et d’attaque.",
+   "explication": "Le nez abrite le radar qui sert notamment au [[suivi-de-terrain|suivi de terrain]] à très basse altitude.",
+   "termes": [
+    "suivi-de-terrain"
+   ],
+   "sources": [
+    "hg-aae-mirage-2000d"
+   ]
+  },
+  {
+   "id": "perche",
+   "nom": "Perche de ravitaillement",
+   "x": 0.87,
+   "y": 0.06,
+   "court": "Pour faire le plein en vol.",
+   "explication": "Perche fixe devant le pare-brise : le 2000D est ravitaillable en vol, par exemple par l'A330 Phénix.",
+   "termes": [
+    "ravitaillement-en-vol"
+   ],
+   "sources": [
+    "hg-aae-mirage-2000d",
+    "hg-aae-guepe-2026"
+   ]
+  },
+  {
+   "id": "verriere",
+   "nom": "Verrière biplace",
+   "x": 0.66,
+   "y": 0.12,
+   "court": "Pilote devant, NOSA derrière.",
+   "explication": "Deux places en tandem : le [[nosa|navigateur officier systèmes d'armes]] gère nacelle, navigation et armement.",
+   "termes": [
+    "nosa"
+   ],
+   "sources": [
+    "hg-aae-mirage-2000d"
+   ]
+  },
+  {
+   "id": "souris",
+   "nom": "Entrée d'air à souris fixe",
+   "x": 0.645,
+   "y": 0.38,
+   "court": "Souris fixe : Mach 1,4 maximum.",
+   "explication": "Dans chaque [[entree-d-air|entrée d'air]], un demi-cône, la [[souris]]. Sur le 2000D elle est **fixe** : elle ne peut pas suivre les [[onde-de-choc|ondes de choc]] à haute vitesse, d'où Mach 1,4 au lieu de Mach 2,2 pour le 2000-5F.",
+   "termes": [
+    "souris",
+    "onde-de-choc",
+    "entree-d-air"
+   ],
+   "sources": [
+    "hg-aviatechno-m2000",
+    "hg-wiki-souris",
+    "hg-aae-mirage-2000d"
+   ]
+  },
+  {
+   "id": "code",
+   "nom": "Code 133",
+   "x": 0.76,
+   "y": 0.33,
+   "court": "BA 133 Nancy-Ochey.",
+   "explication": "Le code peint commence par le numéro de la base : 133 pour Nancy-Ochey, où vole la 3e escadre de chasse.",
+   "termes": [],
+   "sources": [
+    "hg-aae-mirage-2000d"
+   ]
+  },
+  {
+   "id": "aile",
+   "nom": "Aile delta",
+   "x": 0.4,
+   "y": 0.52,
+   "court": "Delta pur, sans canard.",
+   "explication": "Toute la famille Mirage 2000 a une [[aile-delta|aile delta]] sans plan canard : c'est ce qui la distingue du Rafale au premier coup d'œil.",
+   "termes": [
+    "aile-delta"
+   ],
+   "sources": [
+    "hg-aviatechno-m2000"
+   ]
+  },
+  {
+   "id": "emport",
+   "nom": "Charges sous le fuselage",
+   "x": 0.45,
+   "y": 0.82,
+   "court": "Bombes guidées, SCALP, nacelles.",
+   "explication": "Sous le fuselage et les ailes : [[bombe-guidee|bombes guidées]], [[scalp|SCALP]], nacelles de désignation et réservoirs.",
+   "termes": [
+    "bombe-guidee",
+    "scalp"
+   ],
+   "sources": [
+    "hg-aae-mirage-2000d"
+   ]
+  },
+  {
+   "id": "derive",
+   "nom": "Dérive",
+   "x": 0.1,
+   "y": 0.15,
+   "court": "Dérive unique.",
+   "explication": "Une grande dérive et pas de plan horizontal arrière, comme sur tous les Mirage à aile delta.",
+   "termes": [],
+   "sources": [
+    "hg-aviatechno-m2000"
+   ]
+  },
+  {
+   "id": "tuyere",
+   "nom": "Tuyère du M53-P2",
+   "x": 0.05,
+   "y": 0.75,
+   "court": "Un seul réacteur, 9,7 t avec PC.",
+   "explication": "Un seul réacteur M53-P2, 9,7 t de poussée avec [[postcombustion]].",
+   "termes": [
+    "postcombustion"
+   ],
+   "sources": [
+    "hg-aae-mirage-2000d"
+   ]
+  }
+ ],
+ "anecdotes": [
+  {
+   "texte": "Depuis 2021, des Mirage 2000D RMV ont été testés par fortes chaleurs à Djibouti ; en 2026, le système GUEPE a connu son premier emploi opérationnel en mer Noire.",
+   "sources": [
+    "hg-wiki-2000n-2000d",
+    "hg-aae-guepe-2026"
+   ]
+  }
+ ],
+ "photo": {
+  "fichier": "assets/appareils/mirage-2000d.webp",
+  "alt": "Mirage 2000D de la 3e escadre au décollage, vu de profil, nez à droite, détouré.",
+  "legende": "Mirage 2000D 133-XZ au décollage, Salon-de-Provence, mai 2013. Détourage et étalonnage pour l'appli.",
+  "auteur": "Laurent Errera",
+  "licence": "CC BY-SA 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Dassault_Mirage_2000D_Arm%C3%A9e_de_lAir_(FAF)_685_133-XZ_-_MSN_559_(9686851929).jpg",
+  "largeur": 1179,
+  "hauteur": 354
+ },
+ "photos": [],
+ "verifie": {
+  "date": "2026-12-11",
+  "par": "fil Hangar",
+  "pointsOuverts": [
+   "Souris fixes du 2000D : sources secondaires seulement (Aviatechno, Wikipédia) ; chercher une source Dassault ou AAE.",
+   "Photo de 2013 (avant RMV) : chercher une photo libre d'un 2000D RMV avec nacelle canon.",
+   "Points d'emport du 2000D : non publiés par la page officielle.",
+   "Repères placés à la main : à contrôler visuellement."
+  ]
+ }
+}
