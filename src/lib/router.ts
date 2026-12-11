@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 
-export type Route = 'accueil' | 'vol' | 'debrief' | 'calcul' | 'cockpit' | 'carte' | 'carnet';
-const ROUTES: Route[] = ['accueil', 'vol', 'debrief', 'calcul', 'cockpit', 'carte', 'carnet'];
+export type Route = 'accueil' | 'vol' | 'debrief' | 'calcul' | 'cockpit' | 'carte' | 'carnet' | 'labo';
+const ROUTES: Route[] = ['accueil', 'vol', 'debrief', 'calcul', 'cockpit', 'carte', 'carnet', 'labo'];
 
 function parse(): Route {
   const h = window.location.hash.replace(/^#\/?/, '').split('?')[0] as Route;

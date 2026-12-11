@@ -1,12 +1,14 @@
 import react from '@vitejs/plugin-react';
 import { defineConfig } from 'vite';
 import { VitePWA } from 'vite-plugin-pwa';
+import { contenu } from './src/content/vite-contenu';
 
 // Chemins relatifs : l'application fonctionne servie depuis n'importe quel dossier (Cloudflare Pages, aperçu, fichier local).
 export default defineConfig({
   base: './',
   plugins: [
     react(),
+    contenu(),
     VitePWA({
       registerType: 'autoUpdate',
       injectRegister: null, // enregistré dans main.tsx, hors cadre d'aperçu

@@ -18,7 +18,7 @@ export interface Rapport {
 }
 
 /** Quel schéma pour quel fichier : la place du fichier dans content/<fil>/ décide. */
-function schemaPour(rel: string): z.ZodType | null {
+export function schemaPour(rel: string): z.ZodType | null {
   const parts = rel.split('/');
   const name = parts[parts.length - 1];
   if (parts.length === 2 && name === 'sources.json') return FichierSources;
@@ -30,7 +30,7 @@ function schemaPour(rel: string): z.ZodType | null {
   return null;
 }
 
-function walk(dir: string, out: string[] = []): string[] {
+export function walk(dir: string, out: string[] = []): string[] {
   if (!existsSync(dir)) return out;
   for (const n of readdirSync(dir)) {
     if (n.startsWith('.')) continue;

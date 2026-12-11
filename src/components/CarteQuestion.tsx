@@ -8,6 +8,7 @@ export interface CarteAnswer {
   reponse: string;
   ms: number;
   format: 'saisie' | 'qcm';
+  ecart?: number;
 }
 
 interface Props {
@@ -36,7 +37,7 @@ export function CarteQuestion({ it, head, onAnswer, onNext, nextLabel }: Props) 
     if (result) return;
     const ms = Date.now() - t0.current;
     setResult({ ok, ecart, ms });
-    onAnswer({ ok, reponse, ms, format: it.mode === 'pin' ? 'saisie' : 'qcm' });
+    onAnswer({ ok, reponse, ms, format: it.mode === 'pin' ? 'saisie' : 'qcm', ecart: ecart === undefined ? undefined : Math.round(ecart) });
   };
 
   const pick = (c: string) => {
