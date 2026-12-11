@@ -1,0 +1,1176 @@
+{
+ "contenu": "eopn-contenu/1",
+ "competences": [],
+ "items": [
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [
+    {
+     "image": {
+      "fichier": "assets/appareils/as555-fennec.webp",
+      "alt": "Fennec gris de l'armée de l'Air en vol, vu de profil, nez à droite, porte latérale ouverte, détouré.",
+      "legende": "Fennec de l'armée de l'Air au défilé du 14 juillet 2018, Paris (titré « H125M Fennec » par son auteur). Détourage pour l'appli.",
+      "auteur": "Eric Salard",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:H125M_FENNEC_ARMEE_DE_L%27AIR_14_JUILLET_2018_(41597647770).jpg",
+      "largeur": 1078,
+      "hauteur": 553
+     },
+     "silhouette": true
+    }
+   ],
+   "pieges": [],
+   "sources": [
+    "hg-aae-cieh341-fennec",
+    "hg-sirpa-caracal-2019",
+    "hg-wiki-sa330-en",
+    "hg-wiki-as332-en"
+   ],
+   "termes": [],
+   "id": "hg-id-silhouette-fennec",
+   "format": "qcm",
+   "competence": "hangar-identification",
+   "niveau": 1,
+   "tempsCible": 8,
+   "enonce": "Quel hélicoptère de l'armée de l'Air et de l'Espace a cette silhouette ?",
+   "choix": [
+    {
+     "texte": "Fennec",
+     "juste": true,
+     "pourquoi": "Petit, fin, posé sur des **patins** : c'est l'hélicoptère léger de l'armée de l'Air et de l'Espace."
+    },
+    {
+     "texte": "Caracal",
+     "juste": false,
+     "pourquoi": "Le Caracal est bien plus massif (11 t) et repose sur des roues.",
+     "piege": "patins-ou-roues"
+    },
+    {
+     "texte": "Puma",
+     "juste": false,
+     "pourquoi": "Le Puma a un fuselage massif et un train à roues."
+    },
+    {
+     "texte": "Super Puma",
+     "juste": false,
+     "pourquoi": "Le Super Puma, encore plus grand que le Puma, a lui aussi des roues."
+    }
+   ],
+   "explication": "Premier tri : **patins = hélicoptère léger** (Fennec), **roues = hélicoptère de manœuvre** (Puma, Super Puma, Caracal).",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [
+    {
+     "image": {
+      "fichier": "assets/appareils/h225m-caracal.webp",
+      "alt": "Caracal gris de l'armée de l'Air en vol, vu de trois quarts, nez à droite, perche de ravitaillement visible, détouré.",
+      "legende": "Caracal (n° de série 2802, code SK, titré « EC-725 » par son auteur) à la base aérienne 701 de Salon-de-Provence, mai 2013. Détourage pour l'appli.",
+      "auteur": "Laurent Errera",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Eurocopter_EC-725_Caracal_Arm%C3%A9e_de_lAir_(FAF)_SK_-_MSN_2802_(9690095936).jpg",
+      "largeur": 1205,
+      "hauteur": 518
+     },
+     "silhouette": true
+    }
+   ],
+   "pieges": [],
+   "sources": [
+    "hg-sirpa-caracal-2019",
+    "hg-an-helicopteres-2020"
+   ],
+   "termes": [],
+   "id": "hg-id-silhouette-caracal",
+   "format": "qcm",
+   "competence": "hangar-identification",
+   "niveau": 2,
+   "tempsCible": 10,
+   "enonce": "Ce gros hélicoptère a une longue perche qui dépasse à l'avant. Lequel est-ce ?",
+   "choix": [
+    {
+     "texte": "Caracal",
+     "juste": true,
+     "pourquoi": "La **perche de ravitaillement en vol** signe le Caracal : c'est le seul hélicoptère de l'armée de l'Air et de l'Espace ravitaillable en vol."
+    },
+    {
+     "texte": "Puma",
+     "juste": false,
+     "pourquoi": "Le Puma n'a pas de perche de ravitaillement.",
+     "piege": "perche-caracal"
+    },
+    {
+     "texte": "Super Puma",
+     "juste": false,
+     "pourquoi": "Le Super Puma de transport des autorités n'a pas de perche.",
+     "piege": "perche-caracal"
+    },
+    {
+     "texte": "Fennec",
+     "juste": false,
+     "pourquoi": "Le Fennec est petit et repose sur des patins."
+    }
+   ],
+   "explication": "Pour un hélicoptère de manœuvre, cherche la perche : présente = Caracal.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-aae-cieh341-fennec",
+    "hg-sirpa-caracal-2019",
+    "hg-an-helicopteres-2020",
+    "hg-wiki-sa330-en"
+   ],
+   "termes": [
+    "turbomoteur"
+   ],
+   "id": "hg-id-signes-helicos",
+   "format": "association",
+   "competence": "hangar-identification",
+   "niveau": 2,
+   "tempsCible": 30,
+   "enonce": "Associe chaque hélicoptère à son signe distinctif.",
+   "paires": [
+    [
+     "Fennec",
+     "Patins au lieu de roues"
+    ],
+    [
+     "Caracal",
+     "Perche de ravitaillement en vol"
+    ],
+    [
+     "Super Puma",
+     "Cabine VIP de 10 passagers"
+    ],
+    [
+     "Puma",
+     "Turbomoteurs Turmo IVC, conçu dans les années 1960"
+    ]
+   ],
+   "explication": "Un signe distinctif est un détail que les autres n'ont pas : c'est ce que le jury attend quand il demande « comment le reconnaître ? ».",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [
+    {
+     "image": {
+      "fichier": "assets/appareils/h225m-caracal.webp",
+      "alt": "Caracal gris de l'armée de l'Air en vol, vu de trois quarts, nez à droite, perche de ravitaillement visible, détouré.",
+      "legende": "Caracal (n° de série 2802, code SK, titré « EC-725 » par son auteur) à la base aérienne 701 de Salon-de-Provence, mai 2013. Détourage pour l'appli.",
+      "auteur": "Laurent Errera",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Eurocopter_EC-725_Caracal_Arm%C3%A9e_de_lAir_(FAF)_SK_-_MSN_2802_(9690095936).jpg",
+      "largeur": 1205,
+      "hauteur": 518
+     },
+     "appareil": "h225m-caracal"
+    }
+   ],
+   "pieges": [],
+   "sources": [
+    "hg-sirpa-caracal-2019"
+   ],
+   "termes": [
+    "ravitaillement-en-vol",
+    "tuyau-panier"
+   ],
+   "id": "hg-rep-h225m-caracal-perche",
+   "format": "reperer",
+   "competence": "hangar-reperes",
+   "niveau": 1,
+   "tempsCible": 8,
+   "enonce": "Touche la perche qui permet au Caracal de voler plus de 10 heures.",
+   "cible": {
+    "x": 0.9,
+    "y": 0.74,
+    "rayon": 0.06
+   },
+   "repere": "perche",
+   "explication": "Perche de [[ravitaillement-en-vol|ravitaillement en vol]] amovible : l'hélicoptère la plante dans le panier d'un ravitailleur lent (KC-130J). Jusqu'à 10 h de mission.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [
+    {
+     "image": {
+      "fichier": "assets/appareils/h225m-caracal.webp",
+      "alt": "Caracal gris de l'armée de l'Air en vol, vu de trois quarts, nez à droite, perche de ravitaillement visible, détouré.",
+      "legende": "Caracal (n° de série 2802, code SK, titré « EC-725 » par son auteur) à la base aérienne 701 de Salon-de-Provence, mai 2013. Détourage pour l'appli.",
+      "auteur": "Laurent Errera",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Eurocopter_EC-725_Caracal_Arm%C3%A9e_de_lAir_(FAF)_SK_-_MSN_2802_(9690095936).jpg",
+      "largeur": 1205,
+      "hauteur": 518
+     },
+     "appareil": "h225m-caracal"
+    }
+   ],
+   "pieges": [],
+   "sources": [
+    "hg-faa-hfh-ch2"
+   ],
+   "termes": [
+    "rotor-anticouple"
+   ],
+   "id": "hg-rep-h225m-caracal-anticouple",
+   "format": "reperer",
+   "competence": "hangar-reperes",
+   "niveau": 1,
+   "tempsCible": 8,
+   "enonce": "Touche le rotor qui empêche le fuselage de tourner sur lui-même.",
+   "cible": {
+    "x": 0.09,
+    "y": 0.48,
+    "rayon": 0.06
+   },
+   "repere": "anticouple",
+   "explication": "Le [[rotor-anticouple|rotor de queue]] empêche le fuselage de tourner dans le sens inverse du rotor principal.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "secondaire"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [
+    {
+     "image": {
+      "fichier": "assets/appareils/as555-fennec.webp",
+      "alt": "Fennec gris de l'armée de l'Air en vol, vu de profil, nez à droite, porte latérale ouverte, détouré.",
+      "legende": "Fennec de l'armée de l'Air au défilé du 14 juillet 2018, Paris (titré « H125M Fennec » par son auteur). Détourage pour l'appli.",
+      "auteur": "Eric Salard",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:H125M_FENNEC_ARMEE_DE_L%27AIR_14_JUILLET_2018_(41597647770).jpg",
+      "largeur": 1078,
+      "hauteur": 553
+     },
+     "appareil": "as555-fennec"
+    }
+   ],
+   "pieges": [],
+   "sources": [
+    "hg-aae-cieh341-fennec"
+   ],
+   "termes": [],
+   "id": "hg-rep-as555-fennec-patins",
+   "format": "reperer",
+   "competence": "hangar-reperes",
+   "niveau": 1,
+   "tempsCible": 8,
+   "enonce": "Touche ce qui remplace les roues sur le Fennec.",
+   "cible": {
+    "x": 0.6,
+    "y": 0.95,
+    "rayon": 0.06
+   },
+   "repere": "patins",
+   "explication": "Le Fennec repose sur des patins, comme la plupart des hélicoptères légers.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [
+    {
+     "image": {
+      "fichier": "assets/appareils/as555-fennec.webp",
+      "alt": "Fennec gris de l'armée de l'Air en vol, vu de profil, nez à droite, porte latérale ouverte, détouré.",
+      "legende": "Fennec de l'armée de l'Air au défilé du 14 juillet 2018, Paris (titré « H125M Fennec » par son auteur). Détourage pour l'appli.",
+      "auteur": "Eric Salard",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:H125M_FENNEC_ARMEE_DE_L%27AIR_14_JUILLET_2018_(41597647770).jpg",
+      "largeur": 1078,
+      "hauteur": 553
+     },
+     "appareil": "as555-fennec"
+    }
+   ],
+   "pieges": [],
+   "sources": [
+    "hg-aae-cieh341-fennec"
+   ],
+   "termes": [
+    "turbomoteur"
+   ],
+   "id": "hg-rep-as555-fennec-moteurs",
+   "format": "reperer",
+   "competence": "hangar-reperes",
+   "niveau": 2,
+   "tempsCible": 8,
+   "enonce": "Touche l'endroit où sont logés les deux turbomoteurs.",
+   "cible": {
+    "x": 0.52,
+    "y": 0.5,
+    "rayon": 0.06
+   },
+   "repere": "moteurs",
+   "explication": "Deux [[turbomoteur|turbomoteurs]] Turboméca TM 319 de 485 ch chacun, logés derrière le rotor.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [
+    {
+     "image": {
+      "fichier": "assets/appareils/sa330-puma.webp",
+      "alt": "Puma gris de l'armée de l'Air en vol stationnaire, vu de profil, nez à droite, un nageur sauveteur sautant de la porte latérale, détouré.",
+      "legende": "Puma de l'armée de l'Air (code AM) à l'entraînement au sauvetage en mer au large de Djibouti, 13 août 2018. Détourage pour l'appli.",
+      "auteur": "Senior Airman Haley D. Phillips, US Air Force",
+      "licence": "Domaine public (armée américaine)",
+      "url": "https://commons.wikimedia.org/wiki/File:82nd_ERQS,_French_Armed_Forces_perform_rescue_dive_training_(180813-F-MQ811-0684).jpg",
+      "largeur": 1155,
+      "hauteur": 405
+     },
+     "appareil": "sa330-puma"
+    }
+   ],
+   "pieges": [],
+   "sources": [
+    "hg-an-helicopteres-2020"
+   ],
+   "termes": [
+    "sar"
+   ],
+   "id": "hg-rep-sa330-puma-porte",
+   "format": "reperer",
+   "competence": "hangar-reperes",
+   "niveau": 1,
+   "tempsCible": 8,
+   "enonce": "Touche la porte par laquelle le nageur sauveteur saute à l'eau.",
+   "cible": {
+    "x": 0.61,
+    "y": 0.75,
+    "rayon": 0.06
+   },
+   "repere": "porte",
+   "explication": "Entraînement au sauvetage en mer au large de Djibouti, août 2018 : un nageur sauveteur français saute de la porte latérale.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [
+    {
+     "image": {
+      "fichier": "assets/appareils/as332-super-puma.webp",
+      "alt": "Super Puma gris de l'armée de l'Air au roulage, vu de profil, nez à gauche, détouré.",
+      "legende": "Super Puma F-RAFY (code FY) de l'armée de l'Air, octobre 2013. Détourage pour l'appli.",
+      "auteur": "Mark Harkin",
+      "licence": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:F-RAFY_(2233-FY)_Eurocopter_AS332_Super_Puma_French_Air_Force_(10297148166).jpg",
+      "largeur": 896,
+      "hauteur": 297
+     },
+     "appareil": "as332-super-puma"
+    }
+   ],
+   "pieges": [],
+   "sources": [
+    "hg-wiki-as332-en"
+   ],
+   "termes": [
+    "turbomoteur"
+   ],
+   "id": "hg-rep-as332-super-puma-moteurs",
+   "format": "reperer",
+   "competence": "hangar-reperes",
+   "niveau": 2,
+   "tempsCible": 8,
+   "enonce": "Touche l'entrée d'air des turbomoteurs Makila.",
+   "cible": {
+    "x": 0.34,
+    "y": 0.4,
+    "rayon": 0.06
+   },
+   "repere": "moteurs",
+   "explication": "Entrée d'air des deux [[turbomoteur|turbomoteurs]] Turbomeca Makila 1A, au-dessus de la cabine.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "secondaire"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-chiffres-cles-2026"
+   ],
+   "termes": [],
+   "id": "hg-ch-effectifs-helicos",
+   "format": "association",
+   "competence": "hangar-chiffres",
+   "niveau": 3,
+   "tempsCible": 30,
+   "enonce": "Associe chaque hélicoptère à son effectif au 31 décembre 2025.",
+   "paires": [
+    [
+     "Fennec",
+     "40"
+    ],
+    [
+     "Caracal",
+     "17"
+    ],
+    [
+     "Puma et Super Puma (comptés ensemble)",
+     "15"
+    ],
+    [
+     "H225",
+     "2"
+    ]
+   ],
+   "explication": "Le Fennec est de loin le plus nombreux. Les 2 H225 sont comptés à part des Caracal. Cite toujours la date : « au 31/12/2025 ».",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-sirpa-caracal-2019",
+    "hg-airbus-h225m"
+   ],
+   "termes": [
+    "ravitaillement-en-vol"
+   ],
+   "id": "hg-ch-caracal-endurance",
+   "format": "nombre",
+   "competence": "hangar-chiffres",
+   "niveau": 2,
+   "tempsCible": 12,
+   "enonce": "Avec ravitaillement en vol, jusqu'à combien d'heures un Caracal peut-il voler selon le ministère ?",
+   "reponse": 10,
+   "unite": "h",
+   "tolerance": 0,
+   "explication": "Jusqu'à 10 h : la perche amovible double le temps de vol (4 h 30 sans ravitaillement selon Airbus).",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-aae-cieh341-fennec",
+    "hg-wiki-sa330-en",
+    "hg-wiki-as332-en",
+    "hg-sirpa-caracal-2019"
+   ],
+   "termes": [],
+   "id": "hg-ch-masses-helicos",
+   "format": "ordre",
+   "competence": "hangar-chiffres",
+   "niveau": 2,
+   "tempsCible": 25,
+   "enonce": "Classe ces hélicoptères du plus léger au plus lourd (masse maximale au décollage).",
+   "ordre": [
+    "Fennec : 2,54 t",
+    "Puma : 7 t",
+    "Super Puma : 9,15 t",
+    "Caracal : 11 t"
+   ],
+   "explication": "Chaque génération de la famille Puma est plus lourde que la précédente ; le Fennec joue dans une autre catégorie.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-minarm-hil-lpm"
+   ],
+   "termes": [],
+   "id": "hg-ch-guepard",
+   "format": "nombre",
+   "competence": "hangar-chiffres",
+   "niveau": 3,
+   "tempsCible": 12,
+   "enonce": "Combien de Guépard (H160M) sont prévus pour l'armée de l'Air et de l'Espace ?",
+   "reponse": 40,
+   "unite": "hélicoptères",
+   "tolerance": 0,
+   "explication": "40 sur 169 au total pour les trois armées ; ils doivent notamment remplacer les 40 Fennec. Premières livraisons prévues en 2027.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-aae-chiffres-2025",
+    "hg-an-helicopteres-2020"
+   ],
+   "termes": [],
+   "id": "hg-carte-ba120",
+   "format": "carte",
+   "mode": "placer",
+   "base": "ba120",
+   "toleranceKm": 60,
+   "competence": "hangar-chiffres",
+   "niveau": 2,
+   "tempsCible": 12,
+   "enonce": "Place sur la carte la base des Caracal de l'escadron 1/67 Pyrénées.",
+   "explication": "Cazaux (BA 120), en Gironde : RESCo et recherche et sauvetage.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-aae-chiffres-2025",
+    "hg-an-helicopteres-2020"
+   ],
+   "termes": [],
+   "id": "hg-carte-ba107",
+   "format": "carte",
+   "mode": "placer",
+   "base": "ba107",
+   "toleranceKm": 60,
+   "competence": "hangar-chiffres",
+   "niveau": 2,
+   "tempsCible": 12,
+   "enonce": "Place sur la carte la base de l'escadron d'hélicoptères 3/67 Parisis.",
+   "explication": "Villacoublay (BA 107), près de Paris : Fennec de l'escadron 3/67 Parisis ; c'est aussi la base du transport des autorités.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-aae-chiffres-2025",
+    "hg-an-helicopteres-2020"
+   ],
+   "termes": [],
+   "id": "hg-carte-ba126",
+   "format": "carte",
+   "mode": "placer",
+   "base": "ba126",
+   "toleranceKm": 60,
+   "competence": "hangar-chiffres",
+   "niveau": 2,
+   "tempsCible": 12,
+   "enonce": "Place sur la carte la base corse d'où l'armée de l'Air assure la recherche et le sauvetage.",
+   "explication": "Solenzara (BA 126), en Corse : escadron d'hélicoptères 1/44 Solenzara, sur Puma.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-chiffres-cles-2026",
+    "hg-an-helicopteres-2020"
+   ],
+   "termes": [],
+   "id": "hg-diff-h225-caracal",
+   "format": "vrai-faux",
+   "competence": "hangar-differences",
+   "niveau": 3,
+   "tempsCible": 12,
+   "enonce": "Les 2 H225 de l'armée de l'Air et de l'Espace sont comptés parmi les 17 Caracal.",
+   "reponse": false,
+   "justification": "Faux : les chiffres officiels comptent 17 Caracal (H225M) **et**, à part, 2 H225, employés selon l'Assemblée nationale à des missions au profit de la DGSE.",
+   "explication": "H225 et H225M sont deux appareils distincts dans les comptes officiels : ne les additionne pas sans le dire.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-an-helicopteres-2020",
+    "hg-sirpa-caracal-2019",
+    "hg-airbus-h225m-2025",
+    "hg-wiki-sa330-en"
+   ],
+   "termes": [],
+   "id": "hg-diff-caracal-puma",
+   "format": "multi",
+   "competence": "hangar-differences",
+   "niveau": 2,
+   "tempsCible": 20,
+   "enonce": "Pourquoi le Caracal remplace-t-il le Puma outre-mer ? Coche les raisons justes.",
+   "choix": [
+    {
+     "texte": "Le Puma est très ancien (43 ans d'âge moyen en 2020)",
+     "juste": true,
+     "pourquoi": "Et les incidents techniques augmentaient (Assemblée nationale, 2020)."
+    },
+    {
+     "texte": "Le Caracal est ravitaillable en vol",
+     "juste": true,
+     "pourquoi": "Sa perche double son temps de vol, jusqu'à 10 h."
+    },
+    {
+     "texte": "Le Caracal emporte plus de monde",
+     "juste": true,
+     "pourquoi": "28 combattants selon le ministère, contre 12 passagers pour le Puma."
+    },
+    {
+     "texte": "Le Caracal est plus léger, donc plus économique",
+     "juste": false,
+     "pourquoi": "Non : 11 t contre 7 t, il est plus lourd.",
+     "piege": "caracal-leger"
+    }
+   ],
+   "explication": "Remplacer, c'est souvent combiner usure de l'ancien et capacités nouvelles du successeur.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-faa-hfh-ch2"
+   ],
+   "termes": [
+    "rotor-anticouple",
+    "collectif-cyclique",
+    "vol-stationnaire"
+   ],
+   "id": "hg-tech-couple",
+   "format": "qcm",
+   "competence": "hangar-technique",
+   "niveau": 2,
+   "tempsCible": 15,
+   "enonce": "En stationnaire, le pilote tire sur le collectif pour monter. Que doit-il faire aussitôt aux palonniers ?",
+   "choix": [
+    {
+     "texte": "Augmenter la poussée du rotor anticouple",
+     "juste": true,
+     "pourquoi": "Plus de collectif = plus de puissance moteur = plus de couple : le fuselage veut tourner, il faut plus de poussée anticouple."
+    },
+    {
+     "texte": "Rien, les palonniers ne servent qu'en vol d'avancement",
+     "juste": false,
+     "pourquoi": "En stationnaire, les palonniers tiennent le cap.",
+     "piege": "palonniers-inutiles"
+    },
+    {
+     "texte": "Diminuer la poussée anticouple",
+     "juste": false,
+     "pourquoi": "C'est l'inverse : la puissance augmente, le couple aussi."
+    },
+    {
+     "texte": "Pousser le cyclique vers l’avant",
+     "juste": false,
+     "pourquoi": "Le cyclique incline le disque ; il ne compense pas le couple."
+    }
+   ],
+   "explication": "Règle à retenir : toute variation de puissance se corrige aux palonniers (manuel de la FAA).",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "secondaire"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-faa-hfh-ch2"
+   ],
+   "termes": [
+    "collectif-cyclique",
+    "rotor-anticouple"
+   ],
+   "id": "hg-tech-commandes",
+   "format": "association",
+   "competence": "hangar-technique",
+   "niveau": 1,
+   "tempsCible": 25,
+   "enonce": "Associe chaque commande d'hélicoptère à son effet principal.",
+   "paires": [
+    [
+     "Pas collectif",
+     "Monter ou descendre"
+    ],
+    [
+     "Pas cyclique",
+     "Incliner le rotor pour se déplacer"
+    ],
+    [
+     "Palonniers",
+     "Tenir le cap (rotor anticouple)"
+    ],
+    [
+     "Manette des gaz",
+     "Régime du rotor, sans régulation automatique"
+    ]
+   ],
+   "explication": "En stationnaire, les trois commandes travaillent ensemble : cyclique contre la dérive, collectif pour la hauteur, palonniers pour le cap.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "secondaire"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-faa-hfh-ch2"
+   ],
+   "termes": [
+    "effet-de-sol"
+   ],
+   "id": "hg-tech-effet-sol",
+   "format": "vrai-faux",
+   "competence": "hangar-technique",
+   "niveau": 2,
+   "tempsCible": 12,
+   "enonce": "L'effet de sol est plus fort au-dessus de l'eau qu'au-dessus d'un tarmac.",
+   "reponse": false,
+   "justification": "Faux : il est maximal sur une surface dure et lisse, et réduit au-dessus de l'eau, de l'herbe haute ou des arbres.",
+   "explication": "Conséquence pratique : un hélicoptère qui sauve un naufragé en stationnaire au-dessus de la mer bénéficie moins de l'effet de sol.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "secondaire"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-faa-hfh-ch2"
+   ],
+   "termes": [
+    "autorotation"
+   ],
+   "id": "hg-tech-autorotation",
+   "format": "qcm",
+   "competence": "hangar-technique",
+   "niveau": 2,
+   "tempsCible": 15,
+   "enonce": "Panne moteur : l'hélicoptère passe en autorotation. Qu'est-ce qui fait alors tourner le rotor ?",
+   "choix": [
+    {
+     "texte": "L'air qui traverse le rotor de bas en haut",
+     "juste": true,
+     "pourquoi": "Comme une éolienne ; une roue libre a séparé le moteur du rotor."
+    },
+    {
+     "texte": "Le moteur de secours",
+     "juste": false,
+     "pourquoi": "Il n'y a pas de moteur dédié : c'est l'air qui entraîne le rotor."
+    },
+    {
+     "texte": "L'élan du rotor seul, jusqu'au sol",
+     "juste": false,
+     "pourquoi": "L'élan ne suffirait pas : c'est le flux d'air en descente qui entretient la rotation.",
+     "piege": "inertie-seule"
+    },
+    {
+     "texte": "Le rotor anticouple",
+     "juste": false,
+     "pourquoi": "Le rotor de queue ne fait pas tourner le rotor principal."
+    }
+   ],
+   "explication": "L'autorotation permet de se poser sans moteur : c'est une manœuvre d'urgence que tout pilote d'hélicoptère s'entraîne à faire.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "secondaire"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-faa-hfh-ch2"
+   ],
+   "termes": [
+    "portance-translation",
+    "vol-stationnaire"
+   ],
+   "id": "hg-tech-translation",
+   "format": "qcm",
+   "competence": "hangar-technique",
+   "niveau": 3,
+   "tempsCible": 15,
+   "enonce": "Au décollage, vers quelle vitesse le rotor devient-il nettement plus efficace (portance de translation effective) ?",
+   "choix": [
+    {
+     "texte": "Vers 16 à 24 nœuds",
+     "juste": true,
+     "pourquoi": "Le rotor sort de son propre souffle et travaille dans un air moins perturbé."
+    },
+    {
+     "texte": "Vers 2 à 5 nœuds",
+     "juste": false,
+     "pourquoi": "Trop tôt : à cette vitesse, le rotor travaille encore dans son propre souffle."
+    },
+    {
+     "texte": "Vers 80 à 100 nœuds",
+     "juste": false,
+     "pourquoi": "Bien trop tard : le gain apparaît dès les faibles vitesses."
+    },
+    {
+     "texte": "Jamais : un hélicoptère est plus efficace en stationnaire",
+     "juste": false,
+     "pourquoi": "C'est l'inverse : le stationnaire demande beaucoup de puissance.",
+     "piege": "stationnaire-economique"
+    }
+   ],
+   "explication": "C'est pourquoi un hélicoptère lourd préfère décoller en prenant de la vitesse plutôt qu'en montant à la verticale.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "secondaire"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-airbus-h225m",
+    "hg-sirpa-caracal-2019"
+   ],
+   "termes": [
+    "turbomoteur",
+    "poussee"
+   ],
+   "id": "hg-tech-kn-kw",
+   "format": "erreur",
+   "competence": "hangar-technique",
+   "niveau": 3,
+   "tempsCible": 20,
+   "enonce": "Une partie de cette phrase est fausse. Laquelle ?",
+   "segments": [
+    "Le Caracal a deux turbomoteurs Makila 2A1",
+    "de 1 567 kW chacun au décollage,",
+    "soit une poussée de 1 800 kN,",
+    "et un rotor à cinq pales."
+   ],
+   "fautif": 2,
+   "correction": "Un turbomoteur entraîne un rotor : on donne sa **puissance** (kW), pas une poussée en kN. La fiche du ministère de 2019 contient elle-même cette erreur.",
+   "explication": "Même une source officielle peut se tromper d'unité : vérifie toujours qu'un chiffre a du sens.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-sirpa-caracal-2019",
+    "hg-an-helicopteres-2020"
+   ],
+   "termes": [
+    "resco",
+    "sar"
+   ],
+   "id": "hg-tech-resco-sar",
+   "format": "trous",
+   "competence": "hangar-technique",
+   "niveau": 2,
+   "tempsCible": 20,
+   "enonce": "Complète avec le bon sigle.",
+   "texte": "Aller chercher un équipage abattu en zone hostile, c'est la {{1}}. Secourir des naufragés en temps de paix, c'est le {{2}}.",
+   "trous": [
+    {
+     "acceptees": [
+      "RESCo",
+      "RESCO",
+      "CSAR",
+      "recherche et sauvetage au combat"
+     ],
+     "choix": [
+      "RESCo",
+      "SAR",
+      "MASA",
+      "PPS-A"
+     ]
+    },
+    {
+     "acceptees": [
+      "SAR",
+      "recherche et sauvetage"
+     ],
+     "choix": [
+      "RESCo",
+      "SAR",
+      "MASA",
+      "PPS-A"
+     ]
+    }
+   ],
+   "explication": "RESCo = combat (Caracal blindé et armé) ; SAR = temps de paix (Cazaux, Solenzara).",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-an-helicopteres-2020"
+   ],
+   "termes": [
+    "masa",
+    "police-du-ciel",
+    "sar"
+   ],
+   "id": "hg-tech-missions-fennec",
+   "format": "multi",
+   "competence": "hangar-technique",
+   "niveau": 2,
+   "tempsCible": 20,
+   "enonce": "Coche les missions des Fennec de l'armée de l'Air citées par l'Assemblée nationale (2020).",
+   "choix": [
+    {
+     "texte": "Posture permanente de sûreté aérienne",
+     "juste": true,
+     "pourquoi": "Depuis Villacoublay, Orange, Bordeaux et Saint-Dizier."
+    },
+    {
+     "texte": "Mesures actives de sûreté aérienne (MASA)",
+     "juste": true,
+     "pourquoi": "« En complément des avions de combat »."
+    },
+    {
+     "texte": "Recherche et sauvetage (SAR)",
+     "juste": true,
+     "pourquoi": "Aussi cité."
+    },
+    {
+     "texte": "Transport de 28 combattants",
+     "juste": false,
+     "pourquoi": "C'est le Caracal ; le Fennec est un hélicoptère léger."
+    },
+    {
+     "texte": "Ravitaillement en vol",
+     "juste": false,
+     "pourquoi": "Aucun hélicoptère ne ravitaille en vol ; le Caracal, lui, est ravitaillé."
+    }
+   ],
+   "explication": "Le Fennec est le maillon « basse vitesse » de la police du ciel.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-017",
+    "EOPN-019"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-sirpa-caracal-2019",
+    "hg-chiffres-cles-2026",
+    "hg-airbus-h225m-2025",
+    "hg-an-helicopteres-2020"
+   ],
+   "termes": [
+    "resco"
+   ],
+   "id": "hg-oral-caracal",
+   "format": "oral",
+   "competence": "hangar-oral",
+   "niveau": 3,
+   "tempsCible": 120,
+   "preparationS": 45,
+   "paroleS": 60,
+   "enonce": "Le jury : « Présentez-moi le Caracal en une minute. »",
+   "criteres": [
+    "La mission phare (RESCo) définie simplement",
+    "Deux capacités qui la servent (ravitaillement en vol, protection, armement)",
+    "Un chiffre exact et daté",
+    "Où il est basé et ce qui change depuis 2025"
+   ],
+   "attendus": [
+    "Hélicoptère de recherche et sauvetage au combat, aussi SAR et forces spéciales",
+    "Perche de ravitaillement : jusqu’à 10 h de vol ; blindage, leurres, M3M et canon de 20 mm",
+    "17 Caracal au 31/12/2025 ; 28 combattants, équipage de 5",
+    "Cazaux (EH 1/67 Pyrénées) ; nouveaux Caracal outre-mer à la place des Puma"
+   ],
+   "explication": "Structure gagnante : mission, puis capacités qui la servent, puis chiffres, puis actualité.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-017",
+    "EOPN-019"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-an-helicopteres-2020",
+    "hg-minarm-hil-lpm"
+   ],
+   "termes": [
+    "masa",
+    "police-du-ciel"
+   ],
+   "id": "hg-oral-police-basse-vitesse",
+   "format": "oral",
+   "competence": "hangar-oral",
+   "niveau": 4,
+   "tempsCible": 120,
+   "preparationS": 45,
+   "paroleS": 60,
+   "enonce": "Le jury : « Pourquoi l'armée de l'Air a-t-elle besoin d'hélicoptères pour la police du ciel, alors qu'elle a des Rafale ? »",
+   "criteres": [
+    "Le rôle complémentaire des hélicoptères expliqué",
+    "Les MASA nommées",
+    "Un fait daté sur les Fennec",
+    "Le successeur cité (Guépard) avec un chiffre"
+   ],
+   "attendus": [
+    "Les Fennec mettent en œuvre les MASA « en complément des avions de combat » (Assemblée nationale, 2020)",
+    "Le Guépard est prévu pour intercepter les aéronefs lents à basse altitude, avec un tireur d'élite",
+    "Fennec depuis Villacoublay, Orange, Bordeaux, Saint-Dizier (2020)",
+    "40 Guépard prévus pour l’armée de l’Air et de l’Espace, livraisons à partir de 2027"
+   ],
+   "explication": "Ne dis pas « le Rafale est inutile » : dis que les deux se complètent, selon la vitesse et l'altitude de l'intrus.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  }
+ ]
+}

@@ -83,9 +83,8 @@
   {
    "type": "widget",
    "widget": "entree-air-mach",
-   "consigne": "Fais monter la vitesse de Mach 0,8 à Mach 2,2. Avec la souris fixe, regarde l’onde de choc sortir de l’entrée d’air ; avec la souris mobile, recule le cône pour la garder en place.",
+   "consigne": "Fais monter la vitesse de Mach 0,8 à Mach 2,2. Avec la souris fixe, regarde l’onde de choc quitter la lèvre de l’entrée d’air au-delà du réglage ; avec la souris mobile, déplace le cône pour garder l’onde sur la lèvre.",
    "params": {
-    "description": "Widget à créer par le fil Plateforme : coupe schématique d'une entrée d'air de Mirage, curseur de Mach (0,8 à 2,2), bascule « souris fixe / mobile », onde de choc oblique qui se déplace avec le Mach, cône déplaçable à la main en mode mobile, jauge « efficacité de l'entrée d'air » qualitative (bonne / dégradée), sans valeurs chiffrées inventées.",
     "machMin": 0.8,
     "machMax": 2.2,
     "seuilReglage": 1.5
@@ -215,7 +214,7 @@
   "par": "fil Hangar",
   "pointsOuverts": [
    "Souris fixes / mobiles : sources secondaires ; chercher une confirmation Dassault ou AAE.",
-   "Widget entree-air-mach à créer côté Plateforme."
+   "Widget entree-air-mach : schéma qualitatif, non conforme à un avion réel (sa légende le dit)."
   ]
  }
 }

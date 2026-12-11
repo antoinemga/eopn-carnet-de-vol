@@ -1,0 +1,355 @@
+{
+ "contenu": "eopn-contenu/1",
+ "id": "as555-fennec",
+ "nom": "Aérospatiale AS 555 AN Fennec",
+ "nomCourt": "Fennec",
+ "famille": "helicoptere",
+ "constructeur": "Aérospatiale (aujourd’hui Airbus Helicopters)",
+ "pays": "France",
+ "enService": true,
+ "service": {
+  "depuis": {
+   "valeur": 1990,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cieh341-fennec"
+   ],
+   "note": "« Date de mise en service AA : 1990 » (document du CIEH 341)."
+  },
+  "effectif": {
+   "valeur": 40,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-chiffres-cles-2026",
+    "hg-an-helicopteres-2020"
+   ],
+   "unite": "unités",
+   "date": "2025-12-31",
+   "note": "Déjà 40 au 1er juin 2020, avec un âge moyen de 29 ans (Assemblée nationale)."
+  },
+  "unites": [
+   "eh-3-67-parisis"
+  ],
+  "remarques": "En 2020, les Fennec tenaient la posture permanente de sûreté aérienne depuis quatre bases : Villacoublay, Orange, Bordeaux et Saint-Dizier (Assemblée nationale). La répartition actuelle par escadron reste à vérifier."
+ },
+ "resume": "Le petit bimoteur léger de l'armée de l'Air et de l'Espace : 40 hélicoptères, en service depuis 1990. Il tient l'alerte de police du ciel à basse vitesse, en complément des chasseurs, et fait aussi du sauvetage et de la formation. Le Guépard (H160M) doit le remplacer.",
+ "roles": [
+  "Sûreté aérienne (posture permanente, MASA)",
+  "Recherche et sauvetage (SAR)",
+  "Protection et défense des bases",
+  "Appui-feu",
+  "Renseignement",
+  "Formation des équipages"
+ ],
+ "specs": {
+  "longueur": {
+   "valeur": 12.94,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-aae-cieh341-fennec",
+    "hg-flugzeuginfo-as555"
+   ],
+   "unite": "m",
+   "note": "La fiche du CIEH 341 écrit « envergure : 12,94 m » ; flugzeuginfo.net donne 12,94 m de longueur hors tout et 10,93 m pour le fuselage seul.",
+   "libelle": "Longueur rotor tournant"
+  },
+  "diametreRotor": {
+   "valeur": 10.69,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-flugzeuginfo-as555",
+    "hg-aae-cieh341-fennec"
+   ],
+   "unite": "m",
+   "note": "La fiche du CIEH 341 écrit « longueur : 10,69 m » : c'est en fait le diamètre du rotor.",
+   "libelle": "Diamètre du rotor principal"
+  },
+  "hauteur": {
+   "valeur": 3.34,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cieh341-fennec",
+    "hg-flugzeuginfo-as555"
+   ],
+   "unite": "m",
+   "libelle": "Hauteur"
+  },
+  "masseVide": {
+   "valeur": 1680,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cieh341-fennec"
+   ],
+   "unite": "kg",
+   "libelle": "Masse à vide équipée"
+  },
+  "masseMax": {
+   "valeur": 2540,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cieh341-fennec"
+   ],
+   "unite": "kg",
+   "note": "2 600 kg avec une charge largable.",
+   "libelle": "Masse maximale au décollage"
+  },
+  "moteurs": {
+   "valeur": 2,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cieh341-fennec"
+   ],
+   "unite": "unités",
+   "note": "Turbomoteurs Turboméca TM 319.",
+   "libelle": "Nombre de moteurs"
+  },
+  "puissanceUnitaire": {
+   "valeur": "485 ch",
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cieh341-fennec"
+   ],
+   "note": "flugzeuginfo.net cite des Turbomeca Arrius 1A de 340 kW (456 shp) pour l'AS 555N : désignation et puissance à recouper.",
+   "libelle": "Puissance par moteur"
+  },
+  "vitesseCroisiere": {
+   "valeur": 250,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cieh341-fennec"
+   ],
+   "unite": "km/h",
+   "note": "133 kt.",
+   "libelle": "Vitesse de croisière (4 000 ft)"
+  },
+  "plafond": {
+   "valeur": 16000,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cieh341-fennec"
+   ],
+   "unite": "ft",
+   "libelle": "Plafond opérationnel"
+  },
+  "distanceFranchissable": {
+   "valeur": 655,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cieh341-fennec"
+   ],
+   "unite": "km",
+   "note": "Avec 1 pilote et 3 passagers.",
+   "libelle": "Distance franchissable"
+  }
+ },
+ "sections": [
+  {
+   "titre": "Un bimoteur léger",
+   "blocs": [
+    {
+     "texte": "Deux [[turbomoteur|turbomoteurs]] Turboméca TM 319 de 485 ch, une masse maximale de 2,54 t : le Fennec est quatre fois plus léger qu'un Caracal. Sa planche de bord permet le vol aux instruments (IFR) à deux pilotes, de jour comme de nuit.",
+     "termes": [
+      "turbomoteur"
+     ],
+     "sources": [
+      "hg-aae-cieh341-fennec"
+     ]
+    },
+    {
+     "texte": "Il se pose sur des **patins**, pas sur des roues : c'est le signe d'un hélicoptère léger.",
+     "termes": [],
+     "sources": [
+      "hg-aae-cieh341-fennec"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "La police du ciel à basse vitesse",
+   "blocs": [
+    {
+     "texte": "En 2020, les Fennec de l'armée de l'Air tenaient la posture permanente de sûreté aérienne et mettaient en œuvre les [[masa|mesures actives de sûreté aérienne]] « en complément des avions de combat », depuis Villacoublay, Orange, Bordeaux et Saint-Dizier.",
+     "termes": [
+      "masa",
+      "police-du-ciel"
+     ],
+     "sources": [
+      "hg-an-helicopteres-2020"
+     ]
+    },
+    {
+     "texte": "Ses autres missions listées par l'Assemblée nationale : recherche et sauvetage ([[sar|SAR]]), protection des bases, appui-feu, renseignement et formation des équipages.",
+     "termes": [
+      "sar"
+     ],
+     "sources": [
+      "hg-an-helicopteres-2020"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Équipements",
+   "blocs": [
+    {
+     "texte": "Selon la fiche du CIEH 341 : armement air-sol (canon de 20 mm et viseur T100), treuil électrique, crochet de charge sous le fuselage et réservoir supplémentaire.",
+     "termes": [],
+     "sources": [
+      "hg-aae-cieh341-fennec"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Le successeur : le Guépard",
+   "blocs": [
+    {
+     "texte": "L'hélicoptère interarmées léger (HIL) Guépard, version militaire du H160, doit remplacer cinq modèles dans les trois armées, dont le Fennec. Commande lancée en décembre 2021 ; 169 appareils au total, dont **40 pour l'armée de l'Air et de l'Espace** ; premières livraisons prévues en 2027.",
+     "termes": [],
+     "sources": [
+      "hg-minarm-hil-lpm"
+     ]
+    },
+    {
+     "texte": "Ses missions dans l'armée de l'Air et de l'Espace : protection de l'espace aérien, recherche et sauvetage, action dans la profondeur et renseignement. En 2020, les députés notaient que les Fennec auraient environ 40 ans en 2030 et que tout retard du Guépard serait très pénalisant.",
+     "termes": [
+      "sar"
+     ],
+     "sources": [
+      "hg-minarm-hil-lpm",
+      "hg-an-helicopteres-2020"
+     ]
+    }
+   ]
+  }
+ ],
+ "differences": [
+  {
+   "avec": "h225m-caracal",
+   "sujet": "Léger ou lourd",
+   "ici": "2,54 t, patins, 2 moteurs de 485 ch.",
+   "laBas": "11 t, train à roues escamotable, 2 moteurs de 1 567 kW, ravitaillable en vol.",
+   "pourquoi": "Le Fennec est fait pour la police du ciel et les missions légères ; le Caracal pour le sauvetage au combat et le transport de troupes.",
+   "sources": [
+    "hg-aae-cieh341-fennec",
+    "hg-sirpa-caracal-2019",
+    "hg-airbus-h225m"
+   ]
+  }
+ ],
+ "reperes": [
+  {
+   "id": "rotor",
+   "nom": "Rotor principal",
+   "x": 0.56,
+   "y": 0.42,
+   "court": "Diamètre 10,69 m.",
+   "explication": "Le rotor principal porte l'hélicoptère et le fait avancer en s'inclinant (pas [[collectif-cyclique|collectif et cyclique]]).",
+   "termes": [
+    "collectif-cyclique"
+   ],
+   "sources": [
+    "hg-flugzeuginfo-as555",
+    "hg-faa-hfh-ch2"
+   ]
+  },
+  {
+   "id": "anticouple",
+   "nom": "Rotor anticouple",
+   "x": 0.07,
+   "y": 0.72,
+   "court": "Contre le couple du rotor.",
+   "explication": "Le petit rotor de queue empêche le fuselage de tourner sur lui-même : c'est le [[rotor-anticouple|rotor anticouple]], commandé aux palonniers.",
+   "termes": [
+    "rotor-anticouple"
+   ],
+   "sources": [
+    "hg-faa-hfh-ch2"
+   ]
+  },
+  {
+   "id": "moteurs",
+   "nom": "Capot des moteurs",
+   "x": 0.52,
+   "y": 0.5,
+   "court": "2 × TM 319, 485 ch.",
+   "explication": "Deux [[turbomoteur|turbomoteurs]] Turboméca TM 319 de 485 ch chacun, logés derrière le rotor.",
+   "termes": [
+    "turbomoteur"
+   ],
+   "sources": [
+    "hg-aae-cieh341-fennec"
+   ]
+  },
+  {
+   "id": "cockpit",
+   "nom": "Poste de pilotage",
+   "x": 0.71,
+   "y": 0.58,
+   "court": "Vol aux instruments à deux pilotes.",
+   "explication": "Planche de bord double pour le vol aux instruments (IFR), de jour et de nuit.",
+   "termes": [],
+   "sources": [
+    "hg-aae-cieh341-fennec"
+   ]
+  },
+  {
+   "id": "porte",
+   "nom": "Porte latérale",
+   "x": 0.59,
+   "y": 0.62,
+   "court": "Ici ouverte, un équipier à bord.",
+   "explication": "Porte latérale ouverte pendant le défilé du 14 juillet 2018, un membre d'équipage assis à bord.",
+   "termes": [],
+   "sources": [
+    "hg-aae-cieh341-fennec"
+   ]
+  },
+  {
+   "id": "patins",
+   "nom": "Patins",
+   "x": 0.6,
+   "y": 0.95,
+   "court": "Pas de roues.",
+   "explication": "Le Fennec repose sur des patins, comme la plupart des hélicoptères légers.",
+   "termes": [],
+   "sources": [
+    "hg-aae-cieh341-fennec"
+   ]
+  }
+ ],
+ "anecdotes": [],
+ "photo": {
+  "fichier": "assets/appareils/as555-fennec.webp",
+  "alt": "Fennec gris de l'armée de l'Air en vol, vu de profil, nez à droite, porte latérale ouverte, détouré.",
+  "legende": "Fennec de l'armée de l'Air au défilé du 14 juillet 2018, Paris (titré « H125M Fennec » par son auteur). Détourage pour l'appli.",
+  "auteur": "Eric Salard",
+  "licence": "CC BY-SA 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:H125M_FENNEC_ARMEE_DE_L%27AIR_14_JUILLET_2018_(41597647770).jpg",
+  "largeur": 1078,
+  "hauteur": 553
+ },
+ "photos": [],
+ "verifie": {
+  "date": "2026-12-11",
+  "par": "fil Hangar",
+  "pointsOuverts": [
+   "Aucune fiche officielle récente : caractéristiques tirées d'un document ancien du CIEH 341, recoupées par une source secondaire.",
+   "Répartition actuelle des 40 Fennec par escadron et par base : à vérifier avec le fil Épreuves.",
+   "Moteur : TM 319 de 485 ch (CIEH) ou Arrius 1A de 340 kW (source secondaire) ; à recouper.",
+   "Repères placés à la main : à contrôler visuellement."
+  ]
+ }
+}

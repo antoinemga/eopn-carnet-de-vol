@@ -1,0 +1,292 @@
+{
+ "contenu": "eopn-contenu/1",
+ "id": "hg-lecon-helicopteres-aae",
+ "titre": "Quatre hélicoptères, quatre métiers",
+ "domaine": "hangar",
+ "eopn": [
+  "EOPN-020",
+  "EOPN-017"
+ ],
+ "niveau": 2,
+ "dureeMin": 8,
+ "objectifs": [
+  "Associer chaque hélicoptère de l'AAE à sa mission",
+  "Situer Cazaux, Villacoublay et Solenzara",
+  "Connaître les remplacements en cours (Caracal, Guépard)"
+ ],
+ "etapes": [
+  {
+   "type": "predis",
+   "question": "Un ULM suspect survole Paris à basse altitude et à faible vitesse. Quel appareil l'armée de l'Air envoie-t-elle au contact, en complément des chasseurs ?",
+   "choix": [
+    "Un Caracal",
+    "Un Fennec",
+    "Un A400M",
+    "Aucun : seulement des chasseurs"
+   ],
+   "revelation": "Un **Fennec** : en 2020, les Fennec mettaient en œuvre les mesures actives de sûreté aérienne « en complément des avions de combat », depuis quatre bases dont Villacoublay.",
+   "sources": [
+    "hg-an-helicopteres-2020"
+   ]
+  },
+  {
+   "type": "comparaison",
+   "titre": "Les hélicoptères de l'armée de l'Air et de l'Espace",
+   "colonnes": [
+    "Fennec",
+    "Caracal",
+    "Puma",
+    "Super Puma"
+   ],
+   "lignes": [
+    {
+     "libelle": "Métier",
+     "cellules": [
+      "Police du ciel basse vitesse, SAR, formation",
+      "Sauvetage au combat, SAR, forces spéciales",
+      "SAR, évacuation sanitaire, appui",
+      "Transport des hautes autorités"
+     ]
+    },
+    {
+     "libelle": "Masse maximale",
+     "cellules": [
+      "2,54 t",
+      "11 t",
+      "7 t",
+      "9,15 t"
+     ]
+    },
+    {
+     "libelle": "Signe distinctif",
+     "cellules": [
+      "Patins",
+      "Perche de ravitaillement",
+      "Conçu dans les années 1960",
+      "Cabine VIP 10 places"
+     ]
+    },
+    {
+     "libelle": "Effectif (31/12/2025)",
+     "cellules": [
+      "40",
+      "17",
+      "15 avec le Super Puma",
+      "15 avec le Puma"
+     ]
+    },
+    {
+     "libelle": "Avenir",
+     "cellules": [
+      "Remplacé par le Guépard (2027 et après)",
+      "Flotte renforcée (8 neufs livrés 2025-2026)",
+      "Remplacé par le Caracal outre-mer",
+      "—"
+     ]
+    }
+   ],
+   "sources": [
+    "hg-an-helicopteres-2020",
+    "hg-aae-cieh341-fennec",
+    "hg-sirpa-caracal-2019",
+    "hg-wiki-sa330-en",
+    "hg-wiki-as332-en",
+    "hg-chiffres-cles-2026",
+    "hg-minarm-hil-lpm",
+    "hg-airbus-h225m-2025"
+   ]
+  },
+  {
+   "type": "carte",
+   "bases": [
+    "ba120",
+    "ba107",
+    "ba126"
+   ],
+   "legende": "Trois bases à connaître : **Cazaux** (Caracal, sauvetage au combat), **Villacoublay** (Fennec, transport des autorités) et **Solenzara** (Puma, recherche et sauvetage).",
+   "sources": [
+    "hg-aae-chiffres-2025",
+    "hg-an-helicopteres-2020"
+   ]
+  },
+  {
+   "type": "image",
+   "image": {
+    "fichier": "assets/appareils/as555-fennec.webp",
+    "alt": "Fennec gris de l'armée de l'Air en vol, vu de profil, nez à droite, porte latérale ouverte, détouré.",
+    "legende": "Fennec de l'armée de l'Air au défilé du 14 juillet 2018, Paris (titré « H125M Fennec » par son auteur). Détourage pour l'appli.",
+    "auteur": "Eric Salard",
+    "licence": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:H125M_FENNEC_ARMEE_DE_L%27AIR_14_JUILLET_2018_(41597647770).jpg",
+    "largeur": 1078,
+    "hauteur": 553
+   },
+   "reperes": [
+    {
+     "id": "patins",
+     "nom": "Patins",
+     "x": 0.6,
+     "y": 0.95,
+     "court": "Pas de roues.",
+     "explication": "Le Fennec repose sur des patins, comme la plupart des hélicoptères légers.",
+     "termes": [],
+     "sources": [
+      "hg-aae-cieh341-fennec"
+     ]
+    },
+    {
+     "id": "porte",
+     "nom": "Porte latérale",
+     "x": 0.59,
+     "y": 0.62,
+     "court": "Ici ouverte, un équipier à bord.",
+     "explication": "Porte latérale ouverte pendant le défilé du 14 juillet 2018, un membre d'équipage assis à bord.",
+     "termes": [],
+     "sources": [
+      "hg-aae-cieh341-fennec"
+     ]
+    },
+    {
+     "id": "anticouple",
+     "nom": "Rotor anticouple",
+     "x": 0.07,
+     "y": 0.72,
+     "court": "Contre le couple du rotor.",
+     "explication": "Le petit rotor de queue empêche le fuselage de tourner sur lui-même : c'est le [[rotor-anticouple|rotor anticouple]], commandé aux palonniers.",
+     "termes": [
+      "rotor-anticouple"
+     ],
+     "sources": [
+      "hg-faa-hfh-ch2"
+     ]
+    }
+   ],
+   "sources": [
+    "hg-aae-cieh341-fennec",
+    "hg-faa-hfh-ch2"
+   ]
+  },
+  {
+   "type": "chronologie",
+   "evenements": [
+    {
+     "date": "1969",
+     "titre": "Premiers Puma livrés à l'armée de Terre",
+     "sources": [
+      "hg-wiki-sa330-en"
+     ]
+    },
+    {
+     "date": "1979",
+     "titre": "Les Puma arrivent en Guyane",
+     "sources": [
+      "hg-aviationnews-puma-guyane-2026"
+     ]
+    },
+    {
+     "date": "1990",
+     "titre": "Mise en service du Fennec dans l'armée de l'Air",
+     "sources": [
+      "hg-aae-cieh341-fennec"
+     ]
+    },
+    {
+     "date": "2006",
+     "titre": "Mise en service du Caracal",
+     "sources": [
+      "hg-sirpa-caracal-2019"
+     ]
+    },
+    {
+     "date": "2018",
+     "titre": "Premier ravitaillement en vol d'un Caracal de l'armée de l'Air",
+     "texte": "Par un KC-130 espagnol, à Istres.",
+     "sources": [
+      "hg-sirpa-caracal-2019"
+     ]
+    },
+    {
+     "date": "2021",
+     "titre": "Commande de 8 Caracal et lancement du Guépard",
+     "sources": [
+      "hg-airbus-h225m-2025",
+      "hg-minarm-hil-lpm"
+     ]
+    },
+    {
+     "date": "2025",
+     "titre": "Livraison des 2 premiers Caracal neufs",
+     "sources": [
+      "hg-airbus-h225m-2025"
+     ]
+    },
+    {
+     "date": "2026",
+     "titre": "Dernier des 8 Caracal livré (juin) ; adieux du Puma en Guyane (31 juillet)",
+     "sources": [
+      "hg-horizon-caracal-2026",
+      "hg-aviationnews-puma-guyane-2026"
+     ]
+    },
+    {
+     "date": "2027",
+     "titre": "Premières livraisons de Guépard prévues",
+     "sources": [
+      "hg-minarm-hil-lpm"
+     ]
+    }
+   ],
+   "sources": [
+    "hg-wiki-sa330-en",
+    "hg-aviationnews-puma-guyane-2026",
+    "hg-aae-cieh341-fennec",
+    "hg-sirpa-caracal-2019",
+    "hg-airbus-h225m-2025",
+    "hg-minarm-hil-lpm",
+    "hg-horizon-caracal-2026"
+   ]
+  },
+  {
+   "type": "piege",
+   "texte": "Deux pièges de chiffres. 1) Les **2 H225** ne sont pas des Caracal dans les comptes officiels. 2) Puma et Super Puma sont **comptés ensemble** (15 au 31/12/2025) : ne dis pas « 15 Puma ».",
+   "sources": [
+    "hg-chiffres-cles-2026",
+    "hg-an-helicopteres-2020"
+   ]
+  },
+  {
+   "type": "check",
+   "item": "hg-tech-missions-fennec"
+  },
+  {
+   "type": "check",
+   "item": "hg-diff-caracal-puma"
+  },
+  {
+   "type": "resume",
+   "points": [
+    "Fennec : police du ciel à basse vitesse, 40 appareils, remplacé par le Guépard.",
+    "Caracal : sauvetage au combat, ravitaillable en vol, Cazaux ; remplace le Puma outre-mer.",
+    "Super Puma : transport des hautes autorités ; Puma : le doyen, en retrait progressif."
+   ],
+   "sources": [
+    "hg-an-helicopteres-2020",
+    "hg-sirpa-caracal-2019",
+    "hg-minarm-hil-lpm",
+    "hg-chiffres-cles-2026",
+    "hg-airbus-h225m-2025"
+   ]
+  }
+ ],
+ "competences": [
+  "hangar-differences",
+  "hangar-identification"
+ ],
+ "verifie": {
+  "date": "2026-12-11",
+  "par": "fil Hangar",
+  "pointsOuverts": [
+   "Répartition actuelle des Fennec par base : données de 2020."
+  ]
+ }
+}

@@ -128,14 +128,15 @@
    "libelle": "Nombre de moteurs"
   },
   "puissanceUnitaire": {
-   "valeur": "11 000 shp (environ 8 200 kW)",
+   "valeur": 11000,
    "precision": "exacte",
    "statut": "constructeur",
    "sources": [
     "hg-airbus-a400m-brochure",
     "hg-mtu-tp400"
    ],
-   "note": "Les fiches du ministère donnent 10 690 ch (2019) puis 11 600 ch (2024) : les unités et conventions diffèrent, on retient la valeur des constructeurs.",
+   "unite": "shp",
+   "note": "Environ 8 200 kW. Les fiches du ministère donnent 10 690 ch (2019) puis 11 600 ch (2024) : les unités et conventions diffèrent, on retient la valeur des constructeurs.",
    "libelle": "Puissance par moteur"
   },
   "vitesseMaxKt": {
@@ -204,14 +205,16 @@
    "libelle": "Distance de convoyage (sans charge)"
   },
   "soute": {
-   "valeur": "17,7 m de long (sans la rampe), 340 m³",
+   "valeur": 340,
    "precision": "exacte",
    "statut": "constructeur",
    "sources": [
     "hg-airbus-a400m-brochure",
     "hg-sirpa-a400m-2019"
    ],
-   "libelle": "Soute"
+   "unite": "m³",
+   "note": "Soute de 17,7 m de long sans la rampe.",
+   "libelle": "Volume de soute"
   },
   "parachutistes": {
    "valeur": 116,

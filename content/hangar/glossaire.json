@@ -545,6 +545,91 @@
     "hg-sirpa-phenix-2018",
     "hg-airbus-mrtt-2024"
    ]
+  },
+  {
+   "id": "turbomoteur",
+   "terme": "Turbomoteur",
+   "definition": "Moteur à turbine qui fait tourner un **arbre** ; sur un hélicoptère, cet arbre entraîne les rotors par une boîte de transmission. Sa puissance se donne en kW, en ch ou en shp.",
+   "sources": [
+    "hg-airbus-h225m",
+    "hg-wiki-sa330-en"
+   ],
+   "utile": "Les Caracal ont deux turbomoteurs Safran Makila 2A1 de 1 567 kW chacun (Airbus)."
+  },
+  {
+   "id": "rotor-anticouple",
+   "terme": "Couple et rotor anticouple",
+   "definition": "Quand le moteur fait tourner le rotor principal dans un sens, le fuselage tend à tourner dans l'autre : c'est le **couple**. Le petit rotor de queue pousse latéralement pour l'empêcher ; le pilote règle sa poussée avec les **palonniers**. Plus de puissance moteur demande plus de poussée anticouple.",
+   "sources": [
+    "hg-faa-hfh-ch2"
+   ]
+  },
+  {
+   "id": "collectif-cyclique",
+   "terme": "Pas collectif et pas cyclique",
+   "definition": "Le **collectif** change l'angle de toutes les pales en même temps : plus de portance, l'hélicoptère monte. Le **cyclique** fait varier l'angle des pales au cours du tour : le disque du rotor s'incline et l'hélicoptère part dans cette direction.",
+   "sources": [
+    "hg-faa-hfh-ch2"
+   ],
+   "utile": "Moyen mnémotechnique : collectif = monter ou descendre, cyclique = diriger."
+  },
+  {
+   "id": "vol-stationnaire",
+   "terme": "Vol stationnaire",
+   "definition": "Vol immobile au-dessus d'un point : la portance du rotor égale le poids. Le cyclique corrige la dérive, le collectif tient la hauteur, les palonniers tiennent le cap. Le manuel de la FAA le décrit comme la partie la plus difficile du pilotage d'un hélicoptère.",
+   "sources": [
+    "hg-faa-hfh-ch2"
+   ]
+  },
+  {
+   "id": "effet-de-sol",
+   "terme": "Effet de sol",
+   "definition": "Près du sol, le rotor est plus efficace : il faut moins de puissance pour tenir le stationnaire. L'effet se fait sentir jusqu'à une hauteur d'environ un diamètre de rotor ; il est plus fort sur une surface dure et lisse, plus faible sur l'herbe haute, les arbres ou l'eau.",
+   "sources": [
+    "hg-faa-hfh-ch2"
+   ]
+  },
+  {
+   "id": "portance-translation",
+   "terme": "Portance de translation",
+   "definition": "Quand l'hélicoptère prend de la vitesse, son rotor travaille dans un air moins perturbé et devient plus efficace. Ce gain devient net vers 16 à 24 nœuds (« portance de translation effective »).",
+   "sources": [
+    "hg-faa-hfh-ch2"
+   ]
+  },
+  {
+   "id": "autorotation",
+   "terme": "Autorotation",
+   "definition": "Vol où le rotor principal n'est plus entraîné par le moteur mais par l'air qui le traverse de bas en haut, comme une éolienne. Une roue libre sépare le moteur du rotor : en cas de panne, l'hélicoptère peut descendre et se poser rotor tournant.",
+   "sources": [
+    "hg-faa-hfh-ch2"
+   ]
+  },
+  {
+   "id": "sar",
+   "terme": "SAR (recherche et sauvetage)",
+   "definition": "« Search and rescue » : rechercher et secourir des personnes en détresse (équipage éjecté, naufragés, randonneurs), en temps de paix. L'armée de l'Air et de l'Espace en assure notamment depuis Cazaux et Solenzara.",
+   "sources": [
+    "hg-an-helicopteres-2020"
+   ]
+  },
+  {
+   "id": "resco",
+   "terme": "RESCo (recherche et sauvetage au combat)",
+   "definition": "Aller chercher, en zone hostile, un équipage abattu ou des personnes isolées ; en anglais, CSAR. C'est la mission phare du Caracal, d'où ses blindages, ses armes et sa perche de ravitaillement en vol.",
+   "sources": [
+    "hg-sirpa-caracal-2019",
+    "hg-an-helicopteres-2020"
+   ]
+  },
+  {
+   "id": "masa",
+   "terme": "MASA (mesures actives de sûreté aérienne)",
+   "definition": "Actions menées en vol pour la [[police-du-ciel|police du ciel]] : aller au contact d'un aéronef suspect, l'identifier, le dérouter. En 2020, les Fennec les mettaient en œuvre « en complément des avions de combat » (Assemblée nationale).",
+   "sources": [
+    "hg-an-helicopteres-2020"
+   ],
+   "utile": "Le futur Guépard est prévu pour intercepter les aéronefs lents volant à basse altitude, avec une capacité de tireur d'élite."
   }
  ]
 }

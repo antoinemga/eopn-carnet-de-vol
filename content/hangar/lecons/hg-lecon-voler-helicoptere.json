@@ -1,0 +1,218 @@
+{
+ "contenu": "eopn-contenu/1",
+ "id": "hg-lecon-voler-helicoptere",
+ "titre": "Comment vole un hélicoptère : trois commandes, un équilibre",
+ "domaine": "hangar",
+ "eopn": [
+  "EOPN-020",
+  "EOPN-017"
+ ],
+ "niveau": 2,
+ "dureeMin": 8,
+ "objectifs": [
+  "Expliquer le couple et le rotor anticouple",
+  "Distinguer collectif, cyclique et palonniers",
+  "Connaître l'effet de sol, la portance de translation et l'autorotation"
+ ],
+ "etapes": [
+  {
+   "type": "predis",
+   "question": "Imagine un hélicoptère sans rotor de queue. Au décollage, que se passe-t-il ?",
+   "choix": [
+    "Il monte normalement",
+    "Son fuselage se met à tourner sur lui-même",
+    "Il part en avant",
+    "Il ne peut pas décoller"
+   ],
+   "revelation": "Le **fuselage tourne** en sens inverse du rotor : c'est le couple. Le rotor de queue sert à l'en empêcher.",
+   "sources": [
+    "hg-faa-hfh-ch2"
+   ]
+  },
+  {
+   "type": "texte",
+   "texte": "Le moteur fait tourner le rotor principal ; par réaction, le fuselage veut tourner dans l'autre sens. Le [[rotor-anticouple|rotor anticouple]] pousse sur le côté pour compenser, et le pilote règle sa poussée avec les **palonniers**. Plus le moteur donne de puissance, plus le couple est fort.",
+   "sources": [
+    "hg-faa-hfh-ch2"
+   ]
+  },
+  {
+   "type": "image",
+   "image": {
+    "fichier": "assets/appareils/h225m-caracal.webp",
+    "alt": "Caracal gris de l'armée de l'Air en vol, vu de trois quarts, nez à droite, perche de ravitaillement visible, détouré.",
+    "legende": "Caracal (n° de série 2802, code SK, titré « EC-725 » par son auteur) à la base aérienne 701 de Salon-de-Provence, mai 2013. Détourage pour l'appli.",
+    "auteur": "Laurent Errera",
+    "licence": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Eurocopter_EC-725_Caracal_Arm%C3%A9e_de_lAir_(FAF)_SK_-_MSN_2802_(9690095936).jpg",
+    "largeur": 1205,
+    "hauteur": 518
+   },
+   "reperes": [
+    {
+     "id": "rotor",
+     "nom": "Rotor principal à 5 pales",
+     "x": 0.56,
+     "y": 0.3,
+     "court": "Diamètre 16,2 m.",
+     "explication": "Rotor de 16,2 m de diamètre à cinq pales. Il s'incline pour faire avancer l'hélicoptère ([[collectif-cyclique|pas cyclique]]).",
+     "termes": [
+      "collectif-cyclique"
+     ],
+     "sources": [
+      "hg-sirpa-caracal-2019",
+      "hg-airbus-h225m",
+      "hg-faa-hfh-ch2"
+     ]
+    },
+    {
+     "id": "anticouple",
+     "nom": "Rotor anticouple",
+     "x": 0.09,
+     "y": 0.48,
+     "court": "Compense le couple.",
+     "explication": "Le [[rotor-anticouple|rotor de queue]] empêche le fuselage de tourner dans le sens inverse du rotor principal.",
+     "termes": [
+      "rotor-anticouple"
+     ],
+     "sources": [
+      "hg-faa-hfh-ch2"
+     ]
+    },
+    {
+     "id": "moteurs",
+     "nom": "Prise d’air des moteurs",
+     "x": 0.61,
+     "y": 0.46,
+     "court": "2 × Makila 2A1, 1 567 kW.",
+     "explication": "Deux [[turbomoteur|turbomoteurs]] Safran Makila 2A1 de 1 567 kW chacun au décollage.",
+     "termes": [
+      "turbomoteur"
+     ],
+     "sources": [
+      "hg-airbus-h225m"
+     ]
+    }
+   ],
+   "sources": [
+    "hg-sirpa-caracal-2019",
+    "hg-airbus-h225m",
+    "hg-faa-hfh-ch2"
+   ]
+  },
+  {
+   "type": "texte",
+   "texte": "Trois commandes. Le [[collectif-cyclique|collectif]] change l'angle de toutes les pales : on monte ou on descend. Le **cyclique** incline le disque du rotor : on part dans cette direction. Les **palonniers** tiennent le cap. En [[vol-stationnaire|stationnaire]], les trois travaillent en même temps.",
+   "sources": [
+    "hg-faa-hfh-ch2"
+   ]
+  },
+  {
+   "type": "widget",
+   "widget": "commandes-helicoptere",
+   "consigne": "Tiens le stationnaire au-dessus du repère. Monte de quelques mètres au collectif : observe le nez qui tourne, et corrige aux palonniers.",
+   "params": {
+    "couplageCollectifCouple": true,
+    "effetDeSol": true,
+    "hauteurEffetDeSolRotor": 1.0,
+    "vent": "aucun"
+   },
+   "sources": [
+    "hg-faa-hfh-ch2"
+   ]
+  },
+  {
+   "type": "exemple",
+   "enonce": "Raisonner une montée en stationnaire, commande par commande.",
+   "etapes": [
+    {
+     "texte": "1. Je tire le collectif : l'angle des pales augmente, la portance aussi.",
+     "resultat": "L'hélicoptère monte"
+    },
+    {
+     "texte": "2. Le moteur donne plus de puissance, donc le couple augmente.",
+     "resultat": "Le nez tourne"
+    },
+    {
+     "texte": "3. J'augmente la poussée anticouple aux palonniers.",
+     "resultat": "Le cap est tenu"
+    },
+    {
+     "texte": "4. En montant, je sors de l'effet de sol : il me faut un peu plus de puissance pour tenir.",
+     "resultat": "Encore un peu de collectif et de palonnier"
+    }
+   ],
+   "sources": [
+    "hg-faa-hfh-ch2"
+   ]
+  },
+  {
+   "type": "texte",
+   "texte": "Deux effets à connaître. L'[[effet-de-sol|effet de sol]] : près du sol (jusqu'à environ un diamètre de rotor), le rotor est plus efficace, surtout sur un sol dur. La [[portance-translation|portance de translation]] : vers 16 à 24 nœuds, le rotor travaille dans un air moins perturbé et devient nettement plus efficace.",
+   "sources": [
+    "hg-faa-hfh-ch2"
+   ]
+  },
+  {
+   "type": "piege",
+   "texte": "Le stationnaire n'est pas un vol « au repos » : c'est l'un des vols qui demandent le plus de puissance, et le manuel de la FAA le décrit comme la partie la plus difficile du pilotage. Et en cas de panne moteur, l'[[autorotation]] permet de se poser : c'est l'air, et non le moteur, qui fait tourner le rotor.",
+   "sources": [
+    "hg-faa-hfh-ch2"
+   ]
+  },
+  {
+   "type": "check",
+   "item": "hg-tech-couple"
+  },
+  {
+   "type": "check",
+   "item": "hg-tech-effet-sol"
+  },
+  {
+   "type": "cartes-memoire",
+   "cartes": [
+    {
+     "recto": "Collectif",
+     "verso": "Angle de toutes les pales : monter ou descendre."
+    },
+    {
+     "recto": "Cyclique",
+     "verso": "Incline le disque du rotor : se déplacer."
+    },
+    {
+     "recto": "Palonniers",
+     "verso": "Poussée du rotor anticouple : tenir le cap. Toute variation de puissance s’y corrige."
+    },
+    {
+     "recto": "Autorotation",
+     "verso": "Rotor entraîné par l'air qui le traverse de bas en haut, moteur débrayé : atterrissage sans moteur."
+    }
+   ],
+   "sources": [
+    "hg-faa-hfh-ch2"
+   ]
+  },
+  {
+   "type": "resume",
+   "points": [
+    "Le couple fait tourner le fuselage ; le rotor anticouple le compense, réglé aux palonniers.",
+    "Collectif = hauteur ; cyclique = direction ; palonniers = cap.",
+    "Effet de sol jusqu'à environ un diamètre de rotor ; portance de translation vers 16 à 24 kt."
+   ],
+   "sources": [
+    "hg-faa-hfh-ch2"
+   ]
+  }
+ ],
+ "competences": [
+  "hangar-technique"
+ ],
+ "verifie": {
+  "date": "2026-12-11",
+  "par": "fil Hangar",
+  "pointsOuverts": [
+   "Widget commandes-helicoptere à créer par le fil Plateforme (stationnaire simplifié, couplage collectif-couple, effet de sol qualitatif).",
+   "Principes tirés du manuel de la FAA (aviation civile américaine) : valables pour tous les hélicoptères à rotor de queue."
+  ]
+ }
+}

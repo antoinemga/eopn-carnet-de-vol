@@ -554,6 +554,124 @@
    "type": "secondaire",
    "publie": null,
    "consulte": "2026-12-11"
+  },
+  {
+   "id": "hg-sirpa-caracal-2019",
+   "titre": "Fiche technique Caracal",
+   "editeur": "Ministère des Armées, Sirpa Air",
+   "url": "https://archives.defense.gouv.fr/content/download/602783/10147688/fiche_technique_caracal.pdf",
+   "type": "primaire",
+   "publie": "2019-06-01",
+   "consulte": "2026-12-11",
+   "note": "Édition de juin 2019 : effectif (10) dépassé ; « envergure » y désigne le diamètre du rotor ; la puissance des moteurs y est écrite « 1 800 kN », une erreur d'unité"
+  },
+  {
+   "id": "hg-aae-cieh341-fennec",
+   "titre": "AS 555 AN Fennec : caractéristiques et performances",
+   "editeur": "Armée de l'air, CIEH 341 « Maurienne » (Toulouse-Francazal)",
+   "url": "https://www.traditions-air.fr/texte/documents_pdf/CP_AS555Fennec.pdf",
+   "type": "primaire",
+   "publie": null,
+   "consulte": "2026-12-11",
+   "note": "Document ancien non daté, copie hébergée par traditions-air.fr ; sa liste d'unités est dépassée ; ses libellés « envergure » (12,94 m) et « longueur » (10,69 m) correspondent à la longueur rotor tournant et au diamètre du rotor"
+  },
+  {
+   "id": "hg-minarm-hil-lpm",
+   "titre": "Fiche LPM : hélicoptère interarmées léger (HIL) Guépard",
+   "editeur": "Ministère des Armées",
+   "url": "https://archives.defense.gouv.fr/content/download/637471/10528085/S%20-%20Fiche%20LPM%20-%20HIL.pdf",
+   "type": "primaire",
+   "publie": null,
+   "consulte": "2026-12-11"
+  },
+  {
+   "id": "hg-an-helicopteres-2020",
+   "titre": "Mission flash sur les hélicoptères des armées (J.-P. Cubertafon et J.-F. Ferrara)",
+   "editeur": "Assemblée nationale, commission de la défense",
+   "url": "https://www2.assemblee-nationale.fr/content/download/312248/3032575/version/2/file/200715_MI_h%C3%A9licopt%C3%A8res_JPC_JFF.pdf",
+   "type": "primaire",
+   "publie": "2020-07-15",
+   "consulte": "2026-12-11",
+   "note": "Données de flotte au 1er juin 2020"
+  },
+  {
+   "id": "hg-airbus-h225m",
+   "titre": "H225M, the multi-role standard",
+   "editeur": "Airbus Helicopters",
+   "url": "https://www.airbus.com/en/products-services/helicopters/military-helicopters/h225m",
+   "type": "primaire",
+   "publie": null,
+   "consulte": "2026-12-11"
+  },
+  {
+   "id": "hg-airbus-h225m-2025",
+   "titre": "Airbus delivers two new H225M helicopters to France (communiqué)",
+   "editeur": "Airbus Helicopters",
+   "url": "https://www.airbus.com/sites/g/files/jlcbta136/files/2025-01/Airbus%20delivers%20two%20new%20H225Ms%20helicopters%20to%20France.docx.pdf",
+   "type": "primaire",
+   "publie": null,
+   "consulte": "2026-12-11",
+   "note": "Communiqué de janvier 2025 (livraison du 17 janvier 2025 à Marignane)"
+  },
+  {
+   "id": "hg-faa-hfh-ch2",
+   "titre": "Helicopter Flying Handbook, chapitre 2 : Aerodynamics of Flight",
+   "editeur": "Federal Aviation Administration (États-Unis)",
+   "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/helicopter_flying_handbook/hfh_ch02.pdf",
+   "type": "primaire",
+   "publie": null,
+   "consulte": "2026-12-11",
+   "note": "Manuel de pilotage de l'aviation civile américaine ; principes généraux, valables pour tous les hélicoptères"
+  },
+  {
+   "id": "hg-horizon-caracal-2026",
+   "titre": "DGA delivers the last of eight Caracal helicopters",
+   "editeur": "Horizon (Malte)",
+   "url": "https://www.horizon.mt/2026/06/14/dga-delivers-the-last-of-eight-caracal-helicopters/",
+   "type": "secondaire",
+   "publie": "2026-06-14",
+   "consulte": "2026-12-11",
+   "note": "Reprend une communication du ministère des Armées"
+  },
+  {
+   "id": "hg-helis-3-67",
+   "titre": "Escadron d’hélicoptères 3/67 Parisis",
+   "editeur": "Helis.com",
+   "url": "https://www.helis.com/database/sqd/3-67-Parisis/",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-11",
+   "note": "Base de données d’amateurs"
+  },
+  {
+   "id": "hg-wiki-sa330-en",
+   "titre": "Aérospatiale SA 330 Puma",
+   "editeur": "Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Aérospatiale_SA_330_Puma",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-11",
+   "note": "Caractéristiques sans version précisée"
+  },
+  {
+   "id": "hg-wiki-as332-en",
+   "titre": "Eurocopter AS332 Super Puma",
+   "editeur": "Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Eurocopter_AS332_Super_Puma",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-11",
+   "note": "Caractéristiques génériques de l'AS332, tirées de Jane's 1993-94"
+  },
+  {
+   "id": "hg-flugzeuginfo-as555",
+   "titre": "Eurocopter / Aérospatiale AS 355 Ecureuil 2 / AS 555 Fennec",
+   "editeur": "flugzeuginfo.net",
+   "url": "https://www.flugzeuginfo.net/acdata_php/acdata_as355_en.php",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-11",
+   "note": "Données de la version AS 555N"
   }
  ]
 }

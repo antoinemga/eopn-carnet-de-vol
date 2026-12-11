@@ -107,12 +107,14 @@
    "libelle": "Nombre de moteurs"
   },
   "puissanceUnitaire": {
-   "valeur": "1 750 shp au décollage (1 870 en réserve automatique)",
+   "valeur": 1750,
    "precision": "exacte",
    "statut": "secondaire",
    "sources": [
     "hg-blm-cn235"
    ],
+   "unite": "shp",
+   "note": "Au décollage ; 1 870 shp en réserve automatique si un moteur tombe en panne.",
    "libelle": "Puissance par moteur"
   },
   "vitesseCroisiere": {
