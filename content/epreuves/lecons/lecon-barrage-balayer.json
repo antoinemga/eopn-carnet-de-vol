@@ -1,0 +1,68 @@
+{
+ "contenu": "eopn-contenu/1",
+ "id": "lecon-barrage-balayer",
+ "titre": "Barrage : balayer sans revenir en arrière",
+ "domaine": "psychotechnique",
+ "eopn": [
+  "EOPN-001"
+ ],
+ "niveau": 1,
+ "dureeMin": 4,
+ "objectifs": [
+  "Avoir une stratégie de balayage",
+  "Comprendre ce qui coûte le plus : omission ou fausse alarme"
+ ],
+ "prerequis": [],
+ "etapes": [
+  {
+   "type": "texte",
+   "texte": "L'**attention** fait partie des compétences évaluées par les tests TAMI-C ; le format n'est pas publié. Le barrage (repérer des cibles parmi des leurres) est un format classique pour l'entraîner.",
+   "sources": [
+    "devenir-aviateur-se-preparer-aux-tests"
+   ]
+  },
+  {
+   "type": "predis",
+   "question": "Tu as fini ta ligne et tu as un doute sur un caractère trois cases plus tôt. Tu reviens ?",
+   "choix": [
+    "Oui, toujours",
+    "Non, j'avance"
+   ],
+   "revelation": "**Non.** Revenir en arrière casse ton rythme et coûte souvent plus que l'omission éventuelle. Règle d'entraînement : un seul passage, en Z, ligne par ligne."
+  },
+  {
+   "type": "widget",
+   "widget": "barrage-planche",
+   "params": {
+    "echelon": 1,
+    "dureeS": 45,
+    "note": "Composant à coder par le fil Plateforme, spécification barrage.md"
+   },
+   "consigne": "Planche d'essai de 45 secondes."
+  },
+  {
+   "type": "check",
+   "item": "bar-k-1"
+  },
+  {
+   "type": "check",
+   "item": "bar-bd-1"
+  },
+  {
+   "type": "resume",
+   "points": [
+    "Un seul passage, en Z, sans retour.",
+    "Les leurres en miroir (b d p q) sont le vrai piège.",
+    "Vitesse et exactitude comptent toutes les deux."
+   ]
+  }
+ ],
+ "competences": [
+  "barrage"
+ ],
+ "verifie": {
+  "date": "2026-12-11",
+  "par": "fil Épreuves",
+  "pointsOuverts": []
+ }
+}

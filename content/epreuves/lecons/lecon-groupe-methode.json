@@ -1,0 +1,78 @@
+{
+ "contenu": "eopn-contenu/1",
+ "id": "lecon-groupe-methode",
+ "titre": "L'épreuve de groupe : faire avancer le groupe sans l'écraser",
+ "domaine": "oral",
+ "eopn": [
+  "EOPN-016"
+ ],
+ "niveau": 1,
+ "dureeMin": 5,
+ "objectifs": [
+  "Savoir ce que dit l'officiel de l'épreuve de groupe",
+  "Avoir une méthode pour la première et la dernière minute"
+ ],
+ "prerequis": [],
+ "etapes": [
+  {
+   "type": "texte",
+   "texte": "**Officiel** : l'épreuve de groupe a lieu le même jour que le SECPIL ; il s'agit de résoudre un problème en groupe, avec au moins 4 candidats (sinon elle est reportée). Rien n'est publié sur la grille d'évaluation : la méthode ci-dessous est une méthode d'entraînement.",
+   "sources": [
+    "devenir-aviateur-se-preparer-aux-tests"
+   ]
+  },
+  {
+   "type": "predis",
+   "question": "Qu'est-ce qui pèse le plus, à ton avis : avoir trouvé la bonne solution, ou la façon dont tu as aidé le groupe à y arriver ?",
+   "revelation": "Aucune source officielle ne tranche. Ce qui est sûr : un jury ne note que ce qu'il voit. Une bonne idée gardée pour soi ne compte pas, une idée imposée non plus."
+  },
+  {
+   "type": "exemple",
+   "enonce": "Une méthode simple en 4 temps",
+   "etapes": [
+    {
+     "texte": "**Cadrer** : relire la consigne, fixer l'heure de fin."
+    },
+    {
+     "texte": "**Ouvrir** : tour de table rapide, chacun donne son idée."
+    },
+    {
+     "texte": "**Construire** : choisir des critères, argumenter par des faits, reformuler."
+    },
+    {
+     "texte": "**Conclure** : 2 minutes avant la fin, formuler la solution commune."
+    }
+   ]
+  },
+  {
+   "type": "check",
+   "item": "grp-premiere-minute"
+  },
+  {
+   "type": "check",
+   "item": "grp-monopolise"
+  },
+  {
+   "type": "check",
+   "item": "grp-temps"
+  },
+  {
+   "type": "resume",
+   "points": [
+    "Cadrer, ouvrir, construire, conclure.",
+    "Reformuler montre l'écoute.",
+    "Un argument factuel, une fois, puis jouer collectif."
+   ]
+  }
+ ],
+ "competences": [
+  "groupe-methode"
+ ],
+ "verifie": {
+  "date": "2026-12-11",
+  "par": "fil Épreuves",
+  "pointsOuverts": [
+   "Grille d'évaluation non publiée."
+  ]
+ }
+}
