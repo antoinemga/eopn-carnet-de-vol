@@ -1,4 +1,4 @@
-# Système de design « Stark » (révision S-1)
+# Système de design « Stark » (révision S-2)
 
 Livré par le fil Design le 11/12/2026. Ce dossier ne touche ni `src/` ni la racine : le fil Plateforme intègre.
 
@@ -7,7 +7,8 @@ La DA V4 « plan d'ingénieur » reste la base, telle quelle. Stark ajoute :
 - **une matière** : la lumière projetée (« holo ») ;
 - **cinq gestes** : tracer, projeter, verrouiller, balayer, éclater ;
 - **des retours** son et haptique, coupés par défaut ;
-- **neuf composants** ;
+- **dix composants** (dont la séquence de pré-vol) et le verrouillage au survol (`.lock-hover`) ;
+- **deux instruments vivants** dans la maquette (révision S-2) : un collimateur tête haute pilotable et une table de mission en 3D ;
 - **un catalogue de patrons** pour les 12 types d'étape et les 12 formats d'item du schéma `eopn-contenu/1`.
 
 ## Lancer la maquette
@@ -43,6 +44,9 @@ La maquette importe en lecture seule `src/theme/global.css`, `src/theme/tokens.t
    | `HoloRange` | curseur gradué façon règle, valeur en Plex Mono au-dessus du pouce | format `nombre` (estimation) |
    | `Reticle` | verrouillage sur une cible, en % du conteneur | formats `carte`, `reperer` |
    | `CommandPalette` | ⌘K / Ctrl K : leçons, exercices, appareils, réglages. Filtre sans accents | — |
+   | `PreVol` | check-list de 4 à 6 lignes au lancement (≈ 1,6 s), une fois par session, sautée en mouvement réduit, interrompue par un toucher. **Les lignes doivent dire l'état réel** (révisions dues, contenu hors ligne, dernière synchro) | — |
+
+   Verrouillage au survol : ajouter la classe `.lock-hover` à une carte cliquable ; quatre crochets se referment dessus à la souris ou au clavier, rien au doigt ni en chrono.
 4. **`stark/feedback.ts`** : `signal(cue, chrono)`, avec les signaux `tick`, `lock`, `juste`, `faux`, `projeter` et `fin`.
    - Les sons sont synthétisés en Web Audio : aucun fichier.
    - Le réglage est stocké sous `eopn.stark.feedback`. À brancher dans `Reglages` si vous préférez IndexedDB.
@@ -55,6 +59,24 @@ Le dossier `playground/` est jetable. On y prend des idées de mise en page :
 - l'altimètre éclaté en 3D (`components/Altimeter.tsx`), qui pourrait devenir le widget `alti-eclate` ;
 - le bouton rotatif (`Knob.tsx`), pour le widget `alti-calage` ;
 - les écrans de leçon et d'exercices.
+
+## Révision S-2 : Stark dans l'aviation (11/12/2026, soir)
+
+Demande d'Antoine : plus de Stark, plus de dynamisme, et que ces interfaces vivent dans l'univers de l'aviation. Deux instruments, chacun avec un mode Découvrir et un mode S'entraîner.
+
+**Collimateur tête haute (`playground/components/Hud.tsx`, écran Cockpit).** Canvas redessiné à chaque image, simulation hors de React (lue 8 fois par seconde pour les chiffres). Symbologie générique : échelle de tangage par 5°, repère avion, vecteur vitesse décalé de l'incidence, bandes de cap, vitesse et altitude, échelle d'inclinaison, Mach, G, α. Sol quadrillé en perspective qui défile selon cap et vitesse. Lois affichées en direct, toutes standard : taux de virage = 1 091 × tan(inclinaison) / V(kt) ; facteur de charge en palier = 1 / cos(inclinaison) ; vitesse verticale = 101,3 × V × sin(pente) ; Mach en atmosphère type. Modèle simplifié, étiqueté « calculé ».
+- Piloter : souris (on pointe le nez), flèches (comme un manche, ↑ = piqué), manche tactile (`Stick.tsx`), manette ; pilote automatique de démonstration après 4 s.
+- Découvrir : 9 symboles, chacun s'allume en laiton sur le HUD avec son explication.
+- S'entraîner, « lecture flash » : HUD figé 3 s puis éteint (sol compris, l'horizon trahirait la réponse), une question tirée parmi cap, inclinaison, altitude, vitesse ; distracteurs pièges (cap réciproque, côté d'inclinaison inversé), position de la bonne réponse imprévisible ; confiance, verdict, débriefing de calibration.
+- Piste pour l'appli : widget `hud` (lecture d'instruments, EOPN-010/011) et générateur « lecture flash ».
+
+**Table de mission (`playground/screens/Mission.tsx`).** Carte Lambert-93 de `src/geo/carte-data.ts` posée en 3D (CSS `preserve-3d`), bases dressées en colonnes de lumière toujours tournées vers l'œil, glisser pour tourner la table. Calculs par `src/geo/nav.ts` (orthodromie, route vraie initiale).
+- Planifier : deux bases, la route se trace avec un trait tous les 50 NM, un plot radar la parcourt en temps accéléré ; route vraie, retour, distance, temps de vol selon la vitesse, et la méthode de tête (vitesse ÷ 60 = NM par minute).
+- S'entraîner : 6 estimations (route, distance, temps). Pour la route, la table passe à plat et on vise depuis une rose orientée sur le nord **vrai** : l'écart entre le haut de la carte Lambert et le nord vrai (convergence des méridiens, jusqu'à 4-5° en Corse) est calculé et expliqué dans la correction. Tolérances : 10°, 12 % (au moins 15 NM), 2 min.
+- Le plot est un symbole radar (losange et vecteur), pas une silhouette d'avion : la règle « vrais avions, jamais de silhouette générique » reste entière.
+- Piste pour l'appli : la planche 04 Carte peut reprendre la table telle quelle (mêmes données, même projection).
+
+Tout ce qui bouge sert une lecture : défilement du sol = vitesse et cap, plot = temps de vol, colonnes = sélection. Pas de balayage radar permanent ni de pulsation.
 
 ## Règles (à garder dans le code)
 

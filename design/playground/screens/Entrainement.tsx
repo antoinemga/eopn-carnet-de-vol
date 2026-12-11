@@ -77,7 +77,7 @@ function Hud({ i, n, res, t, cible }: { i: number; n: number; res: Res[]; t: num
   );
 }
 
-function Bilan({ res, rejouer, titre }: { res: Res[]; rejouer: () => void; titre: string }) {
+export function Bilan({ res, rejouer, titre }: { res: Res[]; rejouer: () => void; titre: string }) {
   const n = res.length;
   const justes = res.filter((r) => r.issue === 'juste').length;
   const ligne = (c: Confiance, l: string) => {
