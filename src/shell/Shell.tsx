@@ -18,7 +18,8 @@ export const PLANCHES: Planche[] = [
   { route: 'calcul', num: '02', label: 'Calcul', title: 'Calcul et problèmes', icon: ICON_PATHS.calcul },
   { route: 'cockpit', num: '03', label: 'Cockpit', title: 'Planche de bord', icon: ICON_PATHS.cockpit },
   { route: 'carte', num: '04', label: 'Carte', title: 'Carte et navigation', icon: ICON_PATHS.carte },
-  { route: 'carnet', num: '05', label: 'Carnet', title: 'Progression et sauvegarde', icon: ICON_PATHS.carnet },
+  { route: 'hangar', num: '05', label: 'Hangar', title: 'Le Hangar', icon: ICON_PATHS.hangar },
+  { route: 'carnet', num: '06', label: 'Carnet', title: 'Progression et sauvegarde', icon: ICON_PATHS.carnet },
 ];
 
 const REV = 'RÉV. 2.0 · SPRINT 2';
@@ -103,7 +104,7 @@ export function Shell({ route, children, focus = false, hint, showBand = true }:
               <span>{hint}</span>
             </p>
           )}
-          {(route === 'calcul' || route === 'cockpit' || route === 'carte') && (
+          {(route === 'calcul' || route === 'cockpit' || route === 'carte' || route === 'hangar') && (
             <div className="band-mode">
               <ModeSwitch compact />
             </div>
