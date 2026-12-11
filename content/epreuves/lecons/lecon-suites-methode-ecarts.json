@@ -1,0 +1,89 @@
+{
+ "contenu": "eopn-contenu/1",
+ "id": "lecon-suites-methode-ecarts",
+ "titre": "Suites logiques : la méthode des écarts",
+ "domaine": "raisonnement",
+ "eopn": [
+  "EOPN-001"
+ ],
+ "niveau": 1,
+ "dureeMin": 6,
+ "objectifs": [
+  "Trouver la règle d'une suite en moins de 30 secondes",
+  "Appliquer l'ordre de recherche : écarts, écarts des écarts, rapports, un terme sur deux"
+ ],
+ "prerequis": [],
+ "etapes": [
+  {
+   "type": "texte",
+   "texte": "Le TAMI-C évalue officiellement le **raisonnement** ; le contenu exact de ses questions n'est pas publié. Les suites logiques sont un format classique des tests de raisonnement : l'appli s'en sert comme entraînement.",
+   "sources": [
+    "devenir-aviateur-se-preparer-aux-tests"
+   ]
+  },
+  {
+   "type": "predis",
+   "question": "4, 6, 10, 16, 24, ? Quel nombre suit ?",
+   "revelation": "**34.** Les écarts sont 2, 4, 6, 8 : ils augmentent de 2, donc le suivant est 10, et 24 + 10 = 34. Si tu as répondu 32, tu as répété le dernier écart : c'est le piège le plus courant."
+  },
+  {
+   "type": "exemple",
+   "enonce": "La méthode, sur 3, 20, 6, 17, 12, 14, 24, ?",
+   "etapes": [
+    {
+     "texte": "1. Écarts : +17, −14, +11, −5, +2, +10. Rien de régulier."
+    },
+    {
+     "texte": "2. Écarts des écarts : pas plus régulier."
+    },
+    {
+     "texte": "3. Rapports : non plus."
+    },
+    {
+     "texte": "4. Un terme sur deux : 3, 6, 12, 24 (×2) et 20, 17, 14 (−3).",
+     "resultat": "Deux suites entrelacées"
+    },
+    {
+     "texte": "Le terme cherché est au rang 8, donc pair : 14 − 3.",
+     "resultat": "11"
+    }
+   ]
+  },
+  {
+   "type": "piege",
+   "texte": "Avant de valider, vérifie ta règle sur **tous** les termes, pas seulement les trois derniers. Une règle qui n'explique pas le début est fausse."
+  },
+  {
+   "type": "check",
+   "item": "suite-b-plus7"
+  },
+  {
+   "type": "check",
+   "item": "suite-b-ecarts-plus2"
+  },
+  {
+   "type": "check",
+   "item": "suite-b-alterne-plus3-fois2"
+  },
+  {
+   "type": "check",
+   "item": "suite-b-entrelacees"
+  },
+  {
+   "type": "resume",
+   "points": [
+    "Ordre de recherche : écarts, écarts des écarts, rapports, un terme sur deux.",
+    "Vérifie la règle sur tous les termes.",
+    "Piège n° 1 : répéter le dernier écart au lieu de le faire évoluer."
+   ]
+  }
+ ],
+ "competences": [
+  "suites-nombres"
+ ],
+ "verifie": {
+  "date": "2026-12-11",
+  "par": "fil Épreuves",
+  "pointsOuverts": []
+ }
+}

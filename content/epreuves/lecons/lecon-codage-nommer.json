@@ -1,0 +1,88 @@
+{
+ "contenu": "eopn-contenu/1",
+ "id": "lecon-codage-nommer",
+ "titre": "Codage : nommer les symboles pour ne plus lire la clé",
+ "domaine": "psychotechnique",
+ "eopn": [
+  "EOPN-001"
+ ],
+ "niveau": 1,
+ "dureeMin": 5,
+ "objectifs": [
+  "Comprendre ce qui rend un codage rapide",
+  "Mémoriser une clé de 9 symboles en 20 secondes"
+ ],
+ "prerequis": [],
+ "etapes": [
+  {
+   "type": "texte",
+   "texte": "La **vitesse de codage** fait partie des compétences évaluées par les tests TAMI-C ; le format exact n'est pas publié. L'appli l'entraîne par un codage symbole-chiffre, format classique des tests d'attention.",
+   "sources": [
+    "devenir-aviateur-se-preparer-aux-tests"
+   ]
+  },
+  {
+   "type": "predis",
+   "question": "Qu'est-ce qui fait perdre le plus de temps dans un codage ?",
+   "choix": [
+    "Taper les chiffres",
+    "Relire la clé à chaque symbole",
+    "Lire le symbole à coder"
+   ],
+   "revelation": "**Relire la clé.** Chaque aller-retour des yeux coûte environ une seconde. Celui qui connaît la clé par cœur code deux fois plus vite."
+  },
+  {
+   "type": "exemple",
+   "enonce": "Mémoriser la clé ◇1 ⊥2 Λ3 ⊃4 =5 ×6 ◁7 ∩8 ┤9",
+   "etapes": [
+    {
+     "texte": "Donne un nom à chaque symbole : losange, poteau, toit, fer à cheval, égal, croix, flèche, arche, potence."
+    },
+    {
+     "texte": "Récite par paquets de 3 : « losange 1, poteau 2, toit 3 »."
+    },
+    {
+     "texte": "Repère les pièges : les symboles en miroir (⊃ et ⊂, ∩ et ∪) reçoivent des noms opposés."
+    },
+    {
+     "texte": "Code sans regarder ; ne lève les yeux vers la clé qu'en cas de doute réel."
+    }
+   ]
+  },
+  {
+   "type": "widget",
+   "widget": "codage-sprint",
+   "params": {
+    "echelon": 1,
+    "dureeS": 45,
+    "retourImmediat": true,
+    "note": "Composant à coder par le fil Plateforme, spécification codage.md"
+   },
+   "consigne": "Sprint d'essai de 45 secondes, clé visible."
+  },
+  {
+   "type": "check",
+   "item": "codage-b-cle-exemple"
+  },
+  {
+   "type": "check",
+   "item": "codage-b-cle-voisins"
+  },
+  {
+   "type": "resume",
+   "points": [
+    "Le temps se perd en relisant la clé, pas en tapant.",
+    "Nomme chaque symbole, récite par paquets de 3.",
+    "Les symboles en miroir sont le piège : noms opposés."
+   ]
+  }
+ ],
+ "competences": [
+  "codage-symboles"
+ ],
+ "verifie": {
+  "date": "2026-12-11",
+  "par": "fil Épreuves",
+  "pointsOuverts": []
+ }
+}

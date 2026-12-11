@@ -1,0 +1,974 @@
+{
+ "contenu": "eopn-contenu/1",
+ "competences": [
+  {
+   "id": "verbal-analogies",
+   "nom": "Analogies",
+   "domaine": "raisonnement",
+   "eopn": [
+    "EOPN-001"
+   ],
+   "description": "Trouver la relation entre deux mots (partie-tout, agent-outil, contraire, cause-effet) et l'appliquer à un troisième."
+  },
+  {
+   "id": "verbal-sens",
+   "nom": "Sens des mots",
+   "domaine": "raisonnement",
+   "eopn": [
+    "EOPN-001"
+   ],
+   "description": "Synonymes, contraires et paronymes : choisir le mot exact."
+  },
+  {
+   "id": "verbal-intrus",
+   "nom": "Intrus",
+   "domaine": "raisonnement",
+   "eopn": [
+    "EOPN-001"
+   ],
+   "description": "Trouver l'élément qui ne partage pas la propriété commune aux autres, et savoir dire laquelle."
+  }
+ ],
+ "items": [
+  {
+   "id": "verb-a-pilote-capitaine",
+   "format": "qcm",
+   "competence": "verbal-analogies",
+   "eopn": [
+    "EOPN-001"
+   ],
+   "niveau": 1,
+   "enonce": "Pilote est à avion ce que capitaine est à…",
+   "explication": "Relation : X conduit Y. Le pilote conduit l'avion, le capitaine conduit le navire.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "ancre",
+     "juste": false,
+     "pourquoi": "L'ancre est une partie du navire.",
+     "piege": "analogie-partie"
+    },
+    {
+     "texte": "équipage",
+     "juste": false,
+     "pourquoi": "L'équipage est commandé, mais la relation de départ est « conduit un véhicule ».",
+     "piege": "analogie-relation"
+    },
+    {
+     "texte": "navire",
+     "juste": true
+    },
+    {
+     "texte": "port",
+     "juste": false,
+     "pourquoi": "Le port est un lieu, pas ce que le capitaine conduit.",
+     "piege": "analogie-lieu"
+    }
+   ],
+   "pieges": [
+    "analogie-lieu",
+    "analogie-partie",
+    "analogie-relation"
+   ]
+  },
+  {
+   "id": "verb-a-aile-nageoire",
+   "format": "qcm",
+   "competence": "verbal-analogies",
+   "eopn": [
+    "EOPN-001"
+   ],
+   "niveau": 1,
+   "enonce": "Aile est à oiseau ce que nageoire est à…",
+   "explication": "Relation : partie du corps qui sert à se déplacer → animal qui la porte.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "écaille",
+     "juste": false,
+     "pourquoi": "L'écaille est une autre partie du poisson.",
+     "piege": "analogie-partie"
+    },
+    {
+     "texte": "nage",
+     "juste": false,
+     "pourquoi": "La nage est l'action, pas l'animal.",
+     "piege": "analogie-relation"
+    },
+    {
+     "texte": "eau",
+     "juste": false,
+     "pourquoi": "L'eau est le milieu, pas l'animal qui porte la nageoire.",
+     "piege": "analogie-lieu"
+    },
+    {
+     "texte": "poisson",
+     "juste": true
+    }
+   ],
+   "pieges": [
+    "analogie-lieu",
+    "analogie-partie",
+    "analogie-relation"
+   ]
+  },
+  {
+   "id": "verb-a-altimetre-thermometre",
+   "format": "qcm",
+   "competence": "verbal-analogies",
+   "eopn": [
+    "EOPN-001"
+   ],
+   "niveau": 2,
+   "enonce": "Altimètre est à altitude ce que thermomètre est à…",
+   "explication": "Relation : instrument → grandeur qu'il mesure.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "chaleur",
+     "juste": false,
+     "pourquoi": "Un thermomètre mesure une température, pas une quantité de chaleur (notion physique différente).",
+     "piege": "analogie-relation"
+    },
+    {
+     "texte": "température",
+     "juste": true
+    },
+    {
+     "texte": "mercure",
+     "juste": false,
+     "pourquoi": "Le mercure est un composant de certains thermomètres.",
+     "piege": "analogie-partie"
+    },
+    {
+     "texte": "fièvre",
+     "juste": false,
+     "pourquoi": "La fièvre est un cas particulier, pas la grandeur mesurée.",
+     "piege": "analogie-relation"
+    }
+   ],
+   "pieges": [
+    "analogie-partie",
+    "analogie-relation"
+   ]
+  },
+  {
+   "id": "verb-a-decoller-monter",
+   "format": "qcm",
+   "competence": "verbal-analogies",
+   "eopn": [
+    "EOPN-001"
+   ],
+   "niveau": 1,
+   "enonce": "Décoller est à atterrir ce que monter est à…",
+   "explication": "Relation : contraire.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "escalier",
+     "juste": false,
+     "pourquoi": "Un objet, pas une action.",
+     "piege": "analogie-relation"
+    },
+    {
+     "texte": "sommet",
+     "juste": false,
+     "pourquoi": "Le but de la montée, pas son contraire.",
+     "piege": "analogie-relation"
+    },
+    {
+     "texte": "descendre",
+     "juste": true
+    },
+    {
+     "texte": "grimper",
+     "juste": false,
+     "pourquoi": "Grimper est un synonyme de monter, pas son contraire.",
+     "piege": "analogie-contraire"
+    }
+   ],
+   "pieges": [
+    "analogie-contraire",
+    "analogie-relation"
+   ]
+  },
+  {
+   "id": "verb-a-minute-mois",
+   "format": "qcm",
+   "competence": "verbal-analogies",
+   "eopn": [
+    "EOPN-001"
+   ],
+   "niveau": 2,
+   "enonce": "Minute est à heure ce que mois est à…",
+   "explication": "Relation : petite unité → unité qui la contient (60 minutes, 12 mois). Garde le sens de la relation.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "année",
+     "juste": true
+    },
+    {
+     "texte": "jour",
+     "juste": false,
+     "pourquoi": "Le jour est plus petit que le mois : la relation s'inverse.",
+     "piege": "analogie-sens"
+    },
+    {
+     "texte": "calendrier",
+     "juste": false,
+     "pourquoi": "Le calendrier est un objet, pas une durée qui contient le mois.",
+     "piege": "analogie-relation"
+    },
+    {
+     "texte": "semaine",
+     "juste": false,
+     "pourquoi": "La semaine est plus petite que le mois.",
+     "piege": "analogie-sens"
+    }
+   ],
+   "pieges": [
+    "analogie-relation",
+    "analogie-sens"
+   ]
+  },
+  {
+   "id": "verb-a-page-maillon",
+   "format": "qcm",
+   "competence": "verbal-analogies",
+   "eopn": [
+    "EOPN-001"
+   ],
+   "niveau": 1,
+   "enonce": "Page est à livre ce que maillon est à…",
+   "explication": "Relation : élément → ensemble formé de ces éléments.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "métal",
+     "juste": false,
+     "pourquoi": "La matière, pas l'ensemble.",
+     "piege": "analogie-relation"
+    },
+    {
+     "texte": "chaîne",
+     "juste": true
+    },
+    {
+     "texte": "serrure",
+     "juste": false,
+     "pourquoi": "Pas de lien de partie à tout.",
+     "piege": "analogie-relation"
+    },
+    {
+     "texte": "anneau",
+     "juste": false,
+     "pourquoi": "Un maillon est une sorte d'anneau : synonyme, pas l'ensemble.",
+     "piege": "analogie-relation"
+    }
+   ],
+   "pieges": [
+    "analogie-relation"
+   ]
+  },
+  {
+   "id": "verb-a-boussole-montre",
+   "format": "qcm",
+   "competence": "verbal-analogies",
+   "eopn": [
+    "EOPN-001"
+   ],
+   "niveau": 2,
+   "enonce": "Boussole est à direction ce que montre est à…",
+   "explication": "Relation : instrument → information qu'il donne.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "heure",
+     "juste": true
+    },
+    {
+     "texte": "aiguille",
+     "juste": false,
+     "pourquoi": "L'aiguille est une partie de la montre.",
+     "piege": "analogie-partie"
+    },
+    {
+     "texte": "poignet",
+     "juste": false,
+     "pourquoi": "Le lieu où on la porte.",
+     "piege": "analogie-lieu"
+    },
+    {
+     "texte": "cadran",
+     "juste": false,
+     "pourquoi": "Une partie de la montre.",
+     "piege": "analogie-partie"
+    }
+   ],
+   "pieges": [
+    "analogie-lieu",
+    "analogie-partie"
+   ]
+  },
+  {
+   "id": "verb-a-rapide-courageux",
+   "format": "qcm",
+   "competence": "verbal-analogies",
+   "eopn": [
+    "EOPN-001"
+   ],
+   "niveau": 2,
+   "enonce": "Rapide est à lenteur ce que courageux est à…",
+   "explication": "Relation : adjectif → nom de la qualité contraire.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "audace",
+     "juste": false,
+     "pourquoi": "Proche de courageux, pas contraire.",
+     "piege": "analogie-contraire"
+    },
+    {
+     "texte": "bravoure",
+     "juste": false,
+     "pourquoi": "Bravoure est le nom de la qualité elle-même, pas de son contraire.",
+     "piege": "analogie-contraire"
+    },
+    {
+     "texte": "lâcheté",
+     "juste": true
+    },
+    {
+     "texte": "héros",
+     "juste": false,
+     "pourquoi": "Une personne, pas une qualité.",
+     "piege": "analogie-relation"
+    }
+   ],
+   "pieges": [
+    "analogie-contraire",
+    "analogie-relation"
+   ]
+  },
+  {
+   "id": "verb-a-chirurgien-mecanicien",
+   "format": "qcm",
+   "competence": "verbal-analogies",
+   "eopn": [
+    "EOPN-001"
+   ],
+   "niveau": 1,
+   "enonce": "Chirurgien est à scalpel ce que mécanicien est à…",
+   "explication": "Relation : métier → outil.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "moteur",
+     "juste": false,
+     "pourquoi": "Le moteur est l'objet réparé, pas l'outil.",
+     "piege": "analogie-relation"
+    },
+    {
+     "texte": "garage",
+     "juste": false,
+     "pourquoi": "Le lieu de travail.",
+     "piege": "analogie-lieu"
+    },
+    {
+     "texte": "clé",
+     "juste": true
+    },
+    {
+     "texte": "panne",
+     "juste": false,
+     "pourquoi": "Le problème, pas l'outil.",
+     "piege": "analogie-relation"
+    }
+   ],
+   "pieges": [
+    "analogie-lieu",
+    "analogie-relation"
+   ]
+  },
+  {
+   "id": "verb-a-etincelle-graine",
+   "format": "qcm",
+   "competence": "verbal-analogies",
+   "eopn": [
+    "EOPN-001"
+   ],
+   "niveau": 2,
+   "enonce": "Étincelle est à incendie ce que graine est à…",
+   "explication": "Relation : petit début → ce qu'il devient.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "terre",
+     "juste": false,
+     "pourquoi": "Le milieu où pousse la graine.",
+     "piege": "analogie-lieu"
+    },
+    {
+     "texte": "sillon",
+     "juste": false,
+     "pourquoi": "Le lieu où l'on sème.",
+     "piege": "analogie-lieu"
+    },
+    {
+     "texte": "jardinier",
+     "juste": false,
+     "pourquoi": "La personne qui sème.",
+     "piege": "analogie-relation"
+    },
+    {
+     "texte": "plante",
+     "juste": true
+    }
+   ],
+   "pieges": [
+    "analogie-lieu",
+    "analogie-relation"
+   ]
+  },
+  {
+   "id": "verb-s-intrepide",
+   "format": "qcm",
+   "competence": "verbal-sens",
+   "eopn": [
+    "EOPN-001"
+   ],
+   "niveau": 1,
+   "enonce": "Synonyme de « intrépide » :",
+   "explication": "Intrépide : qui ne tremble pas devant le danger.",
+   "tempsCible": 15,
+   "choix": [
+    {
+     "texte": "rapide",
+     "juste": false,
+     "pourquoi": "Aucun rapport de sens."
+    },
+    {
+     "texte": "timide",
+     "juste": false,
+     "pourquoi": "C'est presque le contraire.",
+     "piege": "sens-contraire"
+    },
+    {
+     "texte": "audacieux",
+     "juste": true
+    },
+    {
+     "texte": "prudent",
+     "juste": false,
+     "pourquoi": "Le prudent évite le risque ; l'intrépide ne le craint pas.",
+     "piege": "sens-contraire"
+    }
+   ],
+   "pieges": [
+    "sens-contraire"
+   ]
+  },
+  {
+   "id": "verb-s-perenne",
+   "format": "qcm",
+   "competence": "verbal-sens",
+   "eopn": [
+    "EOPN-001"
+   ],
+   "niveau": 2,
+   "enonce": "Synonyme de « pérenne » :",
+   "explication": "Pérenne : qui dure longtemps, de façon permanente.",
+   "tempsCible": 15,
+   "choix": [
+    {
+     "texte": "perméable",
+     "juste": false,
+     "pourquoi": "Ressemblance de son seulement.",
+     "piege": "paronyme"
+    },
+    {
+     "texte": "passager",
+     "juste": false,
+     "pourquoi": "C'est le contraire.",
+     "piege": "sens-contraire"
+    },
+    {
+     "texte": "durable",
+     "juste": true
+    },
+    {
+     "texte": "annuel",
+     "juste": false,
+     "pourquoi": "Paronyme trompeur (le latin « annus ») : pérenne veut dire qui dure des années.",
+     "piege": "paronyme"
+    }
+   ],
+   "pieges": [
+    "paronyme",
+    "sens-contraire"
+   ]
+  },
+  {
+   "id": "verb-s-prolixe",
+   "format": "qcm",
+   "competence": "verbal-sens",
+   "eopn": [
+    "EOPN-001"
+   ],
+   "niveau": 3,
+   "enonce": "Contraire de « prolixe » :",
+   "explication": "Prolixe : qui parle ou écrit trop longuement. Contraire : concis.",
+   "tempsCible": 15,
+   "choix": [
+    {
+     "texte": "prolifique",
+     "juste": false,
+     "pourquoi": "Paronyme : prolifique = qui produit beaucoup.",
+     "piege": "paronyme"
+    },
+    {
+     "texte": "lent",
+     "juste": false,
+     "pourquoi": "Aucun rapport direct."
+    },
+    {
+     "texte": "bavard",
+     "juste": false,
+     "pourquoi": "Synonyme de prolixe.",
+     "piege": "sens-contraire"
+    },
+    {
+     "texte": "concis",
+     "juste": true
+    }
+   ],
+   "pieges": [
+    "sens-contraire",
+    "paronyme"
+   ]
+  },
+  {
+   "id": "verb-s-velocite",
+   "format": "qcm",
+   "competence": "verbal-sens",
+   "eopn": [
+    "EOPN-001"
+   ],
+   "niveau": 1,
+   "enonce": "Synonyme de « vélocité » :",
+   "explication": "Vélocité : grande vitesse.",
+   "tempsCible": 15,
+   "choix": [
+    {
+     "texte": "rapidité",
+     "juste": true
+    },
+    {
+     "texte": "violence",
+     "juste": false,
+     "pourquoi": "Aucun rapport de sens."
+    },
+    {
+     "texte": "volonté",
+     "juste": false,
+     "pourquoi": "Aucun rapport de sens."
+    },
+    {
+     "texte": "vélo",
+     "juste": false,
+     "pourquoi": "Ressemblance de forme seulement.",
+     "piege": "paronyme"
+    }
+   ],
+   "pieges": [
+    "paronyme"
+   ]
+  },
+  {
+   "id": "verb-s-ephemere",
+   "format": "qcm",
+   "competence": "verbal-sens",
+   "eopn": [
+    "EOPN-001"
+   ],
+   "niveau": 1,
+   "enonce": "Contraire de « éphémère » :",
+   "explication": "Éphémère : qui dure très peu.",
+   "tempsCible": 15,
+   "choix": [
+    {
+     "texte": "fugace",
+     "juste": false,
+     "pourquoi": "Synonyme d'éphémère.",
+     "piege": "sens-contraire"
+    },
+    {
+     "texte": "durable",
+     "juste": true
+    },
+    {
+     "texte": "ancien",
+     "juste": false,
+     "pourquoi": "Ancien porte sur l'âge, pas sur la durée."
+    },
+    {
+     "texte": "rare",
+     "juste": false,
+     "pourquoi": "Rare porte sur la fréquence, pas sur la durée."
+    }
+   ],
+   "pieges": [
+    "sens-contraire"
+   ]
+  },
+  {
+   "id": "verb-s-inopine",
+   "format": "qcm",
+   "competence": "verbal-sens",
+   "eopn": [
+    "EOPN-001"
+   ],
+   "niveau": 2,
+   "enonce": "Sens de « inopiné » :",
+   "explication": "Inopiné : qui arrive sans qu'on s'y attende (une inspection inopinée).",
+   "tempsCible": 15,
+   "choix": [
+    {
+     "texte": "inopportun",
+     "juste": false,
+     "pourquoi": "Paronyme : inopportun = qui tombe mal.",
+     "piege": "paronyme"
+    },
+    {
+     "texte": "inné",
+     "juste": false,
+     "pourquoi": "Inné = présent dès la naissance."
+    },
+    {
+     "texte": "inutile",
+     "juste": false,
+     "pourquoi": "Aucun rapport de sens."
+    },
+    {
+     "texte": "imprévu",
+     "juste": true
+    }
+   ],
+   "pieges": [
+    "paronyme"
+   ]
+  },
+  {
+   "id": "verb-s-imminente",
+   "format": "qcm",
+   "competence": "verbal-sens",
+   "eopn": [
+    "EOPN-001"
+   ],
+   "niveau": 2,
+   "enonce": "« L'arrivée de l'orage est ____. »",
+   "explication": "Imminent : sur le point d'arriver.",
+   "tempsCible": 15,
+   "choix": [
+    {
+     "texte": "émérite",
+     "juste": false,
+     "pourquoi": "Émérite = très compétent, ou honoraire.",
+     "piege": "paronyme"
+    },
+    {
+     "texte": "éminente",
+     "juste": false,
+     "pourquoi": "Paronyme : éminent = remarquable (un éminent pilote).",
+     "piege": "paronyme"
+    },
+    {
+     "texte": "imminente",
+     "juste": true
+    },
+    {
+     "texte": "immanente",
+     "juste": false,
+     "pourquoi": "Immanent = contenu dans la nature d'un être (terme de philosophie).",
+     "piege": "paronyme"
+    }
+   ],
+   "pieges": [
+    "paronyme"
+   ]
+  },
+  {
+   "id": "verb-s-conjoncture",
+   "format": "qcm",
+   "competence": "verbal-sens",
+   "eopn": [
+    "EOPN-001"
+   ],
+   "niveau": 3,
+   "enonce": "« La ____ économique est difficile. »",
+   "explication": "Conjoncture : situation à un moment donné.",
+   "tempsCible": 15,
+   "choix": [
+    {
+     "texte": "conjecture",
+     "juste": false,
+     "pourquoi": "Paronyme : conjecture = supposition.",
+     "piege": "paronyme"
+    },
+    {
+     "texte": "conjoncture",
+     "juste": true
+    },
+    {
+     "texte": "conjonction",
+     "juste": false,
+     "pourquoi": "Conjonction = union, ou mot de liaison en grammaire.",
+     "piege": "paronyme"
+    },
+    {
+     "texte": "jointure",
+     "juste": false,
+     "pourquoi": "Jointure = articulation, point de jonction."
+    }
+   ],
+   "pieges": [
+    "paronyme"
+   ]
+  },
+  {
+   "id": "verb-i-instruments",
+   "format": "qcm",
+   "competence": "verbal-intrus",
+   "eopn": [
+    "EOPN-001"
+   ],
+   "niveau": 1,
+   "enonce": "Trouve l'intrus : altimètre, anémomètre, variomètre, gouvernail.",
+   "explication": "Trois instruments de mesure ; le gouvernail est une gouverne qui agit sur l'avion.",
+   "tempsCible": 15,
+   "choix": [
+    {
+     "texte": "gouvernail",
+     "juste": true
+    },
+    {
+     "texte": "altimètre",
+     "juste": false,
+     "pourquoi": "Instrument de mesure, comme les deux autres.",
+     "piege": "intrus-propriete"
+    },
+    {
+     "texte": "variomètre",
+     "juste": false,
+     "pourquoi": "Instrument de mesure.",
+     "piege": "intrus-propriete"
+    },
+    {
+     "texte": "anémomètre",
+     "juste": false,
+     "pourquoi": "Instrument de mesure.",
+     "piege": "intrus-propriete"
+    }
+   ],
+   "pieges": [
+    "intrus-propriete"
+   ]
+  },
+  {
+   "id": "verb-i-formes",
+   "format": "qcm",
+   "competence": "verbal-intrus",
+   "eopn": [
+    "EOPN-001"
+   ],
+   "niveau": 1,
+   "enonce": "Trouve l'intrus : carré, losange, cercle, rectangle.",
+   "explication": "Trois figures à quatre côtés ; le cercle n'a pas de côté.",
+   "tempsCible": 15,
+   "choix": [
+    {
+     "texte": "cercle",
+     "juste": true
+    },
+    {
+     "texte": "rectangle",
+     "juste": false,
+     "pourquoi": "Quadrilatère.",
+     "piege": "intrus-propriete"
+    },
+    {
+     "texte": "losange",
+     "juste": false,
+     "pourquoi": "Quadrilatère.",
+     "piege": "intrus-propriete"
+    },
+    {
+     "texte": "carré",
+     "juste": false,
+     "pourquoi": "Quadrilatère.",
+     "piege": "intrus-propriete"
+    }
+   ],
+   "pieges": [
+    "intrus-propriete"
+   ]
+  },
+  {
+   "id": "verb-i-premiers",
+   "format": "qcm",
+   "competence": "verbal-intrus",
+   "eopn": [
+    "EOPN-001"
+   ],
+   "niveau": 2,
+   "enonce": "Trouve l'intrus : 2, 3, 5, 9, 11.",
+   "explication": "2, 3, 5 et 11 sont premiers ; 9 = 3 × 3.",
+   "tempsCible": 15,
+   "choix": [
+    {
+     "texte": "2",
+     "juste": false,
+     "pourquoi": "Premier (seul nombre premier pair).",
+     "piege": "intrus-propriete"
+    },
+    {
+     "texte": "11",
+     "juste": false,
+     "pourquoi": "Premier.",
+     "piege": "intrus-propriete"
+    },
+    {
+     "texte": "5",
+     "juste": false,
+     "pourquoi": "Premier.",
+     "piege": "intrus-propriete"
+    },
+    {
+     "texte": "9",
+     "juste": true
+    }
+   ],
+   "pieges": [
+    "intrus-propriete"
+   ]
+  },
+  {
+   "id": "verb-i-cardinaux",
+   "format": "qcm",
+   "competence": "verbal-intrus",
+   "eopn": [
+    "EOPN-001"
+   ],
+   "niveau": 1,
+   "enonce": "Trouve l'intrus : nord, sud, gauche, est.",
+   "explication": "Gauche dépend de l'orientation de l'observateur ; les points cardinaux, non.",
+   "tempsCible": 15,
+   "choix": [
+    {
+     "texte": "sud",
+     "juste": false,
+     "pourquoi": "Point cardinal.",
+     "piege": "intrus-propriete"
+    },
+    {
+     "texte": "est",
+     "juste": false,
+     "pourquoi": "Point cardinal.",
+     "piege": "intrus-propriete"
+    },
+    {
+     "texte": "gauche",
+     "juste": true
+    },
+    {
+     "texte": "nord",
+     "juste": false,
+     "pourquoi": "Point cardinal.",
+     "piege": "intrus-propriete"
+    }
+   ],
+   "pieges": [
+    "intrus-propriete"
+   ]
+  },
+  {
+   "id": "verb-i-masses",
+   "format": "qcm",
+   "competence": "verbal-intrus",
+   "eopn": [
+    "EOPN-001"
+   ],
+   "niveau": 1,
+   "enonce": "Trouve l'intrus : tonne, gramme, mètre, kilogramme.",
+   "explication": "Trois unités de masse ; le mètre mesure une longueur.",
+   "tempsCible": 15,
+   "choix": [
+    {
+     "texte": "mètre",
+     "juste": true
+    },
+    {
+     "texte": "tonne",
+     "juste": false,
+     "pourquoi": "Unité de masse.",
+     "piege": "intrus-propriete"
+    },
+    {
+     "texte": "gramme",
+     "juste": false,
+     "pourquoi": "Unité de masse.",
+     "piege": "intrus-propriete"
+    },
+    {
+     "texte": "kilogramme",
+     "juste": false,
+     "pourquoi": "Unité de masse.",
+     "piege": "intrus-propriete"
+    }
+   ],
+   "pieges": [
+    "intrus-propriete"
+   ]
+  },
+  {
+   "id": "verb-i-adverbes",
+   "format": "qcm",
+   "competence": "verbal-intrus",
+   "eopn": [
+    "EOPN-001"
+   ],
+   "niveau": 1,
+   "enonce": "Trouve l'intrus : vite, rapidement, promptement, lentement.",
+   "explication": "Trois adverbes de rapidité ; lentement est le contraire.",
+   "tempsCible": 15,
+   "choix": [
+    {
+     "texte": "promptement",
+     "juste": false,
+     "pourquoi": "Synonyme des autres.",
+     "piege": "intrus-propriete"
+    },
+    {
+     "texte": "rapidement",
+     "juste": false,
+     "pourquoi": "Synonyme des autres.",
+     "piege": "intrus-propriete"
+    },
+    {
+     "texte": "vite",
+     "juste": false,
+     "pourquoi": "Synonyme des autres.",
+     "piege": "intrus-propriete"
+    },
+    {
+     "texte": "lentement",
+     "juste": true
+    }
+   ],
+   "pieges": [
+    "intrus-propriete"
+   ]
+  }
+ ]
+}
