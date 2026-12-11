@@ -122,12 +122,13 @@
    "libelle": "Nombre de moteurs"
   },
   "puissanceUnitaire": {
-   "valeur": "4 591 shp",
+   "valeur": 4591,
    "precision": "exacte",
    "statut": "secondaire",
    "sources": [
     "hg-usaf-c130h"
    ],
+   "unite": "shp",
    "libelle": "Puissance par moteur"
   },
   "vitesseCroisiere": {

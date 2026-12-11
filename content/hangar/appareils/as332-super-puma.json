@@ -1,0 +1,300 @@
+{
+ "contenu": "eopn-contenu/1",
+ "id": "as332-super-puma",
+ "nom": "Aérospatiale AS332 Super Puma",
+ "nomCourt": "Super Puma",
+ "famille": "helicoptere",
+ "constructeur": "Aérospatiale (aujourd’hui Airbus Helicopters)",
+ "pays": "France",
+ "enService": true,
+ "service": {
+  "depuis": {
+   "valeur": null,
+   "precision": "exacte",
+   "statut": "incertain",
+   "sources": [],
+   "note": "Âge moyen de 31 ans en 2020 (Assemblée nationale) : mise en service vers la fin des années 1980, date exacte non trouvée."
+  },
+  "effectif": {
+   "valeur": 3,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-helis-3-67",
+    "hg-an-helicopteres-2020"
+   ],
+   "unite": "unités",
+   "date": "2025-01-01",
+   "note": "3 en 2020 (Assemblée nationale) ; 3 en 2025 selon Helis.com (F-RAFY, F-RAFZ, F-RAFU, versions L1 et M1). Au 31/12/2025, les chiffres officiels comptent Puma et Super Puma ensemble (15)."
+  },
+  "unites": [
+   "et-60"
+  ],
+  "remarques": "Rattachement à confirmer : la synthèse officielle de 2025 cite le Super Puma à l'escadron de transport 60 (Villacoublay), Helis.com range ses trois appareils à l'escadron d'hélicoptères 3/67 Parisis, également à Villacoublay."
+ },
+ "resume": "Un hélicoptère de transport de la famille du Puma, plus grand et plus puissant. L'armée de l'Air et de l'Espace en garde trois pour le transport des hautes autorités de l'État et la formation.",
+ "roles": [
+  "Transport des hautes autorités",
+  "Formation"
+ ],
+ "specs": {
+  "longueur": {
+   "valeur": 16.79,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-wiki-as332-en"
+   ],
+   "unite": "m",
+   "note": "18,7 m rotor tournant. Valeurs génériques de l'AS332 (Jane's 1993-94), pas propres aux appareils français.",
+   "libelle": "Longueur du fuselage"
+  },
+  "diametreRotor": {
+   "valeur": 16.2,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-wiki-as332-en"
+   ],
+   "unite": "m",
+   "libelle": "Diamètre du rotor principal"
+  },
+  "hauteur": {
+   "valeur": 4.97,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-wiki-as332-en"
+   ],
+   "unite": "m",
+   "libelle": "Hauteur"
+  },
+  "masseVide": {
+   "valeur": 4660,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-wiki-as332-en"
+   ],
+   "unite": "kg",
+   "libelle": "Masse à vide"
+  },
+  "masseMax": {
+   "valeur": 9150,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-wiki-as332-en"
+   ],
+   "unite": "kg",
+   "libelle": "Masse maximale au décollage"
+  },
+  "moteurs": {
+   "valeur": 2,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-wiki-as332-en"
+   ],
+   "unite": "unités",
+   "note": "Turbomoteurs Turbomeca Makila 1A (1A1 ou 1A2 selon la version).",
+   "libelle": "Nombre de moteurs"
+  },
+  "puissanceUnitaire": {
+   "valeur": 1376,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-wiki-as332-en"
+   ],
+   "unite": "kW",
+   "libelle": "Puissance par moteur"
+  },
+  "vitesseCroisiere": {
+   "valeur": 277,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-wiki-as332-en"
+   ],
+   "unite": "km/h",
+   "libelle": "Vitesse de croisière maximale"
+  },
+  "distanceFranchissable": {
+   "valeur": 851,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-wiki-as332-en"
+   ],
+   "unite": "km",
+   "libelle": "Distance franchissable"
+  },
+  "plafond": {
+   "valeur": 5180,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-wiki-as332-en"
+   ],
+   "unite": "m",
+   "libelle": "Plafond pratique"
+  },
+  "passagers": {
+   "valeur": 10,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-an-helicopteres-2020"
+   ],
+   "unite": "personnes",
+   "libelle": "Passagers (version hautes autorités)"
+  }
+ },
+ "sections": [
+  {
+   "titre": "Transporter les hautes autorités",
+   "blocs": [
+    {
+     "texte": "Selon l'Assemblée nationale (2020), les 3 Super Puma de l'armée de l'Air transportent les hautes autorités gouvernementales, avec 10 passagers en configuration « VIP », et servent à la formation. Plusieurs présidents de la République ont utilisé des Super Puma militaires (source secondaire).",
+     "termes": [],
+     "sources": [
+      "hg-an-helicopteres-2020",
+      "hg-wiki-as332-en"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Une famille",
+   "blocs": [
+    {
+     "texte": "Puma, Super Puma, Caracal : trois générations de la même lignée d'hélicoptères de manœuvre. Le Super Puma remplace les Turmo du Puma par des [[turbomoteur|turbomoteurs]] Makila 1A ; le Caracal vole avec des Makila 2A1. L'AS332 M1 est la version militaire allongée.",
+     "termes": [
+      "turbomoteur"
+     ],
+     "sources": [
+      "hg-wiki-as332-en",
+      "hg-wiki-sa330-en",
+      "hg-airbus-h225m"
+     ]
+    }
+   ]
+  }
+ ],
+ "differences": [
+  {
+   "avec": "sa330-puma",
+   "sujet": "Reconnaître le Super Puma",
+   "ici": "Rotor de 16,2 m, Makila, environ 9 t.",
+   "laBas": "Rotor de 15 m, Turmo IVC, 7 t.",
+   "pourquoi": "Le Super Puma est un Puma agrandi et remotorisé (sources secondaires).",
+   "sources": [
+    "hg-wiki-as332-en",
+    "hg-wiki-sa330-en"
+   ]
+  }
+ ],
+ "reperes": [
+  {
+   "id": "rotor",
+   "nom": "Rotor principal",
+   "x": 0.37,
+   "y": 0.12,
+   "court": "4 pales, 16,2 m.",
+   "explication": "Rotor principal à quatre pales de 16,2 m de diamètre (source secondaire).",
+   "termes": [
+    "collectif-cyclique"
+   ],
+   "sources": [
+    "hg-wiki-as332-en",
+    "hg-faa-hfh-ch2"
+   ]
+  },
+  {
+   "id": "moteurs",
+   "nom": "Prise d’air des moteurs",
+   "x": 0.34,
+   "y": 0.4,
+   "court": "2 × Makila 1A.",
+   "explication": "Entrée d'air des deux [[turbomoteur|turbomoteurs]] Turbomeca Makila 1A, au-dessus de la cabine.",
+   "termes": [
+    "turbomoteur"
+   ],
+   "sources": [
+    "hg-wiki-as332-en"
+   ]
+  },
+  {
+   "id": "cockpit",
+   "nom": "Poste de pilotage",
+   "x": 0.11,
+   "y": 0.6,
+   "court": "Deux pilotes.",
+   "explication": "Deux pilotes à l'avant (source secondaire).",
+   "termes": [],
+   "sources": [
+    "hg-wiki-as332-en"
+   ]
+  },
+  {
+   "id": "cabine",
+   "nom": "Cabine",
+   "x": 0.38,
+   "y": 0.58,
+   "court": "10 passagers en version VIP.",
+   "explication": "Cabine aménagée pour 10 passagers dans la version de transport des hautes autorités.",
+   "termes": [],
+   "sources": [
+    "hg-an-helicopteres-2020"
+   ]
+  },
+  {
+   "id": "train",
+   "nom": "Train à roues",
+   "x": 0.43,
+   "y": 0.93,
+   "court": "Sur roues.",
+   "explication": "Train d'atterrissage à roues, logé en partie dans des carénages latéraux.",
+   "termes": [],
+   "sources": [
+    "hg-wiki-as332-en"
+   ]
+  },
+  {
+   "id": "derive",
+   "nom": "Dérive et rotor anticouple",
+   "x": 0.92,
+   "y": 0.36,
+   "court": "Compense le couple.",
+   "explication": "La dérive porte le [[rotor-anticouple|rotor anticouple]], qui empêche le fuselage de tourner.",
+   "termes": [
+    "rotor-anticouple"
+   ],
+   "sources": [
+    "hg-faa-hfh-ch2"
+   ]
+  }
+ ],
+ "anecdotes": [],
+ "photo": {
+  "fichier": "assets/appareils/as332-super-puma.webp",
+  "alt": "Super Puma gris de l'armée de l'Air au roulage, vu de profil, nez à gauche, détouré.",
+  "legende": "Super Puma F-RAFY (code FY) de l'armée de l'Air, octobre 2013. Détourage pour l'appli.",
+  "auteur": "Mark Harkin",
+  "licence": "CC BY 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:F-RAFY_(2233-FY)_Eurocopter_AS332_Super_Puma_French_Air_Force_(10297148166).jpg",
+  "largeur": 896,
+  "hauteur": 297
+ },
+ "photos": [],
+ "verifie": {
+  "date": "2026-12-11",
+  "par": "fil Hangar",
+  "pointsOuverts": [
+   "Caractéristiques génériques de l'AS332 (Wikipédia, d'après Jane's 1993-94), pas celles des versions L1 et M1 françaises.",
+   "Escadron de rattachement : ET 60 (synthèse officielle 2025) ou EH 3/67 Parisis (Helis.com) ; à trancher.",
+   "Repères placés à la main : à contrôler visuellement."
+  ]
+ }
+}

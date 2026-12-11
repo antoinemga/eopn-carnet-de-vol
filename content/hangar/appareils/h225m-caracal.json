@@ -1,0 +1,494 @@
+{
+ "contenu": "eopn-contenu/1",
+ "id": "h225m-caracal",
+ "nom": "Airbus Helicopters H225M Caracal",
+ "nomCourt": "Caracal",
+ "famille": "helicoptere",
+ "constructeur": "Airbus Helicopters (ex-Eurocopter)",
+ "pays": "France",
+ "enService": true,
+ "service": {
+  "depuis": {
+   "valeur": 2006,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-caracal-2019",
+    "hg-airbus-h225m-2025"
+   ]
+  },
+  "effectif": {
+   "valeur": 17,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-chiffres-cles-2026"
+   ],
+   "unite": "unités",
+   "date": "2025-12-31",
+   "note": "Les 8 Caracal commandés en 2021 ont été livrés de janvier 2025 (Airbus) à juin 2026 (source secondaire) ; une flotte de 27 Caracal est annoncée à terme pour l'armée de l'Air et de l'Espace (source secondaire, 2026). Les 2 H225 sont comptés à part."
+  },
+  "unites": [
+   "eh-1-67-pyrenees"
+  ],
+  "remarques": "Escadron d'hélicoptères 1/67 Pyrénées, base aérienne 120 de Cazaux. Depuis l'été 2026, des Caracal remplacent aussi les Puma à Cayenne, Djibouti et Tontouta (Nouvelle-Calédonie) (source secondaire). En 2020, les députés indiquaient que 8 Caracal de l'armée de Terre (4e RHFS) devaient rejoindre l'armée de l'Air d'ici la fin de la décennie."
+ },
+ "resume": "L'hélicoptère lourd de sauvetage au combat de l'armée de l'Air et de l'Espace, basé à Cazaux. Blindé, armé, ravitaillable en vol, il peut voler plus de 10 heures pour aller chercher un équipage en zone hostile. Une nouvelle série remplace les Puma outre-mer depuis 2025-2026.",
+ "roles": [
+  "Recherche et sauvetage au combat (RESCo)",
+  "Recherche et sauvetage (SAR)",
+  "Soutien des forces spéciales",
+  "Contre-terrorisme maritime",
+  "Évacuation sanitaire",
+  "Transport de troupes"
+ ],
+ "specs": {
+  "longueur": {
+   "valeur": 19.5,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-caracal-2019"
+   ],
+   "unite": "m",
+   "libelle": "Longueur"
+  },
+  "hauteur": {
+   "valeur": 4.6,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-caracal-2019"
+   ],
+   "unite": "m",
+   "libelle": "Hauteur"
+  },
+  "diametreRotor": {
+   "valeur": 16.2,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-caracal-2019"
+   ],
+   "unite": "m",
+   "note": "La fiche du ministère l'appelle « envergure ». Rotor à 5 pales (Airbus).",
+   "libelle": "Diamètre du rotor principal"
+  },
+  "masseMax": {
+   "valeur": 11000,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-caracal-2019"
+   ],
+   "unite": "kg",
+   "note": "Airbus : 11 200 kg avec charge sous élingue.",
+   "libelle": "Masse maximale au décollage"
+  },
+  "chargeElinguee": {
+   "valeur": 5000,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-caracal-2019"
+   ],
+   "unite": "kg",
+   "note": "Airbus : 4 750 kg.",
+   "libelle": "Charge sous élingue"
+  },
+  "carburantInterne": {
+   "valeur": 3,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-caracal-2019"
+   ],
+   "unite": "t",
+   "libelle": "Carburant"
+  },
+  "moteurs": {
+   "valeur": 2,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-caracal-2019",
+    "hg-airbus-h225m"
+   ],
+   "unite": "unités",
+   "note": "Turbomoteurs Safran Makila 2A1.",
+   "libelle": "Nombre de moteurs"
+  },
+  "puissanceUnitaire": {
+   "valeur": 1567,
+   "precision": "exacte",
+   "statut": "constructeur",
+   "sources": [
+    "hg-airbus-h225m"
+   ],
+   "unite": "kW",
+   "note": "1 784 kW pendant 30 s si l'autre moteur tombe en panne. La fiche du ministère écrit « 1 800 kN », une erreur d'unité.",
+   "libelle": "Puissance par moteur (décollage)"
+  },
+  "vitesseMax": {
+   "valeur": 324,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-caracal-2019",
+    "hg-airbus-h225m"
+   ],
+   "unite": "km/h",
+   "libelle": "Vitesse maximale"
+  },
+  "vitesseCroisiere": {
+   "valeur": 267,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-caracal-2019"
+   ],
+   "unite": "km/h",
+   "note": "Airbus : 262 km/h.",
+   "libelle": "Vitesse de croisière"
+  },
+  "plafond": {
+   "valeur": 6000,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-caracal-2019"
+   ],
+   "unite": "m",
+   "libelle": "Plafond"
+  },
+  "distanceFranchissable": {
+   "valeur": 920,
+   "precision": "exacte",
+   "statut": "constructeur",
+   "sources": [
+    "hg-airbus-h225m"
+   ],
+   "unite": "km",
+   "note": "1 253 km avec réservoirs supplémentaires.",
+   "libelle": "Distance franchissable"
+  },
+  "endurance": {
+   "valeur": 10,
+   "precision": "plus-de",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-caracal-2019",
+    "hg-airbus-h225m"
+   ],
+   "unite": "h",
+   "note": "Airbus : 4 h 30 sans ravitaillement. La fiche du ministère dit que la perche « double » le temps de vol.",
+   "libelle": "Endurance avec ravitaillement en vol"
+  },
+  "passagers": {
+   "valeur": 28,
+   "precision": "jusqua",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-caracal-2019",
+    "hg-airbus-h225m"
+   ],
+   "unite": "personnes",
+   "note": "16 passagers au maximum selon le tableau de l'Assemblée nationale (2020).",
+   "libelle": "Combattants transportés"
+  },
+  "civieres": {
+   "valeur": 11,
+   "precision": "exacte",
+   "statut": "constructeur",
+   "sources": [
+    "hg-airbus-h225m"
+   ],
+   "unite": "unités",
+   "note": "Avec 4 accompagnateurs.",
+   "libelle": "Civières"
+  },
+  "equipage": {
+   "valeur": 5,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-caracal-2019"
+   ],
+   "unite": "personnes",
+   "note": "2 pilotes, 2 mécaniciens navigants, 1 nageur sauveteur.",
+   "libelle": "Équipage"
+  }
+ },
+ "sections": [
+  {
+   "titre": "Aller chercher un équipage en zone hostile",
+   "blocs": [
+    {
+     "texte": "Le Caracal est l'hélicoptère de la [[resco|recherche et du sauvetage au combat]] (RESCo) : récupérer un pilote abattu ou des personnes isolées en territoire hostile. Il fait aussi du [[sar|sauvetage]] en temps de paix, soutient les forces spéciales et intervient en contre-terrorisme maritime.",
+     "termes": [
+      "resco",
+      "sar"
+     ],
+     "sources": [
+      "hg-sirpa-caracal-2019",
+      "hg-an-helicopteres-2020"
+     ]
+    },
+    {
+     "texte": "Équipage de 5 : 2 pilotes, 2 mécaniciens navigants et 1 nageur sauveteur. Il emporte jusqu'à 28 combattants.",
+     "termes": [],
+     "sources": [
+      "hg-sirpa-caracal-2019"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Ravitaillable en vol",
+   "blocs": [
+    {
+     "texte": "Sa perche de [[ravitaillement-en-vol|ravitaillement]] amovible double son temps de vol : jusqu'à 10 heures de mission. Un plein complet en vol prend moins de 7 minutes. Premier ravitaillement d'un Caracal de l'armée de l'Air par un KC-130 espagnol, à Istres, en octobre 2018.",
+     "termes": [
+      "ravitaillement-en-vol",
+      "tuyau-panier"
+     ],
+     "sources": [
+      "hg-sirpa-caracal-2019"
+     ]
+    },
+    {
+     "texte": "Le ravitailleur doit voler aussi lentement que l'hélicoptère : c'est le rôle des KC-130J français de l'escadron Rhin-Rhein (voir leur fiche).",
+     "termes": [
+      "tuyau-panier"
+     ],
+     "sources": [
+      "hg-sirpa-caracal-2019",
+      "hg-janes-kc130j-2020"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Protégé et armé",
+   "blocs": [
+    {
+     "texte": "Armement : 2 mitrailleuses M3M et un canon de 20 mm SH20 en sabord. Protection : plaques de blindage, détecteurs de [[guerre-electronique|guerre électronique]] de trois types, lance-[[leurre|leurres]] infrarouges.",
+     "termes": [
+      "guerre-electronique",
+      "leurre"
+     ],
+     "sources": [
+      "hg-sirpa-caracal-2019"
+     ]
+    },
+    {
+     "texte": "Équipements de sauvetage : caméra thermique avec télémètre laser, treuils hydraulique et électrique, flottabilité de secours pour un amerrissage forcé.",
+     "termes": [],
+     "sources": [
+      "hg-sirpa-caracal-2019"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "La nouvelle série (2025-2026)",
+   "blocs": [
+    {
+     "texte": "Huit H225M neufs, commandés en 2021, ont été livrés à partir du 17 janvier 2025 : avionique récente, boule optronique Safran Euroflir 410, centrale inertielle Sigma, radio et IFF Thales. Ils remplacent les Puma en Guyane, à Djibouti et en Nouvelle-Calédonie.",
+     "termes": [],
+     "sources": [
+      "hg-airbus-h225m-2025"
+     ]
+    },
+    {
+     "texte": "Le dernier des huit a été livré le 8 juin 2026, à destination de la Nouvelle-Calédonie (source secondaire). En 2020, les députés jugeaient indispensable de rénover la flotte au « standard 2 » à partir de 2026.",
+     "termes": [
+      "standard"
+     ],
+     "sources": [
+      "hg-horizon-caracal-2026",
+      "hg-an-helicopteres-2020"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Les deux H225",
+   "blocs": [
+    {
+     "texte": "L'armée de l'Air et de l'Espace a aussi **2 H225** (appelés EC225 en 2020), comptés à part dans les chiffres officiels. Selon l'Assemblée nationale, ils servent à des missions spécifiques au profit de la DGSE ; ils avaient 10 ans d'âge moyen en 2020.",
+     "termes": [],
+     "sources": [
+      "hg-chiffres-cles-2026",
+      "hg-an-helicopteres-2020"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "En opérations",
+   "blocs": [
+    {
+     "texte": "L'escadron 1/67 Pyrénées de Cazaux était en 2020 la principale unité d'hélicoptères de l'armée de l'Air engagée en opérations extérieures, notamment au Sahel. Pendant la crise du Covid, 3 Caracal et 2 Puma ont évacué 22 patients.",
+     "termes": [],
+     "sources": [
+      "hg-an-helicopteres-2020"
+     ]
+    }
+   ]
+  }
+ ],
+ "differences": [
+  {
+   "avec": "sa330-puma",
+   "sujet": "Le successeur",
+   "ici": "11 t, rotor à 5 pales, ravitaillable en vol, blindé.",
+   "laBas": "7 t, rotor à 4 pales, pas de perche de ravitaillement.",
+   "pourquoi": "Le Caracal remplace le Puma outre-mer depuis 2025-2026 : plus lourd, plus endurant, mieux protégé.",
+   "sources": [
+    "hg-sirpa-caracal-2019",
+    "hg-airbus-h225m",
+    "hg-airbus-h225m-2025",
+    "hg-wiki-sa330-en"
+   ]
+  },
+  {
+   "avec": "as555-fennec",
+   "sujet": "Lourd ou léger",
+   "ici": "11 t, 28 combattants.",
+   "laBas": "2,54 t, 1 pilote et 3 passagers pour la distance maximale.",
+   "pourquoi": "Deux catégories différentes : hélicoptère de manœuvre lourd contre hélicoptère léger.",
+   "sources": [
+    "hg-sirpa-caracal-2019",
+    "hg-aae-cieh341-fennec"
+   ]
+  }
+ ],
+ "reperes": [
+  {
+   "id": "perche",
+   "nom": "Perche de ravitaillement",
+   "x": 0.9,
+   "y": 0.74,
+   "court": "Amovible ; double le temps de vol.",
+   "explication": "Perche de [[ravitaillement-en-vol|ravitaillement en vol]] amovible : l'hélicoptère la plante dans le panier d'un ravitailleur lent (KC-130J). Jusqu'à 10 h de mission.",
+   "termes": [
+    "ravitaillement-en-vol",
+    "tuyau-panier"
+   ],
+   "sources": [
+    "hg-sirpa-caracal-2019"
+   ]
+  },
+  {
+   "id": "rotor",
+   "nom": "Rotor principal à 5 pales",
+   "x": 0.56,
+   "y": 0.3,
+   "court": "Diamètre 16,2 m.",
+   "explication": "Rotor de 16,2 m de diamètre à cinq pales. Il s'incline pour faire avancer l'hélicoptère ([[collectif-cyclique|pas cyclique]]).",
+   "termes": [
+    "collectif-cyclique"
+   ],
+   "sources": [
+    "hg-sirpa-caracal-2019",
+    "hg-airbus-h225m",
+    "hg-faa-hfh-ch2"
+   ]
+  },
+  {
+   "id": "moteurs",
+   "nom": "Prise d’air des moteurs",
+   "x": 0.61,
+   "y": 0.46,
+   "court": "2 × Makila 2A1, 1 567 kW.",
+   "explication": "Deux [[turbomoteur|turbomoteurs]] Safran Makila 2A1 de 1 567 kW chacun au décollage.",
+   "termes": [
+    "turbomoteur"
+   ],
+   "sources": [
+    "hg-airbus-h225m"
+   ]
+  },
+  {
+   "id": "anticouple",
+   "nom": "Rotor anticouple",
+   "x": 0.09,
+   "y": 0.48,
+   "court": "Compense le couple.",
+   "explication": "Le [[rotor-anticouple|rotor de queue]] empêche le fuselage de tourner dans le sens inverse du rotor principal.",
+   "termes": [
+    "rotor-anticouple"
+   ],
+   "sources": [
+    "hg-faa-hfh-ch2"
+   ]
+  },
+  {
+   "id": "cockpit",
+   "nom": "Poste de pilotage",
+   "x": 0.79,
+   "y": 0.57,
+   "court": "Deux pilotes.",
+   "explication": "Deux pilotes à l'avant ; les deux mécaniciens navigants et le nageur sauveteur travaillent en cabine.",
+   "termes": [],
+   "sources": [
+    "hg-sirpa-caracal-2019"
+   ]
+  },
+  {
+   "id": "cabine",
+   "nom": "Cabine",
+   "x": 0.55,
+   "y": 0.62,
+   "court": "Jusqu’à 28 combattants.",
+   "explication": "Cabine pour 28 combattants ou 11 civières, avec sabords pour les mitrailleuses M3M et le canon de 20 mm.",
+   "termes": [],
+   "sources": [
+    "hg-sirpa-caracal-2019",
+    "hg-airbus-h225m"
+   ]
+  },
+  {
+   "id": "train",
+   "nom": "Train d’atterrissage",
+   "x": 0.48,
+   "y": 0.93,
+   "court": "Sur roues.",
+   "explication": "Train à roues, contrairement aux patins du Fennec.",
+   "termes": [],
+   "sources": [
+    "hg-sirpa-caracal-2019"
+   ]
+  }
+ ],
+ "anecdotes": [
+  {
+   "texte": "Le premier ravitaillement en vol d'un Caracal de l'armée de l'Air a été réalisé par un KC-130 espagnol au-dessus d'Istres, en octobre 2018.",
+   "sources": [
+    "hg-sirpa-caracal-2019"
+   ]
+  }
+ ],
+ "photo": {
+  "fichier": "assets/appareils/h225m-caracal.webp",
+  "alt": "Caracal gris de l'armée de l'Air en vol, vu de trois quarts, nez à droite, perche de ravitaillement visible, détouré.",
+  "legende": "Caracal (n° de série 2802, code SK, titré « EC-725 » par son auteur) à la base aérienne 701 de Salon-de-Provence, mai 2013. Détourage pour l'appli.",
+  "auteur": "Laurent Errera",
+  "licence": "CC BY-SA 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Eurocopter_EC-725_Caracal_Arm%C3%A9e_de_lAir_(FAF)_SK_-_MSN_2802_(9690095936).jpg",
+  "largeur": 1205,
+  "hauteur": 518
+ },
+ "photos": [],
+ "verifie": {
+  "date": "2026-12-11",
+  "par": "fil Hangar",
+  "pointsOuverts": [
+   "Fiche du ministère de 2019 : effectif et équipements des nouveaux Caracal à mettre à jour avec une source officielle récente.",
+   "Unités des Caracal outre-mer (Cayenne, Djibouti, Tontouta) : identifiants à créer par le fil Épreuves.",
+   "Les 2 H225 n'ont pas de fiche propre : aucune photo libre trouvée, très peu de données publiques.",
+   "Repères placés à la main : à contrôler visuellement."
+  ]
+ }
+}
