@@ -136,7 +136,6 @@
 }
 .conf-b:hover { border-color: var(--accent); }
 .conf-b[aria-checked='true'] { border-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
-.conf-k { font-size: 11px; color: var(--faint); }
 
 /* ---------- Verdict ---------- */
 .verdict { padding: 16px 20px 18px; }
