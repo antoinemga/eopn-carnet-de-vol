@@ -1,0 +1,390 @@
+{
+ "contenu": "eopn-contenu/1",
+ "id": "c-130h",
+ "nom": "Lockheed C-130H et C-130H-30 Hercules",
+ "nomCourt": "C-130H Hercules",
+ "famille": "transport",
+ "constructeur": "Lockheed (aujourd’hui Lockheed Martin)",
+ "pays": "États-Unis",
+ "enService": true,
+ "service": {
+  "depuis": {
+   "valeur": 1987,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-wiki-c130-fr"
+   ],
+   "note": "14 C-130H achetés entre 1987 et 1997, en versions courte (H) et allongée (H-30)."
+  },
+  "effectif": {
+   "valeur": 12,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-chiffres-cles-2026"
+   ],
+   "unite": "unités",
+   "date": "2025-12-31",
+   "note": "9 C-130H et 3 C-130H rénovés au 31/12/2025."
+  },
+  "retrait": {
+   "valeur": null,
+   "precision": "exacte",
+   "statut": "incertain",
+   "sources": [],
+   "note": "Le chef d'état-major de l'armée de l'Air et de l'Espace a classé le C-130H parmi les programmes à abandonner (avril 2026), sans date publiée."
+  },
+  "unites": [
+   "et-3-61-poitou"
+  ],
+  "remarques": "Base aérienne 123 d'Orléans-Bricy. Au 1er janvier 2025, l'escadron de transport 3/61 Poitou (opérations spéciales) le met en œuvre avec l'A400M. L'escadron 2/61 Franche-Comté, longtemps associé au C-130H, n'apparaît plus dans les données de 2025."
+ },
+ "resume": "L'Hercules, avion de transport tactique américain le plus répandu au monde, sert dans l'armée de l'Air depuis 1987. Quatre [[turbopropulseur|turbopropulseurs]] à hélices quadripales, [[aile-haute|aile haute]] et [[rampe-cargo|rampe arrière]] : la formule que l'A400M a reprise en plus grand. La France en a deux versions, dont une allongée (H-30). Son retrait est annoncé.",
+ "roles": [
+  "Transport tactique",
+  "Largage de parachutistes et de matériel",
+  "Opérations spéciales",
+  "Évacuation sanitaire"
+ ],
+ "specs": {
+  "envergure": {
+   "valeur": 39.7,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-usaf-c130h"
+   ],
+   "unite": "m",
+   "note": "Données de l'US Air Force pour le C-130H.",
+   "libelle": "Envergure"
+  },
+  "longueur": {
+   "valeur": 29.3,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-usaf-c130h"
+   ],
+   "unite": "m",
+   "note": "Le C-130H-30 est allongé de 4,57 m (source secondaire).",
+   "libelle": "Longueur (version H)"
+  },
+  "allongementH30": {
+   "valeur": 4.57,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-wiki-c130-fr"
+   ],
+   "unite": "m",
+   "libelle": "Allongement du C-130H-30"
+  },
+  "hauteur": {
+   "valeur": 11.9,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-usaf-c130h"
+   ],
+   "unite": "m",
+   "libelle": "Hauteur"
+  },
+  "masseMax": {
+   "valeur": 69750,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-usaf-c130h"
+   ],
+   "unite": "kg",
+   "libelle": "Masse maximale au décollage"
+  },
+  "charge": {
+   "valeur": 19090,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-usaf-c130h"
+   ],
+   "unite": "kg",
+   "libelle": "Charge utile maximale"
+  },
+  "moteurs": {
+   "valeur": 4,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-usaf-c130h"
+   ],
+   "unite": "unités",
+   "note": "Turbopropulseurs Allison T56-A-15",
+   "libelle": "Nombre de moteurs"
+  },
+  "puissanceUnitaire": {
+   "valeur": "4 591 shp",
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-usaf-c130h"
+   ],
+   "libelle": "Puissance par moteur"
+  },
+  "vitesseCroisiere": {
+   "valeur": 318,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-usaf-c130h"
+   ],
+   "unite": "kt",
+   "note": "Vitesse vraie à 20 000 ft (Mach 0,52).",
+   "libelle": "Vitesse"
+  },
+  "plafond": {
+   "valeur": 23000,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-usaf-c130h"
+   ],
+   "unite": "ft",
+   "libelle": "Plafond avec 19 t de charge"
+  },
+  "parachutistes": {
+   "valeur": 64,
+   "precision": "jusqua",
+   "statut": "secondaire",
+   "sources": [
+    "hg-usaf-c130h"
+   ],
+   "unite": "personnes",
+   "libelle": "Parachutistes (version H)"
+  },
+  "equipage": {
+   "valeur": 5,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-usaf-c130h"
+   ],
+   "unite": "personnes",
+   "note": "2 pilotes, navigateur, mécanicien navigant, chef de soute dans l'US Air Force ; la composition française n'est pas publiée dans les sources consultées.",
+   "libelle": "Équipage (US Air Force)"
+  }
+ },
+ "sections": [
+  {
+   "titre": "L'Hercules dans l'armée de l'Air",
+   "blocs": [
+    {
+     "texte": "14 C-130H achetés entre 1987 et 1997 pour renforcer les Transall ; une partie sont des C-130H-30, au fuselage allongé de 4,57 m (sources secondaires). Fin 2025, il en restait 12, dont 3 rénovés.",
+     "termes": [],
+     "sources": [
+      "hg-wiki-c130-fr",
+      "hg-chiffres-cles-2026"
+     ]
+    },
+    {
+     "texte": "Ils ont servi en Bosnie, au Timor oriental, en Afrique et pendant l'opération Serval, avec des largages sur Tombouctou (source secondaire).",
+     "termes": [
+      "largage"
+     ],
+     "sources": [
+      "hg-wiki-c130-fr"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Une rénovation, puis un retrait",
+   "blocs": [
+    {
+     "texte": "La DGA a commandé la rénovation de l'avionique de 14 C-130H par Rockwell Collins : navigation et communications aux normes de l'aviation civile internationale, double affichage tête haute et vision améliorée multispectrale (source secondaire, 2017).",
+     "termes": [],
+     "sources": [
+      "hg-shephard-c130h-2017"
+     ]
+    },
+    {
+     "texte": "En avril 2026, le chef d'état-major de l'armée de l'Air et de l'Espace l'a classé parmi les programmes à abandonner, car son coût d'exploitation n'est plus tenable. Lors de la même audition, un député a présenté le futur avion européen de transport tactique moyen (FMTC) comme le remplaçant des CASA et des C-130 vers 2035-2040.",
+     "termes": [],
+     "sources": [
+      "hg-an-cemaae-2026",
+      "hg-opex360-c130h-2025"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Une formule qui a fait école",
+   "blocs": [
+    {
+     "texte": "[[aile-haute|Aile haute]], quatre [[turbopropulseur|turbopropulseurs]] T56 de 4 591 shp, train dans des carénages latéraux, [[rampe-cargo|rampe arrière]] : on retrouve cette architecture sur l'A400M.",
+     "termes": [
+      "aile-haute",
+      "turbopropulseur",
+      "rampe-cargo"
+     ],
+     "sources": [
+      "hg-usaf-c130h",
+      "hg-airbus-a400m-brochure"
+     ]
+    },
+    {
+     "texte": "Soute de 12,3 m de long sur 2,7 m de haut (version H) : jusqu'à 6 [[palette|palettes]], 74 brancards, 92 soldats ou 64 parachutistes (US Air Force).",
+     "termes": [
+      "palette"
+     ],
+     "sources": [
+      "hg-usaf-c130h"
+     ]
+    }
+   ]
+  }
+ ],
+ "differences": [
+  {
+   "avec": "c-130j-30",
+   "sujet": "Ancienne ou nouvelle génération",
+   "ici": "Moteurs T56 de 4 591 shp, hélices à 4 pales ; équipage de 5 dans l’US Air Force.",
+   "laBas": "Moteurs AE 2100D3 de 4 760 ch, hélices à 6 pales ; 2 ou 3 personnes en cabine plus le chef de soute.",
+   "pourquoi": "Le C-130J est une version modernisée de l'Hercules, avec de nouveaux moteurs et un équipage réduit en cabine.",
+   "sources": [
+    "hg-usaf-c130h",
+    "hg-sirpa-c130j-2021"
+   ]
+  }
+ ],
+ "reperes": [
+  {
+   "id": "radome",
+   "nom": "Nez (radôme)",
+   "x": 0.02,
+   "y": 0.81,
+   "court": "Nez noir, transparent aux ondes.",
+   "explication": "Le nez noir est un radôme : une coque transparente aux ondes radar.",
+   "termes": [],
+   "sources": [
+    "hg-usaf-c130h"
+   ]
+  },
+  {
+   "id": "cockpit",
+   "nom": "Poste de pilotage",
+   "x": 0.08,
+   "y": 0.68,
+   "court": "Équipage nombreux.",
+   "explication": "Dans l'US Air Force, le C-130H vole avec 2 pilotes, un navigateur et un mécanicien navigant, plus le chef de soute en soute.",
+   "termes": [
+    "chef-de-soute"
+   ],
+   "sources": [
+    "hg-usaf-c130h"
+   ]
+  },
+  {
+   "id": "moteurs",
+   "nom": "Turbopropulseurs T56",
+   "x": 0.33,
+   "y": 0.65,
+   "court": "4 × 4 591 shp.",
+   "explication": "Quatre Allison T56-A-15 à hélices quadripales.",
+   "termes": [
+    "turbopropulseur",
+    "puissance-shp"
+   ],
+   "sources": [
+    "hg-usaf-c130h"
+   ]
+  },
+  {
+   "id": "aile",
+   "nom": "Aile haute",
+   "x": 0.52,
+   "y": 0.6,
+   "court": "Au-dessus du fuselage.",
+   "explication": "Une [[aile-haute|aile haute]] qui porte les quatre moteurs.",
+   "termes": [
+    "aile-haute"
+   ],
+   "sources": [
+    "hg-usaf-c130h"
+   ]
+  },
+  {
+   "id": "fuselage",
+   "nom": "Fuselage allongé (H-30)",
+   "x": 0.22,
+   "y": 0.79,
+   "court": "+4,57 m par rapport au C-130H.",
+   "explication": "Cet avion est un C-130H-30 : son fuselage est allongé de 4,57 m, pour plus de volume de soute (source secondaire).",
+   "termes": [],
+   "sources": [
+    "hg-wiki-c130-fr"
+   ]
+  },
+  {
+   "id": "train",
+   "nom": "Train dans des carénages",
+   "x": 0.45,
+   "y": 0.92,
+   "court": "Sur les flancs du fuselage.",
+   "explication": "Le train principal se rétracte dans des carénages sur les flancs du fuselage (visible sur la photo).",
+   "termes": [
+    "piste-sommaire"
+   ],
+   "sources": [
+    "hg-usaf-c130h"
+   ]
+  },
+  {
+   "id": "rampe",
+   "nom": "Rampe arrière",
+   "x": 0.8,
+   "y": 0.72,
+   "court": "Chargement et largages.",
+   "explication": "La [[rampe-cargo|rampe]] s'abaisse pour charger et s'ouvre en vol pour larguer.",
+   "termes": [
+    "rampe-cargo",
+    "largage"
+   ],
+   "sources": [
+    "hg-usaf-c130h"
+   ]
+  },
+  {
+   "id": "derive",
+   "nom": "Dérive",
+   "x": 0.93,
+   "y": 0.3,
+   "court": "Grande dérive unique.",
+   "explication": "Grande dérive unique, empennage horizontal en bas (et non en T comme sur l'A400M).",
+   "termes": [],
+   "sources": [
+    "hg-usaf-c130h"
+   ]
+  }
+ ],
+ "anecdotes": [],
+ "photo": {
+  "fichier": "assets/appareils/c-130h.webp",
+  "alt": "C-130H-30 Hercules de l'armée de l'Air au roulage, vu de profil, nez à gauche, détouré.",
+  "legende": "C-130H-30 (n° 5142, code 61-PE) à Joukovski, août 2009. Détourage pour l'appli.",
+  "auteur": "Aktug Ates",
+  "licence": "GFDL 1.2",
+  "url": "https://commons.wikimedia.org/wiki/File:Lockheed_C-130H-30_Hercules,_France_-_Air_Force_JP6652900.jpg",
+  "largeur": 1207,
+  "hauteur": 408
+ },
+ "photos": [],
+ "verifie": {
+  "date": "2026-12-11",
+  "par": "fil Hangar",
+  "pointsOuverts": [
+   "Aucune fiche officielle française du C-130H trouvée : les chiffres sont ceux de l'US Air Force pour le C-130H standard.",
+   "Répartition H / H-30 de la flotte actuelle et date de retrait : non publiées dans les sources consultées.",
+   "Repères placés à la main : à contrôler visuellement."
+  ]
+ }
+}

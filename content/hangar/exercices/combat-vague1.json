@@ -123,7 +123,7 @@
    "explication": "Méthode en 3 secondes : 1) canards devant l'aile ? 2) une ou deux tuyères ? Canards + deux tuyères = Rafale.",
    "verifie": {
     "date": "2026-12-11",
-    "statut": "officiel"
+    "statut": "constructeur"
    }
   },
   {
@@ -394,7 +394,7 @@
    "explication": "Les [[plan-canard|canards]] couplés à l'[[aile-delta|aile delta]] rendent le Rafale agile à basse vitesse et forte incidence.",
    "verifie": {
     "date": "2026-12-11",
-    "statut": "officiel"
+    "statut": "constructeur"
    }
   },
   {
@@ -439,7 +439,7 @@
    "explication": "Perche fixe sur le côté droit du nez, qui se branche dans le panier d'un ravitailleur comme l'A330 Phénix.",
    "verifie": {
     "date": "2026-12-11",
-    "statut": "officiel"
+    "statut": "constructeur"
    }
   },
   {
@@ -484,7 +484,7 @@
    "explication": "Devant la verrière, l'[[osf|optronique de secteur frontal]] détecte et suit des cibles en visible et en infrarouge sans rien émettre.",
    "verifie": {
     "date": "2026-12-11",
-    "statut": "officiel"
+    "statut": "constructeur"
    }
   },
   {
@@ -911,7 +911,7 @@
    "explication": "Ne transpose pas le cas des Mirage au Rafale : le B et le C partagent le même système d'armes.",
    "verifie": {
     "date": "2026-12-11",
-    "statut": "officiel"
+    "statut": "constructeur"
    }
   },
   {
@@ -1050,7 +1050,7 @@
    "explication": "Repère : M88 du Rafale, 5 t à sec, 7,5 t avec PC.",
    "verifie": {
     "date": "2026-12-11",
-    "statut": "officiel"
+    "statut": "constructeur"
    }
   },
   {
@@ -1077,7 +1077,7 @@
    "explication": "AESA = antenne active à balayage électronique.",
    "verifie": {
     "date": "2026-12-11",
-    "statut": "officiel"
+    "statut": "constructeur"
    }
   },
   {
@@ -1126,7 +1126,7 @@
    "explication": "« No escape zone » : zone où la cible ne peut plus échapper au missile une fois tiré.",
    "verifie": {
     "date": "2026-12-11",
-    "statut": "officiel"
+    "statut": "constructeur"
    }
   },
   {
@@ -1220,7 +1220,7 @@
    "explication": "Le nombre de Mach compare la vitesse de l’avion à celle du son dans l’air qui l’entoure.",
    "verifie": {
     "date": "2026-12-11",
-    "statut": "officiel"
+    "statut": "secondaire"
    }
   },
   {

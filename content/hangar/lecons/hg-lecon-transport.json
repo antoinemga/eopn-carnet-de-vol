@@ -1,0 +1,275 @@
+{
+ "contenu": "eopn-contenu/1",
+ "id": "hg-lecon-transport",
+ "titre": "Quatre avions pour transporter : lequel pour quelle mission ?",
+ "domaine": "hangar",
+ "eopn": [
+  "EOPN-020",
+  "EOPN-017"
+ ],
+ "niveau": 2,
+ "dureeMin": 8,
+ "objectifs": [
+  "Distinguer transport tactique et stratégique",
+  "Choisir le bon avion selon la charge, la distance et la piste",
+  "Reconnaître A400M, C-130, CN-235 et Phénix"
+ ],
+ "etapes": [
+  {
+   "type": "predis",
+   "question": "Tu dois livrer 20 t de matériel sur une piste en terre de 800 m, à 1 500 km. Quel avion choisis-tu ?",
+   "choix": [
+    "A330 Phénix",
+    "A400M Atlas",
+    "CN-235",
+    "Peu importe"
+   ],
+   "revelation": "L'**A400M** : le Phénix ne se pose pas sur une piste en terre, et 20 t dépassent de loin les 4 t d'un CN-235. Airbus annonce 25 t posées sur 750 m de piste sommaire.",
+   "sources": [
+    "hg-airbus-a400m-brochure",
+    "hg-sirpa-phenix-2018",
+    "hg-blm-cn235"
+   ]
+  },
+  {
+   "type": "texte",
+   "texte": "Deux familles de missions. Le transport **stratégique** relie de grands aéroports, loin et vite. Le transport **tactique** va au plus près des troupes : pistes courtes ou sommaires, largages. Voir [[transport-tactique]].",
+   "sources": [
+    "hg-sirpa-a400m-2019",
+    "hg-sirpa-phenix-2018"
+   ]
+  },
+  {
+   "type": "comparaison",
+   "titre": "Choisir son avion",
+   "colonnes": [
+    "A330 Phénix",
+    "A400M Atlas",
+    "C-130J-30",
+    "CN-235"
+   ],
+   "lignes": [
+    {
+     "libelle": "Charge maximale",
+     "cellules": [
+      "40 t (ministère)",
+      "37 t (Airbus)",
+      "18,7 t",
+      "Environ 4 t"
+     ]
+    },
+    {
+     "libelle": "Parachutistes",
+     "cellules": [
+      "—",
+      "116",
+      "92",
+      "36"
+     ]
+    },
+    {
+     "libelle": "Piste",
+     "cellules": [
+      "Aéroport",
+      "Sommaire, 750 m pour 25 t",
+      "Terrains peu aménagés",
+      "Pistes courtes"
+     ]
+    },
+    {
+     "libelle": "Type",
+     "cellules": [
+      "Stratégique",
+      "Les deux",
+      "Tactique",
+      "Tactique"
+     ]
+    },
+    {
+     "libelle": "Nombre (31/12/2025)",
+     "cellules": [
+      "13",
+      "24",
+      "2",
+      "27"
+     ]
+    }
+   ],
+   "sources": [
+    "hg-sirpa-phenix-2018",
+    "hg-airbus-a400m-brochure",
+    "hg-sirpa-a400m-2019",
+    "hg-sirpa-c130j-2021",
+    "hg-blm-cn235",
+    "hg-bundeswehr-rhin-rhein",
+    "hg-chiffres-cles-2026"
+   ]
+  },
+  {
+   "type": "exemple",
+   "enonce": "Raisonner comme un planificateur : 15 t à livrer par largage, à 2 500 km de la base.",
+   "etapes": [
+    {
+     "texte": "1. La piste ou le mode de livraison : un largage élimine le Phénix, qui ne largue pas.",
+     "resultat": "Restent A400M, C-130, CN-235"
+    },
+    {
+     "texte": "2. La charge : 15 t dépassent largement les 4 t environ d'un CN-235.",
+     "resultat": "Restent A400M et C-130J-30 (18,7 t au maximum)"
+    },
+    {
+     "texte": "3. La distance : le C-130J-30 n'emporte qu'environ 15 t pour 6 h de vol selon le ministère ; l'A400M emporte 20 t sur 6 300 km selon Airbus.",
+     "resultat": "A400M, avec de la marge"
+    }
+   ],
+   "sources": [
+    "hg-airbus-a400m-brochure",
+    "hg-sirpa-phenix-2018",
+    "hg-blm-cn235",
+    "hg-sirpa-c130j-2021"
+   ]
+  },
+  {
+   "type": "carte",
+   "bases": [
+    "ba123",
+    "ba105",
+    "ba125"
+   ],
+   "legende": "Les trois bases du transport et du ravitaillement en métropole : **Orléans-Bricy** (A400M, C-130H), **Évreux** (C-130J, KC-130J, CN-235) et **Istres** (Phénix).",
+   "sources": [
+    "hg-aae-chiffres-2025",
+    "hg-bundeswehr-rhin-rhein"
+   ]
+  },
+  {
+   "type": "image",
+   "image": {
+    "fichier": "assets/appareils/cn-235.webp",
+    "alt": "CN-235-200 de l'armée de l'Air en approche, train sorti, vu de profil, nez à gauche, détouré.",
+    "legende": "CN-235-200 n° 158 (code 62-IR) à Fairford, juillet 2009. Détourage pour l'appli.",
+    "auteur": "Aldo Bidini",
+    "licence": "GFDL 1.2",
+    "url": "https://commons.wikimedia.org/wiki/File:CASA_CN-235-200,_France_-_Air_Force_JP6627718.jpg",
+    "largeur": 1255,
+    "hauteur": 463
+   },
+   "reperes": [
+    {
+     "id": "porte-para",
+     "nom": "Porte latérale de largage",
+     "x": 0.55,
+     "y": 0.69,
+     "court": "Sortie des parachutistes.",
+     "explication": "Deux portes latérales arrière (1,75 m × 0,90 m) pour les parachutistes, en plus de la rampe.",
+     "termes": [
+      "largage"
+     ],
+     "sources": [
+      "hg-blm-cn235"
+     ]
+    },
+    {
+     "id": "rampe",
+     "nom": "Rampe arrière",
+     "x": 0.78,
+     "y": 0.6,
+     "court": "Manœuvrable en vol.",
+     "explication": "La [[rampe-cargo|rampe]] (3,04 m) s'ouvre en vol pour les largages.",
+     "termes": [
+      "rampe-cargo",
+      "largage"
+     ],
+     "sources": [
+      "hg-blm-cn235"
+     ]
+    },
+    {
+     "id": "aile",
+     "nom": "Aile haute",
+     "x": 0.47,
+     "y": 0.43,
+     "court": "Au-dessus du fuselage.",
+     "explication": "Une [[aile-haute|aile haute]] qui porte les deux moteurs.",
+     "termes": [
+      "aile-haute"
+     ],
+     "sources": [
+      "hg-blm-cn235"
+     ]
+    }
+   ],
+   "sources": [
+    "hg-blm-cn235"
+   ]
+  },
+  {
+   "type": "piege",
+   "texte": "Piège de chiffres : le CN-235 est **plus nombreux** que l'A400M (27 contre 24 fin 2025). Et le C-130H est en fin de vie : son abandon a été annoncé en avril 2026.",
+   "sources": [
+    "hg-chiffres-cles-2026",
+    "hg-an-cemaae-2026"
+   ]
+  },
+  {
+   "type": "check",
+   "item": "hg-tech-tactique-strategique"
+  },
+  {
+   "type": "check",
+   "item": "hg-ch-charge-distance"
+  },
+  {
+   "type": "cartes-memoire",
+   "cartes": [
+    {
+     "recto": "A400M",
+     "verso": "Tactique à allonge stratégique ; 37 t, 116 parachutistes, empennage en T ; 24 fin 2025."
+    },
+    {
+     "recto": "Phénix",
+     "verso": "A330 MRTT : ravitaillement (dissuasion) et transport stratégique, 272 passagers ; 13 fin 2025."
+    },
+    {
+     "recto": "C-130J-30",
+     "verso": "Hercules modernisé, hélices à 6 pales ; escadron franco-allemand Rhin-Rhein à Évreux."
+    },
+    {
+     "recto": "CN-235",
+     "verso": "Petit bimoteur tactique ; 27 avions, Évreux et outre-mer ; rénovation jusqu’en 2031."
+    }
+   ],
+   "sources": [
+    "hg-sirpa-a400m-2019",
+    "hg-airbus-a400m-brochure",
+    "hg-sirpa-phenix-2018",
+    "hg-sirpa-c130j-2021",
+    "hg-bundeswehr-rhin-rhein",
+    "hg-chiffres-cles-2026",
+    "hg-flightglobal-cn235-2023"
+   ]
+  },
+  {
+   "type": "resume",
+   "points": [
+    "Stratégique = loin, vite, entre aéroports. Tactique = au plus près, pistes sommaires, largages.",
+    "L'A400M fait les deux ; le Phénix est stratégique ; C-130 et CN-235 sont tactiques.",
+    "Choisir un avion : piste, puis charge, puis distance."
+   ],
+   "sources": [
+    "hg-sirpa-a400m-2019",
+    "hg-sirpa-phenix-2018",
+    "hg-airbus-a400m-brochure"
+   ]
+  }
+ ],
+ "competences": [
+  "hangar-differences",
+  "hangar-identification"
+ ],
+ "verifie": {
+  "date": "2026-12-11",
+  "par": "fil Hangar",
+  "pointsOuverts": []
+ }
+}
