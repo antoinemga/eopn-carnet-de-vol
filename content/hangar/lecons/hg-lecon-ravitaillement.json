@@ -1,0 +1,237 @@
+{
+ "contenu": "eopn-contenu/1",
+ "id": "hg-lecon-ravitaillement",
+ "titre": "Le ravitaillement en vol, qui ravitaille qui ?",
+ "domaine": "hangar",
+ "eopn": [
+  "EOPN-020",
+  "EOPN-017"
+ ],
+ "niveau": 2,
+ "dureeMin": 7,
+ "objectifs": [
+  "Distinguer tuyau-panier et perche rigide",
+  "Savoir pourquoi le KC-130J ravitaille les hélicoptères",
+  "Citer les ravitailleurs et les receveurs de l’AAE"
+ ],
+ "etapes": [
+  {
+   "type": "predis",
+   "question": "Un hélicoptère Caracal doit être ravitaillé en vol. Lequel de ces avions peut le faire ?",
+   "choix": [
+    "A330 Phénix",
+    "KC-130J",
+    "Les deux",
+    "Aucun"
+   ],
+   "revelation": "Le **KC-130J**. Le Phénix a pourtant des tuyaux et des paniers… mais il vole trop vite pour un hélicoptère. Voyons pourquoi.",
+   "sources": [
+    "hg-janes-kc130j-2020",
+    "hg-sirpa-c130j-2021"
+   ]
+  },
+  {
+   "type": "texte",
+   "texte": "Pendant un [[ravitaillement-en-vol|ravitaillement en vol]], le ravitailleur et le receveur volent **ensemble, à la même vitesse**, pendant plusieurs minutes. Le ravitailleur doit donc pouvoir voler à la vitesse du receveur.",
+   "sources": [
+    "hg-sirpa-phenix-2018",
+    "hg-janes-kc130j-2020"
+   ]
+  },
+  {
+   "type": "image",
+   "image": {
+    "fichier": "assets/appareils/a330-mrtt-phenix.webp",
+    "alt": "A330 MRTT Phénix de l'armée de l'Air au roulage, vu de profil, nez à gauche, détouré.",
+    "legende": "A330 MRTT Phénix F-UJCO (numéro 049), juin 2024. Détourage pour l'appli.",
+    "auteur": "Anna Zvereva",
+    "licence": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:French_Air_Force,_F-UJCO,_Airbus_A330-243MRTT_(53777156972).jpg",
+    "largeur": 1237,
+    "hauteur": 358
+   },
+   "reperes": [
+    {
+     "id": "nacelle",
+     "nom": "Nacelle de ravitaillement",
+     "x": 0.53,
+     "y": 0.67,
+     "court": "Tuyau et panier sous l’aile.",
+     "explication": "Une [[nacelle-ravitaillement|nacelle]] sous chaque aile : deux chasseurs peuvent être ravitaillés en même temps.",
+     "termes": [
+      "nacelle-ravitaillement",
+      "tuyau-panier"
+     ],
+     "sources": [
+      "hg-sirpa-phenix-2018",
+      "hg-airbus-mrtt-2025"
+     ]
+    },
+    {
+     "id": "perche",
+     "nom": "Perche rigide",
+     "x": 0.9,
+     "y": 0.6,
+     "court": "Sous la queue, repliée.",
+     "explication": "La [[perche-rigide|perche rigide]] de l'A330 MRTT, pilotée depuis le cockpit : 4 500 L/min selon Airbus.",
+     "termes": [
+      "perche-rigide"
+     ],
+     "sources": [
+      "hg-airbus-mrtt-2025"
+     ]
+    }
+   ],
+   "sources": [
+    "hg-sirpa-phenix-2018",
+    "hg-airbus-mrtt-2025"
+   ]
+  },
+  {
+   "type": "texte",
+   "texte": "Deux techniques. Le [[tuyau-panier|tuyau et panier]] : le receveur plante sa perche dans le panier ; c'est lui qui vise. La [[perche-rigide|perche rigide]] : un opérateur du ravitailleur la pilote vers le receveur ; débit annoncé de 4 500 L/min contre 1 500 L/min au panier (Airbus).",
+   "sources": [
+    "hg-airbus-mrtt-2025"
+   ]
+  },
+  {
+   "type": "image",
+   "image": {
+    "fichier": "assets/appareils/kc-130j.webp",
+    "alt": "Sous l'aile d'un KC-130J français, le tuyau de ravitaillement est déroulé sur le tarmac pendant une intervention de maintenance.",
+    "legende": "KC-130J de l'armée de l'Air et de l'Espace : entretien de l'équipement de ravitaillement avec des aviateurs américains, Royaume-Uni, mars 2021.",
+    "auteur": "Staff Sgt. Brandon Nelson, US Air Force",
+    "licence": "Domaine public (armée américaine)",
+    "url": "https://commons.wikimedia.org/wiki/File:352d_Special_Operations_Wing_assist_in_repairing_air-to-air_refueling_equipment_on_an_Arm%C3%A9e_de_l'Air_et_de_l%E2%80%99Espace_(French_Air_and_Space_Force)_KC-130J_(6555589).jpg",
+    "largeur": 1280,
+    "hauteur": 852
+   },
+   "reperes": [
+    {
+     "id": "nacelle",
+     "nom": "Nacelle de ravitaillement",
+     "x": 0.66,
+     "y": 0.29,
+     "court": "Sous l’aile, contient le tuyau.",
+     "explication": "Une [[nacelle-ravitaillement|nacelle]] sous chaque aile, avec un tuyau enroulé et son panier.",
+     "termes": [
+      "nacelle-ravitaillement",
+      "tuyau-panier"
+     ],
+     "sources": [
+      "hg-sirpa-c130j-2021",
+      "hg-janes-kc130j-2020"
+     ]
+    },
+    {
+     "id": "tuyau",
+     "nom": "Tuyau de ravitaillement",
+     "x": 0.8,
+     "y": 0.66,
+     "court": "Ici déroulé au sol pour l’entretien.",
+     "explication": "Le tuyau sort de la nacelle ; en vol, son panier stabilise l'extrémité pour que le receveur y plante sa perche. Ici, des aviateurs français et américains entretiennent l'équipement (mars 2021).",
+     "termes": [
+      "tuyau-panier"
+     ],
+     "sources": [
+      "hg-sirpa-c130j-2021"
+     ]
+    }
+   ],
+   "sources": [
+    "hg-sirpa-c130j-2021"
+   ]
+  },
+  {
+   "type": "comparaison",
+   "titre": "Les ravitailleurs de l’AAE",
+   "colonnes": [
+    "A330 Phénix",
+    "KC-130J",
+    "A400M (version équipée)"
+   ],
+   "lignes": [
+    {
+     "libelle": "Moteurs",
+     "cellules": [
+      "2 réacteurs",
+      "4 turbopropulseurs",
+      "4 turbopropulseurs"
+     ]
+    },
+    {
+     "libelle": "Système",
+     "cellules": [
+      "2 nacelles à panier + perche rigide",
+      "2 nacelles à panier",
+      "Tuyau central ou 2 nacelles à panier"
+     ]
+    },
+    {
+     "libelle": "Receveurs typiques",
+     "cellules": [
+      "Chasseurs, dissuasion",
+      "Hélicoptères et avions",
+      "Avions à perche"
+     ]
+    },
+    {
+     "libelle": "Nombre (31/12/2025)",
+     "cellules": [
+      "13",
+      "2",
+      "Non publié"
+     ]
+    }
+   ],
+   "sources": [
+    "hg-sirpa-phenix-2018",
+    "hg-airbus-mrtt-2025",
+    "hg-sirpa-c130j-2021",
+    "hg-janes-kc130j-2020",
+    "hg-airbus-a400m-brochure",
+    "hg-chiffres-cles-2026"
+   ]
+  },
+  {
+   "type": "piege",
+   "texte": "Le mot « perche » désigne deux choses : la **perche du receveur** (fixe, sur le nez d'un Rafale ou au-dessus du cockpit de l'A400M) et la **perche rigide** du ravitailleur. Précise toujours de laquelle tu parles.",
+   "sources": [
+    "hg-airbus-mrtt-2025",
+    "hg-airbus-a400m-brochure"
+   ]
+  },
+  {
+   "type": "check",
+   "item": "hg-diff-kc-helico"
+  },
+  {
+   "type": "check",
+   "item": "hg-diff-boom-panier"
+  },
+  {
+   "type": "resume",
+   "points": [
+    "Ravitailleur et receveur volent à la même vitesse : un hélicoptère a besoin d’un ravitailleur lent (KC-130J).",
+    "Panier : le receveur vise. Perche rigide : le ravitailleur vise.",
+    "Le Phénix ravitaille surtout les chasseurs, dont ceux de la dissuasion."
+   ],
+   "sources": [
+    "hg-sirpa-phenix-2018",
+    "hg-janes-kc130j-2020",
+    "hg-airbus-mrtt-2025"
+   ]
+  }
+ ],
+ "competences": [
+  "hangar-differences",
+  "hangar-technique"
+ ],
+ "verifie": {
+  "date": "2026-12-11",
+  "par": "fil Hangar",
+  "pointsOuverts": [
+   "Emploi de la perche rigide sur les Phénix français : décrit par Airbus pour l’A330 MRTT, à confirmer par une source du ministère."
+  ]
+ }
+}

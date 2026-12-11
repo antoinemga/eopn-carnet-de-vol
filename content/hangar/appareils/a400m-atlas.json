@@ -1,0 +1,524 @@
+{
+ "contenu": "eopn-contenu/1",
+ "id": "a400m-atlas",
+ "nom": "Airbus A400M Atlas",
+ "nomCourt": "A400M Atlas",
+ "famille": "transport",
+ "constructeur": "Airbus Defence and Space",
+ "pays": "Europe (programme OCCAR)",
+ "enService": true,
+ "service": {
+  "depuis": {
+   "valeur": 2013,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-ain-a400m-2013"
+   ],
+   "note": "Premier A400M réceptionné par la France en août 2013."
+  },
+  "effectif": {
+   "valeur": 24,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-chiffres-cles-2026"
+   ],
+   "unite": "unités",
+   "date": "2025-12-31",
+   "note": "24 au 31/12/2025. Le chef d'état-major de l'armée de l'Air et de l'Espace a annoncé en avril 2026 une flotte de 41 avions en 2030 ; 50 sont commandés pour la France (source secondaire)."
+  },
+  "unites": [
+   "et-1-61-touraine",
+   "et-4-61-bearn",
+   "et-3-61-poitou",
+   "ciet-340"
+  ],
+  "remarques": "Base aérienne 123 d'Orléans-Bricy : escadrons de transport 1/61 Touraine, 4/61 Béarn (recréé sur A400M en septembre 2021) et 3/61 Poitou, et centre d'instruction des équipages de transport CIET 340 (données au 1er janvier 2025)."
+ },
+ "resume": "Le cheval de trait de l'armée de l'Air et de l'Espace : un quadri-[[turbopropulseur|turbopropulseur]] européen qui sait **à la fois** traverser un continent comme un avion stratégique et se poser sur une [[piste-sommaire|piste sommaire]] comme un avion tactique. Il emporte jusqu'à 37 t, largue jusqu'à 116 parachutistes et peut ravitailler d'autres avions en vol.",
+ "roles": [
+  "Transport tactique et stratégique",
+  "Largage de parachutistes et de matériel",
+  "Posé sur piste sommaire",
+  "Évacuation sanitaire",
+  "Ravitaillement en vol (version équipée)"
+ ],
+ "specs": {
+  "envergure": {
+   "valeur": 42.4,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-a400m-2019",
+    "hg-minarm-a400m-24e-2024",
+    "hg-airbus-a400m-brochure"
+   ],
+   "unite": "m",
+   "libelle": "Envergure"
+  },
+  "longueur": {
+   "valeur": 45.1,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-a400m-2019",
+    "hg-minarm-a400m-24e-2024",
+    "hg-airbus-a400m-brochure"
+   ],
+   "unite": "m",
+   "libelle": "Longueur"
+  },
+  "hauteur": {
+   "valeur": 14.7,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-a400m-2019",
+    "hg-minarm-a400m-24e-2024",
+    "hg-airbus-a400m-brochure"
+   ],
+   "unite": "m",
+   "libelle": "Hauteur"
+  },
+  "masseMax": {
+   "valeur": 141000,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-a400m-2019",
+    "hg-minarm-a400m-24e-2024",
+    "hg-airbus-a400m-brochure"
+   ],
+   "unite": "kg",
+   "libelle": "Masse maximale au décollage"
+  },
+  "charge": {
+   "valeur": 37000,
+   "precision": "exacte",
+   "statut": "constructeur",
+   "sources": [
+    "hg-airbus-a400m-brochure"
+   ],
+   "unite": "kg",
+   "note": "Les fiches du ministère donnent 35 t ; Airbus annonce 37 t et étudie un passage à 40 t (2026).",
+   "libelle": "Charge utile maximale"
+  },
+  "carburantInterne": {
+   "valeur": 50,
+   "precision": "environ",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-a400m-2019",
+    "hg-minarm-a400m-24e-2024"
+   ],
+   "unite": "t",
+   "note": "Airbus : 50,8 t.",
+   "libelle": "Carburant interne"
+  },
+  "moteurs": {
+   "valeur": 4,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-a400m-2019"
+   ],
+   "unite": "unités",
+   "note": "Turbopropulseurs Europrop TP400-D6",
+   "libelle": "Nombre de moteurs"
+  },
+  "puissanceUnitaire": {
+   "valeur": "11 000 shp (environ 8 200 kW)",
+   "precision": "exacte",
+   "statut": "constructeur",
+   "sources": [
+    "hg-airbus-a400m-brochure",
+    "hg-mtu-tp400"
+   ],
+   "note": "Les fiches du ministère donnent 10 690 ch (2019) puis 11 600 ch (2024) : les unités et conventions diffèrent, on retient la valeur des constructeurs.",
+   "libelle": "Puissance par moteur"
+  },
+  "vitesseMaxKt": {
+   "valeur": 300,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-a400m-2019",
+    "hg-minarm-a400m-24e-2024",
+    "hg-airbus-a400m-brochure"
+   ],
+   "unite": "kt",
+   "note": "Vitesse « conventionnelle » lue par les instruments ; en vitesse vraie, Airbus donne 433 kt (802 km/h) en croisière maximale.",
+   "libelle": "Vitesse maximale opérationnelle"
+  },
+  "machCroisiere": {
+   "valeur": "Mach 0,68 à 0,72",
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-a400m-2019",
+    "hg-minarm-a400m-24e-2024",
+    "hg-airbus-a400m-brochure"
+   ],
+   "libelle": "Vitesse de croisière"
+  },
+  "plafond": {
+   "valeur": 40000,
+   "precision": "exacte",
+   "statut": "constructeur",
+   "sources": [
+    "hg-airbus-a400m-brochure"
+   ],
+   "unite": "ft",
+   "libelle": "Altitude maximale d'utilisation"
+  },
+  "distanceChargeMax": {
+   "valeur": 3300,
+   "precision": "exacte",
+   "statut": "constructeur",
+   "sources": [
+    "hg-airbus-a400m-brochure"
+   ],
+   "unite": "km",
+   "libelle": "Distance avec la charge maximale (37 t)"
+  },
+  "distanceCharge20t": {
+   "valeur": 6300,
+   "precision": "exacte",
+   "statut": "constructeur",
+   "sources": [
+    "hg-airbus-a400m-brochure"
+   ],
+   "unite": "km",
+   "libelle": "Distance avec 20 t de charge"
+  },
+  "distanceFranchissable": {
+   "valeur": 8900,
+   "precision": "exacte",
+   "statut": "constructeur",
+   "sources": [
+    "hg-airbus-a400m-brochure"
+   ],
+   "unite": "km",
+   "note": "La fiche du ministère de 2019 donne une allonge maximale de 4 700 NM (environ 8 700 km).",
+   "libelle": "Distance de convoyage (sans charge)"
+  },
+  "soute": {
+   "valeur": "17,7 m de long (sans la rampe), 340 m³",
+   "precision": "exacte",
+   "statut": "constructeur",
+   "sources": [
+    "hg-airbus-a400m-brochure",
+    "hg-sirpa-a400m-2019"
+   ],
+   "libelle": "Soute"
+  },
+  "parachutistes": {
+   "valeur": 116,
+   "precision": "jusqua",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-a400m-2019",
+    "hg-airbus-a400m-brochure"
+   ],
+   "unite": "personnes",
+   "libelle": "Parachutistes"
+  },
+  "equipage": {
+   "valeur": 3,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-a400m-2019",
+    "hg-minarm-a400m-24e-2024"
+   ],
+   "unite": "personnes",
+   "note": "2 pilotes et 1 chef de soute (loadmaster), selon la mission.",
+   "libelle": "Équipage"
+  }
+ },
+ "sections": [
+  {
+   "titre": "Un avion, deux métiers",
+   "blocs": [
+    {
+     "texte": "La fiche officielle le présente comme un avion de [[transport-tactique|transport tactique]] « à allonge stratégique ». Selon le ministère, un A400M transporte autant que **deux C-130 ou quatre Transall C-160**, l'avion qu'il remplace.",
+     "termes": [
+      "transport-tactique"
+     ],
+     "sources": [
+      "hg-sirpa-a400m-2019"
+     ]
+    },
+    {
+     "texte": "Côté stratégique : 37 t sur 3 300 km ou 20 t sur 6 300 km, à Mach 0,68-0,72. Côté tactique : 25 t posées sur une piste d'herbe ou de sable de 750 m, après plus de 4 000 km de vol (données Airbus). En Polynésie, en 2022, il a utilisé des pistes de 20 m de large (source secondaire).",
+     "termes": [
+      "charge-utile",
+      "piste-sommaire"
+     ],
+     "sources": [
+      "hg-airbus-a400m-brochure",
+      "hg-esut-a400m-foc-2025"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Soute et largages",
+   "blocs": [
+    {
+     "texte": "Soute de 17,7 m (sans la [[rampe-cargo|rampe]]) et 340 m³. Exemples de chargement donnés par le ministère : 2 hélicoptères Tigre, **ou** 1 canon CAESAR, **ou** 2 VAB, **ou** 9 [[palette|palettes]] OTAN, **ou** 116 parachutistes.",
+     "termes": [
+      "rampe-cargo",
+      "palette"
+     ],
+     "sources": [
+      "hg-sirpa-a400m-2019",
+      "hg-airbus-a400m-brochure"
+     ]
+    },
+    {
+     "texte": "[[largage|Largages]] par gravité ou par extraction, largages mixtes et successifs de matériel et de parachutistes, jusqu'à 40 000 ft. En février 2025, l'avion a été certifié pour larguer une embarcation des commandos marine (source secondaire).",
+     "termes": [
+      "largage"
+     ],
+     "sources": [
+      "hg-minarm-a400m-24e-2024",
+      "hg-airbus-a400m-brochure",
+      "hg-esut-a400m-foc-2025"
+     ]
+    },
+    {
+     "texte": "Le [[chef-de-soute|chef de soute]] (loadmaster) est le troisième membre d'équipage : chargement, centrage, arrimage, largages.",
+     "termes": [
+      "chef-de-soute"
+     ],
+     "sources": [
+      "hg-sirpa-a400m-2019"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Moteurs TP400-D6",
+   "blocs": [
+    {
+     "texte": "Quatre [[turbopropulseur|turbopropulseurs]] Europrop TP400-D6 d'environ 11 000 shp chacun (≈ 8 200 kW), conçus par MTU, Rolls-Royce, Safran et ITP Aero. C'est un moteur à **trois arbres**, avec un taux de compression de 25 et une hélice de 210 pouces (5,3 m) de diamètre.",
+     "termes": [
+      "turbopropulseur",
+      "puissance-shp"
+     ],
+     "sources": [
+      "hg-airbus-a400m-brochure",
+      "hg-mtu-tp400"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Ravitailleur et ravitaillé",
+   "blocs": [
+    {
+     "texte": "Il a une perche de [[ravitaillement-en-vol|ravitaillement]] au-dessus du cockpit pour être ravitaillé, par exemple par le Phénix. Il peut aussi devenir ravitailleur en moins de deux heures : un tuyau central dans la soute ou deux [[nacelle-ravitaillement|nacelles]] sous les ailes ravitaillent les avions à perche.",
+     "termes": [
+      "ravitaillement-en-vol",
+      "nacelle-ravitaillement",
+      "tuyau-panier"
+     ],
+     "sources": [
+      "hg-airbus-a400m-brochure",
+      "hg-airbus-mrtt-2025"
+     ]
+    },
+    {
+     "texte": "Communications : 4 radios V/UHF, 2 HF, 2 liaisons satellite et 2 [[liaison-16|liaisons 16]] (fiche de 2019).",
+     "termes": [
+      "liaison-16"
+     ],
+     "sources": [
+      "hg-sirpa-a400m-2019"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Et après",
+   "blocs": [
+    {
+     "texte": "En juin 2026, la France a lancé un « système de mission parallèle » : consoles tactiques en soute, capteur optronique, gestion de drones et de missiles largués depuis la soute, coordination de troupes au sol, d'hélicoptères Tigre et Caracal et de chasseurs. Premier avion équipé en 2027, essais en vol en 2028.",
+     "termes": [],
+     "sources": [
+      "hg-airbus-a400m-pms-2026",
+      "hg-an-cemaae-2026"
+     ]
+    }
+   ]
+  }
+ ],
+ "differences": [
+  {
+   "avec": "c-130h",
+   "sujet": "Capacité",
+   "ici": "37 t de charge utile (Airbus), 116 parachutistes.",
+   "laBas": "Environ 19 t (US Air Force, C-130H standard), 64 parachutistes.",
+   "pourquoi": "Selon le ministère, un A400M transporte autant que deux C-130. Ses moteurs sont plus de deux fois plus puissants : environ 11 000 shp contre 4 591 shp.",
+   "sources": [
+    "hg-airbus-a400m-brochure",
+    "hg-sirpa-a400m-2019",
+    "hg-usaf-c130h"
+   ]
+  },
+  {
+   "avec": "a330-mrtt-phenix",
+   "sujet": "Tactique ou stratégique",
+   "ici": "Turbopropulseurs, aile haute, train robuste : se pose sur une piste sommaire de 750 m.",
+   "laBas": "Avion de ligne modifié : réacteurs, aile basse, grands aéroports seulement.",
+   "pourquoi": "Le Phénix vole plus haut et plus vite d'aéroport à aéroport ; l'A400M va jusqu'aux troupes.",
+   "sources": [
+    "hg-airbus-a400m-brochure",
+    "hg-sirpa-phenix-2018"
+   ]
+  }
+ ],
+ "reperes": [
+  {
+   "id": "perche",
+   "nom": "Perche de ravitaillement",
+   "x": 0.05,
+   "y": 0.56,
+   "court": "Pour être ravitaillé en vol.",
+   "explication": "Perche fixe au-dessus du cockpit : l'A400M est un receveur à perche, ravitaillé au panier d'un ravitailleur comme le Phénix.",
+   "termes": [
+    "ravitaillement-en-vol",
+    "tuyau-panier"
+   ],
+   "sources": [
+    "hg-airbus-mrtt-2025"
+   ]
+  },
+  {
+   "id": "cockpit",
+   "nom": "Poste de pilotage",
+   "x": 0.08,
+   "y": 0.64,
+   "court": "Deux pilotes.",
+   "explication": "Deux pilotes à l'avant ; le chef de soute travaille en soute.",
+   "termes": [
+    "chef-de-soute"
+   ],
+   "sources": [
+    "hg-sirpa-a400m-2019"
+   ]
+  },
+  {
+   "id": "moteurs",
+   "nom": "Turbopropulseurs TP400-D6",
+   "x": 0.34,
+   "y": 0.72,
+   "court": "4 × environ 11 000 shp.",
+   "explication": "Quatre [[turbopropulseur|turbopropulseurs]] TP400-D6 à trois arbres, hélice de 5,3 m de diamètre.",
+   "termes": [
+    "turbopropulseur",
+    "puissance-shp"
+   ],
+   "sources": [
+    "hg-airbus-a400m-brochure",
+    "hg-mtu-tp400"
+   ]
+  },
+  {
+   "id": "aile",
+   "nom": "Aile haute",
+   "x": 0.52,
+   "y": 0.56,
+   "court": "Fixée sur le dessus du fuselage.",
+   "explication": "Une [[aile-haute|aile haute]], comme sur le C-130 et le CN-235.",
+   "termes": [
+    "aile-haute"
+   ],
+   "sources": [
+    "hg-airbus-a400m-brochure"
+   ]
+  },
+  {
+   "id": "train",
+   "nom": "Train principal",
+   "x": 0.5,
+   "y": 0.86,
+   "court": "Conçu pour les pistes sommaires.",
+   "explication": "Il permet de poser 25 t sur une piste d'herbe ou de sable de 750 m (Airbus).",
+   "termes": [
+    "piste-sommaire"
+   ],
+   "sources": [
+    "hg-airbus-a400m-brochure"
+   ]
+  },
+  {
+   "id": "rampe",
+   "nom": "Rampe arrière",
+   "x": 0.7,
+   "y": 0.6,
+   "court": "Chargement et largage.",
+   "explication": "La [[rampe-cargo|rampe]] s'abaisse au sol pour charger des véhicules et s'ouvre en vol pour les [[largage|largages]].",
+   "termes": [
+    "rampe-cargo",
+    "largage"
+   ],
+   "sources": [
+    "hg-airbus-a400m-brochure",
+    "hg-sirpa-a400m-2019"
+   ]
+  },
+  {
+   "id": "empennage",
+   "nom": "Empennage en T",
+   "x": 0.84,
+   "y": 0.06,
+   "court": "Plan horizontal en haut de la dérive.",
+   "explication": "Le plan horizontal est fixé en haut de la dérive : c'est un [[empennage-en-t|empennage en T]], contrairement au C-130.",
+   "termes": [
+    "empennage-en-t"
+   ],
+   "sources": [
+    "hg-airbus-a400m-brochure"
+   ]
+  }
+ ],
+ "anecdotes": [
+  {
+   "texte": "En juin 2025, l'armée de l'Air et de l'Espace a déclaré sa flotte d'A400M pleinement opérationnelle, au salon du Bourget (source secondaire).",
+   "sources": [
+    "hg-esut-a400m-foc-2025"
+   ]
+  },
+  {
+   "texte": "En 2018, l'A400M a participé à l'exercice Pitch Black en Australie.",
+   "sources": [
+    "hg-sirpa-a400m-2019"
+   ]
+  }
+ ],
+ "photo": {
+  "fichier": "assets/appareils/a400m-atlas.webp",
+  "alt": "A400M Atlas de l'armée de l'Air au roulage, vu de profil, nez à gauche, détouré.",
+  "legende": "A400M Atlas F-RBAF à Prestwick, mai 2017. Détourage pour l'appli.",
+  "auteur": "Jonathan Payne",
+  "licence": "CC BY-SA 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:F-RBAF_ATLAS_French_Air_Force_(34314279852).jpg",
+  "largeur": 1230,
+  "hauteur": 378
+ },
+ "photos": [],
+ "verifie": {
+  "date": "2026-12-11",
+  "par": "fil Hangar",
+  "pointsOuverts": [
+   "Puissance des TP400 : 10 690 ch (fiche 2019), 11 600 ch (communiqué 2024) et 11 000 shp (Airbus, MTU) ; chercher la convention exacte.",
+   "Charge utile : 35 t (ministère) contre 37 t (Airbus).",
+   "Nombre d'avions équipés pour ravitailler en vol : non publié dans les sources consultées.",
+   "Hélices tournant en sens opposés par paire : à sourcer officiellement avant de l'écrire.",
+   "Repères placés à la main : à contrôler visuellement."
+  ]
+ }
+}

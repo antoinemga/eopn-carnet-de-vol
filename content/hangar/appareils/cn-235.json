@@ -1,0 +1,418 @@
+{
+ "contenu": "eopn-contenu/1",
+ "id": "cn-235",
+ "nom": "CASA/Airbus CN-235-200 et CN-235-300",
+ "nomCourt": "CN-235",
+ "famille": "transport",
+ "constructeur": "CASA (aujourd’hui Airbus Defence and Space)",
+ "pays": "Espagne",
+ "enService": true,
+ "service": {
+  "depuis": {
+   "valeur": 1992,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-flightglobal-cn235-2023"
+   ],
+   "note": "« Le plus ancien sert depuis 1992 » ; Wikipédia donne 1991 pour le premier et 1993 pour les six premiers livrés : dates à recouper."
+  },
+  "effectif": {
+   "valeur": 27,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-chiffres-cles-2026"
+   ],
+   "unite": "unités",
+   "date": "2025-12-31",
+   "note": "19 CN-235-200 et 8 CN-235-300 (DGA, cité par FlightGlobal en 2023)."
+  },
+  "unites": [
+   "et-1-62-vercors",
+   "et-3-62-ventoux"
+  ],
+  "remarques": "Base aérienne 105 d'Évreux (escadrons de transport 1/62 Vercors et 3/62 Ventoux), et escadrons de transport outre-mer et à l'étranger : La Réunion, Nouvelle-Calédonie, Guyane, Polynésie, Djibouti (données au 1er janvier 2025 et sources secondaires)."
+ },
+ "resume": "Le petit bimoteur de transport tactique de l'armée de l'Air et de l'Espace : 27 avions, à Évreux et dans plusieurs territoires d'outre-mer. Il relie les îles, largue des parachutistes par ses portes latérales ou sa rampe, se pose sur des pistes courtes. Une rénovation doit le garder en service jusqu'en 2040 selon les industriels ; le chef d'état-major évoque plutôt 2035.",
+ "roles": [
+  "Transport tactique léger",
+  "Largage de parachutistes",
+  "Liaisons outre-mer",
+  "Évacuation sanitaire"
+ ],
+ "specs": {
+  "envergure": {
+   "valeur": 25.81,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-blm-cn235"
+   ],
+   "unite": "m",
+   "note": "Données EADS CASA du CN-235-300.",
+   "libelle": "Envergure"
+  },
+  "longueur": {
+   "valeur": 21.4,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-blm-cn235"
+   ],
+   "unite": "m",
+   "libelle": "Longueur"
+  },
+  "hauteur": {
+   "valeur": 8.17,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-blm-cn235"
+   ],
+   "unite": "m",
+   "libelle": "Hauteur"
+  },
+  "masseMax": {
+   "valeur": 16500,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-blm-cn235"
+   ],
+   "unite": "kg",
+   "note": "Version -300.",
+   "libelle": "Masse maximale au décollage"
+  },
+  "charge": {
+   "valeur": 4000,
+   "precision": "environ",
+   "statut": "secondaire",
+   "sources": [
+    "hg-wiki-cn235-fr",
+    "hg-blm-cn235"
+   ],
+   "unite": "kg",
+   "libelle": "Charge utile"
+  },
+  "moteurs": {
+   "valeur": 2,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-blm-cn235"
+   ],
+   "unite": "unités",
+   "note": "Turbopropulseurs General Electric CT7-9C3 sur le -300",
+   "libelle": "Nombre de moteurs"
+  },
+  "puissanceUnitaire": {
+   "valeur": "1 750 shp au décollage (1 870 en réserve automatique)",
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-blm-cn235"
+   ],
+   "libelle": "Puissance par moteur"
+  },
+  "vitesseCroisiere": {
+   "valeur": 245,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-blm-cn235"
+   ],
+   "unite": "kt",
+   "libelle": "Vitesse de croisière maximale"
+  },
+  "plafond": {
+   "valeur": 25000,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-blm-cn235"
+   ],
+   "unite": "ft",
+   "libelle": "Altitude maximale d'utilisation"
+  },
+  "distanceCharge": {
+   "valeur": 2870,
+   "precision": "environ",
+   "statut": "secondaire",
+   "sources": [
+    "hg-blm-cn235"
+   ],
+   "unite": "km",
+   "libelle": "Distance avec 4 t de charge"
+  },
+  "distanceFranchissable": {
+   "valeur": 5055,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-blm-cn235"
+   ],
+   "unite": "km",
+   "libelle": "Distance de convoyage"
+  },
+  "parachutistes": {
+   "valeur": 36,
+   "precision": "jusqua",
+   "statut": "secondaire",
+   "sources": [
+    "hg-blm-cn235"
+   ],
+   "unite": "personnes",
+   "libelle": "Parachutistes équipés"
+  },
+  "passagers": {
+   "valeur": 44,
+   "precision": "jusqua",
+   "statut": "secondaire",
+   "sources": [
+    "hg-wiki-cn235-fr"
+   ],
+   "unite": "personnes",
+   "libelle": "Passagers"
+  }
+ },
+ "sections": [
+  {
+   "titre": "Deux versions",
+   "blocs": [
+    {
+     "texte": "La France a commandé 20 CN-235-100 en 1991, dont 19 modifiés en CN-235-200, puis 8 CN-235-300, livrés jusqu'en mars 2013 (sources secondaires). Fin 2025 : 27 avions, soit 19 « -200 » et 8 « -300 ».",
+     "termes": [],
+     "sources": [
+      "hg-wiki-cn235-fr",
+      "hg-flightglobal-cn235-2023",
+      "hg-chiffres-cles-2026"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Un avion des petites pistes",
+   "blocs": [
+    {
+     "texte": "[[aile-haute|Aile haute]], deux [[turbopropulseur|turbopropulseurs]] General Electric CT7 de 1 750 shp, [[rampe-cargo|rampe arrière]] manœuvrable en vol et deux portes latérales pour les parachutistes : jusqu'à 36 parachutistes équipés (données du constructeur pour le -300).",
+     "termes": [
+      "aile-haute",
+      "turbopropulseur",
+      "rampe-cargo",
+      "largage"
+     ],
+     "sources": [
+      "hg-blm-cn235"
+     ]
+    },
+    {
+     "texte": "Soute de 9,65 m de long, 2,70 m de large et 1,90 m de haut : 4 [[palette|palettes]] dont une sur la rampe, ou 44 passagers (sources secondaires).",
+     "termes": [
+      "palette"
+     ],
+     "sources": [
+      "hg-wiki-cn235-fr",
+      "hg-blm-cn235"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "L'avion de l'outre-mer",
+   "blocs": [
+    {
+     "texte": "Au 1er janvier 2025, des CN-235 servent à La Réunion, en Nouvelle-Calédonie, en Guyane et dans d'autres escadrons hors métropole. Ils relient les îles et les terrains isolés.",
+     "termes": [],
+     "sources": [
+      "hg-aae-chiffres-2025",
+      "hg-wiki-cn235-fr"
+     ]
+    },
+    {
+     "texte": "En avril 2026, des députés ont souligné son autonomie trop faible pour certaines liaisons de l'océan Indien. Le chef d'état-major a indiqué qu'un CN-235 resterait en service jusque vers 2035, avec deux pistes pour la suite : un « CASA NG » ou le futur avion européen FMTC.",
+     "termes": [],
+     "sources": [
+      "hg-an-cemaae-2026"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Rénovation",
+   "blocs": [
+    {
+     "texte": "Sabena Technics et Thales modernisent l'avionique : instruments dérivés de ceux de l'ATR 72-600, nouveau GPS et centrale inertielle, nouvelle radiosonde. Objectif : respecter les nouvelles règles de navigation civile et garder les avions jusqu'en 2040. Un avion de chaque version modifié d'ici fin 2026, mise en service en 2027, fin de la flotte en 2031 (sources secondaires, 2023).",
+     "termes": [],
+     "sources": [
+      "hg-flightglobal-cn235-2023"
+     ]
+    }
+   ]
+  }
+ ],
+ "differences": [
+  {
+   "avec": "c-130h",
+   "sujet": "Taille",
+   "ici": "2 moteurs, environ 4 t de charge, 36 parachutistes.",
+   "laBas": "4 moteurs, environ 19 t de charge, 64 parachutistes.",
+   "pourquoi": "Le CN-235 est le « petit porteur » : moins cher à faire voler pour des charges modestes, il se pose sur des pistes plus courtes.",
+   "sources": [
+    "hg-blm-cn235",
+    "hg-usaf-c130h"
+   ]
+  }
+ ],
+ "reperes": [
+  {
+   "id": "nez",
+   "nom": "Nez",
+   "x": 0.01,
+   "y": 0.73,
+   "court": "Radôme.",
+   "explication": "Nez arrondi abritant le radar.",
+   "termes": [],
+   "sources": [
+    "hg-blm-cn235"
+   ]
+  },
+  {
+   "id": "cockpit",
+   "nom": "Poste de pilotage",
+   "x": 0.1,
+   "y": 0.6,
+   "court": "Deux pilotes.",
+   "explication": "Cockpit à deux pilotes, en cours de modernisation (instruments dérivés de l'ATR 72-600).",
+   "termes": [],
+   "sources": [
+    "hg-flightglobal-cn235-2023"
+   ]
+  },
+  {
+   "id": "porte-avant",
+   "nom": "Porte d'équipage",
+   "x": 0.21,
+   "y": 0.66,
+   "court": "À l’avant.",
+   "explication": "Porte d'entrée de l'équipage.",
+   "termes": [],
+   "sources": [
+    "hg-blm-cn235"
+   ]
+  },
+  {
+   "id": "moteur",
+   "nom": "Turbopropulseur CT7",
+   "x": 0.3,
+   "y": 0.52,
+   "court": "2 × 1 750 shp.",
+   "explication": "Deux General Electric CT7 de 1 750 shp, avec une réserve automatique à 1 870 shp si un moteur tombe en panne au décollage.",
+   "termes": [
+    "turbopropulseur",
+    "puissance-shp"
+   ],
+   "sources": [
+    "hg-blm-cn235"
+   ]
+  },
+  {
+   "id": "aile",
+   "nom": "Aile haute",
+   "x": 0.47,
+   "y": 0.43,
+   "court": "Au-dessus du fuselage.",
+   "explication": "Une [[aile-haute|aile haute]] qui porte les deux moteurs.",
+   "termes": [
+    "aile-haute"
+   ],
+   "sources": [
+    "hg-blm-cn235"
+   ]
+  },
+  {
+   "id": "porte-para",
+   "nom": "Porte latérale de largage",
+   "x": 0.55,
+   "y": 0.69,
+   "court": "Sortie des parachutistes.",
+   "explication": "Deux portes latérales arrière (1,75 m × 0,90 m) pour les parachutistes, en plus de la rampe.",
+   "termes": [
+    "largage"
+   ],
+   "sources": [
+    "hg-blm-cn235"
+   ]
+  },
+  {
+   "id": "train",
+   "nom": "Train principal",
+   "x": 0.42,
+   "y": 0.93,
+   "court": "Dans des carénages.",
+   "explication": "Train principal à roues en tandem, logé dans des carénages sous le fuselage.",
+   "termes": [
+    "piste-sommaire"
+   ],
+   "sources": [
+    "hg-blm-cn235"
+   ]
+  },
+  {
+   "id": "rampe",
+   "nom": "Rampe arrière",
+   "x": 0.78,
+   "y": 0.6,
+   "court": "Manœuvrable en vol.",
+   "explication": "La [[rampe-cargo|rampe]] (3,04 m) s'ouvre en vol pour les largages.",
+   "termes": [
+    "rampe-cargo",
+    "largage"
+   ],
+   "sources": [
+    "hg-blm-cn235"
+   ]
+  },
+  {
+   "id": "derive",
+   "nom": "Dérive",
+   "x": 0.94,
+   "y": 0.25,
+   "court": "Grande dérive unique.",
+   "explication": "Dérive haute et empennage horizontal bas, sous l'arrière relevé du fuselage.",
+   "termes": [],
+   "sources": [
+    "hg-blm-cn235"
+   ]
+  }
+ ],
+ "anecdotes": [
+  {
+   "texte": "Des CN-235 français ont été engagés au Rwanda (1994), au Kosovo (1999), en Côte d'Ivoire (2002-2005), puis pendant Serval et Barkhane (source secondaire).",
+   "sources": [
+    "hg-wiki-cn235-fr"
+   ]
+  }
+ ],
+ "photo": {
+  "fichier": "assets/appareils/cn-235.webp",
+  "alt": "CN-235-200 de l'armée de l'Air en approche, train sorti, vu de profil, nez à gauche, détouré.",
+  "legende": "CN-235-200 n° 158 (code 62-IR) à Fairford, juillet 2009. Détourage pour l'appli.",
+  "auteur": "Aldo Bidini",
+  "licence": "GFDL 1.2",
+  "url": "https://commons.wikimedia.org/wiki/File:CASA_CN-235-200,_France_-_Air_Force_JP6627718.jpg",
+  "largeur": 1255,
+  "hauteur": 463
+ },
+ "photos": [],
+ "verifie": {
+  "date": "2026-12-11",
+  "par": "fil Hangar",
+  "pointsOuverts": [
+   "Aucune fiche officielle française récente trouvée : chiffres du constructeur pour le -300, via une évaluation américaine ; le -200 peut différer.",
+   "Date d'entrée en service : 1991, 1992 ou 1993 selon les sources.",
+   "Répartition par escadron outre-mer : à vérifier avec le fil Épreuves.",
+   "Repères placés à la main : à contrôler visuellement."
+  ]
+ }
+}
