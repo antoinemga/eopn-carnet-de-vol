@@ -1,0 +1,3335 @@
+{
+ "contenu": "eopn-contenu/1",
+ "competences": [
+  {
+   "id": "anglais-temps",
+   "nom": "Temps des verbes",
+   "domaine": "anglais",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "description": "Choisir le bon temps : present perfect, past simple, formes en -ing, futur, conditionnels."
+  },
+  {
+   "id": "anglais-structures",
+   "nom": "Structures de phrase",
+   "domaine": "anglais",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "description": "Passif, modaux, questions indirectes, comparatifs, relatifs, verbe + to ou + -ing, accords."
+  },
+  {
+   "id": "anglais-prepositions",
+   "nom": "Prépositions et verbes à particule",
+   "domaine": "anglais",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "description": "Les prépositions qu'on traduit mot à mot à tort, et les verbes à particule courants."
+  },
+  {
+   "id": "anglais-vocabulaire",
+   "nom": "Vocabulaire et faux amis",
+   "domaine": "anglais",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "description": "Faux amis, mots indénombrables, vocabulaire de base de l'aviation, formation des mots."
+  },
+  {
+   "id": "anglais-lecture",
+   "nom": "Compréhension écrite",
+   "domaine": "anglais",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "description": "Lire vite un texte court et répondre juste : idée principale, détail, déduction."
+  }
+ ],
+ "items": [
+  {
+   "id": "ang-t-since-2019",
+   "format": "qcm",
+   "competence": "anglais-temps",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 1,
+   "enonce": "I ____ in Lyon since 2019.",
+   "explication": "**since** + point de départ, action toujours en cours → present perfect (have lived, ou have been living).",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "have lived",
+     "juste": true
+    },
+    {
+     "texte": "live",
+     "juste": false,
+     "pourquoi": "Calque du français « j'habite depuis » : en anglais, une action commencée dans le passé et toujours vraie se met au present perfect.",
+     "piege": "depuis-present"
+    },
+    {
+     "texte": "am living",
+     "juste": false,
+     "pourquoi": "Le présent progressif ne s'emploie pas avec « since » pour une durée qui continue.",
+     "piege": "depuis-present"
+    },
+    {
+     "texte": "lived",
+     "juste": false,
+     "pourquoi": "Le past simple coupe l'action du présent ; « since 2019 » la relie à maintenant.",
+     "piege": "present-perfect"
+    }
+   ],
+   "pieges": [
+    "depuis-present",
+    "present-perfect"
+   ],
+   "attention": "« Depuis » + présent en français = present perfect en anglais."
+  },
+  {
+   "id": "ang-t-yesterday-sorties",
+   "format": "qcm",
+   "competence": "anglais-temps",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 1,
+   "enonce": "Yesterday the squadron ____ three sorties.",
+   "explication": "Moment passé daté (yesterday, last week, in 2020, ago) → past simple. Fly, flew, flown.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "flew",
+     "juste": true
+    },
+    {
+     "texte": "flown",
+     "juste": false,
+     "pourquoi": "« Flown » est un participe passé : il lui faut un auxiliaire (has flown, had flown)."
+    },
+    {
+     "texte": "flies",
+     "juste": false,
+     "pourquoi": "Présent simple : ne convient pas à « yesterday »."
+    },
+    {
+     "texte": "has flown",
+     "juste": false,
+     "pourquoi": "« Yesterday » est un moment passé terminé : le present perfect est impossible avec lui.",
+     "piege": "present-perfect"
+    }
+   ],
+   "pieges": [
+    "present-perfect"
+   ]
+  },
+  {
+   "id": "ang-t-look-now",
+   "format": "qcm",
+   "competence": "anglais-temps",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 1,
+   "enonce": "Look! The tanker ____ the fighter right now.",
+   "explication": "« Look! » et « right now » → action en cours → be + -ing (présent progressif).",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "is refuelling",
+     "juste": true
+    },
+    {
+     "texte": "refuel",
+     "juste": false,
+     "pourquoi": "Il manque le -s de la 3e personne et ce n'est pas le bon temps."
+    },
+    {
+     "texte": "has refuelled",
+     "juste": false,
+     "pourquoi": "Le present perfect décrit un résultat, pas une action en cours sous nos yeux."
+    },
+    {
+     "texte": "refuels",
+     "juste": false,
+     "pourquoi": "Le présent simple décrit une habitude, pas une action en train de se faire.",
+     "piege": "present-continu"
+    }
+   ],
+   "pieges": [
+    "present-continu"
+   ]
+  },
+  {
+   "id": "ang-t-usually-bike",
+   "format": "qcm",
+   "competence": "anglais-temps",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 1,
+   "enonce": "She usually ____ to the base by bike.",
+   "explication": "Habitude (usually, often, every day) → présent simple ; she/he/it → -s.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "goes",
+     "juste": true
+    },
+    {
+     "texte": "is going",
+     "juste": false,
+     "pourquoi": "« Usually » marque une habitude : présent simple, pas progressif.",
+     "piege": "present-continu"
+    },
+    {
+     "texte": "go",
+     "juste": false,
+     "pourquoi": "À la 3e personne du singulier (she), le présent simple prend un -s.",
+     "piege": "accord-3e-personne"
+    },
+    {
+     "texte": "has gone",
+     "juste": false,
+     "pourquoi": "Le present perfect ne décrit pas une habitude."
+    }
+   ],
+   "pieges": [
+    "present-continu",
+    "accord-3e-personne"
+   ]
+  },
+  {
+   "id": "ang-t-breakfast-alarm",
+   "format": "qcm",
+   "competence": "anglais-temps",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 2,
+   "enonce": "The pilots ____ breakfast when the alarm rang.",
+   "explication": "Action en cours dans le passé, interrompue par une action courte → past continuous (were having) + past simple (rang).",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "have had",
+     "juste": false,
+     "pourquoi": "Le present perfect ne s'emploie pas avec un moment passé précis (when the alarm rang).",
+     "piege": "present-perfect"
+    },
+    {
+     "texte": "are having",
+     "juste": false,
+     "pourquoi": "Le récit est au passé (rang) : le présent ne convient pas."
+    },
+    {
+     "texte": "was having",
+     "juste": false,
+     "pourquoi": "« The pilots » est pluriel : were, pas was.",
+     "piege": "accord-3e-personne"
+    },
+    {
+     "texte": "were having",
+     "juste": true
+    }
+   ],
+   "pieges": [
+    "present-perfect",
+    "accord-3e-personne"
+   ]
+  },
+  {
+   "id": "ang-t-by-the-time",
+   "format": "qcm",
+   "competence": "anglais-temps",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 2,
+   "enonce": "By the time we arrived, the aircraft ____.",
+   "explication": "Action antérieure à une autre action passée → past perfect : had + participe passé (take, took, taken).",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "had already taken off",
+     "juste": true
+    },
+    {
+     "texte": "had already took off",
+     "juste": false,
+     "pourquoi": "Après had, il faut le participe passé : taken, pas took.",
+     "piege": "participe-passe"
+    },
+    {
+     "texte": "has already taken off",
+     "juste": false,
+     "pourquoi": "Le récit est au passé : l'antériorité dans le passé demande le past perfect (had + participe).",
+     "piege": "present-perfect"
+    },
+    {
+     "texte": "is already taking off",
+     "juste": false,
+     "pourquoi": "Le présent ne s'accorde pas avec « arrived »."
+    }
+   ],
+   "pieges": [
+    "present-perfect",
+    "participe-passe"
+   ]
+  },
+  {
+   "id": "ang-t-if-rains",
+   "format": "qcm",
+   "competence": "anglais-temps",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 2,
+   "enonce": "If it rains tomorrow, the display ____ cancelled.",
+   "explication": "Condition réaliste : If + présent, … will + verbe. Jamais « will » après if dans ce sens.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "will be",
+     "juste": true
+    },
+    {
+     "texte": "will",
+     "juste": false,
+     "pourquoi": "Il manque « be » : cancelled est ici un participe passif (will be cancelled).",
+     "piege": "passif"
+    },
+    {
+     "texte": "would be",
+     "juste": false,
+     "pourquoi": "« Would » appartient au conditionnel irréel (If it rained…), pas à une condition réaliste au présent.",
+     "piege": "conditionnel"
+    },
+    {
+     "texte": "would have been",
+     "juste": false,
+     "pourquoi": "C'est le conditionnel passé (If it had rained…), pour un passé qui n'a pas eu lieu.",
+     "piege": "conditionnel"
+    }
+   ],
+   "pieges": [
+    "conditionnel",
+    "passif"
+   ]
+  },
+  {
+   "id": "ang-t-if-were-pilot",
+   "format": "qcm",
+   "competence": "anglais-temps",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 2,
+   "enonce": "If I ____ a pilot, I would fly every day.",
+   "explication": "Situation imaginaire au présent : If + prétérit (I were / I was à l'oral), … would + verbe.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "were",
+     "juste": true
+    },
+    {
+     "texte": "am",
+     "juste": false,
+     "pourquoi": "Avec « would » dans l'autre moitié, la condition est irréelle : il faut le prétérit.",
+     "piege": "conditionnel"
+    },
+    {
+     "texte": "will be",
+     "juste": false,
+     "pourquoi": "Jamais de « will » dans la partie en if.",
+     "piege": "futur-apres-if"
+    },
+    {
+     "texte": "would be",
+     "juste": false,
+     "pourquoi": "Jamais de « would » dans la partie en if.",
+     "piege": "futur-apres-if"
+    }
+   ],
+   "pieges": [
+    "conditionnel",
+    "futur-apres-if"
+   ]
+  },
+  {
+   "id": "ang-t-third-conditional",
+   "format": "qcm",
+   "competence": "anglais-temps",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 3,
+   "enonce": "If you had checked the fuel, we ____ to divert.",
+   "explication": "Passé irréel (on regrette) : If + had + participe, … would have + participe.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "didn't have",
+     "juste": false,
+     "pourquoi": "Le prétérit seul ne répond pas à « If you had checked ».",
+     "piege": "conditionnel"
+    },
+    {
+     "texte": "won't have",
+     "juste": false,
+     "pourquoi": "« Won't » est un futur : la situation est passée et irréelle.",
+     "piege": "conditionnel"
+    },
+    {
+     "texte": "wouldn't have had",
+     "juste": true
+    },
+    {
+     "texte": "wouldn't have",
+     "juste": false,
+     "pourquoi": "Il manque le participe « had » : would + have + participe passé.",
+     "piege": "conditionnel"
+    }
+   ],
+   "pieges": [
+    "conditionnel"
+   ]
+  },
+  {
+   "id": "ang-t-two-years-ago",
+   "format": "qcm",
+   "competence": "anglais-temps",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 1,
+   "enonce": "I ____ my licence two years ago.",
+   "explication": "**ago** → past simple, toujours.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "have gotten",
+     "juste": false,
+     "pourquoi": "Present perfect (forme américaine) : même problème avec « ago ».",
+     "piege": "present-perfect"
+    },
+    {
+     "texte": "get",
+     "juste": false,
+     "pourquoi": "Présent : ne convient pas à « ago »."
+    },
+    {
+     "texte": "have got",
+     "juste": false,
+     "pourquoi": "« Ago » date l'action dans un passé terminé : past simple obligatoire.",
+     "piege": "present-perfect"
+    },
+    {
+     "texte": "got",
+     "juste": true
+    }
+   ],
+   "pieges": [
+    "present-perfect"
+   ]
+  },
+  {
+   "id": "ang-t-how-long-been",
+   "format": "qcm",
+   "competence": "anglais-temps",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 2,
+   "enonce": "How long ____ you been learning English?",
+   "explication": "How long + present perfect (continu) : How long have you been + -ing ? = « Depuis combien de temps… ».",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "did",
+     "juste": false,
+     "pourquoi": "« Been learning » appelle l'auxiliaire have : have you been learning.",
+     "piege": "present-perfect"
+    },
+    {
+     "texte": "are",
+     "juste": false,
+     "pourquoi": "« Are you been » n'existe pas."
+    },
+    {
+     "texte": "do",
+     "juste": false,
+     "pourquoi": "« Do you been » n'existe pas."
+    },
+    {
+     "texte": "have",
+     "juste": true
+    }
+   ],
+   "pieges": [
+    "present-perfect"
+   ]
+  },
+  {
+   "id": "ang-t-first-time",
+   "format": "qcm",
+   "competence": "anglais-temps",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 2,
+   "enonce": "This is the first time I ____ a helicopter.",
+   "explication": "It's / This is the first (second…) time + present perfect.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "fly",
+     "juste": false,
+     "pourquoi": "Calque du français « c'est la première fois que je pilote » : l'anglais exige le present perfect.",
+     "piege": "depuis-present"
+    },
+    {
+     "texte": "have flown",
+     "juste": true
+    },
+    {
+     "texte": "flew",
+     "juste": false,
+     "pourquoi": "Avec « This is », on reste relié au présent : present perfect.",
+     "piege": "present-perfect"
+    },
+    {
+     "texte": "am flying",
+     "juste": false,
+     "pourquoi": "Même calque : après « It's the first time », present perfect.",
+     "piege": "depuis-present"
+    }
+   ],
+   "pieges": [
+    "depuis-present",
+    "present-perfect"
+   ]
+  },
+  {
+   "id": "ang-t-going-next-month",
+   "format": "qcm",
+   "competence": "anglais-temps",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 2,
+   "enonce": "He ____ to Australia next month; he has already booked his ticket.",
+   "explication": "Projet déjà organisé (billet réservé) → présent progressif : he is going (ou be going to).",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "go",
+     "juste": false,
+     "pourquoi": "Il manque le -s de la 3e personne, et un projet déjà organisé s'exprime au présent progressif.",
+     "piege": "accord-3e-personne"
+    },
+    {
+     "texte": "is going",
+     "juste": true
+    },
+    {
+     "texte": "has gone",
+     "juste": false,
+     "pourquoi": "Le present perfect parle du passé, pas d'un projet."
+    },
+    {
+     "texte": "will going",
+     "juste": false,
+     "pourquoi": "Après will, le verbe est à la base verbale : will go."
+    }
+   ],
+   "pieges": [
+    "accord-3e-personne"
+   ]
+  },
+  {
+   "id": "ang-t-had-been-waiting",
+   "format": "qcm",
+   "competence": "anglais-temps",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 3,
+   "enonce": "We ____ for two hours when the weather finally cleared.",
+   "explication": "Durée d'une action jusqu'à un moment passé → had been + -ing.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "have been waiting",
+     "juste": false,
+     "pourquoi": "Le récit est au passé (cleared) : il faut le past perfect continu.",
+     "piege": "present-perfect"
+    },
+    {
+     "texte": "were waited",
+     "juste": false,
+     "pourquoi": "Forme passive impossible : wait n'a pas de complément ici.",
+     "piege": "passif"
+    },
+    {
+     "texte": "are waiting",
+     "juste": false,
+     "pourquoi": "Le présent ne s'accorde pas avec « cleared »."
+    },
+    {
+     "texte": "had been waiting",
+     "juste": true
+    }
+   ],
+   "pieges": [
+    "present-perfect",
+    "passif"
+   ]
+  },
+  {
+   "id": "ang-t-used-to-smoke",
+   "format": "qcm",
+   "competence": "anglais-temps",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 2,
+   "enonce": "She ____ smoke, but she quit last year.",
+   "explication": "**used to** + verbe = « avant, j'avais l'habitude de » (habitude passée terminée).",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "use to",
+     "juste": false,
+     "pourquoi": "Dans une phrase affirmative, la forme est « used to ».",
+     "piege": "used-to"
+    },
+    {
+     "texte": "used to",
+     "juste": true
+    },
+    {
+     "texte": "was used to",
+     "juste": false,
+     "pourquoi": "« Be used to » veut dire « être habitué à » et se construit avec -ing.",
+     "piege": "used-to"
+    },
+    {
+     "texte": "is used to",
+     "juste": false,
+     "pourquoi": "Même confusion, et le présent contredit « she quit ».",
+     "piege": "used-to"
+    }
+   ],
+   "pieges": [
+    "used-to"
+   ]
+  },
+  {
+   "id": "ang-t-not-used-getting",
+   "format": "qcm",
+   "competence": "anglais-temps",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 3,
+   "enonce": "I'm not used to ____ up so early.",
+   "explication": "**be used to + -ing** = être habitué à. À ne pas confondre avec **used to + verbe** (habitude passée).",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "getting",
+     "juste": true
+    },
+    {
+     "texte": "got",
+     "juste": false,
+     "pourquoi": "Après une préposition, il faut -ing.",
+     "piege": "used-to"
+    },
+    {
+     "texte": "have got",
+     "juste": false,
+     "pourquoi": "Après une préposition, il faut -ing.",
+     "piege": "used-to"
+    },
+    {
+     "texte": "get",
+     "juste": false,
+     "pourquoi": "Dans « be used to », to est une préposition : elle est suivie de -ing.",
+     "piege": "used-to"
+    }
+   ],
+   "pieges": [
+    "used-to"
+   ],
+   "attention": "Comme look forward to, object to : to suivi de -ing."
+  },
+  {
+   "id": "ang-t-as-soon-as-land",
+   "format": "qcm",
+   "competence": "anglais-temps",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 2,
+   "enonce": "I will call you as soon as I ____.",
+   "explication": "Après **when, as soon as, until, before, after** à sens futur → présent simple, jamais will.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "land",
+     "juste": true
+    },
+    {
+     "texte": "landed",
+     "juste": false,
+     "pourquoi": "Le prétérit ne convient pas à une action future."
+    },
+    {
+     "texte": "will land",
+     "juste": false,
+     "pourquoi": "Calque du français « dès que j'atterrirai » : après when, as soon as, until, l'anglais met le présent.",
+     "piege": "futur-apres-if"
+    },
+    {
+     "texte": "would land",
+     "juste": false,
+     "pourquoi": "Pas de would après as soon as.",
+     "piege": "futur-apres-if"
+    }
+   ],
+   "pieges": [
+    "futur-apres-if"
+   ]
+  },
+  {
+   "id": "ang-t-understand-stative",
+   "format": "qcm",
+   "competence": "anglais-temps",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 2,
+   "enonce": "Listen, I ____ what you mean.",
+   "explication": "Verbes d'état (know, understand, want, believe, need, like) → présent simple même pour « en ce moment ».",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "have understand",
+     "juste": false,
+     "pourquoi": "Après have, il faut le participe (understood), et le temps ne convient pas.",
+     "piege": "participe-passe"
+    },
+    {
+     "texte": "understand",
+     "juste": true
+    },
+    {
+     "texte": "understands",
+     "juste": false,
+     "pourquoi": "Pas de -s avec I.",
+     "piege": "accord-3e-personne"
+    },
+    {
+     "texte": "am understanding",
+     "juste": false,
+     "pourquoi": "Understand est un verbe d'état : il ne se met normalement pas à la forme en -ing.",
+     "piege": "verbe-etat"
+    }
+   ],
+   "pieges": [
+    "verbe-etat",
+    "accord-3e-personne",
+    "participe-passe"
+   ]
+  },
+  {
+   "id": "ang-t-third-time-week",
+   "format": "qcm",
+   "competence": "anglais-temps",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 3,
+   "enonce": "It's the third time this week the radar ____ down.",
+   "explication": "It's the second / third time + present perfect.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "is breaking",
+     "juste": false,
+     "pourquoi": "La forme en -ing ne convient pas à une panne qui s'est produite."
+    },
+    {
+     "texte": "has broken",
+     "juste": true
+    },
+    {
+     "texte": "broke",
+     "juste": false,
+     "pourquoi": "Avec « It's the third time », on emploie le present perfect.",
+     "piege": "present-perfect"
+    },
+    {
+     "texte": "breaks",
+     "juste": false,
+     "pourquoi": "Le présent simple ne compte pas les occurrences jusqu'à maintenant.",
+     "piege": "depuis-present"
+    }
+   ],
+   "pieges": [
+    "present-perfect",
+    "depuis-present"
+   ]
+  },
+  {
+   "id": "ang-t-while-reading",
+   "format": "qcm",
+   "competence": "anglais-temps",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 2,
+   "enonce": "While I ____ the checklist, the phone rang.",
+   "explication": "While + past continuous pour l'action de fond, past simple pour l'action courte qui l'interrompt.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "was reading",
+     "juste": true
+    },
+    {
+     "texte": "am reading",
+     "juste": false,
+     "pourquoi": "Le récit est au passé (rang)."
+    },
+    {
+     "texte": "was read",
+     "juste": false,
+     "pourquoi": "C'est un passif (« était lu ») : le sujet I fait l'action.",
+     "piege": "passif"
+    },
+    {
+     "texte": "have read",
+     "juste": false,
+     "pourquoi": "Le present perfect ne décrit pas une action en cours dans le passé.",
+     "piege": "present-perfect"
+    }
+   ],
+   "pieges": [
+    "present-perfect",
+    "passif"
+   ]
+  },
+  {
+   "id": "ang-s-hangar-built",
+   "format": "qcm",
+   "competence": "anglais-structures",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 1,
+   "enonce": "The new hangar ____ next year.",
+   "explication": "Passif : be (au temps voulu) + participe passé. Futur : will be built.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "builds",
+     "juste": false,
+     "pourquoi": "Actif et présent : deux erreurs.",
+     "piege": "passif"
+    },
+    {
+     "texte": "will build",
+     "juste": false,
+     "pourquoi": "Un hangar ne construit rien : il est construit. Il faut le passif.",
+     "piege": "passif"
+    },
+    {
+     "texte": "is build",
+     "juste": false,
+     "pourquoi": "Passif = be + participe passé : built, pas build.",
+     "piege": "participe-passe"
+    },
+    {
+     "texte": "will be built",
+     "juste": true
+    }
+   ],
+   "pieges": [
+    "passif",
+    "participe-passe"
+   ]
+  },
+  {
+   "id": "ang-s-runway-inspected",
+   "format": "qcm",
+   "competence": "anglais-structures",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 1,
+   "enonce": "The runway ____ every morning.",
+   "explication": "Habitude au passif : is / are + participe passé.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "inspects",
+     "juste": false,
+     "pourquoi": "La piste n'inspecte pas : elle est inspectée.",
+     "piege": "passif"
+    },
+    {
+     "texte": "is inspecting",
+     "juste": false,
+     "pourquoi": "Forme active en -ing : la piste ferait l'action.",
+     "piege": "passif"
+    },
+    {
+     "texte": "is inspected",
+     "juste": true
+    },
+    {
+     "texte": "inspected",
+     "juste": false,
+     "pourquoi": "Sans auxiliaire, c'est un prétérit actif.",
+     "piege": "passif"
+    }
+   ],
+   "pieges": [
+    "passif"
+   ]
+  },
+  {
+   "id": "ang-s-asked-where",
+   "format": "qcm",
+   "competence": "anglais-structures",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 2,
+   "enonce": "She asked me where ____.",
+   "explication": "Question indirecte (She asked…, Do you know…, I wonder…) → ordre affirmatif : sujet + verbe.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "I was going",
+     "juste": true
+    },
+    {
+     "texte": "did I go",
+     "juste": false,
+     "pourquoi": "Pas d'auxiliaire do dans une question indirecte.",
+     "piege": "question-indirecte"
+    },
+    {
+     "texte": "was I going",
+     "juste": false,
+     "pourquoi": "Dans une question rapportée, pas d'inversion : sujet puis verbe.",
+     "piege": "question-indirecte"
+    },
+    {
+     "texte": "I going",
+     "juste": false,
+     "pourquoi": "Il manque l'auxiliaire was."
+    }
+   ],
+   "pieges": [
+    "question-indirecte"
+   ]
+  },
+  {
+   "id": "ang-s-what-time",
+   "format": "qcm",
+   "competence": "anglais-structures",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 1,
+   "enonce": "Do you know what time ____?",
+   "explication": "Do you know + mot interrogatif + sujet + verbe : what time it is.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "it is",
+     "juste": true
+    },
+    {
+     "texte": "is it",
+     "juste": false,
+     "pourquoi": "Question indirecte : on ne fait pas l'inversion.",
+     "piege": "question-indirecte"
+    },
+    {
+     "texte": "it does",
+     "juste": false,
+     "pourquoi": "Le verbe est be, pas do."
+    },
+    {
+     "texte": "does it",
+     "juste": false,
+     "pourquoi": "Inversion et mauvais verbe.",
+     "piege": "question-indirecte"
+    }
+   ],
+   "pieges": [
+    "question-indirecte"
+   ]
+  },
+  {
+   "id": "ang-s-must-seatbelt",
+   "format": "qcm",
+   "competence": "anglais-structures",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 1,
+   "enonce": "You ____ wear a seatbelt; it's mandatory.",
+   "explication": "Obligation : must / have to. Interdiction : mustn't. Absence d'obligation : don't have to / needn't.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "could",
+     "juste": false,
+     "pourquoi": "« Could » exprime une possibilité, pas une obligation."
+    },
+    {
+     "texte": "needn't",
+     "juste": false,
+     "pourquoi": "« Needn't » signifie « pas besoin de ».",
+     "piege": "mustnt"
+    },
+    {
+     "texte": "mustn't",
+     "juste": false,
+     "pourquoi": "« Mustn't » est une interdiction : le contraire de ce qui est obligatoire.",
+     "piege": "mustnt"
+    },
+    {
+     "texte": "must",
+     "juste": true
+    }
+   ],
+   "pieges": [
+    "mustnt"
+   ]
+  },
+  {
+   "id": "ang-s-dont-have-to",
+   "format": "qcm",
+   "competence": "anglais-structures",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 2,
+   "enonce": "You ____ come tomorrow if you are busy; we have enough people.",
+   "explication": "**don't have to** = ce n'est pas nécessaire. **mustn't** = c'est interdit. Le piège le plus classique des tests.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "mustn't",
+     "juste": false,
+     "pourquoi": "« Mustn't » interdit de venir ; ici, venir est simplement inutile.",
+     "piege": "mustnt"
+    },
+    {
+     "texte": "haven't to",
+     "juste": false,
+     "pourquoi": "Forme incorrecte : la négation de have to est don't have to."
+    },
+    {
+     "texte": "must",
+     "juste": false,
+     "pourquoi": "Contredit « we have enough people »."
+    },
+    {
+     "texte": "don't have to",
+     "juste": true
+    }
+   ],
+   "pieges": [
+    "mustnt"
+   ],
+   "attention": "« You mustn't » ≠ « tu n'es pas obligé »."
+  },
+  {
+   "id": "ang-s-must-be-deduction",
+   "format": "qcm",
+   "competence": "anglais-structures",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 2,
+   "enonce": "He ____ be at the base: his car is in the car park.",
+   "explication": "Déduction presque certaine : must be. Impossibilité : can't be.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "can't",
+     "juste": false,
+     "pourquoi": "« Can't be » est une déduction négative : la voiture est là, la conclusion est positive."
+    },
+    {
+     "texte": "must",
+     "juste": true
+    },
+    {
+     "texte": "should to",
+     "juste": false,
+     "pourquoi": "Après un modal, pas de to."
+    },
+    {
+     "texte": "has",
+     "juste": false,
+     "pourquoi": "« He has be » est incorrect."
+    }
+   ],
+   "pieges": []
+  },
+  {
+   "id": "ang-s-faster",
+   "format": "qcm",
+   "competence": "anglais-structures",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 1,
+   "enonce": "This aircraft is ____ than the old one.",
+   "explication": "Adjectif court : -er than. Adjectif long : more … than.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "fastest",
+     "juste": false,
+     "pourquoi": "C'est le superlatif, et il y a « than ».",
+     "piege": "comparatif"
+    },
+    {
+     "texte": "more fast",
+     "juste": false,
+     "pourquoi": "Adjectif court d'une syllabe : comparatif en -er.",
+     "piege": "comparatif"
+    },
+    {
+     "texte": "faster",
+     "juste": true
+    },
+    {
+     "texte": "more faster",
+     "juste": false,
+     "pourquoi": "Double comparatif : -er et more ne se cumulent pas.",
+     "piege": "comparatif"
+    }
+   ],
+   "pieges": [
+    "comparatif"
+   ]
+  },
+  {
+   "id": "ang-s-oldest",
+   "format": "qcm",
+   "competence": "anglais-structures",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 1,
+   "enonce": "It is the ____ aircraft in the fleet.",
+   "explication": "Superlatif : the + -est (court) ou the most + adjectif (long).",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "oldest",
+     "juste": true
+    },
+    {
+     "texte": "older",
+     "juste": false,
+     "pourquoi": "Avec « the … in the fleet », il faut le superlatif.",
+     "piege": "comparatif"
+    },
+    {
+     "texte": "eldest",
+     "juste": false,
+     "pourquoi": "« Eldest » s'emploie pour les membres d'une famille."
+    },
+    {
+     "texte": "most old",
+     "juste": false,
+     "pourquoi": "Adjectif court : superlatif en -est.",
+     "piege": "comparatif"
+    }
+   ],
+   "pieges": [
+    "comparatif"
+   ]
+  },
+  {
+   "id": "ang-s-who-pilot",
+   "format": "qcm",
+   "competence": "anglais-structures",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 1,
+   "enonce": "The pilot ____ I met yesterday flies transport aircraft.",
+   "explication": "Personne → who (ou that). Chose → which (ou that). Possession → whose.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "who",
+     "juste": true
+    },
+    {
+     "texte": "what",
+     "juste": false,
+     "pourquoi": "« What » n'est pas un pronom relatif après un nom.",
+     "piege": "relatif"
+    },
+    {
+     "texte": "whose",
+     "juste": false,
+     "pourquoi": "« Whose » exprime la possession (dont le…).",
+     "piege": "relatif"
+    },
+    {
+     "texte": "which",
+     "juste": false,
+     "pourquoi": "« Which » renvoie à une chose, pas à une personne.",
+     "piege": "relatif"
+    }
+   ],
+   "pieges": [
+    "relatif"
+   ]
+  },
+  {
+   "id": "ang-s-where-base",
+   "format": "qcm",
+   "competence": "anglais-structures",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 2,
+   "enonce": "That's the base ____ my father served.",
+   "explication": "Lieu → where (= in which / at which).",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "which",
+     "juste": false,
+     "pourquoi": "Il faudrait « in which » ou « which my father served at » : which seul ne remplace pas un lieu complément.",
+     "piege": "relatif"
+    },
+    {
+     "texte": "who",
+     "juste": false,
+     "pourquoi": "« Who » renvoie à une personne.",
+     "piege": "relatif"
+    },
+    {
+     "texte": "what",
+     "juste": false,
+     "pourquoi": "« What » n'est pas un pronom relatif après un nom.",
+     "piege": "relatif"
+    },
+    {
+     "texte": "where",
+     "juste": true
+    }
+   ],
+   "pieges": [
+    "relatif"
+   ]
+  },
+  {
+   "id": "ang-s-look-forward",
+   "format": "qcm",
+   "competence": "anglais-structures",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 2,
+   "enonce": "I look forward to ____ from you.",
+   "explication": "look forward to / be used to / object to + -ing. Formule finale courante dans un courrier.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "hearing",
+     "juste": true
+    },
+    {
+     "texte": "heard",
+     "juste": false,
+     "pourquoi": "Après une préposition, il faut -ing.",
+     "piege": "to-ing"
+    },
+    {
+     "texte": "be hearing",
+     "juste": false,
+     "pourquoi": "Forme incorrecte.",
+     "piege": "to-ing"
+    },
+    {
+     "texte": "hear",
+     "juste": false,
+     "pourquoi": "Dans « look forward to », to est une préposition : elle est suivie de -ing.",
+     "piege": "to-ing"
+    }
+   ],
+   "pieges": [
+    "to-ing"
+   ],
+   "attention": "Le to de « look forward to » n'est pas celui de l'infinitif."
+  },
+  {
+   "id": "ang-s-decided-join",
+   "format": "qcm",
+   "competence": "anglais-structures",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 1,
+   "enonce": "She decided ____ the Air Force.",
+   "explication": "decide, want, hope, plan, manage, refuse + to + verbe.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "joining",
+     "juste": false,
+     "pourquoi": "« Decide » est suivi de to + verbe.",
+     "piege": "to-ing"
+    },
+    {
+     "texte": "join",
+     "juste": false,
+     "pourquoi": "Il manque to.",
+     "piege": "to-ing"
+    },
+    {
+     "texte": "to join",
+     "juste": true
+    },
+    {
+     "texte": "for joining",
+     "juste": false,
+     "pourquoi": "Calque de « se décider pour » : incorrect ici.",
+     "piege": "to-ing"
+    }
+   ],
+   "pieges": [
+    "to-ing"
+   ]
+  },
+  {
+   "id": "ang-s-avoided-talking",
+   "format": "qcm",
+   "competence": "anglais-structures",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 2,
+   "enonce": "He avoided ____ about the accident.",
+   "explication": "avoid, enjoy, finish, mind, suggest, consider + -ing.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "talking",
+     "juste": true
+    },
+    {
+     "texte": "to talk",
+     "juste": false,
+     "pourquoi": "« Avoid » est suivi de -ing.",
+     "piege": "to-ing"
+    },
+    {
+     "texte": "talk",
+     "juste": false,
+     "pourquoi": "Il faut la forme en -ing.",
+     "piege": "to-ing"
+    },
+    {
+     "texte": "talked",
+     "juste": false,
+     "pourquoi": "Après avoid, jamais le prétérit.",
+     "piege": "to-ing"
+    }
+   ],
+   "pieges": [
+    "to-ing"
+   ]
+  },
+  {
+   "id": "ang-s-there-were",
+   "format": "qcm",
+   "competence": "anglais-structures",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 1,
+   "enonce": "There ____ many people at the air show yesterday.",
+   "explication": "There is / there are, au passé there was / there were, accordé avec ce qui suit.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "were",
+     "juste": true
+    },
+    {
+     "texte": "was",
+     "juste": false,
+     "pourquoi": "« Many people » est pluriel : there were.",
+     "piege": "accord-3e-personne"
+    },
+    {
+     "texte": "are",
+     "juste": false,
+     "pourquoi": "« Yesterday » impose le passé."
+    },
+    {
+     "texte": "had",
+     "juste": false,
+     "pourquoi": "« Il y avait » se dit there was / there were, pas had."
+    }
+   ],
+   "pieges": [
+    "accord-3e-personne"
+   ]
+  },
+  {
+   "id": "ang-s-less-experience",
+   "format": "qcm",
+   "competence": "anglais-structures",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 2,
+   "enonce": "He has ____ experience than his instructor.",
+   "explication": "less + indénombrable (less fuel, less time) ; fewer + pluriel (fewer hours, fewer pilots).",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "lesser",
+     "juste": false,
+     "pourquoi": "« Lesser » est un adjectif (de moindre importance), pas un comparatif de quantité.",
+     "piege": "fewer-less"
+    },
+    {
+     "texte": "least",
+     "juste": false,
+     "pourquoi": "Superlatif, incompatible avec « than ».",
+     "piege": "comparatif"
+    },
+    {
+     "texte": "less",
+     "juste": true
+    },
+    {
+     "texte": "fewer",
+     "juste": false,
+     "pourquoi": "« Fewer » s'emploie avec un nom dénombrable pluriel (fewer flights). Experience, au sens d'expérience acquise, est indénombrable.",
+     "piege": "fewer-less"
+    }
+   ],
+   "pieges": [
+    "fewer-less",
+    "comparatif"
+   ]
+  },
+  {
+   "id": "ang-s-not-only-inversion",
+   "format": "qcm",
+   "competence": "anglais-structures",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 3,
+   "enonce": "Not only ____ the exam, but he also got the best score.",
+   "explication": "Not only, never, rarely, seldom en tête de phrase → auxiliaire + sujet (did he, have I).",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "he passed",
+     "juste": false,
+     "pourquoi": "Après « Not only » en tête de phrase, l'anglais fait l'inversion comme dans une question.",
+     "piege": "inversion"
+    },
+    {
+     "texte": "did he pass",
+     "juste": true
+    },
+    {
+     "texte": "passed he",
+     "juste": false,
+     "pourquoi": "Inversion sans auxiliaire : incorrect.",
+     "piege": "inversion"
+    },
+    {
+     "texte": "he did pass",
+     "juste": false,
+     "pourquoi": "Il faut l'inversion : did he pass.",
+     "piege": "inversion"
+    }
+   ],
+   "pieges": [
+    "inversion"
+   ]
+  },
+  {
+   "id": "ang-s-each-receives",
+   "format": "qcm",
+   "competence": "anglais-structures",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 2,
+   "enonce": "Each of the pilots ____ a briefing before the flight.",
+   "explication": "Each, every, everyone, nobody → verbe au singulier.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "are receiving",
+     "juste": false,
+     "pourquoi": "Each est singulier : is, pas are.",
+     "piege": "accord-3e-personne"
+    },
+    {
+     "texte": "receive",
+     "juste": false,
+     "pourquoi": "Le sujet est « each » (chacun), singulier : -s.",
+     "piege": "accord-3e-personne"
+    },
+    {
+     "texte": "have received",
+     "juste": false,
+     "pourquoi": "Each est singulier : has, pas have.",
+     "piege": "accord-3e-personne"
+    },
+    {
+     "texte": "receives",
+     "juste": true
+    }
+   ],
+   "pieges": [
+    "accord-3e-personne"
+   ]
+  },
+  {
+   "id": "ang-s-if-only-had",
+   "format": "qcm",
+   "competence": "anglais-structures",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 3,
+   "enonce": "If only I ____ more time to revise!",
+   "explication": "I wish / If only + prétérit = regret sur le présent. + past perfect = regret sur le passé.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "have",
+     "juste": false,
+     "pourquoi": "« If only » exprime un regret sur le présent : prétérit.",
+     "piege": "conditionnel"
+    },
+    {
+     "texte": "had",
+     "juste": true
+    },
+    {
+     "texte": "would have",
+     "juste": false,
+     "pourquoi": "Pas de would après if only pour parler de soi-même au présent.",
+     "piege": "conditionnel"
+    },
+    {
+     "texte": "will have",
+     "juste": false,
+     "pourquoi": "Pas de futur après if only.",
+     "piege": "futur-apres-if"
+    }
+   ],
+   "pieges": [
+    "conditionnel",
+    "futur-apres-if"
+   ]
+  },
+  {
+   "id": "ang-s-need-serviced",
+   "format": "qcm",
+   "competence": "anglais-structures",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 3,
+   "enonce": "The engines need ____.",
+   "explication": "need to be + participe (ou need + -ing) : The engines need servicing / need to be serviced.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "serviced to",
+     "juste": false,
+     "pourquoi": "Ordre des mots incorrect."
+    },
+    {
+     "texte": "be serviced",
+     "juste": false,
+     "pourquoi": "Il manque to.",
+     "piege": "passif"
+    },
+    {
+     "texte": "to be serviced",
+     "juste": true
+    },
+    {
+     "texte": "to service",
+     "juste": false,
+     "pourquoi": "Les moteurs ne font pas l'entretien : ils le subissent. Il faut un passif (ou need servicing).",
+     "piege": "passif"
+    }
+   ],
+   "pieges": [
+    "passif"
+   ]
+  },
+  {
+   "id": "ang-s-made-me-write",
+   "format": "qcm",
+   "competence": "anglais-structures",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 2,
+   "enonce": "The instructor made me ____ the report again.",
+   "explication": "make / let + personne + verbe sans to. Mais : be made to do (au passif).",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "to write",
+     "juste": false,
+     "pourquoi": "Après make + personne, verbe sans to.",
+     "piege": "to-ing"
+    },
+    {
+     "texte": "writing",
+     "juste": false,
+     "pourquoi": "Après make + personne, verbe sans to ni -ing.",
+     "piege": "to-ing"
+    },
+    {
+     "texte": "write",
+     "juste": true
+    },
+    {
+     "texte": "wrote",
+     "juste": false,
+     "pourquoi": "Le prétérit ne suit pas make + personne."
+    }
+   ],
+   "pieges": [
+    "to-ing"
+   ]
+  },
+  {
+   "id": "ang-p-interested-in",
+   "format": "qcm",
+   "competence": "anglais-prepositions",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 1,
+   "enonce": "I'm interested ____ aviation.",
+   "explication": "interested **in**, good **at**, responsible **for**, depend **on**.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "in",
+     "juste": true
+    },
+    {
+     "texte": "on",
+     "juste": false,
+     "pourquoi": "Préposition incorrecte après interested.",
+     "piege": "calque-preposition"
+    },
+    {
+     "texte": "by",
+     "juste": false,
+     "pourquoi": "Calque de « intéressé par ».",
+     "piege": "calque-preposition"
+    },
+    {
+     "texte": "for",
+     "juste": false,
+     "pourquoi": "Préposition incorrecte après interested.",
+     "piege": "calque-preposition"
+    }
+   ],
+   "pieges": [
+    "calque-preposition"
+   ]
+  },
+  {
+   "id": "ang-p-depends-on",
+   "format": "qcm",
+   "competence": "anglais-prepositions",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 1,
+   "enonce": "The flight depends ____ the weather.",
+   "explication": "depend **on** (it depends on…).",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "of",
+     "juste": false,
+     "pourquoi": "Calque de « dépend de ».",
+     "piege": "calque-preposition"
+    },
+    {
+     "texte": "on",
+     "juste": true
+    },
+    {
+     "texte": "from",
+     "juste": false,
+     "pourquoi": "Préposition incorrecte après depend.",
+     "piege": "calque-preposition"
+    },
+    {
+     "texte": "at",
+     "juste": false,
+     "pourquoi": "Préposition incorrecte après depend.",
+     "piege": "calque-preposition"
+    }
+   ],
+   "pieges": [
+    "calque-preposition"
+   ]
+  },
+  {
+   "id": "ang-p-arrived-in",
+   "format": "qcm",
+   "competence": "anglais-prepositions",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 1,
+   "enonce": "We arrived ____ Australia in March.",
+   "explication": "arrive **in** + pays ou ville ; arrive **at** + lieu précis (station, base, airport) ; jamais arrive to.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "at",
+     "juste": false,
+     "pourquoi": "« At » s'emploie pour un lieu précis (at the airport), pas un pays.",
+     "piege": "calque-preposition"
+    },
+    {
+     "texte": "to",
+     "juste": false,
+     "pourquoi": "On ne dit pas « arrive to » : arrive in (pays, ville), arrive at (lieu précis).",
+     "piege": "calque-preposition"
+    },
+    {
+     "texte": "in",
+     "juste": true
+    },
+    {
+     "texte": "on",
+     "juste": false,
+     "pourquoi": "Préposition incorrecte."
+    }
+   ],
+   "pieges": [
+    "calque-preposition"
+   ]
+  },
+  {
+   "id": "ang-p-on-monday-at-8",
+   "format": "qcm",
+   "competence": "anglais-prepositions",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 1,
+   "enonce": "The briefing is ____ Monday ____ 8 o'clock.",
+   "explication": "**at** + heure ; **on** + jour, date ; **in** + mois, année, saison.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "in / at",
+     "juste": false,
+     "pourquoi": "Jour de la semaine → on.",
+     "piege": "prepositions-temps"
+    },
+    {
+     "texte": "at / on",
+     "juste": false,
+     "pourquoi": "Ordre inversé : on + jour, at + heure.",
+     "piege": "prepositions-temps"
+    },
+    {
+     "texte": "on / at",
+     "juste": true
+    },
+    {
+     "texte": "on / in",
+     "juste": false,
+     "pourquoi": "Heure précise → at.",
+     "piege": "prepositions-temps"
+    }
+   ],
+   "pieges": [
+    "prepositions-temps"
+   ]
+  },
+  {
+   "id": "ang-p-for-two-years",
+   "format": "qcm",
+   "competence": "anglais-prepositions",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 1,
+   "enonce": "She has been a cadet ____ two years.",
+   "explication": "**for** + durée (for two years) ; **since** + point de départ (since 2024).",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "during",
+     "juste": false,
+     "pourquoi": "« During » situe dans une période (during the war), il ne mesure pas une durée jusqu'à maintenant.",
+     "piege": "for-since"
+    },
+    {
+     "texte": "for",
+     "juste": true
+    },
+    {
+     "texte": "from",
+     "juste": false,
+     "pourquoi": "Préposition incorrecte ici.",
+     "piege": "for-since"
+    },
+    {
+     "texte": "since",
+     "juste": false,
+     "pourquoi": "« Since » est suivi d'un point de départ (since 2024), pas d'une durée.",
+     "piege": "for-since"
+    }
+   ],
+   "pieges": [
+    "for-since"
+   ]
+  },
+  {
+   "id": "ang-p-good-at",
+   "format": "qcm",
+   "competence": "anglais-prepositions",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 1,
+   "enonce": "I'm good ____ maths.",
+   "explication": "good **at**, bad **at**.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "on",
+     "juste": false,
+     "pourquoi": "Préposition incorrecte.",
+     "piege": "calque-preposition"
+    },
+    {
+     "texte": "for",
+     "juste": false,
+     "pourquoi": "« Good for » = bon pour (la santé…), autre sens.",
+     "piege": "calque-preposition"
+    },
+    {
+     "texte": "at",
+     "juste": true
+    },
+    {
+     "texte": "in",
+     "juste": false,
+     "pourquoi": "Calque de « bon en ».",
+     "piege": "calque-preposition"
+    }
+   ],
+   "pieges": [
+    "calque-preposition"
+   ]
+  },
+  {
+   "id": "ang-p-responsible-for",
+   "format": "qcm",
+   "competence": "anglais-prepositions",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 1,
+   "enonce": "He is responsible ____ the maintenance.",
+   "explication": "responsible **for**.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "of",
+     "juste": false,
+     "pourquoi": "Calque de « responsable de ».",
+     "piege": "calque-preposition"
+    },
+    {
+     "texte": "on",
+     "juste": false,
+     "pourquoi": "Préposition incorrecte.",
+     "piege": "calque-preposition"
+    },
+    {
+     "texte": "for",
+     "juste": true
+    },
+    {
+     "texte": "about",
+     "juste": false,
+     "pourquoi": "Préposition incorrecte.",
+     "piege": "calque-preposition"
+    }
+   ],
+   "pieges": [
+    "calque-preposition"
+   ]
+  },
+  {
+   "id": "ang-p-took-off",
+   "format": "qcm",
+   "competence": "anglais-prepositions",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 1,
+   "enonce": "The aircraft took ____ on time.",
+   "explication": "take off = décoller (nom : take-off).",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "out",
+     "juste": false,
+     "pourquoi": "« Take out » = sortir quelque chose.",
+     "piege": "verbe-particule"
+    },
+    {
+     "texte": "off",
+     "juste": true
+    },
+    {
+     "texte": "up",
+     "juste": false,
+     "pourquoi": "« Take up » = commencer une activité.",
+     "piege": "verbe-particule"
+    },
+    {
+     "texte": "on",
+     "juste": false,
+     "pourquoi": "« Take on » = embaucher ou accepter une charge.",
+     "piege": "verbe-particule"
+    }
+   ],
+   "pieges": [
+    "verbe-particule"
+   ]
+  },
+  {
+   "id": "ang-p-ran-out",
+   "format": "qcm",
+   "competence": "anglais-prepositions",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 2,
+   "enonce": "We ran ____ of fuel.",
+   "explication": "run out of = être à court de.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "out",
+     "juste": true
+    },
+    {
+     "texte": "off",
+     "juste": false,
+     "pourquoi": "« Run off » = s'enfuir.",
+     "piege": "verbe-particule"
+    },
+    {
+     "texte": "away",
+     "juste": false,
+     "pourquoi": "« Run away » = s'enfuir.",
+     "piege": "verbe-particule"
+    },
+    {
+     "texte": "down",
+     "juste": false,
+     "pourquoi": "« Run down » = s'épuiser (pile) ou dénigrer, sans « of ».",
+     "piege": "verbe-particule"
+    }
+   ],
+   "pieges": [
+    "verbe-particule"
+   ]
+  },
+  {
+   "id": "ang-p-called-off",
+   "format": "qcm",
+   "competence": "anglais-prepositions",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 2,
+   "enonce": "The mission was called ____ because of the storm.",
+   "explication": "call off = annuler.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "out",
+     "juste": false,
+     "pourquoi": "« Call out » = appeler à voix haute ou dénoncer.",
+     "piege": "verbe-particule"
+    },
+    {
+     "texte": "up",
+     "juste": false,
+     "pourquoi": "« Call up » = appeler (téléphone) ou mobiliser.",
+     "piege": "verbe-particule"
+    },
+    {
+     "texte": "away",
+     "juste": false,
+     "pourquoi": "Ne forme pas de verbe à particule courant avec ce sens.",
+     "piege": "verbe-particule"
+    },
+    {
+     "texte": "off",
+     "juste": true
+    }
+   ],
+   "pieges": [
+    "verbe-particule"
+   ]
+  },
+  {
+   "id": "ang-p-looking-for",
+   "format": "qcm",
+   "competence": "anglais-prepositions",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 1,
+   "enonce": "I'm looking ____ my keys.",
+   "explication": "look for = chercher ; look after = s'occuper de ; look up = consulter.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "at",
+     "juste": false,
+     "pourquoi": "« Look at » = regarder.",
+     "piege": "verbe-particule"
+    },
+    {
+     "texte": "up",
+     "juste": false,
+     "pourquoi": "« Look up » = chercher dans un dictionnaire.",
+     "piege": "verbe-particule"
+    },
+    {
+     "texte": "for",
+     "juste": true
+    },
+    {
+     "texte": "after",
+     "juste": false,
+     "pourquoi": "« Look after » = s'occuper de.",
+     "piege": "verbe-particule"
+    }
+   ],
+   "pieges": [
+    "verbe-particule"
+   ]
+  },
+  {
+   "id": "ang-p-turn-up-volume",
+   "format": "qcm",
+   "competence": "anglais-prepositions",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 1,
+   "enonce": "Can you turn ____ the volume? I can't hear the briefing.",
+   "explication": "turn up / down = monter / baisser ; turn on / off = allumer / éteindre.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "down",
+     "juste": false,
+     "pourquoi": "« Turn down » baisse le volume : l'inverse de ce qui est demandé.",
+     "piege": "verbe-particule"
+    },
+    {
+     "texte": "off",
+     "juste": false,
+     "pourquoi": "« Turn off » éteint complètement.",
+     "piege": "verbe-particule"
+    },
+    {
+     "texte": "over",
+     "juste": false,
+     "pourquoi": "« Turn over » = retourner.",
+     "piege": "verbe-particule"
+    },
+    {
+     "texte": "up",
+     "juste": true
+    }
+   ],
+   "pieges": [
+    "verbe-particule"
+   ]
+  },
+  {
+   "id": "ang-p-apologised-for",
+   "format": "qcm",
+   "competence": "anglais-prepositions",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 2,
+   "enonce": "He apologised ____ being late.",
+   "explication": "apologise **to** someone **for** something (+ -ing).",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "of",
+     "juste": false,
+     "pourquoi": "Préposition incorrecte après apologise.",
+     "piege": "calque-preposition"
+    },
+    {
+     "texte": "to",
+     "juste": false,
+     "pourquoi": "« Apologise to » + la personne, pas la raison.",
+     "piege": "calque-preposition"
+    },
+    {
+     "texte": "about",
+     "juste": false,
+     "pourquoi": "Préposition incorrecte après apologise.",
+     "piege": "calque-preposition"
+    },
+    {
+     "texte": "for",
+     "juste": true
+    }
+   ],
+   "pieges": [
+    "calque-preposition"
+   ]
+  },
+  {
+   "id": "ang-v-missed-train",
+   "format": "qcm",
+   "competence": "anglais-vocabulaire",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 1,
+   "enonce": "I ____ the train because I was late.",
+   "explication": "miss = rater (un train, une cible) ou regretter l'absence de quelqu'un.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "lost",
+     "juste": false,
+     "pourquoi": "« Lose » = perdre un objet ou un match ; rater un transport = miss.",
+     "piege": "faux-ami"
+    },
+    {
+     "texte": "lacked",
+     "juste": false,
+     "pourquoi": "« Lack » = manquer de quelque chose."
+    },
+    {
+     "texte": "failed",
+     "juste": false,
+     "pourquoi": "« Fail » = échouer (à un examen)."
+    },
+    {
+     "texte": "missed",
+     "juste": true
+    }
+   ],
+   "pieges": [
+    "faux-ami"
+   ]
+  },
+  {
+   "id": "ang-v-currently",
+   "format": "qcm",
+   "competence": "anglais-vocabulaire",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 2,
+   "enonce": "____, the pilots are training in Australia.",
+   "explication": "Actuellement = currently / at the moment. Actually = en fait.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "Currently",
+     "juste": true
+    },
+    {
+     "texte": "Lately",
+     "juste": false,
+     "pourquoi": "« Lately » = ces derniers temps, avec un present perfect en général."
+    },
+    {
+     "texte": "Eventually",
+     "juste": false,
+     "pourquoi": "Faux ami : eventually = finalement.",
+     "piege": "faux-ami"
+    },
+    {
+     "texte": "Actually",
+     "juste": false,
+     "pourquoi": "Faux ami : actually = en fait, en réalité.",
+     "piege": "faux-ami"
+    }
+   ],
+   "pieges": [
+    "faux-ami"
+   ]
+  },
+  {
+   "id": "ang-v-possibly",
+   "format": "qcm",
+   "competence": "anglais-vocabulaire",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 2,
+   "enonce": "« Je pourrais éventuellement venir. » → I could ____ come.",
+   "explication": "Éventuellement = possibly / perhaps. Eventually = finalement.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "actually",
+     "juste": false,
+     "pourquoi": "Faux ami : actually = en fait.",
+     "piege": "faux-ami"
+    },
+    {
+     "texte": "eventually",
+     "juste": false,
+     "pourquoi": "Faux ami : eventually = finalement, à la fin.",
+     "piege": "faux-ami"
+    },
+    {
+     "texte": "possibly",
+     "juste": true
+    },
+    {
+     "texte": "finally",
+     "juste": false,
+     "pourquoi": "Finally = enfin, finalement."
+    }
+   ],
+   "pieges": [
+    "faux-ami"
+   ]
+  },
+  {
+   "id": "ang-v-advice",
+   "format": "qcm",
+   "competence": "anglais-vocabulaire",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 1,
+   "enonce": "The instructor gave me some good ____.",
+   "explication": "Indénombrables courants : advice, information, equipment, luggage, news, research.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "advice",
+     "juste": true
+    },
+    {
+     "texte": "advices",
+     "juste": false,
+     "pourquoi": "Advice est indénombrable : jamais de -s. Un conseil = a piece of advice.",
+     "piege": "indenombrable"
+    },
+    {
+     "texte": "advertisement",
+     "juste": false,
+     "pourquoi": "Advertisement = publicité.",
+     "piege": "faux-ami"
+    },
+    {
+     "texte": "advise",
+     "juste": false,
+     "pourquoi": "« Advise » est le verbe (conseiller)."
+    }
+   ],
+   "pieges": [
+    "indenombrable",
+    "faux-ami"
+   ]
+  },
+  {
+   "id": "ang-v-bookshop",
+   "format": "qcm",
+   "competence": "anglais-vocabulaire",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 1,
+   "enonce": "« Une librairie » se dit…",
+   "explication": "librairie = bookshop (bookstore) ; bibliothèque = library.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "a bookcase",
+     "juste": false,
+     "pourquoi": "Bookcase = meuble bibliothèque."
+    },
+    {
+     "texte": "a library",
+     "juste": false,
+     "pourquoi": "Faux ami : library = bibliothèque.",
+     "piege": "faux-ami"
+    },
+    {
+     "texte": "a bookstand",
+     "juste": false,
+     "pourquoi": "Bookstand = présentoir ou lutrin."
+    },
+    {
+     "texte": "a bookshop",
+     "juste": true
+    }
+   ],
+   "pieges": [
+    "faux-ami"
+   ]
+  },
+  {
+   "id": "ang-v-sensitive",
+   "format": "qcm",
+   "competence": "anglais-vocabulaire",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 2,
+   "enonce": "« Sensible » (qui ressent fortement) se dit…",
+   "explication": "sensible (fr.) = sensitive ; sensible (angl.) = raisonnable.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "sensible",
+     "juste": false,
+     "pourquoi": "Faux ami : sensible = raisonnable, sensé.",
+     "piege": "faux-ami"
+    },
+    {
+     "texte": "sensual",
+     "juste": false,
+     "pourquoi": "Sensual = sensuel."
+    },
+    {
+     "texte": "sensitive",
+     "juste": true
+    },
+    {
+     "texte": "sentimental",
+     "juste": false,
+     "pourquoi": "Sentimental = sentimental."
+    }
+   ],
+   "pieges": [
+    "faux-ami"
+   ]
+  },
+  {
+   "id": "ang-v-attend",
+   "format": "qcm",
+   "competence": "anglais-vocabulaire",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 2,
+   "enonce": "« Assister à un meeting aérien » se dit…",
+   "explication": "assister à = attend ; assist = aider.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "to assist to an air show",
+     "juste": false,
+     "pourquoi": "Faux ami et préposition fautive.",
+     "piege": "faux-ami"
+    },
+    {
+     "texte": "to attend an air show",
+     "juste": true
+    },
+    {
+     "texte": "to attend to an air show",
+     "juste": false,
+     "pourquoi": "« Attend to » = s'occuper de ; assister à = attend, sans préposition.",
+     "piege": "calque-preposition"
+    },
+    {
+     "texte": "to assist an air show",
+     "juste": false,
+     "pourquoi": "Faux ami : assist = aider.",
+     "piege": "faux-ami"
+    }
+   ],
+   "pieges": [
+    "faux-ami",
+    "calque-preposition"
+   ]
+  },
+  {
+   "id": "ang-v-experiment",
+   "format": "qcm",
+   "competence": "anglais-vocabulaire",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 2,
+   "enonce": "« Une expérience scientifique » se dit…",
+   "explication": "experiment = essai, expérience scientifique ; experience = vécu, savoir-faire.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "an experiment",
+     "juste": true
+    },
+    {
+     "texte": "an experience",
+     "juste": false,
+     "pourquoi": "Experience = expérience vécue ou acquise, pas un essai scientifique.",
+     "piege": "faux-ami"
+    },
+    {
+     "texte": "an expertise",
+     "juste": false,
+     "pourquoi": "Expertise = compétence d'expert."
+    },
+    {
+     "texte": "an exploit",
+     "juste": false,
+     "pourquoi": "Exploit = exploit, prouesse."
+    }
+   ],
+   "pieges": [
+    "faux-ami"
+   ]
+  },
+  {
+   "id": "ang-v-check",
+   "format": "qcm",
+   "competence": "anglais-vocabulaire",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 2,
+   "enonce": "« Contrôler les papiers » (les vérifier) se dit…",
+   "explication": "contrôler (vérifier) = check ; control = maîtriser, piloter.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "to command the papers",
+     "juste": false,
+     "pourquoi": "Command = commander."
+    },
+    {
+     "texte": "to check the papers",
+     "juste": true
+    },
+    {
+     "texte": "to control the papers",
+     "juste": false,
+     "pourquoi": "Faux ami : control = maîtriser, diriger.",
+     "piege": "faux-ami"
+    },
+    {
+     "texte": "to proof the papers",
+     "juste": false,
+     "pourquoi": "Proof est surtout un nom (preuve)."
+    }
+   ],
+   "pieges": [
+    "faux-ami"
+   ]
+  },
+  {
+   "id": "ang-v-training-course",
+   "format": "qcm",
+   "competence": "anglais-vocabulaire",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 2,
+   "enonce": "« Un stage » (une formation) se dit…",
+   "explication": "stage (formation) = training course ; stage (en entreprise) = internship.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "a stadium",
+     "juste": false,
+     "pourquoi": "Stadium = stade."
+    },
+    {
+     "texte": "a stall",
+     "juste": false,
+     "pourquoi": "Stall = décrochage (aviation) ou stand de marché."
+    },
+    {
+     "texte": "a training course",
+     "juste": true
+    },
+    {
+     "texte": "a stage",
+     "juste": false,
+     "pourquoi": "Faux ami : stage = étape, ou scène de théâtre.",
+     "piege": "faux-ami"
+    }
+   ],
+   "pieges": [
+    "faux-ami"
+   ]
+  },
+  {
+   "id": "ang-v-stay",
+   "format": "qcm",
+   "competence": "anglais-vocabulaire",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 1,
+   "enonce": "« Rester » se dit…",
+   "explication": "rester = stay ; se reposer = rest.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "to restore",
+     "juste": false,
+     "pourquoi": "Restore = restaurer, rétablir."
+    },
+    {
+     "texte": "to stay",
+     "juste": true
+    },
+    {
+     "texte": "to rust",
+     "juste": false,
+     "pourquoi": "Rust = rouiller."
+    },
+    {
+     "texte": "to rest",
+     "juste": false,
+     "pourquoi": "Faux ami : rest = se reposer.",
+     "piege": "faux-ami"
+    }
+   ],
+   "pieges": [
+    "faux-ami"
+   ]
+  },
+  {
+   "id": "ang-v-wide",
+   "format": "qcm",
+   "competence": "anglais-vocabulaire",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 2,
+   "enonce": "The runway is 45 metres ____.",
+   "explication": "wide = large (largeur) ; large = grand.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "broadly",
+     "juste": false,
+     "pourquoi": "Broadly est un adverbe (globalement)."
+    },
+    {
+     "texte": "large",
+     "juste": false,
+     "pourquoi": "Faux ami : large = grand, gros. Pour la largeur, wide.",
+     "piege": "faux-ami"
+    },
+    {
+     "texte": "wide",
+     "juste": true
+    },
+    {
+     "texte": "long",
+     "juste": false,
+     "pourquoi": "Long décrit la longueur."
+    }
+   ],
+   "pieges": [
+    "faux-ami"
+   ]
+  },
+  {
+   "id": "ang-v-complete",
+   "format": "qcm",
+   "competence": "anglais-vocabulaire",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 3,
+   "enonce": "« Achever un projet » se dit…",
+   "explication": "achever = complete, finish ; achieve = atteindre (un objectif).",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "to achieve to a project",
+     "juste": false,
+     "pourquoi": "Faux ami et préposition fautive.",
+     "piege": "faux-ami"
+    },
+    {
+     "texte": "to accomplish to a project",
+     "juste": false,
+     "pourquoi": "Préposition fautive."
+    },
+    {
+     "texte": "to complete a project",
+     "juste": true
+    },
+    {
+     "texte": "to achieve a project",
+     "juste": false,
+     "pourquoi": "Faux ami : achieve = atteindre, réussir (achieve a goal).",
+     "piege": "faux-ami"
+    }
+   ],
+   "pieges": [
+    "faux-ami"
+   ]
+  },
+  {
+   "id": "ang-v-deposit",
+   "format": "qcm",
+   "competence": "anglais-vocabulaire",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 3,
+   "enonce": "« Une caution » (somme versée en garantie) se dit…",
+   "explication": "caution (garantie) = deposit ; caution (angl.) = prudence.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "a fee",
+     "juste": false,
+     "pourquoi": "Fee = frais, honoraires : la somme n'est pas rendue."
+    },
+    {
+     "texte": "a cashier",
+     "juste": false,
+     "pourquoi": "Cashier = caissier."
+    },
+    {
+     "texte": "a caution",
+     "juste": false,
+     "pourquoi": "Faux ami : caution = prudence ou avertissement.",
+     "piege": "faux-ami"
+    },
+    {
+     "texte": "a deposit",
+     "juste": true
+    }
+   ],
+   "pieges": [
+    "faux-ami"
+   ]
+  },
+  {
+   "id": "ang-v-claims",
+   "format": "qcm",
+   "competence": "anglais-vocabulaire",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 3,
+   "enonce": "« Il prétend être pilote » (il l'affirme) → He ____ to be a pilot.",
+   "explication": "prétendre (affirmer) = claim ; pretend = faire semblant.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "pretends",
+     "juste": false,
+     "pourquoi": "Faux ami : pretend = faire semblant.",
+     "piege": "faux-ami"
+    },
+    {
+     "texte": "pretexts",
+     "juste": false,
+     "pourquoi": "Pretext est un nom, pas un verbe courant."
+    },
+    {
+     "texte": "claims",
+     "juste": true
+    },
+    {
+     "texte": "intends",
+     "juste": false,
+     "pourquoi": "Intend = avoir l'intention de."
+    }
+   ],
+   "pieges": [
+    "faux-ami"
+   ]
+  },
+  {
+   "id": "ang-v-doctor",
+   "format": "qcm",
+   "competence": "anglais-vocabulaire",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 1,
+   "enonce": "« Un médecin » se dit…",
+   "explication": "médecin = doctor (ou physician) ; medicine = médicament, médecine ; a medical = une visite médicale.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "a doctor",
+     "juste": true
+    },
+    {
+     "texte": "a medical",
+     "juste": false,
+     "pourquoi": "Medical (nom) = visite médicale.",
+     "piege": "faux-ami"
+    },
+    {
+     "texte": "a doctorate",
+     "juste": false,
+     "pourquoi": "Doctorate = doctorat."
+    },
+    {
+     "texte": "a medicine",
+     "juste": false,
+     "pourquoi": "Faux ami : medicine = médicament ou médecine.",
+     "piege": "faux-ami"
+    }
+   ],
+   "pieges": [
+    "faux-ami"
+   ]
+  },
+  {
+   "id": "ang-v-apron",
+   "format": "qcm",
+   "competence": "anglais-vocabulaire",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 2,
+   "enonce": "The area of an airfield where aircraft park, load and refuel is the ____.",
+   "explication": "apron = aire de trafic (parking) ; taxiway = voie de circulation ; runway = piste.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "apron",
+     "juste": true
+    },
+    {
+     "texte": "taxiway",
+     "juste": false,
+     "pourquoi": "Taxiway = voie de circulation entre piste et parking."
+    },
+    {
+     "texte": "runway",
+     "juste": false,
+     "pourquoi": "Runway = piste, pour décoller et atterrir."
+    },
+    {
+     "texte": "airway",
+     "juste": false,
+     "pourquoi": "Airway = voie aérienne, en vol."
+    }
+   ],
+   "pieges": []
+  },
+  {
+   "id": "ang-v-taxiway",
+   "format": "qcm",
+   "competence": "anglais-vocabulaire",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 2,
+   "enonce": "To reach the runway, the pilot moves the aircraft along the ____.",
+   "explication": "Rouler au sol = to taxi ; sur le taxiway.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "apron",
+     "juste": false,
+     "pourquoi": "L'apron est l'aire de stationnement, pas la voie qui mène à la piste."
+    },
+    {
+     "texte": "taxiway",
+     "juste": true
+    },
+    {
+     "texte": "airway",
+     "juste": false,
+     "pourquoi": "Airway = voie aérienne, en vol."
+    },
+    {
+     "texte": "approach",
+     "juste": false,
+     "pourquoi": "Approach = phase d'approche avant l'atterrissage."
+    }
+   ],
+   "pieges": []
+  },
+  {
+   "id": "ang-v-divert",
+   "format": "qcm",
+   "competence": "anglais-vocabulaire",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 2,
+   "enonce": "To « divert » means to ____.",
+   "explication": "divert = se dérouter vers un autre terrain ; go around = remettre les gaz ; divertir = entertain.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "abort a landing and climb again",
+     "juste": false,
+     "pourquoi": "C'est « go around » (remise de gaz).",
+     "piege": "faux-ami"
+    },
+    {
+     "texte": "entertain the passengers",
+     "juste": false,
+     "pourquoi": "Calque de « divertir ».",
+     "piege": "faux-ami"
+    },
+    {
+     "texte": "cancel the flight",
+     "juste": false,
+     "pourquoi": "Annuler = cancel."
+    },
+    {
+     "texte": "fly to an airport other than the planned destination",
+     "juste": true
+    }
+   ],
+   "pieges": [
+    "faux-ami"
+   ]
+  },
+  {
+   "id": "ang-v-development",
+   "format": "qcm",
+   "competence": "anglais-vocabulaire",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 2,
+   "enonce": "The ____ of the new aircraft took ten years.",
+   "explication": "Verbe → nom : develop → development, fly → flight, fail → failure.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "development",
+     "juste": true
+    },
+    {
+     "texte": "developed",
+     "juste": false,
+     "pourquoi": "Participe passé : pas un nom.",
+     "piege": "formation-mots"
+    },
+    {
+     "texte": "developing",
+     "juste": false,
+     "pourquoi": "Après « The … of », il faut un nom, de préférence en -ment.",
+     "piege": "formation-mots"
+    },
+    {
+     "texte": "develop",
+     "juste": false,
+     "pourquoi": "Verbe : pas un nom.",
+     "piege": "formation-mots"
+    }
+   ],
+   "pieges": [
+    "formation-mots"
+   ]
+  },
+  {
+   "id": "ang-v-careful",
+   "format": "qcm",
+   "competence": "anglais-vocabulaire",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 1,
+   "enonce": "She is a very ____ pilot: she has never had an accident.",
+   "explication": "careful = prudent, soigneux ; careless = négligent ; carefully = prudemment.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "carefully",
+     "juste": false,
+     "pourquoi": "Adverbe : on ne l'emploie pas devant un nom.",
+     "piege": "formation-mots"
+    },
+    {
+     "texte": "careful",
+     "juste": true
+    },
+    {
+     "texte": "caring",
+     "juste": false,
+     "pourquoi": "Caring = attentionné envers les autres."
+    },
+    {
+     "texte": "careless",
+     "juste": false,
+     "pourquoi": "Careless = négligent : le contraire du sens voulu."
+    }
+   ],
+   "pieges": [
+    "formation-mots"
+   ]
+  },
+  {
+   "id": "ang-e-since-three-years",
+   "format": "erreur",
+   "competence": "anglais-temps",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 2,
+   "enonce": "Touche le segment fautif.",
+   "segments": [
+    "She",
+    "has been working",
+    "here",
+    "since three years."
+   ],
+   "fautif": 3,
+   "correction": "for three years.",
+   "explication": "Durée → for ; point de départ → since.",
+   "tempsCible": 20,
+   "pieges": [
+    "for-since"
+   ]
+  },
+  {
+   "id": "ang-e-would-have-known",
+   "format": "erreur",
+   "competence": "anglais-temps",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 3,
+   "enonce": "Touche le segment fautif.",
+   "segments": [
+    "If I",
+    "would have known,",
+    "I",
+    "would have told you."
+   ],
+   "fautif": 1,
+   "correction": "had known,",
+   "explication": "Jamais de would dans la partie en if : If I had known, I would have told you.",
+   "tempsCible": 20,
+   "pieges": [
+    "futur-apres-if"
+   ]
+  },
+  {
+   "id": "ang-e-information-were",
+   "format": "erreur",
+   "competence": "anglais-structures",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 2,
+   "enonce": "Touche le segment fautif.",
+   "segments": [
+    "The information",
+    "you gave me",
+    "were",
+    "very useful."
+   ],
+   "fautif": 2,
+   "correction": "was",
+   "explication": "Information est indénombrable : verbe au singulier.",
+   "tempsCible": 20,
+   "pieges": [
+    "indenombrable"
+   ]
+  },
+  {
+   "id": "ang-e-doesnt-likes",
+   "format": "erreur",
+   "competence": "anglais-structures",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 1,
+   "enonce": "Touche le segment fautif.",
+   "segments": [
+    "He",
+    "doesn't",
+    "likes",
+    "flying at night."
+   ],
+   "fautif": 2,
+   "correction": "like",
+   "explication": "Après does / doesn't, le verbe reste à la base verbale : le -s est déjà porté par does.",
+   "tempsCible": 20,
+   "pieges": [
+    "accord-3e-personne"
+   ]
+  },
+  {
+   "id": "ang-e-discussed-about",
+   "format": "erreur",
+   "competence": "anglais-prepositions",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 2,
+   "enonce": "Touche le segment fautif.",
+   "segments": [
+    "We",
+    "discussed about",
+    "the plan",
+    "during the briefing."
+   ],
+   "fautif": 1,
+   "correction": "discussed",
+   "explication": "Discuss est transitif direct : discuss something, sans about.",
+   "tempsCible": 20,
+   "pieges": [
+    "calque-preposition"
+   ]
+  },
+  {
+   "id": "ang-e-explained-us",
+   "format": "erreur",
+   "competence": "anglais-structures",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 3,
+   "enonce": "Touche le segment fautif.",
+   "segments": [
+    "The pilot",
+    "explained us",
+    "the procedure",
+    "in detail."
+   ],
+   "fautif": 1,
+   "correction": "explained the procedure to us",
+   "explication": "Explain ne prend pas la personne en complément direct : explain something to someone.",
+   "tempsCible": 20,
+   "pieges": [
+    "calque-preposition"
+   ]
+  },
+  {
+   "id": "ang-e-am-agree",
+   "format": "erreur",
+   "competence": "anglais-structures",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 1,
+   "enonce": "Touche le segment fautif.",
+   "segments": [
+    "I",
+    "am agree",
+    "with",
+    "your analysis."
+   ],
+   "fautif": 1,
+   "correction": "agree",
+   "explication": "Agree est un verbe : I agree, pas I am agree (calque de « je suis d'accord »).",
+   "tempsCible": 20,
+   "pieges": [
+    "calque-preposition"
+   ]
+  },
+  {
+   "id": "ang-l-flying-school-email",
+   "format": "lecture",
+   "competence": "anglais-lecture",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 1,
+   "enonce": "Read the email (fictional) and answer.",
+   "texte": "Dear Antoine,\nThank you for your interest in our flying club. Introductory flights take place every Saturday morning, weather permitting. Each flight lasts about forty minutes, including a short briefing on the ground. You do not need any previous experience, but you must bring a photo ID. If the weather is poor, we will contact you by text message the evening before and offer another date.\nBest regards,\nKate, Club Secretary",
+   "questions": [
+    {
+     "format": "qcm",
+     "enonce": "When do introductory flights take place?",
+     "choix": [
+      {
+       "texte": "On Saturday mornings, if the weather is good",
+       "juste": true
+      },
+      {
+       "texte": "On Saturday evenings",
+       "juste": false,
+       "pourquoi": "The evening is when they send a text if the weather is poor."
+      },
+      {
+       "texte": "Every morning",
+       "juste": false,
+       "pourquoi": "The text says « every Saturday morning »."
+      }
+     ],
+     "explication": "« Every Saturday morning, weather permitting »."
+    },
+    {
+     "format": "qcm",
+     "enonce": "What must Antoine bring?",
+     "choix": [
+      {
+       "texte": "A photo ID",
+       "juste": true
+      },
+      {
+       "texte": "A text message",
+       "juste": false,
+       "pourquoi": "The club sends the text message, not Antoine."
+      },
+      {
+       "texte": "A pilot licence",
+       "juste": false,
+       "pourquoi": "« You do not need any previous experience »."
+      }
+     ],
+     "explication": "« You must bring a photo ID »."
+    },
+    {
+     "format": "vrai-faux",
+     "enonce": "The forty minutes include a briefing.",
+     "reponse": true,
+     "explication": "« About forty minutes, including a short briefing on the ground »."
+    },
+    {
+     "format": "vrai-faux",
+     "enonce": "If the weather is poor, the flight is simply cancelled with no other option.",
+     "reponse": false,
+     "explication": "They « offer another date »."
+    }
+   ],
+   "explication": "Lis d'abord les questions, puis cherche dans le texte les mots qui y répondent. Une réponse doit être prouvée par une phrase du texte.",
+   "tempsCible": 90,
+   "pieges": []
+  },
+  {
+   "id": "ang-l-runway-notice",
+   "format": "lecture",
+   "competence": "anglais-lecture",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 2,
+   "enonce": "Read the notice (fictional) and answer.",
+   "texte": "NOTICE TO ALL CREWS\nFrom Monday 3 to Friday 7 March, the main runway will be closed between 0800 and 1600 local time for resurfacing work. During these hours, all departures and arrivals will use the secondary runway, which is shorter. Heavy transport aircraft must therefore plan their operations outside the closure period. Crews are reminded to check the latest information before every flight, as the schedule may change if the work is delayed by rain.",
+   "questions": [
+    {
+     "format": "qcm",
+     "enonce": "Why is the main runway closed?",
+     "choix": [
+      {
+       "texte": "Because heavy aircraft damaged it",
+       "juste": false,
+       "pourquoi": "The text gives no cause other than resurfacing."
+      },
+      {
+       "texte": "Because its surface is being repaired",
+       "juste": true
+      },
+      {
+       "texte": "Because of heavy rain",
+       "juste": false,
+       "pourquoi": "Rain could only delay the work."
+      }
+     ],
+     "explication": "« Closed … for resurfacing work »."
+    },
+    {
+     "format": "qcm",
+     "enonce": "What should heavy transport aircraft do?",
+     "choix": [
+      {
+       "texte": "Use the secondary runway",
+       "juste": false,
+       "pourquoi": "It is shorter, so heavy aircraft must avoid the closure period."
+      },
+      {
+       "texte": "Cancel all flights that week",
+       "juste": false,
+       "pourquoi": "They must plan outside the closure period, not cancel."
+      },
+      {
+       "texte": "Operate before 0800 or after 1600",
+       "juste": true
+      }
+     ],
+     "explication": "« Must plan their operations outside the closure period »."
+    },
+    {
+     "format": "qcm",
+     "enonce": "What may change the schedule?",
+     "choix": [
+      {
+       "texte": "A heavy aircraft",
+       "juste": false,
+       "pourquoi": "Not mentioned as a cause of change."
+      },
+      {
+       "texte": "Rain delaying the work",
+       "juste": true
+      },
+      {
+       "texte": "The crews' requests",
+       "juste": false,
+       "pourquoi": "Not mentioned."
+      }
+     ],
+     "explication": "« If the work is delayed by rain »."
+    },
+    {
+     "format": "vrai-faux",
+     "enonce": "The main runway is closed all day.",
+     "reponse": false,
+     "explication": "Only « between 0800 and 1600 »."
+    }
+   ],
+   "explication": "Lis d'abord les questions, puis cherche dans le texte les mots qui y répondent. Une réponse doit être prouvée par une phrase du texte.",
+   "tempsCible": 110,
+   "pieges": []
+  },
+  {
+   "id": "ang-l-first-solo",
+   "format": "lecture",
+   "competence": "anglais-lecture",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 3,
+   "enonce": "Read the story (fictional) and answer.",
+   "texte": "Léa had imagined her first solo flight for months, yet when the instructor finally stepped out of the aircraft, she felt surprisingly calm. The checklist, which she had repeated so many times, gave her something to hold on to. Only after landing, while taxiing back to the apron, did her hands begin to shake. She later admitted that the hardest part had not been the flight itself but the long wait for the weather to clear that morning.",
+   "questions": [
+    {
+     "format": "qcm",
+     "enonce": "How did Léa feel when the instructor left the aircraft?",
+     "choix": [
+      {
+       "texte": "Very nervous",
+       "juste": false,
+       "pourquoi": "« She felt surprisingly calm »."
+      },
+      {
+       "texte": "Angry",
+       "juste": false,
+       "pourquoi": "Nothing in the text suggests anger."
+      },
+      {
+       "texte": "Calmer than she expected",
+       "juste": true
+      }
+     ],
+     "explication": "« Surprisingly calm » = plus calme que prévu."
+    },
+    {
+     "format": "qcm",
+     "enonce": "When did her hands start shaking?",
+     "choix": [
+      {
+       "texte": "Before take-off",
+       "juste": false,
+       "pourquoi": "« Only after landing … did her hands begin to shake »."
+      },
+      {
+       "texte": "After she had landed",
+       "juste": true
+      },
+      {
+       "texte": "During the checklist",
+       "juste": false,
+       "pourquoi": "The checklist helped her stay calm."
+      }
+     ],
+     "explication": "Inversion « Only after … did » : seulement après l'atterrissage."
+    },
+    {
+     "format": "qcm",
+     "enonce": "What was the hardest part for her?",
+     "choix": [
+      {
+       "texte": "Repeating the checklist",
+       "juste": false,
+       "pourquoi": "The checklist helped her."
+      },
+      {
+       "texte": "Landing the aircraft",
+       "juste": false,
+       "pourquoi": "She says the flight itself was not the hardest part."
+      },
+      {
+       "texte": "Waiting for the weather to improve",
+       "juste": true
+      }
+     ],
+     "explication": "« The long wait for the weather to clear »."
+    },
+    {
+     "format": "vrai-faux",
+     "enonce": "The checklist helped Léa stay calm.",
+     "reponse": true,
+     "explication": "« Gave her something to hold on to »."
+    },
+    {
+     "format": "vrai-faux",
+     "enonce": "Léa had not thought about her first solo before that day.",
+     "reponse": false,
+     "explication": "« She had imagined her first solo flight for months »."
+    }
+   ],
+   "explication": "Lis d'abord les questions, puis cherche dans le texte les mots qui y répondent. Une réponse doit être prouvée par une phrase du texte.",
+   "tempsCible": 140,
+   "pieges": []
+  }
+ ]
+}

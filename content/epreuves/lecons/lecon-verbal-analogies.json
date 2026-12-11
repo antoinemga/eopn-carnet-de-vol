@@ -1,0 +1,105 @@
+{
+ "contenu": "eopn-contenu/1",
+ "id": "lecon-verbal-analogies",
+ "titre": "Analogies : nommer la relation avant de chercher",
+ "domaine": "raisonnement",
+ "eopn": [
+  "EOPN-001"
+ ],
+ "niveau": 1,
+ "dureeMin": 5,
+ "objectifs": [
+  "Résoudre une analogie en nommant d'abord la relation",
+  "Reconnaître les 5 relations les plus fréquentes"
+ ],
+ "prerequis": [],
+ "etapes": [
+  {
+   "type": "predis",
+   "question": "Minute est à heure ce que mois est à… ?",
+   "choix": [
+    "jour",
+    "année",
+    "calendrier"
+   ],
+   "revelation": "**Année.** La relation est « petite unité → unité qui la contient ». Le piège « jour » inverse le sens de la relation."
+  },
+  {
+   "type": "comparaison",
+   "titre": "Les relations les plus fréquentes",
+   "colonnes": [
+    "Relation",
+    "Exemple"
+   ],
+   "lignes": [
+    {
+     "libelle": "Partie → tout",
+     "cellules": [
+      "page → livre",
+      "maillon → chaîne"
+     ]
+    },
+    {
+     "libelle": "Agent → outil",
+     "cellules": [
+      "chirurgien → scalpel",
+      "mécanicien → clé"
+     ]
+    },
+    {
+     "libelle": "Instrument → mesure",
+     "cellules": [
+      "altimètre → altitude",
+      "boussole → direction"
+     ]
+    },
+    {
+     "libelle": "Contraire",
+     "cellules": [
+      "décoller → atterrir",
+      "monter → descendre"
+     ]
+    },
+    {
+     "libelle": "Début → résultat",
+     "cellules": [
+      "étincelle → incendie",
+      "graine → plante"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "piege",
+   "texte": "Un leurre est souvent **lié** au mot, mais par une autre relation (le lieu, une partie, un synonyme). Nomme la relation en mots avant de regarder les choix."
+  },
+  {
+   "type": "check",
+   "item": "verb-a-minute-mois"
+  },
+  {
+   "type": "check",
+   "item": "verb-a-altimetre-thermometre"
+  },
+  {
+   "type": "check",
+   "item": "verb-a-chirurgien-mecanicien"
+  },
+  {
+   "type": "resume",
+   "points": [
+    "Dis la relation en une phrase avant de lire les choix.",
+    "Garde le sens de la relation (petit → grand).",
+    "Un choix « lié » au mot n'est pas forcément le bon."
+   ]
+  }
+ ],
+ "competences": [
+  "verbal-analogies"
+ ],
+ "verifie": {
+  "date": "2026-12-11",
+  "par": "fil Épreuves",
+  "pointsOuverts": []
+ }
+}
