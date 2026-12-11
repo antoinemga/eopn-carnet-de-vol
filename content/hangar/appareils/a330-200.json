@@ -1,0 +1,222 @@
+{
+ "contenu": "eopn-contenu/1",
+ "id": "a330-200",
+ "nom": "Airbus A330-200 (transport gouvernemental)",
+ "nomCourt": "A330 gouvernemental",
+ "famille": "liaison",
+ "constructeur": "Airbus",
+ "pays": "Europe",
+ "enService": true,
+ "service": {
+  "depuis": {
+   "valeur": null,
+   "precision": "exacte",
+   "statut": "incertain",
+   "sources": [],
+   "note": "Date de mise en service non trouvée dans les sources consultées (photo de 2010)."
+  },
+  "effectif": {
+   "valeur": null,
+   "precision": "exacte",
+   "statut": "incertain",
+   "sources": [],
+   "note": "Compté parmi les 7 avions gouvernementaux au 31/12/2025 (Chiffres clés). La synthèse 2025 cite aussi des A330 « ATS » de transport, dont un en cours de transformation en MRTT en 2025 ; son tableau est illisible sur le nombre."
+  },
+  "unites": [
+   "et-60"
+  ],
+  "remarques": "Escadron de transport 60, base aérienne 107 de Villacoublay (synthèse 2025)."
+ },
+ "resume": "L'avion long-courrier des voyages officiels, aux couleurs de la République française. C'est un avion de ligne A330-200, de la même famille que le Phénix ravitailleur.",
+ "roles": [
+  "Transport des hautes autorités",
+  "Voyages officiels long-courriers"
+ ],
+ "specs": {
+  "longueur": {
+   "valeur": 58.82,
+   "precision": "exacte",
+   "statut": "constructeur",
+   "sources": [
+    "hg-airbus-a330-200"
+   ],
+   "unite": "m",
+   "note": "Chiffres Airbus de la version actuelle de l'A330-200.",
+   "libelle": "Longueur"
+  },
+  "envergure": {
+   "valeur": 60.3,
+   "precision": "exacte",
+   "statut": "constructeur",
+   "sources": [
+    "hg-airbus-a330-200"
+   ],
+   "unite": "m",
+   "libelle": "Envergure"
+  },
+  "hauteur": {
+   "valeur": 17.39,
+   "precision": "exacte",
+   "statut": "constructeur",
+   "sources": [
+    "hg-airbus-a330-200"
+   ],
+   "unite": "m",
+   "libelle": "Hauteur"
+  },
+  "masseMax": {
+   "valeur": 251,
+   "precision": "exacte",
+   "statut": "constructeur",
+   "sources": [
+    "hg-airbus-a330-200"
+   ],
+   "unite": "t",
+   "note": "Version actuelle ; l'avion français, plus ancien, peut avoir une masse maximale différente.",
+   "libelle": "Masse maximale au décollage"
+  },
+  "distanceFranchissable": {
+   "valeur": 15094,
+   "precision": "exacte",
+   "statut": "constructeur",
+   "sources": [
+    "hg-airbus-a330-200"
+   ],
+   "unite": "km",
+   "libelle": "Distance franchissable"
+  },
+  "carburantInterne": {
+   "valeur": 139090,
+   "precision": "exacte",
+   "statut": "constructeur",
+   "sources": [
+    "hg-airbus-a330-200"
+   ],
+   "unite": "L",
+   "libelle": "Carburant"
+  },
+  "passagers": {
+   "valeur": 260,
+   "precision": "jusqua",
+   "statut": "constructeur",
+   "sources": [
+    "hg-airbus-a330-200"
+   ],
+   "unite": "personnes",
+   "note": "220 à 260 en configuration type, 406 au maximum ; la version gouvernementale est aménagée autrement.",
+   "libelle": "Sièges (version standard)"
+  }
+ },
+ "sections": [
+  {
+   "titre": "L'avion des voyages officiels",
+   "blocs": [
+    {
+     "texte": "L'escadron de transport 60 de Villacoublay met en œuvre l'A330 pour les voyages des hautes autorités, avec les Falcon et le Super Puma (synthèse 2025).",
+     "termes": [],
+     "sources": [
+      "hg-aae-chiffres-2025"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Un cousin du Phénix",
+   "blocs": [
+    {
+     "texte": "Le Phénix ravitailleur est un A330 MRTT. En 2025, un A330-200 « ATS » de transport de l'armée de l'Air et de l'Espace était en cours de transformation en MRTT (synthèse 2025).",
+     "termes": [
+      "mrtt"
+     ],
+     "sources": [
+      "hg-aae-chiffres-2025"
+     ]
+    }
+   ]
+  }
+ ],
+ "differences": [
+  {
+   "avec": "a330-mrtt-phenix",
+   "sujet": "Même avion, autre mission",
+   "ici": "Transport de passagers.",
+   "laBas": "Nacelles et perche de ravitaillement ajoutées.",
+   "pourquoi": "L'A330 MRTT est un A330-200 transformé en ravitailleur.",
+   "sources": [
+    "hg-aae-chiffres-2025",
+    "hg-sirpa-phenix-2018"
+   ]
+  }
+ ],
+ "reperes": [
+  {
+   "id": "reacteur",
+   "nom": "Réacteur",
+   "x": 0.65,
+   "y": 0.82,
+   "court": "Biréacteur.",
+   "explication": "Un des deux réacteurs sous les ailes.",
+   "termes": [],
+   "sources": [
+    "hg-airbus-a330-200"
+   ]
+  },
+  {
+   "id": "cockpit",
+   "nom": "Poste de pilotage",
+   "x": 0.96,
+   "y": 0.66,
+   "court": "Avion de ligne.",
+   "explication": "Poste de pilotage d'avion de ligne A330.",
+   "termes": [],
+   "sources": [
+    "hg-airbus-a330-200"
+   ]
+  },
+  {
+   "id": "derive",
+   "nom": "Dérive",
+   "x": 0.12,
+   "y": 0.3,
+   "court": "Aux couleurs nationales.",
+   "explication": "Dérive peinte aux couleurs bleu, blanc, rouge, avec l'inscription « République française » sur le fuselage.",
+   "termes": [],
+   "sources": [
+    "hg-airbus-a330-200"
+   ]
+  },
+  {
+   "id": "train",
+   "nom": "Train principal",
+   "x": 0.52,
+   "y": 0.93,
+   "court": "Sous l’aile.",
+   "explication": "Train principal à boggies sous l'emplanture des ailes.",
+   "termes": [],
+   "sources": [
+    "hg-airbus-a330-200"
+   ]
+  }
+ ],
+ "anecdotes": [],
+ "photo": {
+  "fichier": "assets/appareils/a330-200.webp",
+  "alt": "Airbus A330-200 blanc aux couleurs de la République française au roulage, vu de profil, nez à droite, détouré.",
+  "legende": "A330-200 n° de série 240 de l'armée de l'Air à Lisbonne, novembre 2010. Détourage pour l'appli.",
+  "auteur": "Pedro Aragão",
+  "licence": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Airbus_A330-223,_France_-_Air_Force_JP7019568.jpg",
+  "largeur": 1262,
+  "hauteur": 379
+ },
+ "photos": [],
+ "verifie": {
+  "date": "2026-12-11",
+  "par": "fil Hangar",
+  "pointsOuverts": [
+   "Aucune fiche officielle trouvée : nombre d'A330 gouvernementaux et « ATS », date de mise en service et aménagement à sourcer.",
+   "Chiffres Airbus de la version actuelle, pas forcément ceux de l'avion français.",
+   "Repères placés à la main : à contrôler visuellement."
+  ]
+ }
+}

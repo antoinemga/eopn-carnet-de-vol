@@ -1,0 +1,350 @@
+{
+ "contenu": "eopn-contenu/1",
+ "id": "mq-9-reaper",
+ "nom": "General Atomics MQ-9A Reaper",
+ "nomCourt": "Reaper",
+ "famille": "drone",
+ "constructeur": "General Atomics Aeronautical Systems",
+ "pays": "États-Unis",
+ "enService": true,
+ "service": {
+  "depuis": {
+   "valeur": 2013,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-reaper-2019"
+   ],
+   "note": "Premiers systèmes livrés en décembre 2013."
+  },
+  "effectif": {
+   "valeur": 12,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-chiffres-cles-2026",
+    "hg-aae-chiffres-2025"
+   ],
+   "unite": "unités",
+   "date": "2025-12-31",
+   "note": "5 Reaper Block 5 livrés en 2025, flotte qui « reste à 12 » (synthèse 2025) ; les 6 Block 1 ont été retirés (source secondaire)."
+  },
+  "unites": [
+   "ed-1-33-belfort"
+  ],
+  "remarques": "33e escadre de surveillance, de reconnaissance et d'attaque, base aérienne 709 de Cognac : escadrons de drones 1/33 Belfort, 2/33 Savoie et 3/33 Moselle (synthèse 2025). Vols dans l'espace aérien français autorisés en décembre 2024 (source secondaire)."
+ },
+ "resume": "Le drone armé de l'armée de l'Air et de l'Espace : un drone MALE de 20 m d'envergure, piloté depuis le sol par un équipage de quatre. Il observe pendant plus de 24 heures, de jour comme de nuit, et peut frapper avec des bombes guidées.",
+ "roles": [
+  "Renseignement",
+  "Appui aérien rapproché",
+  "Interdiction aérienne",
+  "Récupération de personnel",
+  "Commandement sur zone"
+ ],
+ "specs": {
+  "envergure": {
+   "valeur": 20.1,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-reaper-2019"
+   ],
+   "unite": "m",
+   "libelle": "Envergure"
+  },
+  "longueur": {
+   "valeur": 11,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-reaper-2019",
+    "hg-minarm-reaper-lpm"
+   ],
+   "unite": "m",
+   "libelle": "Longueur"
+  },
+  "hauteur": {
+   "valeur": 3.8,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-reaper-2019",
+    "hg-minarm-reaper-lpm"
+   ],
+   "unite": "m",
+   "libelle": "Hauteur"
+  },
+  "masseMax": {
+   "valeur": 4760,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-reaper-2019"
+   ],
+   "unite": "kg",
+   "libelle": "Masse maximale"
+  },
+  "carburant": {
+   "valeur": 1700,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-reaper-2019"
+   ],
+   "unite": "kg",
+   "libelle": "Carburant"
+  },
+  "moteurs": {
+   "valeur": 1,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-reaper-2019"
+   ],
+   "unite": "unités",
+   "note": "Un turbopropulseur.",
+   "libelle": "Nombre de moteurs"
+  },
+  "puissanceUnitaire": {
+   "valeur": "900 cv",
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-reaper-2019"
+   ],
+   "libelle": "Puissance"
+  },
+  "vitesseMax": {
+   "valeur": 480,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-minarm-reaper-lpm"
+   ],
+   "unite": "km/h",
+   "libelle": "Vitesse maximale"
+  },
+  "vitesseCroisiere": {
+   "valeur": 335,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-reaper-2019"
+   ],
+   "unite": "km/h",
+   "note": "180 kt.",
+   "libelle": "Vitesse de croisière"
+  },
+  "plafond": {
+   "valeur": 45000,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-reaper-2019"
+   ],
+   "unite": "ft",
+   "note": "Altitude de travail : 25 000 ft. La fiche LPM indique 40 000 ft.",
+   "libelle": "Plafond"
+  },
+  "endurance": {
+   "valeur": 24,
+   "precision": "plus-de",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-reaper-2019",
+    "hg-minarm-reaper-lpm"
+   ],
+   "unite": "h",
+   "note": "Version Block 1. Le Block 5 « à allonge étendue » atteint 30 h selon une source secondaire.",
+   "libelle": "Endurance"
+  },
+  "distanceFranchissable": {
+   "valeur": 2500,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-reaper-2019"
+   ],
+   "unite": "km",
+   "note": "La fiche LPM donne 1 850 km.",
+   "libelle": "Distance franchissable"
+  },
+  "equipage": {
+   "valeur": 4,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-reaper-2019",
+    "hg-minarm-reaper-lpm"
+   ],
+   "unite": "personnes",
+   "libelle": "Équipage (au sol)"
+  }
+ },
+ "sections": [
+  {
+   "titre": "Un drone, quatre aviateurs",
+   "blocs": [
+    {
+     "texte": "Le Reaper est un [[drone-male|drone MALE]]. Son équipage de quatre travaille au sol, dans deux « cockpits » : un cockpit de conduite (pilote et opérateur capteurs) et un cockpit renseignement (coordinateur tactique et opérateur image).",
+     "termes": [
+      "drone-male"
+     ],
+     "sources": [
+      "hg-sirpa-reaper-2019",
+      "hg-minarm-reaper-lpm"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Voir sans être vu",
+   "blocs": [
+    {
+     "texte": "Sous le nez, une [[boule-optronique|boule optronique]] avec caméras de jour et infrarouges et un désignateur laser pour guider les armes. Un [[radar-sar-gmti|radar SAR-GMTI]] donne des images du sol à travers les nuages et détecte les véhicules en mouvement. Les images partent en temps réel vers les centres de commandement.",
+     "termes": [
+      "boule-optronique",
+      "radar-sar-gmti"
+     ],
+     "sources": [
+      "hg-sirpa-reaper-2019",
+      "hg-minarm-reaper-lpm"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Armé",
+   "blocs": [
+    {
+     "texte": "La LPM 2019-2025 lui a donné une capacité de frappe : il emporte des bombes guidées laser GBU-12 de 250 kg. En 2019, le ministère annonçait pour le Block 5 la GBU-12, la GBU-49 (guidage laser et GPS) et le missile Hellfire.",
+     "termes": [
+      "bombe-guidee"
+     ],
+     "sources": [
+      "hg-minarm-reaper-lpm",
+      "hg-sirpa-reaper-2019"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "En opérations",
+   "blocs": [
+    {
+     "texte": "Plus de 1 400 missions en 2018, surtout au Sahel depuis Niamey. À 2 500 km de Niamey, il pouvait encore surveiller environ cinq heures sur zone. Il a aussi protégé le 14 juillet 2018 et la foule des Champs-Élysées après la finale de la Coupe du monde. Il se démonte et voyage en A400M ou en C-130.",
+     "termes": [],
+     "sources": [
+      "hg-sirpa-reaper-2019",
+      "hg-minarm-reaper-lpm"
+     ]
+    }
+   ]
+  }
+ ],
+ "differences": [
+  {
+   "avec": "alsr-vador",
+   "sujet": "Drone ou avion piloté",
+   "ici": "Pilotage depuis le sol, plus de 24 h de vol, armé.",
+   "laBas": "Équipage à bord, avion léger discret, non armé.",
+   "pourquoi": "Les deux font du renseignement depuis Cognac ; le Vador emporte ses spécialistes à bord.",
+   "sources": [
+    "hg-sirpa-reaper-2019",
+    "hg-minarm-alsr-lpm",
+    "hg-scramble-perigord-2023"
+   ]
+  }
+ ],
+ "reperes": [
+  {
+   "id": "boule",
+   "nom": "Boule optronique",
+   "x": 0.57,
+   "y": 0.58,
+   "court": "Caméras jour et infrarouge, laser.",
+   "explication": "La [[boule-optronique|boule optronique]] tourne pour garder la cible dans l'image ; son désignateur laser guide les bombes.",
+   "termes": [
+    "boule-optronique"
+   ],
+   "sources": [
+    "hg-sirpa-reaper-2019",
+    "hg-minarm-reaper-lpm"
+   ]
+  },
+  {
+   "id": "armement",
+   "nom": "Armement sous l’aile",
+   "x": 0.29,
+   "y": 0.7,
+   "court": "Ici, un drone américain armé.",
+   "explication": "Sur cette photo de l'US Air Force, des missiles sont accrochés sous l'aile. Les Reaper français emportent des bombes guidées laser GBU-12.",
+   "termes": [
+    "bombe-guidee"
+   ],
+   "sources": [
+    "hg-minarm-reaper-lpm"
+   ]
+  },
+  {
+   "id": "aile",
+   "nom": "Aile",
+   "x": 0.85,
+   "y": 0.22,
+   "court": "20 m d’envergure.",
+   "explication": "Une aile longue et fine de 20 m d'envergure, pour un drone de 11 m de long.",
+   "termes": [
+    "drone-male"
+   ],
+   "sources": [
+    "hg-sirpa-reaper-2019"
+   ]
+  },
+  {
+   "id": "queue",
+   "nom": "Empennage en V",
+   "x": 0.47,
+   "y": 0.12,
+   "court": "En V vers le haut.",
+   "explication": "Empennage en V, à l'arrière du drone.",
+   "termes": [],
+   "sources": [
+    "hg-sirpa-reaper-2019"
+   ]
+  },
+  {
+   "id": "train",
+   "nom": "Train d’atterrissage",
+   "x": 0.56,
+   "y": 0.9,
+   "court": "Le drone décolle d’une piste.",
+   "explication": "Le Reaper décolle et atterrit sur une piste, comme un avion.",
+   "termes": [],
+   "sources": [
+    "hg-sirpa-reaper-2019"
+   ]
+  }
+ ],
+ "anecdotes": [],
+ "photo": {
+  "fichier": "assets/appareils/mq-9-reaper.webp",
+  "alt": "Drone MQ-9 Reaper de l'US Air Force en vol, train sorti, vu de trois quarts avant, détouré.",
+  "legende": "MQ-9 Reaper de l'US Air Force en approche, Afghanistan, décembre 2007 : même modèle que les Reaper français, mais aucune photo libre d'un Reaper français n'a été trouvée. Détourage pour l'appli.",
+  "auteur": "Staff Sgt. Brian Ferguson, US Air Force",
+  "licence": "Domaine public (armée américaine)",
+  "url": "https://commons.wikimedia.org/wiki/File:MQ-9_Reaper_in_flight_(2007).jpg",
+  "largeur": 1280,
+  "hauteur": 488
+ },
+ "photos": [],
+ "verifie": {
+  "date": "2026-12-11",
+  "par": "fil Hangar",
+  "pointsOuverts": [
+   "Photo d'un Reaper américain : aucune photo libre d'un Reaper français trouvée.",
+   "Caractéristiques du Block 1 (fiche 2019) ; celles du Block 5 français restent à sourcer officiellement.",
+   "Repères placés à la main : à contrôler visuellement."
+  ]
+ }
+}

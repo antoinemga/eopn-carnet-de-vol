@@ -1,0 +1,265 @@
+{
+ "contenu": "eopn-contenu/1",
+ "id": "dhc-6-twin-otter",
+ "nom": "de Havilland Canada DHC-6-300 Twin Otter",
+ "nomCourt": "Twin Otter",
+ "famille": "liaison",
+ "constructeur": "de Havilland Canada",
+ "pays": "Canada",
+ "enService": true,
+ "service": {
+  "depuis": {
+   "valeur": null,
+   "precision": "exacte",
+   "statut": "incertain",
+   "sources": [],
+   "note": "Date d'entrée en service dans l'armée de l'Air non trouvée dans les sources consultées."
+  },
+  "effectif": {
+   "valeur": 5,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-chiffres-2025"
+   ],
+   "unite": "unités",
+   "date": "2025-01-01",
+   "note": "TBM 700 et Twin Otter comptés ensemble au 31/12/2025 : 21 (Chiffres clés de la Défense 2026)."
+  },
+  "unites": [
+   "et-3-61-poitou"
+  ],
+  "remarques": "Escadron de transport 3/61 Poitou, base aérienne 123 d'Orléans-Bricy, avec des A400M et des C-130H (synthèse 2025)."
+ },
+ "resume": "Un petit bimoteur utilitaire canadien à aile haute et train fixe, robuste et simple. L'armée de l'Air et de l'Espace en avait 5 début 2025, à l'escadron 3/61 Poitou d'Orléans.",
+ "roles": [
+  "Transport léger",
+  "Liaison"
+ ],
+ "specs": {
+  "longueur": {
+   "valeur": 15.77,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-wiki-dhc6-en"
+   ],
+   "unite": "m",
+   "libelle": "Longueur"
+  },
+  "envergure": {
+   "valeur": 19.81,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-wiki-dhc6-en"
+   ],
+   "unite": "m",
+   "libelle": "Envergure"
+  },
+  "hauteur": {
+   "valeur": 5.94,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-wiki-dhc6-en"
+   ],
+   "unite": "m",
+   "note": "Valeur donnée pour la série 100.",
+   "libelle": "Hauteur"
+  },
+  "masseVide": {
+   "valeur": 3363,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-wiki-dhc6-en"
+   ],
+   "unite": "kg",
+   "libelle": "Masse à vide"
+  },
+  "masseMax": {
+   "valeur": 5700,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-wiki-dhc6-en"
+   ],
+   "unite": "kg",
+   "libelle": "Masse maximale au décollage"
+  },
+  "moteurs": {
+   "valeur": 2,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-wiki-dhc6-en"
+   ],
+   "unite": "unités",
+   "note": "Turbopropulseurs Pratt & Whitney Canada PT6A-27.",
+   "libelle": "Nombre de moteurs"
+  },
+  "puissanceUnitaire": {
+   "valeur": 460,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-wiki-dhc6-en"
+   ],
+   "unite": "kW",
+   "note": "620 shp.",
+   "libelle": "Puissance par moteur"
+  },
+  "vitesseCroisiere": {
+   "valeur": 337,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-wiki-dhc6-en"
+   ],
+   "unite": "km/h",
+   "libelle": "Vitesse de croisière maximale"
+  },
+  "passagers": {
+   "valeur": 20,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-wiki-dhc6-en"
+   ],
+   "unite": "personnes",
+   "note": "Valeur donnée pour la série 100.",
+   "libelle": "Sièges"
+  }
+ },
+ "sections": [
+  {
+   "titre": "Le petit utilitaire",
+   "blocs": [
+    {
+     "texte": "Cinq Twin Otter au 1er janvier 2025, à l'escadron de transport 3/61 Poitou d'Orléans-Bricy, qui vole aussi sur A400M et C-130H (synthèse 2025).",
+     "termes": [],
+     "sources": [
+      "hg-aae-chiffres-2025"
+     ]
+    },
+    {
+     "texte": "[[aile-haute|Aile haute]], train fixe et deux [[turbopropulseur|turbopropulseurs]] PT6A-27 de 460 kW : un avion simple et robuste. Masse maximale de 5,7 t (source secondaire).",
+     "termes": [
+      "aile-haute",
+      "turbopropulseur"
+     ],
+     "sources": [
+      "hg-wiki-dhc6-en"
+     ]
+    }
+   ]
+  }
+ ],
+ "differences": [
+  {
+   "avec": "cn-235",
+   "sujet": "Deux bimoteurs à aile haute",
+   "ici": "5,7 t, train fixe, 20 sièges.",
+   "laBas": "16,5 t, train rentrant, rampe arrière, 36 parachutistes.",
+   "pourquoi": "Le CN-235 est un vrai avion de transport tactique ; le Twin Otter, un petit utilitaire.",
+   "sources": [
+    "hg-wiki-dhc6-en",
+    "hg-blm-cn235"
+   ]
+  }
+ ],
+ "reperes": [
+  {
+   "id": "aile",
+   "nom": "Aile haute",
+   "x": 0.64,
+   "y": 0.15,
+   "court": "19,81 m d’envergure.",
+   "explication": "Une [[aile-haute|aile haute]] qui porte les deux moteurs.",
+   "termes": [
+    "aile-haute"
+   ],
+   "sources": [
+    "hg-wiki-dhc6-en"
+   ]
+  },
+  {
+   "id": "moteur",
+   "nom": "Turbopropulseur PT6A-27",
+   "x": 0.76,
+   "y": 0.4,
+   "court": "460 kW.",
+   "explication": "Deux [[turbopropulseur|turbopropulseurs]] PT6A-27 de 460 kW (620 shp).",
+   "termes": [
+    "turbopropulseur"
+   ],
+   "sources": [
+    "hg-wiki-dhc6-en"
+   ]
+  },
+  {
+   "id": "train",
+   "nom": "Train fixe",
+   "x": 0.61,
+   "y": 0.78,
+   "court": "Ne rentre pas.",
+   "explication": "Le train reste sorti en vol : il ne rentre pas.",
+   "termes": [],
+   "sources": [
+    "hg-wiki-dhc6-en"
+   ]
+  },
+  {
+   "id": "porte",
+   "nom": "Porte cabine",
+   "x": 0.49,
+   "y": 0.62,
+   "court": "Jusqu’à 20 sièges.",
+   "explication": "Cabine aménageable jusqu'à 20 sièges (série 100).",
+   "termes": [],
+   "sources": [
+    "hg-wiki-dhc6-en"
+   ]
+  },
+  {
+   "id": "cockpit",
+   "nom": "Poste de pilotage",
+   "x": 0.83,
+   "y": 0.55,
+   "court": "1 ou 2 pilotes.",
+   "explication": "Un ou deux pilotes.",
+   "termes": [],
+   "sources": [
+    "hg-wiki-dhc6-en"
+   ]
+  }
+ ],
+ "anecdotes": [
+  {
+   "texte": "Le 6 mai 2007, un Twin Otter de l'armée de l'Air engagé au profit de la Force multinationale et observateurs s'est écrasé dans le Sinaï ; neuf personnes ont été tuées (source secondaire).",
+   "sources": [
+    "hg-wiki-dhc6-en"
+   ]
+  }
+ ],
+ "photo": {
+  "fichier": "assets/appareils/dhc-6-twin-otter.webp",
+  "alt": "Twin Otter blanc de l'armée de l'Air en vol, train fixe, vu de profil, nez à droite, détouré.",
+  "legende": "Twin Otter F-RACE (n° de série 300) de l'armée de l'Air à Luxembourg-Findel, mai 2011. Détourage pour l'appli.",
+  "auteur": "Peter Bakema",
+  "licence": "GFDL 1.2",
+  "url": "https://commons.wikimedia.org/wiki/File:De_Havilland_Canada_DHC-6-300_Twin_Otter,_France_-_Air_Force_JP7122660.jpg",
+  "largeur": 1199,
+  "hauteur": 511
+ },
+ "photos": [],
+ "verifie": {
+  "date": "2026-12-11",
+  "par": "fil Hangar",
+  "pointsOuverts": [
+   "Caractéristiques de Wikipédia (secondaire), en partie données pour la série 100 ; pas de fiche officielle trouvée.",
+   "Repères placés à la main : à contrôler visuellement."
+  ]
+ }
+}

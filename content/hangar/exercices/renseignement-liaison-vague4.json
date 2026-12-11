@@ -1,0 +1,968 @@
+{
+ "contenu": "eopn-contenu/1",
+ "competences": [],
+ "items": [
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [
+    {
+     "image": {
+      "fichier": "assets/appareils/e-3f-sdca.webp",
+      "alt": "E-3F gris de l'armée de l'Air au sol, vu de profil, nez à droite, rotodome au-dessus du fuselage, détouré.",
+      "legende": "E-3F n° 201 (code 36-CA) de l'escadron 1/36, Fairford (Royaume-Uni), 20 juillet 2025. Détourage pour l'appli.",
+      "auteur": "Colin Cooke",
+      "licence": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:201_36-CA_Boeing_E-3F_French_Air_Force_EDCA01.036_SAL58_RAF_Fairford_20.7.25_(55039726644).jpg",
+      "largeur": 1246,
+      "hauteur": 339
+     },
+     "silhouette": true
+    }
+   ],
+   "pieges": [],
+   "sources": [
+    "hg-sirpa-e3f-2019"
+   ],
+   "termes": [
+    "rotodome",
+    "sdca"
+   ],
+   "id": "hg-id-silhouette-e3f",
+   "format": "qcm",
+   "competence": "hangar-identification",
+   "niveau": 1,
+   "tempsCible": 8,
+   "enonce": "Quel appareil de l'armée de l'Air et de l'Espace a cette silhouette ?",
+   "choix": [
+    {
+     "texte": "E-3F SDCA",
+     "juste": true,
+     "pourquoi": "Le grand disque au-dessus du fuselage, le **rotodome**, signe l’avion radar."
+    },
+    {
+     "texte": "A330 Phénix",
+     "juste": false,
+     "pourquoi": "Le Phénix n'a pas de disque sur le dos ; il a deux réacteurs, l'E-3F quatre."
+    },
+    {
+     "texte": "A400M Atlas",
+     "juste": false,
+     "pourquoi": "L'A400M a des hélices et une aile haute."
+    },
+    {
+     "texte": "A330 gouvernemental",
+     "juste": false,
+     "pourquoi": "Avion de ligne biréacteur, sans radar sur le dos."
+    }
+   ],
+   "explication": "Un disque sur le dos = un avion radar. En France, il n’y en a qu’un modèle : l’E-3F, à Avord.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [
+    {
+     "image": {
+      "fichier": "assets/appareils/falcon-7x.webp",
+      "alt": "Falcon 7X blanc aux couleurs de la République française au sol, vu de profil, nez à droite, détouré.",
+      "legende": "Falcon 7X n° 68 de l'armée de l'Air à Lisbonne, novembre 2010. Détourage pour l'appli.",
+      "auteur": "Pedro Aragão",
+      "licence": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Dassault_Falcon_7X,_France_-_Air_Force_JP7004045.jpg",
+      "largeur": 1215,
+      "hauteur": 398
+     }
+    }
+   ],
+   "pieges": [],
+   "sources": [
+    "hg-dassault-falcon-famille"
+   ],
+   "termes": [],
+   "id": "hg-id-reacteurs-falcon",
+   "format": "qcm",
+   "competence": "hangar-identification",
+   "niveau": 2,
+   "tempsCible": 10,
+   "enonce": "Combien de réacteurs a le Falcon 7X ?",
+   "choix": [
+    {
+     "texte": "3",
+     "juste": true,
+     "pourquoi": "Deux sur les flancs et un troisième à l’arrière, dont l’entrée d’air s’ouvre à la base de la dérive."
+    },
+    {
+     "texte": "2",
+     "juste": false,
+     "pourquoi": "C'est le Falcon 2000 qui est biréacteur.",
+     "piege": "falcon-2000"
+    },
+    {
+     "texte": "4",
+     "juste": false,
+     "pourquoi": "Quatre réacteurs : c'est l'E-3F."
+    },
+    {
+     "texte": "1",
+     "juste": false,
+     "pourquoi": "Aucun Falcon n’est monoréacteur."
+    }
+   ],
+   "explication": "Falcon 7X et Falcon 900 : triréacteurs. Falcon 2000 : biréacteur.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "constructeur"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-sirpa-e3f-2019",
+    "hg-sirpa-reaper-2019",
+    "hg-wiki-dhc6-en",
+    "hg-dassault-falcon-famille",
+    "hg-flugzeuginfo-tbm700"
+   ],
+   "termes": [
+    "rotodome",
+    "drone-male"
+   ],
+   "id": "hg-id-signes-v4",
+   "format": "association",
+   "competence": "hangar-identification",
+   "niveau": 2,
+   "tempsCible": 30,
+   "enonce": "Associe chaque appareil à son signe distinctif.",
+   "paires": [
+    [
+     "E-3F",
+     "Disque radar (rotodome) sur le dos"
+    ],
+    [
+     "Reaper",
+     "Piloté depuis le sol"
+    ],
+    [
+     "Twin Otter",
+     "Aile haute et train fixe"
+    ],
+    [
+     "Falcon 7X",
+     "Trois réacteurs"
+    ],
+    [
+     "TBM 700",
+     "Un seul turbopropulseur, aile basse"
+    ]
+   ],
+   "explication": "Un bon signe distinctif est un détail que les autres n’ont pas.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [
+    {
+     "image": {
+      "fichier": "assets/appareils/e-3f-sdca.webp",
+      "alt": "E-3F gris de l'armée de l'Air au sol, vu de profil, nez à droite, rotodome au-dessus du fuselage, détouré.",
+      "legende": "E-3F n° 201 (code 36-CA) de l'escadron 1/36, Fairford (Royaume-Uni), 20 juillet 2025. Détourage pour l'appli.",
+      "auteur": "Colin Cooke",
+      "licence": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:201_36-CA_Boeing_E-3F_French_Air_Force_EDCA01.036_SAL58_RAF_Fairford_20.7.25_(55039726644).jpg",
+      "largeur": 1246,
+      "hauteur": 339
+     },
+     "appareil": "e-3f-sdca"
+    }
+   ],
+   "pieges": [],
+   "sources": [
+    "hg-sirpa-e3f-2019"
+   ],
+   "termes": [
+    "rotodome"
+   ],
+   "id": "hg-rep-e-3f-sdca-rotodome",
+   "format": "reperer",
+   "competence": "hangar-reperes",
+   "niveau": 1,
+   "tempsCible": 8,
+   "enonce": "Touche l'endroit où se trouve l'antenne du radar.",
+   "cible": {
+    "x": 0.4,
+    "y": 0.2,
+    "rayon": 0.06
+   },
+   "repere": "rotodome",
+   "explication": "Le [[rotodome]] abrite l'antenne du radar AN/APY-2, qui porte à plus de 400 km.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [
+    {
+     "image": {
+      "fichier": "assets/appareils/e-3f-sdca.webp",
+      "alt": "E-3F gris de l'armée de l'Air au sol, vu de profil, nez à droite, rotodome au-dessus du fuselage, détouré.",
+      "legende": "E-3F n° 201 (code 36-CA) de l'escadron 1/36, Fairford (Royaume-Uni), 20 juillet 2025. Détourage pour l'appli.",
+      "auteur": "Colin Cooke",
+      "licence": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:201_36-CA_Boeing_E-3F_French_Air_Force_EDCA01.036_SAL58_RAF_Fairford_20.7.25_(55039726644).jpg",
+      "largeur": 1246,
+      "hauteur": 339
+     },
+     "appareil": "e-3f-sdca"
+    }
+   ],
+   "pieges": [],
+   "sources": [
+    "hg-sirpa-e3f-2019"
+   ],
+   "termes": [
+    "sdca"
+   ],
+   "id": "hg-rep-e-3f-sdca-cabine",
+   "format": "reperer",
+   "competence": "hangar-reperes",
+   "niveau": 2,
+   "tempsCible": 8,
+   "enonce": "Touche la partie de l'avion où travaillent les 14 membres d'équipage de mission.",
+   "cible": {
+    "x": 0.72,
+    "y": 0.62,
+    "rayon": 0.06
+   },
+   "repere": "cabine",
+   "explication": "14 contrôleurs, opérateurs et techniciens depuis la modernisation de 2015.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [
+    {
+     "image": {
+      "fichier": "assets/appareils/mq-9-reaper.webp",
+      "alt": "Drone MQ-9 Reaper de l'US Air Force en vol, train sorti, vu de trois quarts avant, détouré.",
+      "legende": "MQ-9 Reaper de l'US Air Force en approche, Afghanistan, décembre 2007 : même modèle que les Reaper français, mais aucune photo libre d'un Reaper français n'a été trouvée. Détourage pour l'appli.",
+      "auteur": "Staff Sgt. Brian Ferguson, US Air Force",
+      "licence": "Domaine public (armée américaine)",
+      "url": "https://commons.wikimedia.org/wiki/File:MQ-9_Reaper_in_flight_(2007).jpg",
+      "largeur": 1280,
+      "hauteur": 488
+     },
+     "appareil": "mq-9-reaper"
+    }
+   ],
+   "pieges": [],
+   "sources": [
+    "hg-sirpa-reaper-2019",
+    "hg-minarm-reaper-lpm"
+   ],
+   "termes": [
+    "boule-optronique"
+   ],
+   "id": "hg-rep-mq-9-reaper-boule",
+   "format": "reperer",
+   "competence": "hangar-reperes",
+   "niveau": 1,
+   "tempsCible": 8,
+   "enonce": "Touche la boule optronique.",
+   "cible": {
+    "x": 0.57,
+    "y": 0.58,
+    "rayon": 0.06
+   },
+   "repere": "boule",
+   "explication": "La [[boule-optronique|boule optronique]] tourne pour garder la cible dans l'image ; son désignateur laser guide les bombes.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [
+    {
+     "image": {
+      "fichier": "assets/appareils/falcon-7x.webp",
+      "alt": "Falcon 7X blanc aux couleurs de la République française au sol, vu de profil, nez à droite, détouré.",
+      "legende": "Falcon 7X n° 68 de l'armée de l'Air à Lisbonne, novembre 2010. Détourage pour l'appli.",
+      "auteur": "Pedro Aragão",
+      "licence": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Dassault_Falcon_7X,_France_-_Air_Force_JP7004045.jpg",
+      "largeur": 1215,
+      "hauteur": 398
+     },
+     "appareil": "falcon-7x"
+    }
+   ],
+   "pieges": [],
+   "sources": [
+    "hg-dassault-falcon-famille"
+   ],
+   "termes": [],
+   "id": "hg-rep-falcon-7x-reacteur-central",
+   "format": "reperer",
+   "competence": "hangar-reperes",
+   "niveau": 2,
+   "tempsCible": 8,
+   "enonce": "Touche l'entrée d'air du troisième réacteur.",
+   "cible": {
+    "x": 0.32,
+    "y": 0.38,
+    "rayon": 0.06
+   },
+   "repere": "reacteur-central",
+   "explication": "Le troisième réacteur PW307A est logé à l'arrière ; son entrée d'air s'ouvre à la base de la dérive.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "constructeur"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [
+    {
+     "image": {
+      "fichier": "assets/appareils/dhc-6-twin-otter.webp",
+      "alt": "Twin Otter blanc de l'armée de l'Air en vol, train fixe, vu de profil, nez à droite, détouré.",
+      "legende": "Twin Otter F-RACE (n° de série 300) de l'armée de l'Air à Luxembourg-Findel, mai 2011. Détourage pour l'appli.",
+      "auteur": "Peter Bakema",
+      "licence": "GFDL 1.2",
+      "url": "https://commons.wikimedia.org/wiki/File:De_Havilland_Canada_DHC-6-300_Twin_Otter,_France_-_Air_Force_JP7122660.jpg",
+      "largeur": 1199,
+      "hauteur": 511
+     },
+     "appareil": "dhc-6-twin-otter"
+    }
+   ],
+   "pieges": [],
+   "sources": [
+    "hg-wiki-dhc6-en"
+   ],
+   "termes": [],
+   "id": "hg-rep-dhc-6-twin-otter-train",
+   "format": "reperer",
+   "competence": "hangar-reperes",
+   "niveau": 1,
+   "tempsCible": 8,
+   "enonce": "Touche le train qui ne rentre pas en vol.",
+   "cible": {
+    "x": 0.61,
+    "y": 0.78,
+    "rayon": 0.06
+   },
+   "repere": "train",
+   "explication": "Le train reste sorti en vol : il ne rentre pas.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "secondaire"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [
+    {
+     "image": {
+      "fichier": "assets/appareils/tbm-700.webp",
+      "alt": "TBM 700 blanc de l'armée de l'Air au roulage, vu de profil, nez à gauche, détouré.",
+      "legende": "TBM 700 (code XI) à la base aérienne 118 de Mont-de-Marsan, 2012. Détourage pour l'appli.",
+      "auteur": "happy days photos and art",
+      "licence": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Socata_TBM_700_French_Air_Force_(7177613331).jpg",
+      "largeur": 1251,
+      "hauteur": 469
+     },
+     "appareil": "tbm-700"
+    }
+   ],
+   "pieges": [],
+   "sources": [
+    "hg-flugzeuginfo-tbm700"
+   ],
+   "termes": [
+    "turbopropulseur"
+   ],
+   "id": "hg-rep-tbm-700-helice",
+   "format": "reperer",
+   "competence": "hangar-reperes",
+   "niveau": 1,
+   "tempsCible": 8,
+   "enonce": "Touche ce qui transforme la puissance du turbopropulseur en traction.",
+   "cible": {
+    "x": 0.04,
+    "y": 0.62,
+    "rayon": 0.06
+   },
+   "repere": "helice",
+   "explication": "Hélice entraînée par un [[turbopropulseur]] Pratt & Whitney Canada PT6A-64.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "secondaire"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-sirpa-e3f-2019"
+   ],
+   "termes": [
+    "sdca"
+   ],
+   "id": "hg-ch-e3f-portee",
+   "format": "nombre",
+   "competence": "hangar-chiffres",
+   "niveau": 2,
+   "tempsCible": 12,
+   "enonce": "Selon le ministère, le radar de l'E-3F porte à plus de combien de kilomètres en mode air ?",
+   "reponse": 400,
+   "unite": "km",
+   "tolerance": 0,
+   "explication": "Plus de 400 km : de quoi surveiller une grande partie de la France depuis un seul point.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-sirpa-e3f-2019"
+   ],
+   "termes": [],
+   "id": "hg-ch-e3f-equipage",
+   "format": "nombre",
+   "competence": "hangar-chiffres",
+   "niveau": 2,
+   "tempsCible": 12,
+   "enonce": "Combien de personnes compte l'équipage complet d'un E-3F ?",
+   "reponse": 18,
+   "unite": "personnes",
+   "tolerance": 0,
+   "explication": "18 : 4 navigants (2 pilotes, 1 navigateur, 1 mécanicien navigant) et 14 membres d’équipage de mission.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-sirpa-e3f-2019"
+   ],
+   "termes": [
+    "ravitaillement-en-vol"
+   ],
+   "id": "hg-ch-e3f-endurance",
+   "format": "vrai-faux",
+   "competence": "hangar-chiffres",
+   "niveau": 2,
+   "tempsCible": 10,
+   "enonce": "Ravitaillé en vol, l'E-3F peut voler 18 heures.",
+   "reponse": true,
+   "justification": "Vrai : 10 h sans ravitaillement, 18 h avec (fiche du ministère).",
+   "explication": "Le ravitaillement en vol allonge d'abord la durée de surveillance.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-sirpa-reaper-2019",
+    "hg-minarm-reaper-lpm"
+   ],
+   "termes": [
+    "drone-male"
+   ],
+   "id": "hg-ch-reaper-equipage",
+   "format": "nombre",
+   "competence": "hangar-chiffres",
+   "niveau": 1,
+   "tempsCible": 10,
+   "enonce": "Combien de personnes faut-il pour mettre en œuvre un Reaper en vol ?",
+   "reponse": 4,
+   "unite": "personnes",
+   "tolerance": 0,
+   "explication": "4, au sol : pilote et opérateur capteurs (cockpit de conduite), coordinateur tactique et opérateur image (cockpit renseignement).",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-chiffres-cles-2026",
+    "hg-aae-chiffres-2025"
+   ],
+   "termes": [],
+   "id": "hg-ch-effectifs-v4",
+   "format": "association",
+   "competence": "hangar-chiffres",
+   "niveau": 3,
+   "tempsCible": 30,
+   "enonce": "Associe chaque appareil à son effectif.",
+   "paires": [
+    [
+     "E-3F (31/12/2025)",
+     "4"
+    ],
+    [
+     "Reaper (31/12/2025)",
+     "12"
+    ],
+    [
+     "ALSR Vador (31/12/2025)",
+     "2"
+    ],
+    [
+     "TBM 700 (01/01/2025)",
+     "16"
+    ],
+    [
+     "Twin Otter (01/01/2025)",
+     "5"
+    ]
+   ],
+   "explication": "Cite toujours la date. Fin 2025, TBM 700 et Twin Otter sont comptés ensemble : 21.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-sirpa-e3f-2019",
+    "hg-aae-chiffres-2025"
+   ],
+   "termes": [],
+   "id": "hg-carte-ba702",
+   "format": "carte",
+   "mode": "placer",
+   "base": "ba702",
+   "toleranceKm": 60,
+   "competence": "hangar-chiffres",
+   "niveau": 2,
+   "tempsCible": 12,
+   "enonce": "Place sur la carte la base des E-3F.",
+   "explication": "Avord (BA 702), dans le Cher : 36e escadre de commandement et de conduite aéroportés.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-sirpa-reaper-2019",
+    "hg-aae-chiffres-2025",
+    "hg-scramble-perigord-2023"
+   ],
+   "termes": [],
+   "id": "hg-carte-ba709",
+   "format": "carte",
+   "mode": "placer",
+   "base": "ba709",
+   "toleranceKm": 60,
+   "competence": "hangar-chiffres",
+   "niveau": 2,
+   "tempsCible": 12,
+   "enonce": "Place sur la carte la base des drones Reaper.",
+   "explication": "Cognac (BA 709), en Charente : 33e escadre de surveillance, de reconnaissance et d'attaque, avec aussi les ALSR Vador depuis 2023.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-sirpa-reaper-2019",
+    "hg-minarm-reaper-lpm"
+   ],
+   "termes": [
+    "drone-male"
+   ],
+   "id": "hg-diff-drone-equipage",
+   "format": "vrai-faux",
+   "competence": "hangar-differences",
+   "niveau": 1,
+   "tempsCible": 10,
+   "enonce": "Un drone Reaper vole sans équipage.",
+   "reponse": false,
+   "justification": "Faux : il n'y a personne à bord, mais un équipage de 4 le met en œuvre depuis le sol.",
+   "explication": "« Sans pilote à bord » n'est pas « sans équipage » : la nuance compte devant un jury.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-sirpa-reaper-2019",
+    "hg-minarm-reaper-lpm",
+    "hg-minarm-alsr-lpm",
+    "hg-scramble-perigord-2023"
+   ],
+   "termes": [
+    "drone-male",
+    "roem"
+   ],
+   "id": "hg-diff-vador-reaper",
+   "format": "qcm",
+   "competence": "hangar-differences",
+   "niveau": 3,
+   "tempsCible": 15,
+   "enonce": "Reaper et Vador font tous deux du renseignement depuis Cognac. Quelle est la grande différence ?",
+   "choix": [
+    {
+     "texte": "Le Vador emporte ses spécialistes à bord ; le Reaper est piloté depuis le sol",
+     "juste": true,
+     "pourquoi": "Le Vador a 2 pilotes et des opérateurs à bord ; le Reaper, 4 aviateurs au sol."
+    },
+    {
+     "texte": "Le Vador est armé, pas le Reaper",
+     "juste": false,
+     "pourquoi": "C’est l’inverse : le Reaper emporte des bombes guidées GBU-12.",
+     "piege": "drone-arme"
+    },
+    {
+     "texte": "Le Reaper ne voit que de jour",
+     "juste": false,
+     "pourquoi": "Sa boule optronique a des caméras infrarouges, et son radar voit à travers les nuages."
+    },
+    {
+     "texte": "Le Vador vole plus longtemps",
+     "juste": false,
+     "pourquoi": "Le Reaper tient plus de 24 h ; l’endurance du Vador n’est pas publiée."
+    }
+   ],
+   "explication": "Deux façons de faire du renseignement : capteurs pilotés à distance pendant très longtemps, ou équipage à bord, discret et rapide à déployer.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-sirpa-e3f-2019"
+   ],
+   "termes": [
+    "sdca",
+    "resco"
+   ],
+   "id": "hg-tech-sdca",
+   "format": "multi",
+   "competence": "hangar-technique",
+   "niveau": 2,
+   "tempsCible": 20,
+   "enonce": "Coche les missions de l'E-3F citées par le ministère.",
+   "choix": [
+    {
+     "texte": "Contrôler les missions offensives et défensives",
+     "juste": true,
+     "pourquoi": "C’est un poste de commandement volant."
+    },
+    {
+     "texte": "Contrôler les ravitaillements en vol",
+     "juste": true,
+     "pourquoi": "Aussi cité."
+    },
+    {
+     "texte": "Coordonner le sauvetage au combat",
+     "juste": true,
+     "pourquoi": "Aussi cité."
+    },
+    {
+     "texte": "Ravitailler les chasseurs en vol",
+     "juste": false,
+     "pourquoi": "Non : c'est le rôle du Phénix ; l'E-3F, lui, est ravitaillé."
+    },
+    {
+     "texte": "Larguer des parachutistes",
+     "juste": false,
+     "pourquoi": "Non : c'est l'A400M, le C-130 ou le CN-235."
+    }
+   ],
+   "explication": "SDCA = détecter (radar) + commander (contrôleurs à bord).",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-sirpa-reaper-2019",
+    "hg-minarm-reaper-lpm"
+   ],
+   "termes": [
+    "boule-optronique",
+    "radar-sar-gmti"
+   ],
+   "id": "hg-tech-capteurs",
+   "format": "trous",
+   "competence": "hangar-technique",
+   "niveau": 3,
+   "tempsCible": 20,
+   "enonce": "Complète avec le bon capteur du Reaper.",
+   "texte": "Pour filmer une cible de nuit, on utilise la caméra infrarouge de la {{1}}. Pour obtenir une image du sol à travers les nuages, on utilise le mode {{2}} du radar.",
+   "trous": [
+    {
+     "acceptees": [
+      "boule optronique",
+      "boule"
+     ],
+     "choix": [
+      "boule optronique",
+      "rotodome",
+      "IFF"
+     ]
+    },
+    {
+     "acceptees": [
+      "SAR"
+     ],
+     "choix": [
+      "SAR",
+      "GMTI",
+      "IFF"
+     ]
+    }
+   ],
+   "explication": "Boule optronique = images jour et nuit (et laser) ; radar SAR = image à travers les nuages ; GMTI = véhicules qui roulent.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-ifri-aew-2026"
+   ],
+   "termes": [],
+   "id": "hg-tech-e3f-succession",
+   "format": "qcm",
+   "competence": "hangar-technique",
+   "niveau": 3,
+   "tempsCible": 15,
+   "enonce": "Quel avion doit succéder à l'E-3F ?",
+   "choix": [
+    {
+     "texte": "Le GlobalEye de Saab",
+     "juste": true,
+     "pourquoi": "Commande ferme le 30/12/2025 ; 4 avions prévus à l’horizon 2035 (Ifri, 2026)."
+    },
+    {
+     "texte": "Un A330 MRTT modifié",
+     "juste": false,
+     "pourquoi": "Le Phénix est un ravitailleur, pas un avion radar."
+    },
+    {
+     "texte": "Un E-3 américain neuf",
+     "juste": false,
+     "pourquoi": "L'E-3 n'est plus produit ; le choix s'est porté sur le GlobalEye."
+    },
+    {
+     "texte": "Le drone Reaper",
+     "juste": false,
+     "pourquoi": "Le Reaper observe le sol ; il ne remplace pas un poste de commandement volant."
+    }
+   ],
+   "explication": "Retiens la date : retrait des E-3F d'ici 2035.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "secondaire"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-017",
+    "EOPN-019"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-sirpa-e3f-2019",
+    "hg-chiffres-cles-2026",
+    "hg-ifri-aew-2026"
+   ],
+   "termes": [
+    "sdca",
+    "rotodome"
+   ],
+   "id": "hg-oral-e3f",
+   "format": "oral",
+   "competence": "hangar-oral",
+   "niveau": 3,
+   "tempsCible": 120,
+   "preparationS": 45,
+   "paroleS": 60,
+   "enonce": "Le jury : « À quoi sert l'E-3F, et que va-t-il devenir ? »",
+   "criteres": [
+    "Le principe SDCA expliqué simplement",
+    "Deux chiffres exacts",
+    "Une mission prioritaire citée (dissuasion ou protection de l’espace aérien)",
+    "Le successeur et une date"
+   ],
+   "attendus": [
+    "Détecter au radar et commander les avions amis : un poste de commandement volant",
+    "Radar à plus de 400 km, 18 personnes à bord, 4 avions à Avord",
+    "Dissuasion et protection de l’espace aérien",
+    "GlobalEye de Saab, retrait des E-3F d’ici 2035"
+   ],
+   "explication": "Termine par l'actualité : le jury apprécie un candidat qui sait ce qui change.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-017",
+    "EOPN-019"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-sirpa-reaper-2019",
+    "hg-minarm-reaper-lpm"
+   ],
+   "termes": [
+    "drone-male"
+   ],
+   "id": "hg-oral-drone",
+   "format": "oral",
+   "competence": "hangar-oral",
+   "niveau": 4,
+   "tempsCible": 120,
+   "preparationS": 45,
+   "paroleS": 60,
+   "enonce": "Le jury : « Piloter un drone, c'est encore être aviateur ? »",
+   "criteres": [
+    "Une position claire et argumentée",
+    "Le fonctionnement de l’équipage du Reaper",
+    "Les missions réelles (renseignement, frappe)",
+    "Pas de chiffre inventé"
+   ],
+   "attendus": [
+    "Oui : équipage de 4, deux cockpits au sol, décisions en temps réel",
+    "Pilote, opérateur capteurs, coordinateur tactique, opérateur image",
+    "Renseignement, appui aérien rapproché, plus de 24 h de vol, bombes guidées GBU-12",
+    "Plus de 1 400 missions en 2018 (fiche du ministère)"
+   ],
+   "explication": "Question d'opinion : donne ton avis, puis appuie-le sur des faits précis.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  }
+ ]
+}
