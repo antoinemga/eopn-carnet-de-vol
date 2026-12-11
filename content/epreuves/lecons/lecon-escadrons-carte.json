@@ -1,0 +1,148 @@
+{
+ "contenu": "eopn-contenu/1",
+ "id": "lecon-escadrons-carte",
+ "titre": "Qui vole où : la carte des escadrons",
+ "domaine": "culture-aae",
+ "eopn": [
+  "EOPN-020",
+  "EOPN-017"
+ ],
+ "niveau": 1,
+ "dureeMin": 7,
+ "objectifs": [
+  "Placer sur la carte les grandes bases de combat et de transport",
+  "Associer chaque grande base à ses appareils",
+  "Ne plus se faire piéger par les noms d'escadrons"
+ ],
+ "prerequis": [],
+ "competences": [
+  "escadrons-bases"
+ ],
+ "etapes": [
+  {
+   "type": "predis",
+   "question": "L'escadron de chasse 1/4 « Gascogne » est basé…",
+   "choix": [
+    "à Mont-de-Marsan, en Gascogne",
+    "à Saint-Dizier, en Haute-Marne",
+    "à Cazaux, en Gironde"
+   ],
+   "revelation": "**À Saint-Dizier.** Le nom d'un escadron est un nom de tradition (une province, une ville, un symbole), hérité de son histoire. Il ne dit pas où l'escadron est basé. Le 3/30 Lorraine est à Mont-de-Marsan, le 1/7 Provence aux Émirats.",
+   "sources": [
+    "ep-synthese-aae-2025",
+    "ep-wikipedia-en-escadrons-aae"
+   ]
+  },
+  {
+   "type": "carte",
+   "bases": [
+    "ba113",
+    "ba118",
+    "ba133",
+    "ba116",
+    "ba115"
+   ],
+   "legende": "**La chasse en métropole.** Saint-Dizier (Rafale, 4e escadre), Mont-de-Marsan (Rafale, 30e escadre), Orange (Rafale, EC 1/5 Vendée depuis 2024), Nancy-Ochey (Mirage 2000D, 3e escadre), Luxeuil (Mirage 2000-5F, GC 1/2 Cigognes).",
+   "sources": [
+    "ep-synthese-aae-2025",
+    "ep-wikipedia-en-escadrons-aae",
+    "ep-scramble-vendee-2024"
+   ]
+  },
+  {
+   "type": "carte",
+   "bases": [
+    "ba123",
+    "ba105",
+    "ba125",
+    "ba107"
+   ],
+   "legende": "**Transport et ravitaillement.** Orléans-Bricy (A400M Atlas), Évreux (CN-235, escadron franco-allemand), Istres (A330 Phénix, 31e escadre), Villacoublay (transport gouvernemental et liaison).",
+   "sources": [
+    "ep-synthese-aae-2025",
+    "ep-wikipedia-en-escadrons-aae"
+   ]
+  },
+  {
+   "type": "texte",
+   "texte": "**Hors de métropole**, deux escadrons de chasse : l'EC 1/7 Provence à Al Dhafra (Émirats arabes unis) et l'EC 3/11 Corse à Djibouti.",
+   "sources": [
+    "ep-synthese-aae-2025",
+    "ep-wikipedia-en-escadrons-aae",
+    "ep-wikipedia-en-ec-3-11-corse"
+   ]
+  },
+  {
+   "type": "cartes-memoire",
+   "cartes": [
+    {
+     "recto": "Saint-Dizier (BA 113)",
+     "verso": "Rafale : EC 1/4 Gascogne, EC 2/4 La Fayette, ETR 3/4 Aquitaine"
+    },
+    {
+     "recto": "Mont-de-Marsan (BA 118)",
+     "verso": "Rafale : RC 2/30 Normandie-Niémen, EC 3/30 Lorraine, ECE 1/30 Côte d'Argent"
+    },
+    {
+     "recto": "Nancy-Ochey (BA 133)",
+     "verso": "Mirage 2000D : EC 1/3 Navarre, EC 2/3 Champagne, EC 3/3 Ardennes"
+    },
+    {
+     "recto": "Luxeuil (BA 116)",
+     "verso": "Mirage 2000-5F : GC 1/2 Cigognes"
+    },
+    {
+     "recto": "Orange (BA 115)",
+     "verso": "Rafale : EC 1/5 Vendée (réactivé le 18 juillet 2024)"
+    },
+    {
+     "recto": "Orléans-Bricy (BA 123)",
+     "verso": "A400M Atlas : ET 1/61 Touraine, ET 4/61 Béarn, ET 3/61 Poitou"
+    },
+    {
+     "recto": "Istres (BA 125)",
+     "verso": "A330 Phénix : 31e escadre, ERVTS 1/31 Bretagne et 2/31 Estérel"
+    }
+   ],
+   "sources": [
+    "ep-synthese-aae-2025",
+    "ep-wikipedia-en-escadrons-aae",
+    "ep-scramble-vendee-2024"
+   ]
+  },
+  {
+   "type": "check",
+   "item": "esc-carte-gascogne"
+  },
+  {
+   "type": "check",
+   "item": "esc-asso-chasse-1"
+  },
+  {
+   "type": "check",
+   "item": "esc-q-corse-djibouti"
+  },
+  {
+   "type": "piege",
+   "texte": "Ces affectations viennent de sources secondaires datées (synthèse au 1er janvier 2025, Wikipédia lu en décembre 2026). Une unité peut changer de base : l'appli affiche la date de vérification de chaque fait."
+  },
+  {
+   "type": "resume",
+   "points": [
+    "Le nom d'un escadron ne dit pas où il est basé.",
+    "Rafale : Saint-Dizier, Mont-de-Marsan, Orange ; Mirage 2000D : Nancy ; 2000-5F : Luxeuil.",
+    "A400M : Orléans ; Phénix : Istres ; CN-235 : Évreux.",
+    "Hors métropole : 1/7 Provence (Émirats), 3/11 Corse (Djibouti)."
+   ]
+  }
+ ],
+ "verifie": {
+  "date": "2026-12-11",
+  "par": "fil Épreuves",
+  "pointsOuverts": [
+   "Désignation exacte de l'escadron binational d'Évreux.",
+   "Statut de l'ET 2/61 Franche-Comté.",
+   "Pages officielles defense.gouv.fr non lisibles depuis le conteneur (JavaScript) : recouper par le navigateur intégré."
+  ]
+ }
+}

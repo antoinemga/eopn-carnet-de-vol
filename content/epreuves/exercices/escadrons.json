@@ -1,0 +1,683 @@
+{
+ "contenu": "eopn-contenu/1",
+ "competences": [
+  {
+   "id": "escadrons-bases",
+   "nom": "Escadrons et bases",
+   "domaine": "culture-aae",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "description": "Savoir qui vole quoi et où : escadrons, escadres, bases et appareils de l'armée de l'Air et de l'Espace."
+  }
+ ],
+ "items": [
+  {
+   "id": "esc-carte-gascogne",
+   "format": "carte",
+   "mode": "placer",
+   "base": "ba113",
+   "toleranceKm": 50,
+   "competence": "escadrons-bases",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 1,
+   "enonce": "Place sur la carte la base de l'EC 1/4 Gascogne.",
+   "explication": "L'EC 1/4 Gascogne est basé à Saint-Dizier-Robinson (BA 113), et non en Gascogne.",
+   "tempsCible": 10,
+   "sources": [
+    "ep-synthese-aae-2025",
+    "ep-wikipedia-en-escadrons-aae"
+   ],
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "secondaire"
+   },
+   "pieges": [
+    "escadron-nom-trompeur"
+   ]
+  },
+  {
+   "id": "esc-carte-normandie-niemen",
+   "format": "carte",
+   "mode": "placer",
+   "base": "ba118",
+   "toleranceKm": 50,
+   "competence": "escadrons-bases",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 1,
+   "enonce": "Place sur la carte la base de l'RC 2/30 Normandie-Niémen.",
+   "explication": "L'RC 2/30 Normandie-Niémen est basé à Mont-de-Marsan (BA 118).",
+   "tempsCible": 10,
+   "sources": [
+    "ep-synthese-aae-2025",
+    "ep-wikipedia-en-escadrons-aae"
+   ],
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "secondaire"
+   },
+   "pieges": []
+  },
+  {
+   "id": "esc-carte-navarre",
+   "format": "carte",
+   "mode": "placer",
+   "base": "ba133",
+   "toleranceKm": 50,
+   "competence": "escadrons-bases",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 1,
+   "enonce": "Place sur la carte la base de l'EC 1/3 Navarre.",
+   "explication": "L'EC 1/3 Navarre est basé à Nancy-Ochey (BA 133).",
+   "tempsCible": 10,
+   "sources": [
+    "ep-synthese-aae-2025",
+    "ep-wikipedia-en-escadrons-aae"
+   ],
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "secondaire"
+   },
+   "pieges": []
+  },
+  {
+   "id": "esc-carte-cigognes",
+   "format": "carte",
+   "mode": "placer",
+   "base": "ba116",
+   "toleranceKm": 50,
+   "competence": "escadrons-bases",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 2,
+   "enonce": "Place sur la carte la base de l'GC 1/2 Cigognes.",
+   "explication": "L'GC 1/2 Cigognes est basé à Luxeuil-Saint-Sauveur (BA 116).",
+   "tempsCible": 10,
+   "sources": [
+    "ep-synthese-aae-2025",
+    "ep-wikipedia-en-escadrons-aae"
+   ],
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "secondaire"
+   },
+   "pieges": []
+  },
+  {
+   "id": "esc-carte-vendee",
+   "format": "carte",
+   "mode": "placer",
+   "base": "ba115",
+   "toleranceKm": 50,
+   "competence": "escadrons-bases",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 2,
+   "enonce": "Place sur la carte la base de l'EC 1/5 Vendée.",
+   "explication": "L'EC 1/5 Vendée est basé à Orange-Caritat (BA 115), depuis sa réactivation le 18 juillet 2024.",
+   "tempsCible": 10,
+   "sources": [
+    "ep-scramble-vendee-2024",
+    "ep-synthese-aae-2025",
+    "ep-wikipedia-en-escadrons-aae"
+   ],
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "secondaire"
+   },
+   "pieges": []
+  },
+  {
+   "id": "esc-carte-touraine",
+   "format": "carte",
+   "mode": "placer",
+   "base": "ba123",
+   "toleranceKm": 50,
+   "competence": "escadrons-bases",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 2,
+   "enonce": "Place sur la carte la base de l'ET 1/61 Touraine.",
+   "explication": "L'ET 1/61 Touraine est basé à Orléans-Bricy (BA 123).",
+   "tempsCible": 10,
+   "sources": [
+    "ep-synthese-aae-2025",
+    "ep-wikipedia-en-escadrons-aae"
+   ],
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "secondaire"
+   },
+   "pieges": []
+  },
+  {
+   "id": "esc-carte-vercors",
+   "format": "carte",
+   "mode": "placer",
+   "base": "ba105",
+   "toleranceKm": 50,
+   "competence": "escadrons-bases",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 2,
+   "enonce": "Place sur la carte la base de l'ET 1/62 Vercors.",
+   "explication": "L'ET 1/62 Vercors est basé à Évreux-Fauville (BA 105).",
+   "tempsCible": 10,
+   "sources": [
+    "ep-synthese-aae-2025",
+    "ep-wikipedia-en-escadrons-aae"
+   ],
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "secondaire"
+   },
+   "pieges": []
+  },
+  {
+   "id": "esc-carte-bretagne",
+   "format": "carte",
+   "mode": "placer",
+   "base": "ba125",
+   "toleranceKm": 50,
+   "competence": "escadrons-bases",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 2,
+   "enonce": "Place sur la carte la base de l'ERVTS 1/31 Bretagne.",
+   "explication": "L'ERVTS 1/31 Bretagne est basé à Istres-Le Tubé (BA 125).",
+   "tempsCible": 10,
+   "sources": [
+    "ep-synthese-aae-2025",
+    "ep-wikipedia-en-escadrons-aae"
+   ],
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "secondaire"
+   },
+   "pieges": []
+  },
+  {
+   "id": "esc-carte-pyrenees",
+   "format": "carte",
+   "mode": "placer",
+   "base": "ba120",
+   "toleranceKm": 50,
+   "competence": "escadrons-bases",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 3,
+   "enonce": "Place sur la carte la base de l'EH 1/67 Pyrénées.",
+   "explication": "L'EH 1/67 Pyrénées est basé à Cazaux (BA 120).",
+   "tempsCible": 10,
+   "sources": [
+    "ep-synthese-aae-2025",
+    "ep-wikipedia-en-escadrons-aae"
+   ],
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "secondaire"
+   },
+   "pieges": []
+  },
+  {
+   "id": "esc-carte-berry",
+   "format": "carte",
+   "mode": "placer",
+   "base": "ba702",
+   "toleranceKm": 50,
+   "competence": "escadrons-bases",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 3,
+   "enonce": "Place sur la carte la base de l'EDCA 36 Berry.",
+   "explication": "L'EDCA 36 Berry est basé à Avord (BA 702).",
+   "tempsCible": 10,
+   "sources": [
+    "ep-synthese-aae-2025"
+   ],
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "secondaire"
+   },
+   "pieges": []
+  },
+  {
+   "id": "esc-carte-lorraine",
+   "format": "carte",
+   "mode": "placer",
+   "base": "ba118",
+   "toleranceKm": 50,
+   "competence": "escadrons-bases",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 1,
+   "enonce": "Place sur la carte la base de l'EC 3/30 Lorraine.",
+   "explication": "L'EC 3/30 Lorraine est basé à Mont-de-Marsan (BA 118), et non en Lorraine.",
+   "tempsCible": 10,
+   "sources": [
+    "ep-synthese-aae-2025",
+    "ep-wikipedia-en-escadrons-aae"
+   ],
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "secondaire"
+   },
+   "pieges": [
+    "escadron-nom-trompeur"
+   ]
+  },
+  {
+   "id": "esc-asso-chasse-1",
+   "format": "association",
+   "competence": "escadrons-bases",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 2,
+   "enonce": "Relie chaque escadron de chasse à sa base.",
+   "paires": [
+    [
+     "EC 1/4 Gascogne",
+     "Saint-Dizier"
+    ],
+    [
+     "EC 3/30 Lorraine",
+     "Mont-de-Marsan"
+    ],
+    [
+     "EC 2/3 Champagne",
+     "Nancy-Ochey"
+    ],
+    [
+     "GC 1/2 Cigognes",
+     "Luxeuil"
+    ],
+    [
+     "EC 1/5 Vendée",
+     "Orange"
+    ]
+   ],
+   "explication": "Les noms d'escadrons sont des noms de tradition (provinces, villes, symboles) : ils n'indiquent pas la base.",
+   "tempsCible": 25,
+   "sources": [
+    "ep-synthese-aae-2025",
+    "ep-wikipedia-en-escadrons-aae",
+    "ep-scramble-vendee-2024"
+   ],
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "secondaire"
+   },
+   "pieges": [
+    "escadron-nom-trompeur"
+   ]
+  },
+  {
+   "id": "esc-asso-transport-1",
+   "format": "association",
+   "competence": "escadrons-bases",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 2,
+   "enonce": "Relie chaque unité à sa base.",
+   "paires": [
+    [
+     "ET 4/61 Béarn",
+     "Orléans-Bricy"
+    ],
+    [
+     "ET 3/62 Ventoux",
+     "Évreux"
+    ],
+    [
+     "ERVTS 2/31 Estérel",
+     "Istres"
+    ],
+    [
+     "ET 43 Médoc",
+     "Bordeaux-Mérignac"
+    ],
+    [
+     "EH 3/67 Parisis",
+     "Villacoublay"
+    ]
+   ],
+   "explication": "Orléans : A400M ; Évreux : CN-235 et C-130 ; Istres : A330 Phénix ; Villacoublay : transport gouvernemental, liaison et hélicoptères.",
+   "tempsCible": 25,
+   "sources": [
+    "ep-synthese-aae-2025",
+    "ep-wikipedia-en-escadrons-aae"
+   ],
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "secondaire"
+   },
+   "pieges": [
+    "escadron-nom-trompeur"
+   ]
+  },
+  {
+   "id": "esc-asso-appareils-1",
+   "format": "association",
+   "competence": "escadrons-bases",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 3,
+   "enonce": "Relie chaque escadron à l'appareil qu'il met en œuvre.",
+   "paires": [
+    [
+     "EC 1/3 Navarre",
+     "Mirage 2000D"
+    ],
+    [
+     "RC 2/30 Normandie-Niémen",
+     "Rafale C"
+    ],
+    [
+     "GC 1/2 Cigognes",
+     "Mirage 2000-5F"
+    ],
+    [
+     "ET 1/61 Touraine",
+     "A400M Atlas"
+    ],
+    [
+     "ERVTS 1/31 Bretagne",
+     "A330 Phénix"
+    ]
+   ],
+   "explication": "Nancy : Mirage 2000D ; Mont-de-Marsan, Saint-Dizier, Orange : Rafale ; Luxeuil : Mirage 2000-5F ; Orléans : A400M ; Istres : Phénix.",
+   "tempsCible": 25,
+   "sources": [
+    "ep-synthese-aae-2025",
+    "ep-wikipedia-en-escadrons-aae"
+   ],
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "secondaire"
+   },
+   "pieges": [
+    "escadron-nom-trompeur"
+   ]
+  },
+  {
+   "id": "esc-q-corse-djibouti",
+   "format": "qcm",
+   "competence": "escadrons-bases",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 3,
+   "enonce": "Où est stationné l'EC 3/11 Corse ?",
+   "explication": "Le nom d'un escadron est un nom de tradition, pas une adresse.",
+   "tempsCible": 15,
+   "choix": [
+    {
+     "texte": "En Corse, à Solenzara",
+     "juste": false,
+     "pourquoi": "Piège du nom : Solenzara accueille l'escadron d'hélicoptères 1/44 Solenzara, pas le 3/11 Corse.",
+     "piege": "escadron-nom-trompeur"
+    },
+    {
+     "texte": "À Nancy-Ochey",
+     "juste": false,
+     "pourquoi": "Nancy accueille les escadrons de Mirage 2000D de la 3e escadre."
+    },
+    {
+     "texte": "Aux Émirats arabes unis",
+     "juste": false,
+     "pourquoi": "C'est l'EC 1/7 Provence, à Al Dhafra."
+    },
+    {
+     "texte": "À Djibouti (BA 188)",
+     "juste": true
+    }
+   ],
+   "pieges": [
+    "escadron-nom-trompeur"
+   ],
+   "sources": [
+    "ep-synthese-aae-2025",
+    "ep-wikipedia-en-escadrons-aae",
+    "ep-wikipedia-en-ec-3-11-corse"
+   ],
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "secondaire"
+   }
+  },
+  {
+   "id": "esc-q-provence-al-dhafra",
+   "format": "qcm",
+   "competence": "escadrons-bases",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 3,
+   "enonce": "Où est stationné l'EC 1/7 Provence ?",
+   "explication": "Deux escadrons de chasse sont hors de métropole : 1/7 Provence (Émirats) et 3/11 Corse (Djibouti).",
+   "tempsCible": 15,
+   "choix": [
+    {
+     "texte": "À Orange",
+     "juste": false,
+     "pourquoi": "Orange accueille l'EC 1/5 Vendée depuis 2024."
+    },
+    {
+     "texte": "À Djibouti",
+     "juste": false,
+     "pourquoi": "C'est l'EC 3/11 Corse."
+    },
+    {
+     "texte": "À Salon-de-Provence",
+     "juste": false,
+     "pourquoi": "Piège du nom : Salon accueille l'École de l'air et de l'espace et la Patrouille de France.",
+     "piege": "escadron-nom-trompeur"
+    },
+    {
+     "texte": "À la BA 104 d'Al Dhafra, aux Émirats arabes unis",
+     "juste": true
+    }
+   ],
+   "pieges": [
+    "escadron-nom-trompeur"
+   ],
+   "sources": [
+    "ep-synthese-aae-2025",
+    "ep-wikipedia-en-escadrons-aae"
+   ],
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "secondaire"
+   }
+  },
+  {
+   "id": "esc-q-vendee-2024",
+   "format": "qcm",
+   "competence": "escadrons-bases",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 2,
+   "enonce": "Quel escadron de Rafale a été réactivé en juillet 2024 à Orange ?",
+   "explication": "Réactivé le 18 juillet 2024 à la BA 115, après dix-sept ans de mise en sommeil.",
+   "tempsCible": 15,
+   "choix": [
+    {
+     "texte": "EC 2/4 La Fayette",
+     "juste": false,
+     "pourquoi": "Basé à Saint-Dizier."
+    },
+    {
+     "texte": "EC 1/7 Provence",
+     "juste": false,
+     "pourquoi": "Basé aux Émirats arabes unis."
+    },
+    {
+     "texte": "EC 3/30 Lorraine",
+     "juste": false,
+     "pourquoi": "Basé à Mont-de-Marsan."
+    },
+    {
+     "texte": "EC 1/5 Vendée",
+     "juste": true
+    }
+   ],
+   "pieges": [],
+   "sources": [
+    "ep-scramble-vendee-2024",
+    "ep-wikipedia-en-escadrons-aae"
+   ],
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "secondaire"
+   }
+  },
+  {
+   "id": "esc-q-31e-escadre",
+   "format": "qcm",
+   "competence": "escadrons-bases",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 2,
+   "enonce": "Quelle est la mission de la 31e escadre, à Istres ?",
+   "explication": "Son nom complet le dit : 31e escadre aérienne de ravitaillement et de transport stratégiques.",
+   "tempsCible": 15,
+   "choix": [
+    {
+     "texte": "Hélicoptères de recherche et sauvetage",
+     "juste": false,
+     "pourquoi": "Les hélicoptères sont aux escadrons 1/44, 1/67, 3/67 notamment."
+    },
+    {
+     "texte": "Formation des pilotes de chasse",
+     "juste": false,
+     "pourquoi": "La formation des pilotes relève d'autres unités, à Salon-de-Provence et Cognac notamment."
+    },
+    {
+     "texte": "Défense aérienne de la Méditerranée",
+     "juste": false,
+     "pourquoi": "La 31e escadre met en œuvre les A330 Phénix, des ravitailleurs."
+    },
+    {
+     "texte": "Ravitaillement en vol et transport stratégique",
+     "juste": true
+    }
+   ],
+   "pieges": [],
+   "sources": [
+    "ep-synthese-aae-2025"
+   ],
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "secondaire"
+   }
+  },
+  {
+   "id": "esc-q-navarre-appareil",
+   "format": "qcm",
+   "competence": "escadrons-bases",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 1,
+   "enonce": "Quel appareil met en œuvre l'EC 3/3 Ardennes ?",
+   "explication": "Les trois escadrons de la 3e escadre (Navarre, Champagne, Ardennes) volent sur Mirage 2000D à Nancy.",
+   "tempsCible": 15,
+   "choix": [
+    {
+     "texte": "Alphajet",
+     "juste": false,
+     "pourquoi": "Les Alphajet servent à la formation et à la Patrouille de France."
+    },
+    {
+     "texte": "Rafale C",
+     "juste": false,
+     "pourquoi": "Les Rafale C sont notamment à Mont-de-Marsan."
+    },
+    {
+     "texte": "Mirage 2000-5F",
+     "juste": false,
+     "pourquoi": "Le 2000-5F est à Luxeuil (1/2 Cigognes)."
+    },
+    {
+     "texte": "Mirage 2000D",
+     "juste": true
+    }
+   ],
+   "pieges": [],
+   "sources": [
+    "ep-synthese-aae-2025",
+    "ep-wikipedia-en-escadrons-aae"
+   ],
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "secondaire"
+   }
+  },
+  {
+   "id": "esc-q-intrus-3e-escadre",
+   "format": "qcm",
+   "competence": "escadrons-bases",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 2,
+   "enonce": "Trouve l'intrus : Navarre, Champagne, Ardennes, Gascogne.",
+   "explication": "Navarre, Champagne et Ardennes forment la 3e escadre (Mirage 2000D, Nancy). Gascogne (EC 1/4) vole sur Rafale à Saint-Dizier.",
+   "tempsCible": 15,
+   "choix": [
+    {
+     "texte": "Ardennes",
+     "juste": false,
+     "pourquoi": "EC 3/3, 3e escadre, Nancy.",
+     "piege": "intrus-propriete"
+    },
+    {
+     "texte": "Gascogne",
+     "juste": true
+    },
+    {
+     "texte": "Navarre",
+     "juste": false,
+     "pourquoi": "EC 1/3, 3e escadre, Nancy.",
+     "piege": "intrus-propriete"
+    },
+    {
+     "texte": "Champagne",
+     "juste": false,
+     "pourquoi": "EC 2/3, 3e escadre, Nancy.",
+     "piege": "intrus-propriete"
+    }
+   ],
+   "pieges": [
+    "intrus-propriete"
+   ],
+   "sources": [
+    "ep-synthese-aae-2025",
+    "ep-wikipedia-en-escadrons-aae"
+   ],
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "secondaire"
+   }
+  }
+ ]
+}
