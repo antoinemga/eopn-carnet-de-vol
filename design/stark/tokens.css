@@ -1,0 +1,83 @@
+/* ==========================================================================
+   SYSTÈME « STARK » · extension de la DA V4 « Plan d'ingénieur »
+   La V4 reste la base (src/theme/tokens.ts) : bleu de plan / calque ivoire,
+   laiton pour ce qui se touche, Bodoni Moda + Jost + IBM Plex Mono.
+   Ce fichier AJOUTE une seule chose : une couche « holo », la lumière projetée
+   au-dessus du plan, et la grammaire de mouvement qui va avec.
+   Règle d'or : la clarté prime. Pas de néon, pas de lueur permanente,
+   pas de pulsation décorative (rejetées en V2 comme « cheap »).
+   ========================================================================== */
+
+:root {
+  /* --- Matière « holo » (nuit) : lumière projetée, jamais de fond plein --- */
+  --holo: #B4D7F4;                         /* trait holo, plus clair que l'acier */
+  --holo-dim: rgba(180, 215, 244, 0.42);
+  --holo-faint: rgba(180, 215, 244, 0.14);
+  --holo-fill: rgba(120, 175, 225, 0.055);
+  --holo-fill-strong: rgba(120, 175, 225, 0.11);
+  --holo-edge: rgba(180, 215, 244, 0.30);
+  --holo-sweep: linear-gradient(90deg, transparent, rgba(180, 215, 244, 0.22), transparent);
+  --holo-shadow: 0 0 0 1px rgba(180, 215, 244, 0.06), 0 24px 60px rgba(0, 6, 16, 0.55);
+
+  /* --- Profondeur : trois plans seulement --- */
+  /* 0 = papier quadrillé, 1 = tracé du plan, 2 = holo (projeté au-dessus) */
+  --depth-1: 0px;
+  --depth-2: 40px;     /* décalage de parallaxe max. de la couche holo */
+  --tilt-max: 6deg;    /* inclinaison max. d'un objet au survol (ordinateur) */
+
+  /* --- Durées : 5 seulement, nommées par usage --- */
+  --t-instant: 90ms;   /* retour pendant l'effort chronométré : rien de plus long */
+  --t-quick: 180ms;    /* survol, appui, bascule */
+  --t-base: 320ms;     /* ouverture d'un panneau, changement d'état */
+  --t-slow: 560ms;     /* projection d'un panneau holo, verrouillage */
+  --t-draw: 1100ms;    /* tracé d'un plan, éclatement d'un objet */
+
+  /* --- Courbes --- */
+  --ease: cubic-bezier(.2, .7, .2, 1);           /* défaut V4, sortie douce */
+  --ease-in-out: cubic-bezier(.6, .05, .25, 1);  /* déplacement d'objet */
+  --ease-lock: cubic-bezier(.75, 0, .15, 1);     /* verrouillage : lent, puis net */
+  /* ressort léger (dépassement ~4 %) ; repli sur --ease si linear() absent */
+  --ease-spring: var(--ease);
+
+  /* --- Rayons : le plan est anguleux. Seuls les contrôles ronds sont ronds. --- */
+  --r-0: 0px;
+  --r-pill: 999px;
+
+  /* --- Échelle typographique (4 tailles + chiffres) --- */
+  --fs-display: clamp(34px, 4.2vw, 56px);  /* Bodoni italique, titres de planche */
+  --fs-title: clamp(22px, 2.2vw, 28px);    /* Bodoni italique, titres de section */
+  --fs-body: 16px;                          /* Jost 400, texte courant */
+  --fs-label: 11px;                         /* Jost 500 capitales espacées .26em */
+  --fs-data: 15px;                          /* IBM Plex Mono, chiffres tabulaires */
+  --fs-readout: clamp(40px, 6vw, 76px);    /* Plex Mono, LA valeur à lire */
+
+  /* --- Cibles tactiles --- */
+  --hit: 44px;
+}
+
+@supports (transition-timing-function: linear(0, 1)) {
+  :root {
+    --ease-spring: linear(0, 0.006, 0.025 2.8%, 0.101 6.1%, 0.539 18.9%, 0.721 25.3%, 0.849 31.5%,
+      0.937 38.1%, 0.968 41.8%, 0.991 45.7%, 1.006 50.1%, 1.015 55%, 1.017 63.9%, 1.001 85.9%, 1);
+  }
+}
+
+:root[data-theme='jour'] {
+  /* Le jour, le « holo » devient un calque d'encre bleue posé sur l'ivoire :
+     même rôle, même grammaire, sans lumière. */
+  --holo: #1F4F86;
+  --holo-dim: rgba(31, 79, 134, 0.55);
+  --holo-faint: rgba(31, 79, 134, 0.16);
+  --holo-fill: rgba(46, 92, 142, 0.045);
+  --holo-fill-strong: rgba(46, 92, 142, 0.09);
+  --holo-edge: rgba(31, 79, 134, 0.34);
+  --holo-sweep: linear-gradient(90deg, transparent, rgba(46, 92, 142, 0.16), transparent);
+  --holo-shadow: 0 0 0 1px rgba(22, 38, 58, 0.05), 0 18px 40px rgba(22, 38, 58, 0.14);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --t-quick: 1ms; --t-base: 1ms; --t-slow: 1ms; --t-draw: 1ms;
+    --depth-2: 0px; --tilt-max: 0deg;
+  }
+}
