@@ -15,6 +15,8 @@ import { ItemView } from '../components/ItemView';
 import { plain } from '../components/RichText';
 import { REGISTRE } from '../content/registry';
 import { bonneReponse } from '../engine/banque';
+import { SUITE_SKILLS, lettre, makeSuiteItem, type SuiteSkill } from '../gen/suites';
+import { SuiteQuestion } from './Suites';
 import { go } from '../lib/router';
 import { Shell, SectionHead } from '../shell/Shell';
 import { Icon, ICON_PATHS } from '../shell/icons';
@@ -40,6 +42,11 @@ function regen(t: Tentative): Regen {
   if (t.module === 'maths') {
     const it = makeMathItem(t.skill as MathSkill, t.echelon, t.seed);
     return { prompt: it.prompt, answer: it.answerText, why: it.why, skillName: SKILLS[t.skill as MathSkill]?.name ?? t.skill, carte: null };
+  }
+  if (t.module === 'banque' && t.itemKey.startsWith('suites:')) {
+    const it = makeSuiteItem(t.skill as SuiteSkill, t.echelon, t.seed);
+    const vis = it.termes.map((v) => (v === null ? '?' : it.lettres ? lettre(v) : v.toLocaleString('fr-FR'))).join('  ');
+    return { prompt: vis, answer: `${it.reponseTexte} · ${it.regle}`, why: it.why, skillName: SUITE_SKILLS[it.skill].name, carte: null };
   }
   if (t.module === 'banque') {
     const it = REGISTRE.items.get(t.itemKey);
@@ -267,6 +274,32 @@ function Revanche({ errors, onEnd }: { errors: Tentative[]; onEnd: () => void })
     setT0(Date.now());
   };
 
+  if (t.module === 'banque' && t.itemKey.startsWith('suites:')) {
+    const it = makeSuiteItem(t.skill as SuiteSkill, t.echelon, t.seed);
+    return (
+      <Shell route="accueil" focus>
+        <div className="debrief revanche">
+          <div className="run-head revanche-head">
+            <span className="mono muted">
+              REVANCHE · {i + 1}/{errors.length}
+            </span>
+            <button type="button" className="route-abort" aria-label="Arrêter" onClick={onEnd}>
+              <Icon d={ICON_PATHS.fermer} size={14} />
+              <span>Arrêter</span>
+            </button>
+          </div>
+          <SuiteQuestion
+            key={t.id}
+            it={it}
+            head={SUITE_SKILLS[it.skill].name.toUpperCase()}
+            onAnswer={(ok, reponse, ms, piege) => record({ ...t, reponse, resultat: ok ? 'juste' : 'faux', tempsMs: ms, revision: true, ...(piege ? { piege } : {}) })}
+            onNext={next}
+            nextLabel={i + 1 >= errors.length ? 'Terminer la revanche' : 'Suivant'}
+          />
+        </div>
+      </Shell>
+    );
+  }
   if (t.module === 'banque') {
     const it = REGISTRE.items.get(t.itemKey);
     if (!it)
