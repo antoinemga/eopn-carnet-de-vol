@@ -1,0 +1,166 @@
+import type { ReactNode } from 'react';
+import { useCarnet } from '../engine/carnet';
+import { stockageEnMemoire } from '../engine/db';
+import { go, type Route } from '../lib/router';
+import { Icon, ICON_PATHS } from './icons';
+import './shell.css';
+
+export interface Planche {
+  route: Route;
+  num: string;
+  label: string;
+  title: string;
+  icon: string;
+}
+
+export const PLANCHES: Planche[] = [
+  { route: 'accueil', num: '01', label: 'Accueil', title: 'Carnet de vol', icon: ICON_PATHS.accueil },
+  { route: 'calcul', num: '02', label: 'Calcul', title: 'Calcul et problèmes', icon: ICON_PATHS.calcul },
+  { route: 'cockpit', num: '03', label: 'Cockpit', title: 'Planche de bord', icon: ICON_PATHS.cockpit },
+  { route: 'carnet', num: '04', label: 'Carnet', title: 'Progression et sauvegarde', icon: ICON_PATHS.carnet },
+];
+
+const REV = 'RÉV. 1.0 · SPRINT 1';
+
+export function ModeSwitch({ compact = false }: { compact?: boolean }) {
+  const { mode, setMode } = useCarnet();
+  const quiz = mode === 'entrainer';
+  return (
+    <div role="group" aria-label="Mode" className={`mode-switch${compact ? ' compact' : ''}`} data-quiz={quiz}>
+      <span className="thumb" aria-hidden="true" />
+      <button type="button" aria-pressed={!quiz} onClick={() => setMode('decouvrir')}>
+        <Icon d={ICON_PATHS.decouvrir} size={14} width={1.7} />
+        <span>Découvrir</span>
+      </button>
+      <button type="button" aria-pressed={quiz} onClick={() => setMode('entrainer')}>
+        <Icon d={ICON_PATHS.entrainer} size={14} width={1.7} />
+        <span>S'entraîner</span>
+      </button>
+    </div>
+  );
+}
+
+function ThemeToggle() {
+  const { reglages, toggleTheme } = useCarnet();
+  const nuit = reglages.theme === 'nuit';
+  return (
+    <button type="button" className="theme-toggle" onClick={toggleTheme} aria-label={`Passer en thème ${nuit ? 'jour' : 'nuit'}`}>
+      <Icon d={nuit ? ICON_PATHS.nuit : ICON_PATHS.jour} size={14} width={1.6} />
+      <span>{nuit ? 'Nuit' : 'Jour'}</span>
+    </button>
+  );
+}
+
+interface ShellProps {
+  route: Route;
+  children: ReactNode;
+  /** Masque la navigation (pendant un vol chronométré) */
+  focus?: boolean;
+  hint?: string;
+  showBand?: boolean;
+}
+
+export function Shell({ route, children, focus = false, hint, showBand = true }: ShellProps) {
+  const { mode } = useCarnet();
+  const current = PLANCHES.find((p) => p.route === route) ?? PLANCHES[0];
+  return (
+    <div className={`shell blueprint${focus ? ' focus' : ''}`}>
+      <div className="glow" aria-hidden="true" />
+      <header className="head">
+        <a className="brand" href="#accueil" onClick={() => go('accueil')}>
+          <span className="serif brand-name">EOPN</span>
+          <span className="cap brand-sub">Carnet de vol</span>
+        </a>
+        {!focus && (
+          <nav className="nav" aria-label="Navigation principale">
+            {PLANCHES.map((p) => (
+              <a key={p.route} href={`#${p.route}`} className="navi" aria-current={p.route === route ? 'page' : undefined}>
+                <span className="mono navi-num">{p.num}</span>
+                <Icon d={p.icon} />
+                <span className="navi-label">{p.label}</span>
+              </a>
+            ))}
+          </nav>
+        )}
+        <div className="head-tools">
+          {!focus && <ModeSwitch />}
+          <ThemeToggle />
+        </div>
+      </header>
+
+      {showBand && !focus && route !== 'accueil' && (
+        <div className="band">
+          <div className="band-title">
+            <span className="serif band-num">{current.num}</span>
+            <span className="band-sep" aria-hidden="true" />
+            <h1 className="serif band-h">{current.title}</h1>
+          </div>
+          {hint && (
+            <p className="band-hint">
+              <Icon d={ICON_PATHS.info} size={18} />
+              <span>{hint}</span>
+            </p>
+          )}
+          {(route === 'calcul' || route === 'cockpit') && (
+            <div className="band-mode">
+              <ModeSwitch compact />
+            </div>
+          )}
+          <svg className="ruler" aria-hidden="true" preserveAspectRatio="none" viewBox="0 0 1440 10">
+            <path d={RULER} stroke="currentColor" strokeWidth="1" />
+          </svg>
+        </div>
+      )}
+
+      {stockageEnMemoire() && !focus && (
+        <p className="memo-banner" role="status">
+          Aperçu sans stockage durable : la progression disparaît à la fermeture. Exporte-la depuis le Carnet, ou utilise l’application installée.
+        </p>
+      )}
+      <main className="main">{children}</main>
+
+      {!focus && (
+        <nav className="tabbar" aria-label="Navigation">
+          {PLANCHES.map((p) => (
+            <a key={p.route} href={`#${p.route}`} aria-current={p.route === route ? 'page' : undefined}>
+              <Icon d={p.icon} size={20} />
+              <span>{p.label}</span>
+            </a>
+          ))}
+        </nav>
+      )}
+
+      <footer className="foot mono">
+        <span>
+          <span className="accent">■</span>&nbsp; PLANCHE {current.num} / 04 · {current.label.toUpperCase()} · {mode === 'entrainer' ? "S'ENTRAÎNER" : 'DÉCOUVRIR'}
+        </span>
+        <span className="foot-mid">EOPN · CARNET DE VOL · DOCUMENT D'ENTRAÎNEMENT PERSONNEL, NON OFFICIEL</span>
+        <span className="foot-right">
+          {REV} · PLAN N° EOPN-{current.num}
+        </span>
+      </footer>
+      <svg className="corners" aria-hidden="true" viewBox="0 0 100 100" preserveAspectRatio="none">
+        <path d="M0.8 2.4 V0.8 H2.4 M97.6 0.8 H99.2 V2.4 M0.8 97.6 V99.2 H2.4 M97.6 99.2 H99.2 V97.6" vectorEffect="non-scaling-stroke" />
+      </svg>
+    </div>
+  );
+}
+
+const RULER = (() => {
+  let d = '';
+  for (let x = 30; x <= 1410; x += 20) d += `M${x} 9 V${(x - 30) % 100 === 0 ? 2 : 6} `;
+  return d;
+})();
+
+/** En-tête de section dans une page (titre italique + légende en capitales). */
+export function SectionHead({ title, caption, right }: { title: string; caption?: string; right?: ReactNode }) {
+  return (
+    <div className="section-head">
+      <div className="section-left">
+        <span className="serif section-title">{title}</span>
+        {caption && <span className="cap muted">{caption}</span>}
+      </div>
+      {right && <div className="mono section-right">{right}</div>}
+    </div>
+  );
+}

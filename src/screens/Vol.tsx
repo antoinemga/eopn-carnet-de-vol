@@ -1,0 +1,407 @@
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { Choices } from '../components/Choices';
+import { NumberEntry } from '../components/NumberEntry';
+import { useCarnet } from '../engine/carnet';
+import { INST_ALL, Picker, planMission, type Duree, type LegPlan } from '../engine/mission';
+import { MENTAL, PROBLEMS, SKILLS, isCorrect, makeMathItem, type MathItem, type MathSkill } from '../gen/maths';
+import { INST_SKILLS, makeInstItem, type InstItem, type InstSkill } from '../gen/instruments';
+import { Panel } from '../instruments/Panel';
+import { localDay } from '../lib/day';
+import { go } from '../lib/router';
+import { Shell } from '../shell/Shell';
+import { Icon, ICON_PATHS } from '../shell/icons';
+import './vol.css';
+
+let pendingDuree: Duree = 15;
+export function prepareMission(d: Duree) {
+  pendingDuree = d;
+}
+
+type Phase = 'decollage' | 'intro' | 'run' | 'atterrissage';
+
+export function Vol() {
+  const { etats, startSeance, closeSeance, seance } = useCarnet();
+  const [plan] = useState<LegPlan[]>(() => planMission(pendingDuree, etats.maths, etats.instruments, localDay()));
+  const [legIdx, setLegIdx] = useState(0);
+  const [phase, setPhase] = useState<Phase>('decollage');
+  const started = useRef(false);
+
+  useEffect(() => {
+    if (!started.current && !seance) {
+      started.current = true;
+      startSeance('mission', pendingDuree);
+    }
+    const t = setTimeout(() => setPhase('intro'), 1500);
+    return () => clearTimeout(t);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
+  const leg = plan[legIdx];
+
+  const finishLeg = useCallback(async () => {
+    if (legIdx + 1 < plan.length) {
+      setLegIdx((i) => i + 1);
+      setPhase('intro');
+    } else {
+      setPhase('atterrissage');
+      await closeSeance();
+      setTimeout(() => go('debrief'), 900);
+    }
+  }, [legIdx, plan.length, closeSeance]);
+
+  const abort = async () => {
+    await closeSeance();
+    go(seance && seance.tentatives.length ? 'debrief' : 'accueil');
+  };
+
+  return (
+    <Shell route="accueil" focus>
+      <div className="vol">
+        <div className="route">
+          <button type="button" className="route-abort" aria-label="Interrompre" onClick={abort}>
+            <Icon d={ICON_PATHS.retour} size={16} />
+            <span>Interrompre</span>
+          </button>
+          <ol className="route-wps">
+            {plan.map((l, i) => (
+              <li key={l.kind} className={i < legIdx ? 'done' : i === legIdx ? 'now' : ''}>
+                <span className="wp-dot" aria-hidden="true" />
+                <span className="mono wp-name">{l.wp}</span>
+              </li>
+            ))}
+          </ol>
+          <span className="mono route-count">{seance ? `${seance.tentatives.length} RÉPONSES` : ''}</span>
+        </div>
+
+        {phase === 'decollage' && (
+          <div className="takeoff" aria-live="polite">
+            <svg viewBox="0 0 600 120" className="takeoff-svg" aria-hidden="true">
+              <path className="draw" style={{ ['--len' as string]: 700 }} d="M10 100 C 180 100 260 90 360 50 S 520 14 590 10" fill="none" stroke="var(--accent)" strokeWidth="1.5" strokeDasharray="6 6" />
+              <g className="takeoff-plane">
+                <path d="M0 0 L-16 -6 L-11 0 L-16 6 Z" fill="var(--accent)" />
+              </g>
+            </svg>
+            <span className="serif takeoff-h rise">Décollage.</span>
+            <span className="mono muted rise d2">{plan.length} ÉTAPES · {pendingDuree} MIN</span>
+          </div>
+        )}
+
+        {phase === 'intro' && leg && (
+          <div className="leg-intro pop" key={`intro-${legIdx}`}>
+            <span className="mono accent">{leg.wp}</span>
+            <h2 className="serif leg-intro-h">{leg.name}</h2>
+            <p className="leg-intro-p">{leg.what}</p>
+            <p className="mono faint leg-intro-eopn">{leg.eopn.join(' · ')}</p>
+            <button type="button" className="btn" autoFocus onClick={() => setPhase('run')}>
+              {legIdx === 0 ? 'Go' : 'Étape suivante'}
+              <Icon d={ICON_PATHS.fleche} size={20} width={2} />
+            </button>
+          </div>
+        )}
+
+        {phase === 'run' && leg?.kind === 'calcul' && <CalcSprint key={legIdx} leg={leg} onDone={finishLeg} />}
+        {phase === 'run' && leg?.kind === 'cadrans' && <Cadrans key={legIdx} leg={leg} onDone={finishLeg} />}
+        {phase === 'run' && leg?.kind === 'problemes' && <Problemes key={legIdx} leg={leg} onDone={finishLeg} />}
+
+        {phase === 'atterrissage' && (
+          <div className="takeoff">
+            <span className="serif takeoff-h rise">Posé.</span>
+            <span className="mono muted rise d2">DÉBRIEFING</span>
+          </div>
+        )}
+      </div>
+    </Shell>
+  );
+}
+
+// ---------- Étape 1 : sprint de calcul mental ----------
+
+export function CalcSprint({ leg, onDone, skills = MENTAL }: { leg: LegPlan; onDone: () => void; skills?: MathSkill[] }) {
+  const { etats, record } = useCarnet();
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  const picker = useMemo(() => new Picker<MathSkill>(etats.maths, skills, leg.reviews), [leg.reviews]);
+  const [item, setItem] = useState<{ it: MathItem; review: boolean } | null>(null);
+  const [value, setValue] = useState('');
+  const [flash, setFlash] = useState<'' | 'ok' | 'bad'>('');
+  const [shown, setShown] = useState<string | null>(null);
+  const [left, setLeft] = useState(leg.budget);
+  const [score, setScore] = useState({ n: 0, ok: 0 });
+  const t0 = useRef(Date.now());
+  const ended = useRef(false);
+
+  const nextItem = useCallback(() => {
+    const p = picker.next();
+    setItem({ it: makeMathItem(p.skill, p.echelon, p.seed), review: p.review });
+    setValue('');
+    setFlash('');
+    setShown(null);
+    t0.current = Date.now();
+  }, [picker]);
+
+  useEffect(() => {
+    nextItem();
+    const start = Date.now();
+    const iv = setInterval(() => {
+      const l = Math.max(0, leg.budget - Math.floor((Date.now() - start) / 1000));
+      setLeft(l);
+      if (l === 0 && !ended.current) {
+        ended.current = true;
+        clearInterval(iv);
+        setTimeout(onDone, 700);
+      }
+    }, 200);
+    return () => clearInterval(iv);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
+  const submit = () => {
+    if (!item || flash || ended.current) return;
+    const ok = isCorrect(item.it, value);
+    const ms = Date.now() - t0.current;
+    record({
+      module: 'maths',
+      skill: item.it.skill,
+      itemKey: item.it.key,
+      eopn: SKILLS[item.it.skill].eopn,
+      format: 'saisie',
+      echelon: item.it.echelon,
+      seed: item.it.seed,
+      reponse: value,
+      resultat: ok ? 'juste' : 'faux',
+      tempsMs: ms,
+      revision: item.review,
+    });
+    picker.update(item.it.skill, ok, item.review);
+    setScore((s) => ({ n: s.n + 1, ok: s.ok + (ok ? 1 : 0) }));
+    setFlash(ok ? 'ok' : 'bad');
+    if (!ok) setShown(item.it.answerText);
+    setTimeout(nextItem, ok ? 260 : 1100);
+  };
+
+  const pct = (left / leg.budget) * 100;
+  return (
+    <div className="run run-calc">
+      <div className="run-head">
+        <span className="mono muted">SPRINT · {SKILLS[item?.it.skill ?? 'add'].name.toUpperCase()}{item?.review ? ' · REVANCHE' : ''}</span>
+        <span className="mono run-score">
+          {score.ok}/{score.n}
+        </span>
+      </div>
+      <div className={`timebar${left <= 10 ? ' late' : ''}`}>
+        <div style={{ width: `${pct}%` }} />
+      </div>
+      <div className="calc-clock mono" aria-live="off">
+        {String(Math.floor(left / 60)).padStart(1, '0')}:{String(left % 60).padStart(2, '0')}
+      </div>
+      {item && (
+        <div className={`calc-prompt serif${flash === 'bad' ? ' shake' : ''}`} key={item.it.key}>
+          {item.it.prompt}
+          <span className="calc-eq"> =</span>
+        </div>
+      )}
+      <div className="calc-shown mono" aria-live="polite">{shown ? `Réponse : ${shown}` : ' '}</div>
+      <NumberEntry value={value} onChange={setValue} onSubmit={submit} disabled={!!flash || left === 0} state={flash} />
+    </div>
+  );
+}
+
+// ---------- Étape 2 : lecture rapide des cadrans ----------
+
+export function Cadrans({ leg, onDone, skills = INST_ALL }: { leg: LegPlan; onDone: () => void; skills?: InstSkill[] }) {
+  const { etats, record } = useCarnet();
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  const picker = useMemo(() => new Picker<InstSkill>(etats.instruments, skills, leg.reviews), [leg.reviews]);
+  const [item, setItem] = useState<{ it: InstItem; review: boolean } | null>(null);
+  const [chosen, setChosen] = useState<string | null>(null);
+  const [count, setCount] = useState(0);
+  const [now, setNow] = useState(Date.now());
+  const [ms, setMs] = useState(0);
+  const t0 = useRef(Date.now());
+
+  const nextItem = useCallback(() => {
+    const p = picker.next();
+    setItem({ it: makeInstItem(p.skill, p.echelon, p.seed), review: p.review });
+    setChosen(null);
+    t0.current = Date.now();
+  }, [picker]);
+
+  useEffect(() => {
+    nextItem();
+    const iv = setInterval(() => setNow(Date.now()), 100);
+    return () => clearInterval(iv);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
+  const pick = (c: string) => {
+    if (!item || chosen !== null) return;
+    const ok = c === item.it.answerText;
+    const t = Date.now() - t0.current;
+    setMs(t);
+    setChosen(c);
+    record({
+      module: 'instruments',
+      skill: item.it.skill,
+      itemKey: item.it.key,
+      eopn: INST_SKILLS[item.it.skill].eopn,
+      format: 'qcm',
+      echelon: item.it.echelon,
+      seed: item.it.seed,
+      reponse: c,
+      resultat: ok ? 'juste' : 'faux',
+      tempsMs: t,
+      revision: item.review,
+    });
+    picker.update(item.it.skill, ok, item.review);
+  };
+
+  const next = () => {
+    const n = count + 1;
+    setCount(n);
+    if (n >= leg.budget) onDone();
+    else nextItem();
+  };
+
+  useEffect(() => {
+    if (chosen === null) return;
+    const on = (e: KeyboardEvent) => {
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        next();
+      }
+    };
+    window.addEventListener('keydown', on);
+    return () => window.removeEventListener('keydown', on);
+  });
+
+  if (!item) return null;
+  const elapsed = chosen === null ? (now - t0.current) / 1000 : ms / 1000;
+  const ok = chosen === item.it.answerText;
+  const late = elapsed > item.it.limitS;
+  return (
+    <div className="run run-cadrans">
+      <div className="cadrans-panel">
+        <Panel st={item.it.st} focus={item.it.focus} animate soloOnPhone />
+      </div>
+      <aside className="cadrans-side panel">
+        <div className="run-head">
+          <span className="mono muted">
+            LECTURE RAPIDE · {Math.min(count + 1, leg.budget)}/{leg.budget}
+            {item.review ? ' · REVANCHE' : ''}
+          </span>
+          <span className="mono muted">{item.it.limitS.toLocaleString('fr-FR')} S CONSEILLÉES</span>
+        </div>
+        <div className={`timebar${late ? ' late' : ''}`}>
+          <div style={{ width: `${Math.max(0, 100 - (elapsed / item.it.limitS) * 100)}%` }} />
+        </div>
+        <h2 className="serif run-q">{item.it.prompt}</h2>
+        <Choices choices={item.it.choices} answer={item.it.answerText} chosen={chosen} onPick={pick} mono={item.it.skill !== 'att' && item.it.skill !== 'turn'} />
+        {chosen !== null && (
+          <div className="feedback pop">
+            <span className={`feedback-title ${ok ? 'ok' : 'bad'}`}>
+              {ok ? (late ? 'Juste, mais lent : ' : 'Juste : ') + `${(ms / 1000).toLocaleString('fr-FR', { maximumFractionDigits: 1 })} s` : `Non : ${item.it.answerText}`}
+            </span>
+            <p className="feedback-text">{item.it.why}</p>
+            <button type="button" className="btn small" onClick={next} autoFocus>
+              {count + 1 >= leg.budget ? 'Terminer l’étape' : 'Suivant'}
+            </button>
+          </div>
+        )}
+      </aside>
+    </div>
+  );
+}
+
+// ---------- Étape 3 : problèmes chiffrés ----------
+
+export function Problemes({ leg, onDone, skills = PROBLEMS }: { leg: LegPlan; onDone: () => void; skills?: MathSkill[] }) {
+  const { etats, record } = useCarnet();
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  const picker = useMemo(() => new Picker<MathSkill>(etats.maths, skills, leg.reviews), [leg.reviews]);
+  const [item, setItem] = useState<{ it: MathItem; review: boolean } | null>(null);
+  const [chosen, setChosen] = useState<string | null>(null);
+  const [count, setCount] = useState(0);
+  const t0 = useRef(Date.now());
+  const [ms, setMs] = useState(0);
+
+  const nextItem = useCallback(() => {
+    const p = picker.next();
+    setItem({ it: makeMathItem(p.skill, p.echelon, p.seed), review: p.review });
+    setChosen(null);
+    t0.current = Date.now();
+  }, [picker]);
+
+  useEffect(() => {
+    nextItem();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
+  const pick = (c: string) => {
+    if (!item || chosen !== null) return;
+    const ok = c === item.it.answerText;
+    const t = Date.now() - t0.current;
+    setMs(t);
+    setChosen(c);
+    record({
+      module: 'maths',
+      skill: item.it.skill,
+      itemKey: item.it.key,
+      eopn: SKILLS[item.it.skill].eopn,
+      format: 'qcm',
+      echelon: item.it.echelon,
+      seed: item.it.seed,
+      reponse: c,
+      resultat: ok ? 'juste' : 'faux',
+      tempsMs: t,
+      revision: item.review,
+    });
+    picker.update(item.it.skill, ok, item.review);
+  };
+
+  const next = () => {
+    const n = count + 1;
+    setCount(n);
+    if (n >= leg.budget) onDone();
+    else nextItem();
+  };
+
+  useEffect(() => {
+    if (chosen === null) return;
+    const on = (e: KeyboardEvent) => {
+      if (e.key === 'Enter') {
+        e.preventDefault();
+        next();
+      }
+    };
+    window.addEventListener('keydown', on);
+    return () => window.removeEventListener('keydown', on);
+  });
+
+  if (!item) return null;
+  const ok = chosen === item.it.answerText;
+  return (
+    <div className="run run-prob">
+      <div className="run-head">
+        <span className="mono muted">
+          {SKILLS[item.it.skill].name.toUpperCase()} · {Math.min(count + 1, leg.budget)}/{leg.budget}
+          {item.review ? ' · REVANCHE' : ''}
+        </span>
+        <span className="mono muted">BROUILLON AUTORISÉ</span>
+      </div>
+      <p className="prob-text" key={item.it.key}>
+        {item.it.prompt}
+      </p>
+      <Choices choices={item.it.choices ?? []} answer={item.it.answerText} chosen={chosen} onPick={pick} />
+      {chosen !== null && (
+        <div className="feedback pop">
+          <span className={`feedback-title ${ok ? 'ok' : 'bad'}`}>
+            {ok ? 'Juste' : `Non : ${item.it.answerText}`} · {(ms / 1000).toLocaleString('fr-FR', { maximumFractionDigits: 0 })} s
+          </span>
+          <p className="feedback-text">{item.it.why}</p>
+          <button type="button" className="btn small" onClick={next} autoFocus>
+            {count + 1 >= leg.budget ? 'Atterrir' : 'Suivant'}
+          </button>
+        </div>
+      )}
+    </div>
+  );
+}

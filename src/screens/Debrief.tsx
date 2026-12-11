@@ -1,0 +1,264 @@
+import { useEffect, useMemo, useState } from 'react';
+import { Choices } from '../components/Choices';
+import { NumberEntry } from '../components/NumberEntry';
+import { useCarnet } from '../engine/carnet';
+import { allSeances } from '../engine/db';
+import { median } from '../engine/state';
+import type { Seance, Tentative } from '../engine/types';
+import { SKILLS, isCorrect, makeMathItem, type MathSkill } from '../gen/maths';
+import { INST_SKILLS, makeInstItem, type InstSkill } from '../gen/instruments';
+import { Panel } from '../instruments/Panel';
+import { go } from '../lib/router';
+import { Shell, SectionHead } from '../shell/Shell';
+import { Icon, ICON_PATHS } from '../shell/icons';
+import './debrief.css';
+
+interface Bloc {
+  id: string;
+  name: string;
+  eopn: string;
+  ts: Tentative[];
+}
+
+function regen(t: Tentative) {
+  if (t.module === 'maths') {
+    const it = makeMathItem(t.skill as MathSkill, t.echelon, t.seed);
+    return { prompt: it.prompt, answer: it.answerText, why: it.why, skillName: SKILLS[t.skill as MathSkill]?.name ?? t.skill, inst: null };
+  }
+  const it = makeInstItem(t.skill as InstSkill, t.echelon, t.seed);
+  return { prompt: it.prompt, answer: it.answerText, why: it.why, skillName: INST_SKILLS[t.skill as InstSkill]?.name ?? t.skill, inst: it };
+}
+
+const s1 = (ms: number) => (ms / 1000).toLocaleString('fr-FR', { maximumFractionDigits: 1 });
+
+export function Debrief() {
+  const { derniere } = useCarnet();
+  const [seance, setSeance] = useState<Seance | null>(derniere);
+  const [revanche, setRevanche] = useState(false);
+
+  useEffect(() => {
+    if (derniere) {
+      setSeance(derniere);
+      return;
+    }
+    allSeances().then((all) => {
+      const closed = all.filter((s) => s.fin !== null && s.contexte !== 'revanche').sort((a, b) => b.debut - a.debut);
+      setSeance(closed[0] ?? null);
+    });
+  }, [derniere]);
+
+  const blocs: Bloc[] = useMemo(() => {
+    if (!seance) return [];
+    const mental = seance.tentatives.filter((t) => t.module === 'maths' && t.format === 'saisie');
+    const cadrans = seance.tentatives.filter((t) => t.module === 'instruments');
+    const probs = seance.tentatives.filter((t) => t.module === 'maths' && t.format === 'qcm');
+    return [
+      { id: 'calcul', name: 'Sprint de calcul', eopn: 'EOPN-001', ts: mental },
+      { id: 'cadrans', name: 'Lecture rapide', eopn: 'EOPN-010 · 011', ts: cadrans },
+      { id: 'problemes', name: 'Problèmes de vol', eopn: 'EOPN-012', ts: probs },
+    ].filter((b) => b.ts.length);
+  }, [seance]);
+
+  if (!seance) {
+    return (
+      <Shell route="accueil">
+        <div className="debrief">
+          <SectionHead title="Aucun vol à débriefer" caption="Ta première mission t'attend" />
+          <button type="button" className="btn" style={{ marginTop: 24 }} onClick={() => go('accueil')}>
+            Briefing
+          </button>
+        </div>
+      </Shell>
+    );
+  }
+
+  const all = seance.tentatives;
+  const ok = all.filter((t) => t.resultat === 'juste').length;
+  const errors = all.filter((t) => t.resultat === 'faux');
+  const minutes = Math.max(1, Math.round(((seance.fin ?? Date.now()) - seance.debut) / 60000));
+
+  if (revanche) return <Revanche errors={errors} onEnd={() => setRevanche(false)} />;
+
+  return (
+    <Shell route="accueil">
+      <div className="debrief">
+        <div className="debrief-top">
+          <div>
+            <span className="mono accent kick">DÉBRIEFING · {seance.jour.split('-').reverse().join('.')}</span>
+            <h1 className="serif debrief-h rise">{ok / Math.max(1, all.length) >= 0.8 ? 'Belle mission.' : 'Mission accomplie.'}</h1>
+          </div>
+          <div className="debrief-big">
+            <Stat value={`${ok}/${all.length}`} label="Réponses justes" />
+            <Stat value={`${Math.round((ok / Math.max(1, all.length)) * 100)} %`} label="Réussite" />
+            <Stat value={`${minutes} min`} label="En vol" />
+          </div>
+        </div>
+
+        <svg className="debrief-route" viewBox="0 0 1000 40" preserveAspectRatio="none" aria-hidden="true">
+          <path className="draw" style={{ ['--len' as string]: 1100 }} d="M10 30 C 300 30 400 8 600 10 S 900 20 990 12" stroke="var(--accent)" strokeWidth="1.4" fill="none" vectorEffect="non-scaling-stroke" />
+        </svg>
+
+        <div className="blocs">
+          {blocs.map((b, i) => {
+            const bok = b.ts.filter((t) => t.resultat === 'juste');
+            const med = median(bok.map((t) => t.tempsMs));
+            const ech = b.ts.reduce((a, t) => a + t.echelon, 0) / b.ts.length;
+            return (
+              <div key={b.id} className={`bloc panel rise d${i + 1}`}>
+                <span className="mono muted bloc-eopn">{b.eopn}</span>
+                <span className="serif bloc-name">{b.name}</span>
+                <div className="bloc-stats">
+                  <span>
+                    <b className="mono">
+                      {bok.length}/{b.ts.length}
+                    </b>
+                    <i>justes</i>
+                  </span>
+                  <span>
+                    <b className="mono">{med ? `${s1(med)} s` : '—'}</b>
+                    <i>médiane</i>
+                  </span>
+                  <span>
+                    <b className="mono">{ech.toLocaleString('fr-FR', { maximumFractionDigits: 1 })}</b>
+                    <i>échelon</i>
+                  </span>
+                </div>
+                <div className="bloc-dots" aria-hidden="true">
+                  {b.ts.map((t) => (
+                    <span key={t.id} className={t.resultat === 'juste' ? 'ok' : 'bad'} />
+                  ))}
+                </div>
+              </div>
+            );
+          })}
+        </div>
+
+        <SectionHead
+          title={errors.length ? 'À retenir' : 'Aucune erreur'}
+          caption={errors.length ? `${errors.length} erreur${errors.length > 1 ? 's' : ''}, reprogrammée${errors.length > 1 ? 's' : ''} pour demain` : 'Rien à reprogrammer'}
+          right={errors.length ? 'RÉVISION EN JOURS RÉELS' : undefined}
+        />
+        <ul className="errors">
+          {errors.map((t) => {
+            const r = regen(t);
+            return (
+              <li key={t.id} className="error">
+                <span className="mono faint error-skill">{r.skillName.toUpperCase()}</span>
+                <span className="error-q">{r.prompt}</span>
+                <span className="error-a">
+                  <span className="bad-txt mono">{t.reponse || '—'}</span>
+                  <Icon d={ICON_PATHS.fleche} size={14} />
+                  <span className="ok-txt mono">{r.answer}</span>
+                </span>
+                <span className="error-why">{r.why}</span>
+              </li>
+            );
+          })}
+        </ul>
+
+        <div className="debrief-actions">
+          {errors.length > 0 && (
+            <button type="button" className="btn" onClick={() => setRevanche(true)}>
+              Revanche immédiate
+              <Icon d={ICON_PATHS.fleche} size={20} width={2} />
+            </button>
+          )}
+          <button type="button" className="btn ghost" onClick={() => go('accueil')}>
+            Retour au carnet
+          </button>
+        </div>
+      </div>
+    </Shell>
+  );
+}
+
+function Stat({ value, label }: { value: string; label: string }) {
+  return (
+    <div className="stat">
+      <span className="serif stat-v">{value}</span>
+      <span className="cap muted stat-l">{label}</span>
+    </div>
+  );
+}
+
+/** Rejoue tout de suite les erreurs du vol : l'échéance du lendemain reste inchangée. */
+function Revanche({ errors, onEnd }: { errors: Tentative[]; onEnd: () => void }) {
+  const { startSeance, record, closeSeance } = useCarnet();
+  const [i, setI] = useState(0);
+  const [value, setValue] = useState('');
+  const [chosen, setChosen] = useState<string | null>(null);
+  const [res, setRes] = useState<'' | 'ok' | 'bad'>('');
+  const [t0, setT0] = useState(Date.now());
+
+  useEffect(() => {
+    startSeance('revanche');
+    return () => {
+      void closeSeance();
+    };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
+  const t = errors[i];
+  if (!t) {
+    return (
+      <Shell route="accueil">
+        <div className="debrief">
+          <SectionHead title="Revanche terminée" caption="Les erreurs restent prévues pour demain : c'est la révision espacée qui ancre." />
+          <button type="button" className="btn" style={{ marginTop: 24 }} onClick={onEnd}>
+            Retour au débriefing
+          </button>
+        </div>
+      </Shell>
+    );
+  }
+  const math = t.module === 'maths' ? makeMathItem(t.skill as MathSkill, t.echelon, t.seed) : null;
+  const inst = t.module === 'instruments' ? makeInstItem(t.skill as InstSkill, t.echelon, t.seed) : null;
+  const answer = math?.answerText ?? inst?.answerText ?? '';
+
+  const submit = (given: string) => {
+    const ok = math ? isCorrect(math, given) : given === answer;
+    record({ ...t, reponse: given, resultat: ok ? 'juste' : 'faux', tempsMs: Date.now() - t0, revision: true });
+    setRes(ok ? 'ok' : 'bad');
+    if (!math?.choices && math) setChosen(given);
+    else setChosen(given);
+  };
+  const next = () => {
+    setI(i + 1);
+    setValue('');
+    setChosen(null);
+    setRes('');
+    setT0(Date.now());
+  };
+
+  return (
+    <Shell route="accueil" focus>
+      <div className="debrief revanche">
+        <div className="run-head">
+          <span className="mono muted">
+            REVANCHE · {i + 1}/{errors.length}
+          </span>
+          <button type="button" className="route-abort" aria-label="Arrêter" onClick={onEnd}>
+            <Icon d={ICON_PATHS.fermer} size={14} />
+            <span>Arrêter</span>
+          </button>
+        </div>
+        {inst && <Panel st={inst.st} focus={inst.focus} soloOnPhone />}
+        <h2 className="serif revanche-q">{math ? math.prompt : inst?.prompt}</h2>
+        {math && !math.choices ? (
+          <NumberEntry value={value} onChange={setValue} onSubmit={() => submit(value)} disabled={chosen !== null} state={res} />
+        ) : (
+          <Choices choices={math?.choices ?? inst?.choices ?? []} answer={answer} chosen={chosen} onPick={submit} mono={!inst || (inst.skill !== 'att' && inst.skill !== 'turn')} />
+        )}
+        {chosen !== null && (
+          <div className="feedback pop">
+            <span className={`feedback-title ${res}`}>{res === 'ok' ? 'Juste, revanche prise.' : `Toujours pas : ${answer}`}</span>
+            <p className="feedback-text">{math?.why ?? inst?.why}</p>
+            <button type="button" className="btn small" onClick={next} autoFocus>
+              Suivant
+            </button>
+          </div>
+        )}
+      </div>
+    </Shell>
+  );
+}

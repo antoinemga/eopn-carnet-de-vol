@@ -1,0 +1,30 @@
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip {
+  height: 36px;
+  padding: 0 14px;
+  border: 1px solid var(--rule2);
+  border-radius: 18px;
+  background: transparent;
+  color: var(--muted);
+  font: 400 13px var(--sans);
+  cursor: pointer;
+  transition: color .2s, border-color .2s, background .2s;
+}
+.chip:hover { color: var(--text); border-color: var(--accent); }
+.chip.on { color: var(--accent); border-color: var(--accent); background: var(--accent-soft); }
+
+.ech { display: inline-flex; gap: 6px; align-items: center; }
+.ech-d { position: relative; width: 10px; height: 10px; transform: rotate(45deg); border: 1.5px solid var(--rule2); overflow: hidden; }
+.ech-d span { position: absolute; inset: 0; background: var(--accent); transform-origin: left center; transition: transform .8s var(--ease); }
+
+.skills { width: 100%; border-collapse: collapse; }
+.skills th { text-align: left; font-size: 10px; color: var(--muted); padding: 0 10px 10px 0; border-bottom: 1px solid var(--rule2); font-weight: 500; }
+.skills td { padding: 12px 10px 12px 0; border-bottom: 1px solid var(--rule); vertical-align: middle; font-size: 15px; }
+.skills .num { text-align: right; }
+.skills-name { display: block; }
+.skills-eopn { display: block; font-size: 10px; letter-spacing: .12em; margin-top: 2px; }
+
+@media (max-width: 820px) {
+  .skills th:nth-child(4), .skills td:nth-child(4) { display: none; }
+  .skills td { font-size: 14px; }
+}

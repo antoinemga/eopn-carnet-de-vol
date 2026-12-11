@@ -1,0 +1,38 @@
+.page { max-width: 1320px; margin: 0 auto; padding: 22px 30px 48px; }
+.launch-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; margin-bottom: 34px; }
+.launch { position: relative; padding: 22px 24px; display: flex; flex-direction: column; gap: 14px; }
+.launch::before { content: ''; position: absolute; left: 0; top: 0; width: 44px; height: 2px; background: var(--accent); }
+.launch-eopn { font-size: 11px; letter-spacing: .14em; }
+.launch-h { margin: 0; font-weight: 400; font-size: 44px; line-height: .95; }
+.launch-p { margin: 0; font-size: 15.5px; line-height: 1.5; color: var(--lead); max-width: 520px; }
+.launch-row { display: flex; gap: 14px; align-items: center; flex-wrap: wrap; margin-top: auto; padding-top: 6px; }
+.seg { height: 54px; }
+.table-wrap { margin-top: 14px; }
+.note { margin: 18px 0 0; max-width: 760px; font-size: 13px; line-height: 1.55; color: var(--muted); }
+
+.methods { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 18px; }
+.method { padding: 18px 20px; display: flex; flex-direction: column; gap: 10px; }
+.method-fam { font-size: 10px; letter-spacing: .14em; }
+.method-h { margin: 0; font-weight: 400; font-size: 28px; line-height: 1; }
+.method-rules { list-style: none; margin: 4px 0 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
+.method-rules li { display: flex; flex-direction: column; gap: 3px; padding-left: 14px; border-left: 1px solid var(--rule2); }
+.method-rule { font-size: 14px; line-height: 1.4; }
+.method-ex { font-size: 13px; color: var(--steel); }
+.method-try { margin-top: auto; padding-top: 12px; border-top: 1px dashed var(--rule2); display: flex; flex-direction: column; gap: 8px; }
+.method-q { margin: 0; font-size: 16px; line-height: 1.45; }
+.method-a { margin: 0; font-size: 20px; color: var(--accent); }
+.method-why { margin: 0; font-size: 13px; line-height: 1.5; color: var(--muted); }
+.method-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+
+@media (max-width: 1100px) {
+  .methods { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 820px) {
+  .page { padding: 14px 14px 28px; }
+  .launch-grid { grid-template-columns: 1fr; }
+  .launch-h { font-size: 34px; }
+  .launch-row .btn { flex: 1; }
+  .seg { width: 100%; }
+  .seg .duree-b { flex: 1; }
+  .methods { grid-template-columns: 1fr; }
+}

@@ -1,0 +1,36 @@
+import { CarnetProvider, useCarnet } from './engine/carnet';
+import { useRoute } from './lib/router';
+import { Accueil } from './screens/Accueil';
+import { Calcul } from './screens/Calcul';
+import { Carnet } from './screens/Carnet';
+import { Cockpit } from './screens/Cockpit';
+import { Debrief } from './screens/Debrief';
+import { Vol } from './screens/Vol';
+
+function Router() {
+  const { ready } = useCarnet();
+  const route = useRoute();
+  if (!ready) return <div className="boot serif">EOPN</div>;
+  switch (route) {
+    case 'vol':
+      return <Vol />;
+    case 'debrief':
+      return <Debrief />;
+    case 'calcul':
+      return <Calcul />;
+    case 'cockpit':
+      return <Cockpit />;
+    case 'carnet':
+      return <Carnet />;
+    default:
+      return <Accueil />;
+  }
+}
+
+export function App() {
+  return (
+    <CarnetProvider>
+      <Router />
+    </CarnetProvider>
+  );
+}
