@@ -5,6 +5,7 @@ import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import { join, relative } from 'node:path';
 import type { z } from 'zod';
 import { BASES } from '../geo/carte-data';
+import { BASES_OUTRE } from '../geo/bases-outre';
 import { SKILLS } from '../gen/maths';
 import { INST_SKILLS } from '../gen/instruments';
 import { CARTE_SKILLS } from '../gen/carte';
@@ -103,7 +104,7 @@ export function verifierContenu(racine: string): Rapport {
     else if (rel.endsWith('/unites.json'))
       (d.unites as { id: string; base: string; appareils: string[] }[]).forEach((u) => {
         add('unite', u.id, rel);
-        if (!bases.has(u.base)) avert.push(`${rel} : unité ${u.id} : base « ${u.base} » absente de la carte de l'appli (outre-mer ou étranger : à ajouter côté code)`);
+        if (!bases.has(u.base) && !BASES_OUTRE.some((b) => b.id === u.base)) avert.push(`${rel} : unité ${u.id} : base « ${u.base} » absente de la carte de l'appli (outre-mer ou étranger : à ajouter côté code)`);
       });
     else if (rel.includes('/appareils/')) {
       const a = d as unknown as TAppareil;

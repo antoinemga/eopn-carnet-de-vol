@@ -131,3 +131,9 @@
   .assoc-b { font-size: 14px; }
   .trous-text { font-size: 17px; }
 }
+.oral-micro { max-width: 560px; }
+.oral-rec { color: var(--bad, #e0785a); letter-spacing: .14em; font-size: 11px; animation: oral-pulse 1.4s ease-in-out infinite; }
+@keyframes oral-pulse { 50% { opacity: .35; } }
+.oral-ecoute { display: flex; flex-direction: column; gap: 8px; padding: 12px 14px; border: 1px solid var(--rule2); }
+.oral-ecoute audio { width: 100%; }
+.oral-ecoute { align-self: stretch; max-width: 560px; }

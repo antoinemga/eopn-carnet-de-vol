@@ -3,6 +3,9 @@
 
 import { useState } from 'react';
 import { SkillChips, SkillTable } from '../components/Skills';
+import { UnitesListe, unitesDe } from '../components/Unites';
+import { BASES } from '../geo/carte-data';
+import { BASES_OUTRE } from '../geo/bases-outre';
 import { REGISTRE } from '../content/registry';
 import type { TLecon } from '../content/schema';
 import { useCarnet } from '../engine/carnet';
@@ -16,7 +19,7 @@ import './cockpit.css';
 import './epreuves.css';
 import './labo.css';
 
-type Dom = 'raisonnement' | 'psychotechnique' | 'anglais';
+type Dom = 'raisonnement' | 'psychotechnique' | 'anglais' | 'culture-aae' | 'oral';
 
 /** Ce que l'on sait officiellement de chaque épreuve (référentiel EOPN vérifié le 10/12/2026). */
 const EPREUVES: { dom: Dom; titre: string; eopn: string; cadre: string; officiel: string; methode: string[] }[] = [
@@ -44,6 +47,22 @@ const EPREUVES: { dom: Dom; titre: string; eopn: string; cadre: string; officiel
     officiel: '150 questions à choix multiple en 55 minutes, soit environ 22 secondes par question.',
     methode: ['Lis la phrase entière avant les choix.', 'Repère le marqueur de temps : since, ago, yet, already.', 'Au-delà de 30 secondes, choisis et avance.'],
   },
+  {
+    dom: 'culture-aae',
+    titre: 'Culture AAE',
+    eopn: 'EOPN-020',
+    cadre: 'ESCADRONS, GRADES, INSTITUTION · ENTRETIENS',
+    officiel: 'Pas d’épreuve écrite dédiée : savoir qui vole où, sur quoi et dans quelle institution nourrit les entretiens de sélection.',
+    methode: ['Associe chaque base à ses appareils avant les noms d’escadrons.', 'Retiens les traditions d’un ou deux escadrons qui te parlent.', 'Vérifie la date : les implantations changent.'],
+  },
+  {
+    dom: 'oral',
+    titre: 'Entretiens',
+    eopn: 'EOPN-017 · 018 · 019',
+    cadre: 'CSSA · JURY ET PSYCHOLOGUE',
+    officiel: 'Au CSSA de Tours, entretien avec un jury de deux personnels navigants et d’un officier psychologue du CERPAir.',
+    methode: ['Réponds à voix haute, jamais dans ta tête.', 'Une idée, un exemple vécu, ce que tu en retiens.', 'Coche honnêtement la grille : c’est elle qui te fait progresser.'],
+  },
 ];
 
 /** Générateurs de l'appli rattachés à une épreuve. */
@@ -65,7 +84,7 @@ export function Epreuves() {
   if (run?.kind === 'banque') return <BanqueRun competences={run.c} budget={run.n ?? 10} route="epreuves" onExit={exit} />;
   if (run?.kind === 'suites') return <SuitesRun skills={run.s} route="epreuves" onExit={exit} />;
   if (run?.kind === 'lecon') return <LeconRun id={run.id} route="epreuves" onExit={exit} />;
-  const presentes = EPREUVES.filter((e) => leconsDe(e.dom).length > 0 || competencesDe(e.dom).length > 0 || GENERATEURS[e.dom]);
+  const presentes = EPREUVES.filter((e) => leconsDe(e.dom).length > 0 || competencesDe(e.dom).length > 0 || GENERATEURS[e.dom] || (e.dom === 'culture-aae' && REGISTRE.unites.size > 0));
   return (
     <Shell
       route="epreuves"
@@ -111,7 +130,9 @@ function Decouvrir({ list, onLecon, onTrain }: { list: typeof EPREUVES; onLecon:
                   <LeconCard key={l.id} l={l} onOpen={() => onLecon(l.id)} onTrain={l.competences.some((c) => nbItems(c) > 0) ? () => onTrain(l.competences.filter((c) => nbItems(c) > 0)) : undefined} />
                 ))}
               </div>
-            ) : (
+            ) : null}
+            {e.dom === 'culture-aae' && <QuiVoleOu />}
+            {lecons.length === 0 && e.dom !== 'culture-aae' && (
               <p className="mono muted ep-vide">LEÇONS EN PRÉPARATION · L’ENTRAÎNEMENT EST DÉJÀ OUVERT</p>
             )}
           </section>
@@ -222,5 +243,42 @@ function Lanceur({ e, k, onRun }: { e: (typeof EPREUVES)[number]; k: number; onR
         ))}
       </ol>
     </section>
+  );
+}
+
+// ---------- Qui vole où : unités par base ----------
+
+function QuiVoleOu() {
+  const [ouvert, setOuvert] = useState(false);
+  const metro = BASES.filter((b) => unitesDe(b.id).length > 0).sort((a, b) => unitesDe(b.id).length - unitesDe(a.id).length || a.num.localeCompare(b.num));
+  const outre = BASES_OUTRE.filter((b) => unitesDe(b.id).length > 0);
+  const cartes = [
+    ...metro.map((b) => ({ id: b.id, num: b.num, nom: b.nom, lieu: 'MÉTROPOLE' })),
+    ...outre.map((b) => ({ id: b.id, num: b.num, nom: b.nom, lieu: `HORS MÉTROPOLE · ${b.pays.toUpperCase()}` })),
+  ];
+  const vus = ouvert ? cartes : cartes.slice(0, 6);
+  return (
+    <div className="qvo">
+      <div className="qvo-head">
+        <span className="mono accent ep-block-h">QUI VOLE OÙ · {REGISTRE.unites.size} UNITÉS SOURCÉES</span>
+        <span className="mono muted ep-block-h">LES BASES SONT AUSSI SUR LA PLANCHE 04 CARTE</span>
+      </div>
+      <div className="qvo-grid">
+        {vus.map((b) => (
+          <section key={b.id} className={`panel qvo-base${b.lieu !== 'MÉTROPOLE' ? ' outre' : ''}`}>
+            <span className="mono muted qvo-lieu">{b.lieu}</span>
+            <h3 className="qvo-h">
+              <span className="serif qvo-num">BA {b.num}</span> <span className="qvo-nom">{b.nom}</span>
+            </h3>
+            <UnitesListe base={b.id} detail={false} />
+          </section>
+        ))}
+      </div>
+      {cartes.length > 6 && (
+        <button type="button" className="ep-link mono qvo-more" onClick={() => setOuvert(!ouvert)}>
+          {ouvert ? 'RÉDUIRE' : `VOIR LES ${cartes.length} BASES`}
+        </button>
+      )}
+    </div>
   );
 }

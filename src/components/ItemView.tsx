@@ -678,8 +678,65 @@ function Lecture({ texte, questions, rng, out, finish }: { texte: string; questi
   );
 }
 
+/** Enregistre au micro pendant que `actif` est vrai ; l'audio reste en mémoire sur l'appareil, rien n'est stocké ni envoyé. */
+function useEnregistreur(actif: boolean) {
+  const [url, setUrl] = useState<string | null>(null);
+  const [err, setErr] = useState<string | null>(null);
+  useEffect(() => {
+    if (!actif) return;
+    let rec: MediaRecorder | null = null;
+    let stream: MediaStream | null = null;
+    let annule = false;
+    const chunks: Blob[] = [];
+    if (!navigator.mediaDevices?.getUserMedia || typeof MediaRecorder === 'undefined') {
+      setErr('Enregistrement non pris en charge par ce navigateur.');
+      return;
+    }
+    navigator.mediaDevices
+      .getUserMedia({ audio: true })
+      .then((s) => {
+        stream = s;
+        if (annule) return s.getTracks().forEach((t) => t.stop());
+        rec = new MediaRecorder(s);
+        rec.ondataavailable = (e) => e.data.size && chunks.push(e.data);
+        rec.onstop = () => {
+          s.getTracks().forEach((t) => t.stop());
+          if (chunks.length) setUrl(URL.createObjectURL(new Blob(chunks, { type: rec?.mimeType || 'audio/webm' })));
+        };
+        rec.start();
+      })
+      .catch(() => setErr('Micro refusé ou indisponible : réponds quand même à voix haute.'));
+    return () => {
+      annule = true;
+      if (rec && rec.state !== 'inactive') rec.stop();
+      else stream?.getTracks().forEach((t) => t.stop());
+    };
+  }, [actif]);
+  useEffect(() => () => void (url && URL.revokeObjectURL(url)), [url]);
+  return { url, err };
+}
+
+const MICRO_KEY = 'eopn.oral.micro';
+
 function Oral({ item, out, finish }: { item: Extract<TItem, { format: 'oral' }> } & Fin) {
   const [phase, setPhase] = useState<'pret' | 'prep' | 'parole' | 'grille'>('pret');
+  const [micro, setMicro] = useState(() => {
+    try {
+      return localStorage.getItem(MICRO_KEY) === '1';
+    } catch {
+      return false;
+    }
+  });
+  const enr = useEnregistreur(micro && phase === 'parole');
+  const toggleMicro = () => {
+    const v = !micro;
+    setMicro(v);
+    try {
+      localStorage.setItem(MICRO_KEY, v ? '1' : '0');
+    } catch {
+      /* stockage indisponible : réglage gardé pour la séance */
+    }
+  };
   const [t, setT] = useState(0);
   const [checks, setChecks] = useState<Set<string>>(new Set());
   const start = useRef(0);
@@ -715,6 +772,10 @@ function Oral({ item, out, finish }: { item: Extract<TItem, { format: 'oral' }> 
           {item.preparationS ? `${item.preparationS} s de préparation, ` : ''}puis {mmss(item.paroleS)} pour répondre à voix haute, debout, comme devant le jury. Ensuite, tu
           t’évalues honnêtement sur la grille.
         </p>
+        <label className="oral-check oral-micro">
+          <input type="checkbox" checked={micro} onChange={toggleMicro} />
+          <span>M’enregistrer pour me réécouter (l’audio reste sur cet appareil et disparaît après la question)</span>
+        </label>
         <button type="button" className="btn" onClick={() => setPhase(item.preparationS ? 'prep' : 'parole')}>
           {item.preparationS ? 'Commencer la préparation' : 'Prendre la parole'}
         </button>
@@ -725,6 +786,7 @@ function Oral({ item, out, finish }: { item: Extract<TItem, { format: 'oral' }> 
       <div className="oral">
         <span className="mono accent">{phase === 'prep' ? 'PRÉPARATION' : 'À TOI, À VOIX HAUTE'}</span>
         <span className="serif oral-clock">{mmss(t)}</span>
+        {phase === 'parole' && micro && (enr.err ? <span className="mono muted">{enr.err}</span> : <span className="mono oral-rec">● ENREGISTREMENT</span>)}
         <button type="button" className="btn ghost small" onClick={() => setPhase(phase === 'prep' ? 'parole' : 'grille')}>
           {phase === 'prep' ? 'Je suis prêt' : 'J’ai terminé'}
         </button>
@@ -732,6 +794,12 @@ function Oral({ item, out, finish }: { item: Extract<TItem, { format: 'oral' }> 
     );
   return (
     <div className="oral">
+      {enr.url && (
+        <div className="oral-ecoute">
+          <span className="mono accent">RÉÉCOUTE-TOI AVANT DE COCHER</span>
+          <audio controls src={enr.url} />
+        </div>
+      )}
       <span className="mono muted">CE QUE TU AS VRAIMENT FAIT</span>
       <div className="oral-grid">
         {item.criteres.map((c) => (

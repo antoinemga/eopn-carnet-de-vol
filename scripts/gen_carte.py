@@ -50,7 +50,7 @@ for f in feats:
 # Bases aériennes : numéro et nom d'après la carte d'implantation officielle (Z-card AAE 2021,
 # archives.defense.gouv.fr), position = coordonnées de la piste (OurAirports, domaine public).
 BASES = [
-    ('105', 'Évreux-Fauville', 'LFOE'), ('107', 'Vélizy-Villacoublay', 'LFPV'), ('110', 'Creil', 'LFPC'),
+    ('105', 'Évreux-Fauville', 'LFOE'), ('107', 'Vélizy-Villacoublay', 'LFPV'),
     ('113', 'Saint-Dizier-Robinson', 'LFSI'), ('116', 'Luxeuil-Saint-Sauveur', 'LFSX'), ('133', 'Nancy-Ochey', 'LFSO'),
     ('123', 'Orléans-Bricy', 'LFOJ'), ('702', 'Avord', 'LFOA'), ('705', 'Tours', 'LFOT'),
     ('709', 'Cognac-Châteaubernard', 'LFBG'), ('721', 'Rochefort', 'LFDN'), ('106', 'Bordeaux-Mérignac', 'LFBD'),
