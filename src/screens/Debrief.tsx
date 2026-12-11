@@ -45,12 +45,11 @@ function regen(t: Tentative): Regen {
     return { prompt: it.prompt, answer: it.answerText, why: it.why, skillName: SKILLS[t.skill as MathSkill]?.name ?? t.skill, carte: null };
   }
   if (t.sprint) {
-    const [, skill] = t.itemKey.split(':');
     return {
       prompt: `Sprint · échelon ${t.echelon}`,
       answer: `${t.sprint.justes}/${t.sprint.tentes} justes · ${Math.round(t.sprint.debit)} par min`,
       why: 'Débit et précision du sprint : le détail des confusions est affiché à la fin du sprint.',
-      skillName: CODAGE_SKILLS[skill as CodageSkill]?.name ?? t.skill,
+      skillName: CODAGE_SKILLS[t.skill as CodageSkill]?.name ?? REGISTRE.competences.get(t.skill)?.nom ?? t.skill,
       carte: null,
     };
   }

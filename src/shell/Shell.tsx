@@ -215,6 +215,7 @@ function Recherche() {
         c.push({ id: `g:${id}`, label: s.name, groupe: 'S’entraîner', hint: 'GÉNÉRATEUR', mots: 'suites logique', run: () => (setMode('entrainer'), go('epreuves', { train: id })) });
     for (const [id, k] of Object.entries(CODAGE_SKILLS))
       c.push({ id: `g:${id}`, label: `Sprint · ${k.name}`, groupe: 'S’entraîner', hint: '90 S', mots: 'codage psychotechnique vitesse', run: () => (setMode('entrainer'), go('epreuves', { train: id })) });
+    c.push({ id: 'g:barrage', label: 'Planche de barrage', groupe: 'S’entraîner', hint: 'GÉNÉRATEUR', mots: 'barrage attention psychotechnique', run: () => (setMode('entrainer'), go('epreuves', { train: 'barrage' })) });
     for (const a of REGISTRE.appareils.values())
       c.push({
         id: `a:${a.id}`,

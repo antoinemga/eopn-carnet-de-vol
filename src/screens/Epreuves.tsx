@@ -16,6 +16,7 @@ import { Icon, ICON_PATHS } from '../shell/icons';
 import { BanqueRun, LeconRun } from './Labo';
 import { SuitesRun } from './Suites';
 import { CodageRun } from './Codage';
+import { BarrageRun } from './Barrage';
 import { CODAGE_SKILLS, type CodageSkill } from '../gen/codage';
 import './calcul.css';
 import './cockpit.css';
@@ -77,7 +78,7 @@ const nbItems = (c: string) => [...REGISTRE.items.values()].filter((i) => i.comp
 const competencesDe = (d: Dom) => [...REGISTRE.competences.values()].filter((c) => c.domaine === d && nbItems(c.id) > 0);
 const leconsDe = (d: Dom) => [...REGISTRE.lecons.values()].filter((l) => l.domaine === d).sort((a, b) => a.niveau - b.niveau);
 
-type Run = { kind: 'banque'; c: string[]; n?: number } | { kind: 'suites'; s: SuiteSkill[] } | { kind: 'codage'; s: CodageSkill } | { kind: 'lecon'; id: string };
+type Run = { kind: 'banque'; c: string[]; n?: number } | { kind: 'suites'; s: SuiteSkill[] } | { kind: 'codage'; s: CodageSkill } | { kind: 'barrage' } | { kind: 'lecon'; id: string };
 
 export function Epreuves() {
   const { mode } = useCarnet();
@@ -88,6 +89,7 @@ export function Epreuves() {
     const t = consumeParam('train');
     if (t && t in SUITE_SKILLS) return { kind: 'suites', s: [t as SuiteSkill] };
     if (t && t in CODAGE_SKILLS) return { kind: 'codage', s: t as CodageSkill };
+    if (t === 'barrage') return { kind: 'barrage' };
     if (t && nbItems(t) > 0) return { kind: 'banque', c: [t], n: Math.min(10, nbItems(t)) };
     return null;
   });
@@ -95,6 +97,7 @@ export function Epreuves() {
   if (run?.kind === 'banque') return <BanqueRun competences={run.c} budget={run.n ?? 10} route="epreuves" onExit={exit} />;
   if (run?.kind === 'suites') return <SuitesRun skills={run.s} route="epreuves" onExit={exit} />;
   if (run?.kind === 'codage') return <CodageRun skill={run.s} route="epreuves" onExit={exit} />;
+  if (run?.kind === 'barrage') return <BarrageRun route="epreuves" onExit={exit} />;
   if (run?.kind === 'lecon') return <LeconRun id={run.id} route="epreuves" onExit={exit} />;
   const presentes = EPREUVES.filter((e) => leconsDe(e.dom).length > 0 || competencesDe(e.dom).length > 0 || GENERATEURS[e.dom] || (e.dom === 'culture-aae' && REGISTRE.unites.size > 0));
   return (
@@ -315,6 +318,14 @@ function CodageBloc({ onRun }: { onRun: (r: Run) => void }) {
       <div className="launch-row">
         <button type="button" className="btn ghost" onClick={() => onRun({ kind: 'codage', s })}>
           Lancer le sprint
+          <Icon d={ICON_PATHS.fleche} size={20} width={2} />
+        </button>
+      </div>
+      <span className="mono muted ep-block-h">GÉNÉRATEUR · BARRAGE · ÉCH. {Math.floor(etats.banque.skills.barrage?.echelon ?? 1)}</span>
+      <p className="ep-gen-p">Une planche de 120 à 196 cases : barrer toutes les cibles, aucune de trop. Lettres, miroirs b/d, signes à deux traits, puis une règle.</p>
+      <div className="launch-row">
+        <button type="button" className="btn ghost" onClick={() => onRun({ kind: 'barrage' })}>
+          Lancer une planche
           <Icon d={ICON_PATHS.fleche} size={20} width={2} />
         </button>
       </div>
