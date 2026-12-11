@@ -1,0 +1,83 @@
+{
+ "contenu": "eopn-contenu/1",
+ "id": "lecon-oral-entretiens",
+ "titre": "Les entretiens : ce qui est évalué et comment s'entraîner",
+ "domaine": "oral",
+ "eopn": [
+  "EOPN-017",
+  "EOPN-018",
+  "EOPN-019"
+ ],
+ "niveau": 1,
+ "dureeMin": 6,
+ "objectifs": [
+  "Savoir quels entretiens t'attendent et ce qu'ils évaluent officiellement",
+  "Répondre par un fait plutôt que par des adjectifs"
+ ],
+ "prerequis": [],
+ "competences": [
+  "oral-entretien"
+ ],
+ "etapes": [
+  {
+   "type": "texte",
+   "texte": "**Trois entretiens sont prévus.** À la présélection, un entretien de motivation : une présentation d'environ 5 minutes, puis des questions. Au CSSA, un entretien avec un jury de **deux pilotes ou navigateurs** et un entretien avec un **officier psychologue du CERPAir**. Tous évaluent la motivation et l'aptitude au métier.",
+   "sources": [
+    "devenir-aviateur-se-preparer-aux-tests",
+    "ep-fiche-metier-pilote-chasse"
+   ]
+  },
+  {
+   "type": "predis",
+   "question": "Le jury te demande « Quelle est votre principale qualité ? ». Quelle réponse marque le plus ?",
+   "choix": [
+    "« Je suis très rigoureux. »",
+    "« La rigueur : depuis septembre, je m'entraîne 20 minutes par jour et j'ai doublé mon débit en calcul mental. »",
+    "« Je suis rigoureux, persévérant et motivé. »"
+   ],
+   "revelation": "**La deuxième.** Un fait daté et mesurable prouve la qualité ; un adjectif seul ne prouve rien, et une liste d'adjectifs encore moins."
+  },
+  {
+   "type": "exemple",
+   "enonce": "Répondre à « Parlez-moi d'un échec » en 90 secondes",
+   "etapes": [
+    {
+     "texte": "**Situation** (15 s) : le contexte, daté."
+    },
+    {
+     "texte": "**Action** (30 s) : ce que TU as fait, au « je »."
+    },
+    {
+     "texte": "**Résultat** (15 s) : ce qui s'est passé, honnêtement."
+    },
+    {
+     "texte": "**Leçon** (30 s) : ce que tu fais différemment depuis, avec une preuve."
+    }
+   ]
+  },
+  {
+   "type": "piege",
+   "texte": "Ne récite pas une réponse apprise : le jury relance et un texte appris s'effondre. Entraîne-toi sur des **fils** (3 idées et un exemple), pas sur des phrases."
+  },
+  {
+   "type": "check",
+   "item": "oral-pourquoi-pilote"
+  },
+  {
+   "type": "resume",
+   "points": [
+    "3 entretiens : motivation (présélection), jury de 2 PN, psychologue du CERPAir.",
+    "Une qualité se prouve par un fait daté.",
+    "Situation, action, résultat, leçon.",
+    "S'entraîner à voix haute, au chrono, et se réécouter."
+   ]
+  }
+ ],
+ "verifie": {
+  "date": "2026-12-11",
+  "par": "fil Épreuves",
+  "pointsOuverts": [
+   "Grille d'évaluation des jurys non publiée : les critères de l'appli sont des repères d'entraînement."
+  ]
+ }
+}
