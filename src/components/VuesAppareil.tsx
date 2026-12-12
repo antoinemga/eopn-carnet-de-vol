@@ -89,7 +89,12 @@ export function VuesAppareil({ a, fil, onTerme }: { a: TAppareil; fil: string; o
         <figure className={`va-cadre${v.detoure ? ' trait' : ' photo'}`}>
           <div className="va-stage" style={{ aspectRatio: `${v.image.largeur} / ${v.image.hauteur}`, width: `min(100%, calc(68svh * ${(v.image.largeur / v.image.hauteur).toFixed(4)}))` }}>
             <div className="va-zoom" style={{ transform: `translate(${z.x}%, ${z.y}%) scale(${z.k})` }} key={v.id}>
-              <img src={imageUrl(fil, v.image.fichier)} alt={v.image.alt} className="va-img" />
+              {v.detoure && v.image.fichier.endsWith('.png') ? (
+                // Planche en trait (noir sur transparent) : l'encre suit le thème, claire de nuit, sombre de jour
+                <div role="img" aria-label={v.image.alt} className="va-img va-encre" style={{ ['--va-src' as string]: `url(${imageUrl(fil, v.image.fichier)})` }} />
+              ) : (
+                <img src={imageUrl(fil, v.image.fichier)} alt={v.image.alt} className="va-img" />
+              )}
               {visibles.map((x) => (
                 <button
                   key={x.id}
