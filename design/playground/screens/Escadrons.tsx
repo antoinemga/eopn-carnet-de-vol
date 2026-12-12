@@ -1,37 +1,61 @@
 import { useMemo, useState } from 'react';
-import unitesJson from '../../../content/epreuves/unites.json';
-import sourcesJson from '../../../content/epreuves/sources.json';
+import unitesJson from '../../../content/escadrons/unites.json';
+import sourcesEsc from '../../../content/escadrons/sources.json';
+import sourcesEp from '../../../content/epreuves/sources.json';
 import { BASES, FRANCE_PATH, VOISINS_PATH } from '../../../src/geo/carte-data';
+import { BASES_OUTRE } from '../../../src/geo/bases-outre';
 import { ConfidencePicker, HoloPanel, SourceTag, Verdict, type Confiance, type Issue, type SourceRef, type Statut } from '../../stark/components';
 import { signal } from '../../stark/feedback';
 import { Bilan } from './Entrainement';
 
-// Planche Escadres et escadrons. Données : content/epreuves/unites.json (fil Épreuves, bientôt enrichi
-// par le fil Escadres : escadrilles de tradition, devises, histoire). Rien n'est affiché sans donnée.
+// Planche Escadres et escadrons. Données : content/escadrons/unites.json (fil Escadres, 61 unités,
+// escadrilles, jalons, devises). Le design n'ajoute aucun fait : ce qui manque n'est pas affiché.
 
+type TypeU = 'chasse' | 'transport' | 'ravitaillement' | 'helicoptere' | 'drone' | 'renseignement' | 'formation' | 'autre';
+interface Fait {
+  texte: string;
+  statut: Statut;
+  sources: string[];
+}
+interface Jalon extends Fait {
+  date: string;
+}
+interface Escadrille {
+  id: string;
+  nom: string;
+  heritage?: string;
+  statut: Statut;
+  sources: string[];
+}
 interface Unite {
   id: string;
   designation: string;
-  type: 'chasse' | 'transport' | 'ravitaillement' | 'helicoptere' | 'drone' | 'renseignement' | 'formation' | 'autre';
+  type: TypeU;
   base: string;
   appareils: string[];
   missions: string[];
+  rang: 'escadre' | 'escadron' | 'autre';
+  parent?: string;
+  numero?: string;
+  nomTradition?: string;
+  escadrilles?: Escadrille[];
+  jalons?: Jalon[];
+  reperes?: string[];
+  devise?: Fait;
+  etat?: 'en-sommeil' | 'dissous';
+  fin?: string;
   statut: Statut;
   sources: string[];
   verifie: string;
 }
-const UNITES = (unitesJson.unites as Unite[]).filter((u) => !u.id.includes('escadre') && !u.id.includes('31e-'));
-const ESCADRES = (unitesJson.unites as Unite[]).filter((u) => u.id.includes('escadre') || u.id.startsWith('31e-'));
-const SRC = new Map(
-  (
-    sourcesJson.sources as {
-      id: string;
-      titre: string;
-      editeur?: string;
-      url?: string;
-    }[]
-  ).map((s) => [s.id, s]),
-);
+const TOUTES = (unitesJson as unknown as { unites: Unite[] }).unites;
+const ESCADRES = TOUTES.filter((u) => u.rang === 'escadre');
+const UNITES_TOUTES = TOUTES.filter((u) => u.rang !== 'escadre');
+const actif = (u: Unite) => !u.etat;
+const PAR_ID = new Map(TOUTES.map((u) => [u.id, u]));
+
+type Src = { id: string; titre: string; editeur?: string; url?: string };
+const SRC = new Map([...(sourcesEsc.sources as Src[]), ...(sourcesEp.sources as Src[])].map((s) => [s.id, s]));
 const sourcesDe = (ids: string[]): SourceRef[] =>
   ids
     .map((i) => SRC.get(i))
@@ -43,8 +67,9 @@ const appareilsMods = import.meta.glob('../../../content/hangar/appareils/*.json
   { id: string; nomCourt: string }
 >;
 const NOM_AV = new Map(Object.values(appareilsMods).map((a) => [a.id, a.nomCourt]));
+const nomAv = (id: string) => NOM_AV.get(id) ?? id;
 
-const TYPES: { id: Unite['type']; label: string; sigle: string }[] = [
+const TYPES: { id: TypeU; label: string; sigle: string }[] = [
   { id: 'chasse', label: 'Chasse', sigle: 'CH' },
   { id: 'transport', label: 'Transport', sigle: 'TR' },
   { id: 'ravitaillement', label: 'Ravitaillement', sigle: 'RV' },
@@ -52,65 +77,71 @@ const TYPES: { id: Unite['type']; label: string; sigle: string }[] = [
   { id: 'drone', label: 'Drones', sigle: 'DR' },
   { id: 'renseignement', label: 'Renseignement', sigle: 'RE' },
   { id: 'formation', label: 'Formation', sigle: 'FO' },
-  { id: 'autre', label: 'Présentation', sigle: 'PR' },
+  { id: 'autre', label: 'Autres', sigle: 'AU' },
 ];
+const typeDe = (t: TypeU) => TYPES.find((x) => x.id === t)!;
 
-// Bases hors de la carte de métropole
-const HORS: Record<string, string> = {
-  ba104: 'BA 104 Al Dhafra (Émirats arabes unis)',
-  ba188: 'BA 188 Djibouti',
-};
 const nomBase = (id: string) => {
   const b = BASES.find((x) => x.id === id);
-  return b ? `BA ${b.num} ${b.nom}` : (HORS[id] ?? id);
+  if (b) return `BA ${b.num} ${b.nom}`;
+  const o = BASES_OUTRE.find((x) => x.id === id);
+  return o ? `${id.startsWith('da') ? 'DA' : 'BA'} ${o.num} ${o.nom}` : id;
 };
+const nomBaseCourt = (id: string) => BASES.find((x) => x.id === id)?.nom ?? BASES_OUTRE.find((x) => x.id === id)?.nom ?? id;
 
 /* ---------- Lire un nom d'unité ---------- */
-// Développements sûrs seulement ; un sigle absent de cette liste reste affiché sans développement.
+// Sigles dont le développement est sourcé dans les données du fil Escadres (12/12/2026). Les autres restent non développés.
 const SIGLES: Record<string, string> = {
   EC: 'escadron de chasse',
+  ECE: 'escadron de chasse et d’expérimentation',
   ET: 'escadron de transport',
+  ERVTS: 'escadron de ravitaillement en vol et de transport stratégiques',
   EH: 'escadron d’hélicoptères',
   ED: 'escadron de drones',
-  ETR: 'escadron de transformation Rafale',
-  ECE: 'escadron de chasse et d’expérimentation',
-  ERVTS: 'escadron de ravitaillement en vol et de transport stratégiques',
-  EDCA: 'escadron de détection et de contrôle aéroportés',
-  RC: 'régiment de chasse, appellation de tradition',
-  GC: 'groupe de chasse, appellation de tradition',
-  CIET: 'centre d’instruction des équipages de transport',
-  CFAMI: 'centre de formation aéronautique militaire initiale',
 };
-interface Lecture {
-  sigle?: string;
-  escadron?: string;
-  escadre?: string;
-  numero?: string;
-  nom?: string;
-}
-// Sigles dont le « n/m » se lit escadron n de la m-ième escadre (convention de numérotation).
-// Ailleurs (CFAMI 5/312…), le nombre est seulement le numéro de l'unité.
-const SIGLES_ESCADRE = new Set(['EC', 'ET', 'EH', 'ED', 'ER', 'ETR', 'ECE', 'ERVTS', 'RC', 'GC']);
-function lire(d: string): Lecture {
-  let m = d.match(/^([A-ZÉ]+)\s+(\d+)\/(\d+)\s+(.+)$/);
-  if (m && SIGLES_ESCADRE.has(m[1])) return { sigle: m[1], escadron: m[2], escadre: m[3], nom: m[4] };
-  m = d.match(/^([A-ZÉ]+)\s+(\d+(?:\/\d+)?)\s*(.*)$/);
-  if (m) return { sigle: m[1], numero: m[2], nom: m[3] || undefined };
-  return {};
-}
+const TRADITION = new Set(['GC', 'RC']);
 const ordinal = (n: string) => (n === '1' ? '1er' : `${n}e`);
+const annee = (d: string) => d.slice(0, 4);
+const fr = (d: string) => (d.length === 10 ? new Date(d).toLocaleDateString('fr-FR') : d.length === 7 ? `${d.slice(5, 7)}/${d.slice(0, 4)}` : d);
+
+interface Morceau {
+  t: string;
+  l: string;
+  nom?: boolean;
+}
+/** Décomposition fondée sur les champs (numero, parent, nomTradition), jamais devinée depuis le texte seul. */
+function morceauxDe(u: Unite): Morceau[] {
+  if (!u.numero) return [];
+  const [n, m] = u.numero.split('/');
+  const sigle = u.designation.split(' ')[0];
+  const parent = u.parent ? PAR_ID.get(u.parent) : undefined;
+  const out: Morceau[] = [
+    {
+      t: sigle,
+      l: SIGLES[sigle] ?? (TRADITION.has(sigle) ? 'désignation de tradition : une exception, pas la règle' : 'sigle : développement pas encore sourcé'),
+    },
+    { t: n, l: `rang : ${ordinal(n)} escadron de l’escadre` },
+    {
+      t: `/${m}`,
+      l: parent ? `${parent.designation}` : `numéro d’origine : aucune ${ordinal(m)} escadre active, l’unité est rattachée à sa base`,
+    },
+  ];
+  if (u.nomTradition) out.push({ t: u.nomTradition, l: 'nom de tradition', nom: true });
+  return out;
+}
 
 /* ---------- Écran ---------- */
 type Mode = 'decouvrir' | 'entrainer';
 
 export function Escadrons() {
   const [mode, setMode] = useState<Mode>('decouvrir');
+  const actives = UNITES_TOUTES.filter(actif);
   return (
     <div className="esc">
       <div className="hg-top">
         <div className="hg-id">
           <span className="cap accent">
-            {UNITES.length} unités · {new Set(UNITES.map((u) => u.base)).size} bases
+            {ESCADRES.filter(actif).length} escadres · {actives.length} unités actives · {new Set(actives.map((u) => u.base)).size} bases
           </span>
           <h2 className="serif hg-nom">Ordre de bataille</h2>
         </div>
@@ -140,155 +171,253 @@ export function Escadrons() {
 }
 
 function Decouvrir() {
-  const [type, setType] = useState<Unite['type'] | null>(null);
-  const [base, setBase] = useState<string | null>('ba133');
-  const [unite, setUnite] = useState<string | null>('ec-1-3-navarre');
-  const filtrees = UNITES.filter((u) => !type || u.type === type);
-  const parBase = useMemo(() => {
-    const m = new Map<string, Unite[]>();
-    for (const u of filtrees) m.set(u.base, [...(m.get(u.base) ?? []), u]);
-    return m;
-  }, [filtrees]);
-  const ici = base ? (parBase.get(base) ?? []) : [];
-  const u = UNITES.find((x) => x.id === unite) ?? null;
-  const sel = BASES.find((b) => b.id === base && parBase.has(b.id));
-
+  const [vue, setVue] = useState<'carte' | 'organigramme'>('carte');
+  const [sommeil, setSommeil] = useState(false);
+  const [unite, setUnite] = useState<string>('ec-1-3-navarre');
+  const u = PAR_ID.get(unite) ?? null;
+  const nSommeil = UNITES_TOUTES.filter((x) => !actif(x)).length;
   return (
     <div className="esc-grid">
       <section className="esc-carte-col">
-        <div className="hg-familles" role="group" aria-label="Type d’unité">
-          <button type="button" className={`chip${!type ? ' on' : ''}`} onClick={() => setType(null)}>
-            Toutes
+        <div className="esc-sous">
+          <div className="seg mini" role="tablist" aria-label="Vue" style={{ ['--n' as string]: 2 }}>
+            {(
+              [
+                ['carte', 'Carte des bases'],
+                ['organigramme', 'Organigramme'],
+              ] as const
+            ).map(([k, l]) => (
+              <button
+                key={k}
+                type="button"
+                role="tab"
+                aria-selected={vue === k}
+                className={vue === k ? 'on' : ''}
+                onClick={() => (setVue(k), signal('projeter'))}
+              >
+                {l}
+              </button>
+            ))}
+          </div>
+          <button type="button" className={`chip${sommeil ? ' on' : ''}`} aria-pressed={sommeil} onClick={() => setSommeil((s) => !s)}>
+            Unités en sommeil <span className="mono faint">{nSommeil}</span>
           </button>
-          {TYPES.filter((t) => UNITES.some((u) => u.type === t.id)).map((t) => (
-            <button
-              key={t.id}
-              type="button"
-              className={`chip${type === t.id ? ' on' : ''}`}
-              aria-pressed={type === t.id}
-              onClick={() => (setType((x) => (x === t.id ? null : t.id)), signal('tick'))}
-            >
-              {t.label} <span className="mono faint">{UNITES.filter((u) => u.type === t.id).length}</span>
-            </button>
-          ))}
         </div>
-        <div className="esc-carte">
-          <svg viewBox="20 0 1200 1060" role="img" aria-label="Carte des bases et de leurs unités">
-            <path d={VOISINS_PATH} className="m-voisins" />
-            <path d={FRANCE_PATH} className="m-france" />
-            {BASES.map((b) => {
-              const n = parBase.get(b.id)?.length ?? 0;
-              if (!n) return <circle key={b.id} cx={b.x} cy={b.y} r={3.5} className="esc-vide" />;
-              const on = base === b.id;
-              const r = 12 + n * 2.6;
-              const choisir = () => (setBase(b.id), setUnite(parBase.get(b.id)![0].id), signal('lock'));
-              return (
-                <g
-                  key={b.id}
-                  className={`esc-b${on ? ' on' : ''}`}
-                  role="button"
-                  tabIndex={0}
-                  aria-pressed={on}
-                  aria-label={`BA ${b.num} ${b.nom} : ${n} unité${n > 1 ? 's' : ''}`}
-                  onClick={choisir}
-                  onKeyDown={(e) => (e.key === 'Enter' || e.key === ' ') && (e.preventDefault(), choisir())}
-                >
-                  <title>{`BA ${b.num} ${b.nom}`}</title>
-                  <circle cx={b.x} cy={b.y} r={Math.max(26, r + 6)} className="m-hit" />
-                  <circle cx={b.x} cy={b.y} r={r} className="esc-dot" />
-                  <text x={b.x} y={b.y + 5.5} textAnchor="middle" className="esc-n">
-                    {n}
-                  </text>
-                </g>
-              );
-            })}
-            {sel && (
-              <g key={sel.id} className="esc-lock" transform={`translate(${sel.x} ${sel.y})`} aria-hidden="true">
-                {[0, 90, 180, 270].map((a) => (
-                  <path key={a} d="M -34 -22 L -34 -34 L -22 -34" transform={`rotate(${a})`} style={{ ['--r' as string]: `${a}deg` }} />
-                ))}
-                <text x={0} y={-46} textAnchor="middle" className="esc-lock-l">{`BA ${sel.num} ${sel.nom}`}</text>
-              </g>
-            )}
-          </svg>
-          <div className="esc-hors">
-            {Object.keys(HORS)
-              .filter((k) => parBase.get(k)?.length)
-              .map((k) => (
-                <button
-                  key={k}
-                  type="button"
-                  className={`chip${base === k ? ' on' : ''}`}
-                  onClick={() => (setBase(k), setUnite(parBase.get(k)![0].id), signal('lock'))}
-                >
-                  {HORS[k]} · {parBase.get(k)!.length}
-                </button>
-              ))}
-          </div>
-        </div>
-        {base && (
-          <div className="esc-liste">
-            <span className="cap faint">{nomBase(base)}</span>
-            <div className="esc-cartes">
-              {ici.map((x, i) => (
-                <button
-                  key={x.id}
-                  type="button"
-                  className={`esc-u lock-hover${unite === x.id ? ' on' : ''}`}
-                  style={{ animationDelay: `${i * 50}ms` }}
-                  onClick={() => (setUnite(x.id), signal('tick'))}
-                >
-                  <span className="mono esc-sig">{TYPES.find((t) => t.id === x.type)!.sigle}</span>
-                  <span className="esc-u-nom">{x.designation}</span>
-                  <span className="esc-u-av">{x.appareils.map((a) => NOM_AV.get(a) ?? a).join(' · ') || ' '}</span>
-                </button>
-              ))}
-            </div>
-          </div>
+        {vue === 'carte' ? (
+          <CarteBases sommeil={sommeil} unite={unite} choisir={setUnite} />
+        ) : (
+          <Organigramme sommeil={sommeil} unite={unite} choisir={setUnite} />
         )}
       </section>
-      <aside className="hg-side">{u ? <Decodeur u={u} key={u.id} /> : null}</aside>
+      <aside className="hg-side">{u ? <Fiche u={u} key={u.id} choisir={setUnite} /> : null}</aside>
     </div>
   );
 }
 
-/** Le nom d'une unité, éclaté en ses morceaux : chaque morceau dit ce qu'il signifie. */
-function Decodeur({ u }: { u: Unite }) {
-  const l = lire(u.designation);
-  const morceaux: { t: string; l: string }[] = [];
-  if (l.sigle)
-    morceaux.push({
-      t: l.sigle,
-      l: SIGLES[l.sigle] ?? 'sigle (développement non sourcé ici)',
-    });
-  if (l.escadron && l.escadre) {
-    morceaux.push({
-      t: l.escadron,
-      l: `rang dans l’escadre : ${ordinal(l.escadron)} escadron`,
-    });
-    morceaux.push({
-      t: `/${l.escadre}`,
-      l: `numéro d’escadre : ${ordinal(l.escadre)}`,
-    });
-  }
-  if (l.numero) morceaux.push({ t: l.numero, l: 'numéro de l’unité' });
-  if (l.nom) morceaux.push({ t: l.nom, l: 'nom de tradition' });
-  const escadre = l.escadre ? ESCADRES.find((e) => e.designation.startsWith(`${l.escadre}e escadre`) || e.id.startsWith(`${l.escadre}e-`)) : undefined;
-  const soeurs = l.escadre ? UNITES.filter((x) => x.id !== u.id && lire(x.designation).escadre === l.escadre) : [];
+/* ---------- Carte des bases (geste : projeter, verrouiller) ---------- */
+function CarteBases({ sommeil, unite, choisir }: { sommeil: boolean; unite: string; choisir: (id: string) => void }) {
+  const [type, setType] = useState<TypeU | null>(null);
+  const [base, setBase] = useState<string>(PAR_ID.get(unite)?.base ?? 'ba133');
+  const pool = UNITES_TOUTES.filter((u) => (sommeil || actif(u)) && (!type || u.type === type));
+  const parBase = useMemo(() => {
+    const m = new Map<string, Unite[]>();
+    for (const u of pool) m.set(u.base, [...(m.get(u.base) ?? []), u]);
+    return m;
+  }, [pool]);
+  const ici = parBase.get(base) ?? [];
+  const sel = BASES.find((b) => b.id === base && parBase.has(b.id));
+  const prendre = (id: string) => (setBase(id), choisir(parBase.get(id)![0].id), signal('lock'));
   return (
-    <HoloPanel kicker="Lire le nom" title={TYPES.find((t) => t.id === u.type)!.label} from="right">
+    <>
+      <div className="hg-familles" role="group" aria-label="Type d’unité">
+        <button type="button" className={`chip${!type ? ' on' : ''}`} onClick={() => setType(null)}>
+          Toutes
+        </button>
+        {TYPES.filter((t) => UNITES_TOUTES.some((u) => u.type === t.id && (sommeil || actif(u)))).map((t) => (
+          <button
+            key={t.id}
+            type="button"
+            className={`chip${type === t.id ? ' on' : ''}`}
+            aria-pressed={type === t.id}
+            onClick={() => (setType((x) => (x === t.id ? null : t.id)), signal('tick'))}
+          >
+            {t.label} <span className="mono faint">{UNITES_TOUTES.filter((u) => u.type === t.id && (sommeil || actif(u))).length}</span>
+          </button>
+        ))}
+      </div>
+      <div className="esc-carte">
+        <svg viewBox="20 0 1200 1060" role="img" aria-label="Carte des bases et de leurs unités">
+          <path d={VOISINS_PATH} className="m-voisins" />
+          <path d={FRANCE_PATH} className="m-france" />
+          {BASES.map((b) => {
+            const n = parBase.get(b.id)?.length ?? 0;
+            if (!n) return <circle key={b.id} cx={b.x} cy={b.y} r={3.5} className="esc-vide" />;
+            const on = base === b.id;
+            const r = 12 + n * 2.6;
+            return (
+              <g
+                key={b.id}
+                className={`esc-b${on ? ' on' : ''}`}
+                role="button"
+                tabIndex={0}
+                aria-pressed={on}
+                aria-label={`BA ${b.num} ${b.nom} : ${n} unité${n > 1 ? 's' : ''}`}
+                onClick={() => prendre(b.id)}
+                onKeyDown={(e) => (e.key === 'Enter' || e.key === ' ') && (e.preventDefault(), prendre(b.id))}
+              >
+                <title>{`BA ${b.num} ${b.nom}`}</title>
+                <circle cx={b.x} cy={b.y} r={Math.max(26, r + 6)} className="m-hit" />
+                <circle cx={b.x} cy={b.y} r={r} className="esc-dot" />
+                <text x={b.x} y={b.y + 5.5} textAnchor="middle" className="esc-n">
+                  {n}
+                </text>
+              </g>
+            );
+          })}
+          {sel && (
+            <g key={sel.id} className="esc-lock" transform={`translate(${sel.x} ${sel.y})`} aria-hidden="true">
+              {[0, 90, 180, 270].map((a) => (
+                <path key={a} d="M -34 -22 L -34 -34 L -22 -34" transform={`rotate(${a})`} style={{ ['--r' as string]: `${a}deg` }} />
+              ))}
+              <text x={0} y={-46} textAnchor="middle" className="esc-lock-l">{`BA ${sel.num} ${sel.nom}`}</text>
+            </g>
+          )}
+        </svg>
+      </div>
+      <div className="esc-hors" role="group" aria-label="Hors métropole">
+        <span className="cap faint">Hors métropole</span>
+        {BASES_OUTRE.filter((o) => parBase.get(o.id)?.length).map((o) => (
+          <button key={o.id} type="button" className={`chip${base === o.id ? ' on' : ''}`} onClick={() => prendre(o.id)}>
+            {o.nom} <span className="mono faint">{parBase.get(o.id)!.length}</span>
+          </button>
+        ))}
+      </div>
+      {ici.length > 0 && (
+        <div className="esc-liste">
+          <span className="cap faint">{nomBase(base)}</span>
+          <div className="esc-cartes">
+            {ici.map((x, i) => (
+              <CarteUnite key={x.id} x={x} on={unite === x.id} i={i} onClick={() => (choisir(x.id), signal('tick'))} />
+            ))}
+          </div>
+        </div>
+      )}
+    </>
+  );
+}
+
+function CarteUnite({ x, on, i, onClick }: { x: Unite; on: boolean; i: number; onClick: () => void }) {
+  return (
+    <button
+      type="button"
+      className={`esc-u lock-hover${on ? ' on' : ''}${actif(x) ? '' : ' dort'}`}
+      style={{ animationDelay: `${i * 50}ms` }}
+      onClick={onClick}
+    >
+      <span className="mono esc-sig">
+        {typeDe(x.type).sigle}
+        {!actif(x) && ` · en sommeil${x.fin ? ` depuis ${fr(x.fin)}` : ''}`}
+      </span>
+      <span className="esc-u-nom">{x.designation}</span>
+      <span className="esc-u-av">{x.appareils.map(nomAv).join(' · ') || ' '}</span>
+    </button>
+  );
+}
+
+/* ---------- Organigramme (geste : éclater) ---------- */
+const SANS = '__sans-escadre';
+function Organigramme({ sommeil, unite, choisir }: { sommeil: boolean; unite: string; choisir: (id: string) => void }) {
+  const escadres = ESCADRES.filter((e) => sommeil || actif(e));
+  const enfants = (id: string) =>
+    UNITES_TOUTES.filter((u) => (sommeil || actif(u)) && (id === SANS ? !u.parent : u.parent === id)).sort((a, b) =>
+      (a.numero ?? a.designation).localeCompare(b.numero ?? b.designation, 'fr', { numeric: true }),
+    );
+  const [ouverte, setOuverte] = useState<string>(PAR_ID.get(unite)?.parent ?? '3e-escadre-de-chasse');
+  const kids = enfants(ouverte);
+  const tete = ouverte === SANS ? null : PAR_ID.get(ouverte);
+  return (
+    <div className="org">
+      <div className="org-escadres" role="tablist" aria-label="Escadres">
+        {escadres.map((e) => (
+          <button
+            key={e.id}
+            type="button"
+            role="tab"
+            aria-selected={ouverte === e.id}
+            className={`org-e lock-hover${ouverte === e.id ? ' on' : ''}${actif(e) ? '' : ' dort'}`}
+            onClick={() => (setOuverte(e.id), signal('projeter'))}
+          >
+            <span className="mono esc-sig">
+              {typeDe(e.type).sigle} · {nomBaseCourt(e.base)}
+            </span>
+            <span className="org-e-nom">{e.designation}</span>
+            <span className="mono faint org-e-n">
+              {enfants(e.id).length} unité{enfants(e.id).length > 1 ? 's' : ''}
+            </span>
+          </button>
+        ))}
+        <button
+          type="button"
+          role="tab"
+          aria-selected={ouverte === SANS}
+          className={`org-e sans lock-hover${ouverte === SANS ? ' on' : ''}`}
+          onClick={() => (setOuverte(SANS), signal('projeter'))}
+        >
+          <span className="mono esc-sig">Sans escadre</span>
+          <span className="org-e-nom">Rattachées à leur base</span>
+          <span className="mono faint org-e-n">{enfants(SANS).length} unités</span>
+        </button>
+      </div>
+      <div className="org-arbre" key={ouverte}>
+        <div className="org-tete">
+          <span className="cap accent">{tete ? `${tete.designation} · ${nomBase(tete.base)}` : 'Unités sans escadre active : rattachées à leur base'}</span>
+          {tete?.missions[0] && <p className="muted">{tete.missions[0]}</p>}
+          {!tete && <p className="muted">Le chiffre après la barre (EC 1/7, EC 3/11, ET 3/61) rappelle une escadre d’origine qui n’est plus active.</p>}
+        </div>
+        <div className="org-kids" style={{ ['--n' as string]: kids.length }}>
+          {kids.map((k, i) => (
+            <div key={k.id} className="org-k" style={{ animationDelay: `${120 + i * 90}ms` }}>
+              <CarteUnite x={k} on={unite === k.id} i={0} onClick={() => (choisir(k.id), signal('projeter'))} />
+              {unite === k.id && (k.escadrilles?.length ?? 0) > 0 && (
+                <ul className="org-escs" aria-label="Escadrilles">
+                  {k.escadrilles!.map((s, j) => (
+                    <li key={s.id} style={{ animationDelay: `${j * 90}ms` }}>
+                      <span className="mono">{s.nom}</span>
+                      {s.statut === 'incertain' && <span className="esc-verif">à vérifier</span>}
+                    </li>
+                  ))}
+                </ul>
+              )}
+            </div>
+          ))}
+          {kids.length === 0 && <p className="muted">Aucune unité affichée pour cette escadre.</p>}
+        </div>
+      </div>
+    </div>
+  );
+}
+
+/* ---------- Fiche : lire le nom, puis l'histoire ---------- */
+function Fiche({ u, choisir }: { u: Unite; choisir: (id: string) => void }) {
+  const morceaux = morceauxDe(u);
+  const parent = u.parent ? PAR_ID.get(u.parent) : undefined;
+  const soeurs = u.parent ? UNITES_TOUTES.filter((x) => x.id !== u.id && x.parent === u.parent && actif(x)) : [];
+  const [esc, setEsc] = useState<string | null>(null);
+  const jalons = [...(u.jalons ?? [])].filter((j) => j.statut !== 'incertain').sort((a, b) => a.date.localeCompare(b.date));
+  return (
+    <HoloPanel kicker="Lire le nom" title={typeDe(u.type).label + (actif(u) ? '' : ' · en sommeil')} from="right">
       {morceaux.length === 0 ? (
         <>
           <p className="esc-tokens">
             <span className="esc-tok entier">{u.designation}</span>
           </p>
-          <p className="muted esc-rien">Pas de sigle ni de numéro dans ce nom : rien à décomposer.</p>
+          <p className="muted esc-rien">Pas de numéro d’escadre dans cette désignation : rien à décomposer.</p>
         </>
       ) : (
         <>
           <div className="esc-tokens" aria-hidden="true">
             {morceaux.map((m, i) => (
-              <span key={i} className={`esc-tok${i === morceaux.length - 1 && l.nom ? ' nom' : ''}`} style={{ animationDelay: `${i * 70}ms` }}>
+              <span key={i} className={`esc-tok${m.nom ? ' nom' : ''}`} style={{ animationDelay: `${i * 70}ms` }}>
                 {m.t}
                 <sup className="mono">{i + 1}</sup>
               </span>
@@ -298,7 +427,7 @@ function Decodeur({ u }: { u: Unite }) {
             {morceaux.map((m, i) => (
               <div key={i} className="esc-m" style={{ animationDelay: `${120 + i * 110}ms` }}>
                 <span className="mono esc-m-i">{i + 1}</span>
-                <span className={`esc-m-t${i === morceaux.length - 1 && l.nom ? ' serif' : ' mono'}`}>{m.t}</span>
+                <span className={`esc-m-t${m.nom ? ' serif' : ' mono'}`}>{m.t}</span>
                 <span className="esc-m-l">{m.l}</span>
               </div>
             ))}
@@ -315,8 +444,8 @@ function Decodeur({ u }: { u: Unite }) {
             <dt className="cap faint">Appareils</dt>
             <dd>
               {u.appareils.map((a) => (
-                <a key={a} className="chip esc-av" href="#hangar" title="Ouvrir au Hangar">
-                  {NOM_AV.get(a) ?? a}
+                <a key={a} className="chip esc-av" href={`#hangar?appareil=${a}`} title="Ouvrir au Hangar">
+                  {nomAv(a)}
                 </a>
               ))}
             </dd>
@@ -328,10 +457,62 @@ function Decodeur({ u }: { u: Unite }) {
             <dd>{u.missions[0]}</dd>
           </div>
         )}
-        {soeurs.length > 0 && (
+        {u.devise && u.devise.statut !== 'incertain' && (
           <div>
-            <dt className="cap faint">Même escadre{escadre ? ` · ${escadre.designation}` : ''}</dt>
-            <dd>{soeurs.map((s) => s.designation).join(' · ')}</dd>
+            <dt className="cap faint">Devise</dt>
+            <dd className="serif esc-devise">« {u.devise.texte} »</dd>
+          </div>
+        )}
+        {(u.escadrilles?.length ?? 0) > 0 && (
+          <div>
+            <dt className="cap faint">Escadrilles de tradition</dt>
+            <dd>
+              {u.escadrilles!.map((s) => (
+                <button
+                  key={s.id}
+                  type="button"
+                  className={`chip esc-sq${esc === s.id ? ' on' : ''}`}
+                  aria-expanded={esc === s.id}
+                  disabled={!s.heritage}
+                  onClick={() => setEsc(esc === s.id ? null : s.id)}
+                >
+                  {s.nom}
+                  {s.statut === 'incertain' && <span className="esc-verif">à vérifier</span>}
+                </button>
+              ))}
+            </dd>
+            {esc && (
+              <p className="esc-herit" key={esc}>
+                {u.escadrilles!.find((s) => s.id === esc)?.heritage}
+              </p>
+            )}
+          </div>
+        )}
+        {jalons.length > 0 && (
+          <div>
+            <dt className="cap faint">Jalons</dt>
+            <dd>
+              <ol className="esc-jal">
+                {jalons.map((j, i) => (
+                  <li key={i}>
+                    <span className="mono">{annee(j.date)}</span>
+                    <span>{j.texte}</span>
+                  </li>
+                ))}
+              </ol>
+            </dd>
+          </div>
+        )}
+        {(parent || soeurs.length > 0) && (
+          <div>
+            <dt className="cap faint">{parent ? `Même escadre · ${parent.designation}` : 'Même escadre'}</dt>
+            <dd>
+              {soeurs.map((s) => (
+                <button key={s.id} type="button" className="chip" onClick={() => (choisir(s.id), signal('tick'))}>
+                  {s.designation}
+                </button>
+              ))}
+            </dd>
           </div>
         )}
       </dl>
@@ -340,33 +521,65 @@ function Decodeur({ u }: { u: Unite }) {
   );
 }
 
-/* ---------- S'entraîner : « Qui suis-je ? », indices gradués ---------- */
+/* ---------- S'entraîner ---------- */
+function Entrainer() {
+  const [ex, setEx] = useState<'qsj' | 'ou' | 'rec'>('qsj');
+  return (
+    <div className="esc-ent">
+      <div className="seg mini" role="tablist" aria-label="Exercice" style={{ ['--n' as string]: 3 }}>
+        {(
+          [
+            ['qsj', 'Qui suis-je ?'],
+            ['ou', 'Où est-elle basée ?'],
+            ['rec', 'Reconstitue l’escadre'],
+          ] as const
+        ).map(([k, l]) => (
+          <button key={k} type="button" role="tab" aria-selected={ex === k} className={ex === k ? 'on' : ''} onClick={() => (setEx(k), signal('tick'))}>
+            {l}
+          </button>
+        ))}
+      </div>
+      {ex === 'qsj' ? <QuiSuisJe /> : ex === 'ou' ? <OuBasee /> : <Reconstituer />}
+    </div>
+  );
+}
+
+/* « Qui suis-je ? » : indices du plus rare au plus évident (spec esc-qui-suis-je du fil Escadres). */
 interface Q {
   u: Unite;
   indices: string[];
   choix: Unite[];
 }
 const N_Q = 6;
+const sansAccent = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 function indicesDe(u: Unite): string[] {
-  const t = TYPES.find((x) => x.id === u.type)!.label.toLowerCase();
-  const l = lire(u.designation);
+  // un indice qui contient un mot du nom est écarté (pas masqué : un trou trahirait la réponse)
+  const mots = sansAccent(`${u.designation} ${u.nomTradition ?? ''}`)
+    .split(/[^a-z]+/)
+    .filter((m) => m.length >= 4)
+    .map((m) => m.slice(0, Math.max(4, m.length - 2))); // racine : « Cigognes » écarte aussi « Cigogne »
+  const propre = (t: string) => !mots.some((m) => sansAccent(t).includes(m));
   const out: string[] = [];
-  out.push(u.appareils.length ? `Unité de ${t} sur ${u.appareils.map((a) => NOM_AV.get(a) ?? a).join(' et ')}.` : `Unité de ${t}.`);
-  out.push(`Basée sur la ${nomBase(u.base)}.`);
-  if (l.escadre) out.push(`${ordinal(l.escadron!)} escadron de la ${ordinal(l.escadre)} escadre.`);
-  if (l.nom) out.push(`Son nom de tradition commence par « ${l.nom.slice(0, 1)} » et compte ${l.nom.replace(/[^\p{L}]/gu, '').length} lettres.`);
+  const esc = (u.escadrilles ?? []).find((s) => s.statut !== 'incertain' && s.heritage && propre(`${s.nom} ${s.heritage}`));
+  if (esc) out.push(`Je porte l’escadrille ${esc.nom} : ${esc.heritage}`);
+  const jal = (u.jalons ?? []).filter((j) => j.statut !== 'incertain' && propre(j.texte));
+  const ancien = jal.find((j) => j.date < '2000');
+  if (ancien) out.push(`${annee(ancien.date)} : ${ancien.texte}`);
+  const recent = [...jal].reverse().find((j) => j.date >= '2000');
+  const rep = (u.reperes ?? []).find(propre);
+  if (recent) out.push(`${annee(recent.date)} : ${recent.texte}`);
+  else if (rep) out.push(rep);
+  out.push(`Basée à ${nomBaseCourt(u.base)}${u.appareils.length ? `, sur ${u.appareils.map(nomAv).join(' et ')}` : ''}.`);
+  if (u.numero) out.push(`Mon numéro : ${u.numero}.`);
   return out;
 }
+const melange = <T,>(a: T[]) => [...a].sort(() => Math.random() - 0.5);
 function tirer(): Q[] {
-  const pool = UNITES.filter((u) => u.statut !== 'incertain')
-    .sort(() => Math.random() - 0.5)
-    .slice(0, N_Q);
+  const pool = melange(UNITES_TOUTES.filter((u) => actif(u) && u.rang === 'escadron' && u.statut !== 'incertain' && indicesDe(u).length >= 3)).slice(0, N_Q);
   return pool.map((u) => {
-    // distracteurs : même type d'abord (le piège utile), puis les autres
-    const meme = UNITES.filter((x) => x.id !== u.id && x.type === u.type).sort(() => Math.random() - 0.5);
-    const autres = UNITES.filter((x) => x.id !== u.id && x.type !== u.type).sort(() => Math.random() - 0.5);
-    const choix = [u, ...meme.slice(0, 4), ...autres].slice(0, 6).sort(() => Math.random() - 0.5);
-    return { u, indices: indicesDe(u), choix };
+    const meme = melange(UNITES_TOUTES.filter((x) => x.id !== u.id && actif(x) && x.type === u.type));
+    const autres = melange(UNITES_TOUTES.filter((x) => x.id !== u.id && actif(x) && x.type !== u.type));
+    return { u, indices: indicesDe(u), choix: melange([u, ...[...meme, ...autres].slice(0, 3)]) };
   });
 }
 
@@ -381,7 +594,7 @@ function QuiSuisJe() {
   const [fini, setFini] = useState(false);
   const q = qs[i];
   const ok = rep === q?.u.id;
-  const gain = ok ? Math.max(1, q.indices.length - vus + 1) : 0;
+  const gain = ok ? q.indices.length - vus + 1 : 0;
 
   if (fini)
     return (
@@ -411,14 +624,17 @@ function QuiSuisJe() {
         </span>
         <h3 className="serif q-title">Qui suis-je ?</h3>
         <ol className="esc-indices">
-          {q.indices.map((t, k) => (
-            <li key={k} className={k < vus ? 'on' : ''} style={{ animationDelay: '0ms' }}>
-              <span className="mono">
-                {q.indices.length - k} pt{q.indices.length - k > 1 ? 's' : ''}
-              </span>
-              <span>{k < vus || conf ? t : 'Indice verrouillé'}</span>
-            </li>
-          ))}
+          {q.indices.map((t, k) => {
+            const pts = q.indices.length - k;
+            return (
+              <li key={k} className={k < vus ? 'on' : ''}>
+                <span className="mono">
+                  {pts} pt{pts > 1 ? 's' : ''}
+                </span>
+                <span>{k < vus || conf ? t : 'Indice verrouillé'}</span>
+              </li>
+            );
+          })}
         </ol>
         {!conf && vus < q.indices.length && (
           <button type="button" className="btn ghost" onClick={() => (setVus(vus + 1), signal('tick'))}>
@@ -458,10 +674,8 @@ function QuiSuisJe() {
             issue={ok ? 'juste' : 'faux'}
             playKey={i}
             attendu={q.u.designation}
-            ecart={
-              ok ? `+${gain} pt${gain > 1 ? 's' : ''} avec ${vus} indice${vus > 1 ? 's' : ''}` : `Ta réponse : ${UNITES.find((x) => x.id === rep)?.designation}`
-            }
-            pourquoi={`${q.indices.join(' ')}`}
+            ecart={ok ? `+${gain} pt${gain > 1 ? 's' : ''} avec ${vus} indice${vus > 1 ? 's' : ''}` : `Ta réponse : ${PAR_ID.get(rep!)?.designation}`}
+            pourquoi={q.u.reperes?.[0] ?? q.u.missions[0] ?? ''}
             source={<SourceTag statut={q.u.statut} sources={sourcesDe(q.u.sources)} date={q.u.verifie} />}
             actions={
               <button
@@ -485,7 +699,7 @@ function QuiSuisJe() {
         {!rep && (
           <HoloPanel kicker="Méthode" title="Rappeler avant de reconnaître" from="right">
             <p className="muted">
-              Essaie de nommer l’unité de tête avant de regarder la liste. Un indice de plus coûte un point : c’est le prix de l’aide, pas une punition.
+              Essaie de nommer l’unité avant de regarder les choix. Un indice de plus coûte un point : c’est le prix de l’aide, pas une punition.
             </p>
           </HoloPanel>
         )}
@@ -494,34 +708,9 @@ function QuiSuisJe() {
   );
 }
 
-/* ---------- S'entraîner : choix de l'exercice ---------- */
-function Entrainer() {
-  const [ex, setEx] = useState<'qsj' | 'ou'>('qsj');
-  return (
-    <div className="esc-ent">
-      <div className="seg mini" role="tablist" aria-label="Exercice" style={{ ['--n' as string]: 2 }}>
-        {(
-          [
-            ['qsj', 'Qui suis-je ?'],
-            ['ou', 'Où est-elle basée ?'],
-          ] as const
-        ).map(([k, l]) => (
-          <button key={k} type="button" role="tab" aria-selected={ex === k} className={ex === k ? 'on' : ''} onClick={() => (setEx(k), signal('tick'))}>
-            {l}
-          </button>
-        ))}
-      </div>
-      {ex === 'qsj' ? <QuiSuisJe /> : <OuBasee />}
-    </div>
-  );
-}
-
-/* ---------- S'entraîner : « Où est-elle basée ? », pointer la base sur la carte ---------- */
+/* « Où est-elle basée ? » : pointer la base sur une carte sans nom. */
 const N_OU = 6;
-const tirerOu = () =>
-  UNITES.filter((u) => u.statut !== 'incertain' && BASES.some((b) => b.id === u.base))
-    .sort(() => Math.random() - 0.5)
-    .slice(0, N_OU);
+const tirerOu = () => melange(UNITES_TOUTES.filter((u) => actif(u) && u.statut !== 'incertain' && BASES.some((b) => b.id === u.base))).slice(0, N_OU);
 
 function OuBasee() {
   const [qs, setQs] = useState<Unite[]>(tirerOu);
@@ -535,6 +724,7 @@ function OuBasee() {
   const pris = BASES.find((b) => b.id === choix);
   const ok = choix === u?.base;
   const km = pris ? Math.round(Math.hypot(pris.x - vraie.x, pris.y - vraie.y)) : 0;
+  const vise = conf ? vraie : pris;
 
   if (fini)
     return (
@@ -569,8 +759,7 @@ function OuBasee() {
             onClick={(e) => {
               // au doigt, la base la plus proche du point touché (moins de 80 km) : une cible de 9 km serait trop petite
               if (conf) return;
-              const svg = e.currentTarget;
-              const m = svg.getScreenCTM();
+              const m = e.currentTarget.getScreenCTM();
               if (!m) return;
               const pt = new DOMPoint(e.clientX, e.clientY).matrixTransform(m.inverse());
               const proche = BASES.map((b) => ({ b, d: Math.hypot(b.x - pt.x, b.y - pt.y) })).sort((a, z) => a.d - z.d)[0];
@@ -597,13 +786,8 @@ function OuBasee() {
                 </g>
               );
             })}
-            {(conf ? vraie : pris) && (
-              <g
-                key={`${i}-${conf ? 'v' : choix}`}
-                className="esc-lock"
-                transform={`translate(${(conf ? vraie : pris)!.x} ${(conf ? vraie : pris)!.y})`}
-                aria-hidden="true"
-              >
+            {vise && (
+              <g key={`${i}-${conf ? 'v' : choix}`} className="esc-lock" transform={`translate(${vise.x} ${vise.y})`} aria-hidden="true">
                 {[0, 90, 180, 270].map((a) => (
                   <path key={a} d="M -30 -18 L -30 -30 L -18 -30" transform={`rotate(${a})`} style={{ ['--r' as string]: `${a}deg` }} />
                 ))}
@@ -659,6 +843,139 @@ function OuBasee() {
         {!choix && (
           <HoloPanel kicker="Méthode" title="Situer avant de nommer" from="right">
             <p className="muted">Aucun nom de base sur la carte : retrouve-la par sa position. Les distances sont mesurées sur la carte en Lambert-93.</p>
+          </HoloPanel>
+        )}
+      </aside>
+    </div>
+  );
+}
+
+/* « Reconstitue l'escadre » : ranger chaque escadron sous son escadre (spec esc-organigramme, mode reconstituer). */
+const FAMILLES = {
+  chasse: { label: 'Chasse', types: ['chasse'] as TypeU[] },
+  transport: { label: 'Transport et ravitaillement', types: ['transport', 'ravitaillement'] as TypeU[] },
+};
+type Famille = keyof typeof FAMILLES;
+function Reconstituer() {
+  const [fam, setFam] = useState<Famille>('chasse');
+  const [tour, setTour] = useState(0);
+  const types = FAMILLES[fam].types;
+  // escadrons numérotés et actifs de la famille ; escadres actives qui en portent au moins un
+  const pool = useMemo(
+    () => melange(UNITES_TOUTES.filter((u) => actif(u) && u.rang === 'escadron' && u.numero && types.includes(u.type))),
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [fam, tour],
+  );
+  const colonnes = [...ESCADRES.filter((e) => actif(e) && pool.some((u) => u.parent === e.id)).map((e) => e.id), SANS];
+  const [place, setPlace] = useState<Record<string, string>>({});
+  const [arme, setArme] = useState<string | null>(null);
+  const [conf, setConf] = useState<Confiance | null>(null);
+  const bonne = (u: Unite) => u.parent ?? SANS;
+  const libre = pool.filter((u) => !place[u.id]);
+  const justes = pool.filter((u) => place[u.id] === bonne(u)).length;
+  const fini = libre.length === 0;
+  const recommencer = (f: Famille = fam) => (setFam(f), setTour((t) => t + 1), setPlace({}), setArme(null), setConf(null));
+  const poser = (col: string) => {
+    if (!arme || conf) return;
+    setPlace((p) => ({ ...p, [arme]: col }));
+    setArme(null);
+    signal('lock');
+  };
+  const titreCol = (c: string) =>
+    c === SANS ? 'Sans escadre · rattachés à leur base' : `${PAR_ID.get(c)!.designation} · ${nomBaseCourt(PAR_ID.get(c)!.base)}`;
+  return (
+    <div className="esc-train hg-grid">
+      <section className="esc-rec">
+        <div className="esc-sous">
+          <span className="cap accent">Touche un escadron, puis son escadre</span>
+          <div className="hg-familles">
+            {(Object.keys(FAMILLES) as Famille[]).map((f) => (
+              <button key={f} type="button" className={`chip${fam === f ? ' on' : ''}`} onClick={() => recommencer(f)}>
+                {FAMILLES[f].label}
+              </button>
+            ))}
+          </div>
+        </div>
+        <div className="esc-plateau" aria-label="Escadrons à ranger">
+          {libre.map((u) => (
+            <button
+              key={u.id}
+              type="button"
+              className={`esc-jeton${arme === u.id ? ' arme' : ''}`}
+              aria-pressed={arme === u.id}
+              onClick={() => (setArme(arme === u.id ? null : u.id), signal('tick'))}
+            >
+              <span className="esc-u-nom">{u.designation}</span>
+              <span className="esc-u-av">{u.appareils.map(nomAv).join(' · ')}</span>
+            </button>
+          ))}
+          {fini && !conf && <p className="muted">Tout est rangé. Ta confiance, puis la correction.</p>}
+        </div>
+        <div className="esc-cols">
+          {colonnes.map((c) => (
+            <div
+              key={c}
+              role="button"
+              tabIndex={arme ? 0 : -1}
+              className={`esc-col${arme ? ' cible' : ''}${c === SANS ? ' sans' : ''}`}
+              onClick={() => poser(c)}
+              onKeyDown={(e) => (e.key === 'Enter' || e.key === ' ') && (e.preventDefault(), poser(c))}
+            >
+              <span className="cap faint">{titreCol(c)}</span>
+              {pool
+                .filter((u) => place[u.id] === c)
+                .map((u) => {
+                  const etat = conf ? (bonne(u) === c ? ' ok' : ' bad') : '';
+                  return (
+                    <button
+                      key={u.id}
+                      type="button"
+                      className={`esc-jeton pose${etat}`}
+                      disabled={!!conf}
+                      onClick={(e) => {
+                        // un escadron armé se pose dans la colonne, même si on touche un jeton déjà posé
+                        e.stopPropagation();
+                        if (arme) poser(c);
+                        else setPlace((p) => Object.fromEntries(Object.entries(p).filter(([k]) => k !== u.id)));
+                      }}
+                      title={conf ? undefined : 'Retirer'}
+                    >
+                      <span className="esc-u-nom">{u.designation}</span>
+                      {conf && bonne(u) !== c && <span className="esc-u-av">→ {bonne(u) === SANS ? 'sans escadre' : PAR_ID.get(bonne(u))!.designation}</span>}
+                    </button>
+                  );
+                })}
+            </div>
+          ))}
+        </div>
+      </section>
+      <aside className="hg-side">
+        {fini && !conf && (
+          <HoloPanel kicker="Avant la correction" title="Ta confiance ?" from="right">
+            <ConfidencePicker value={conf} onChange={(c) => (setConf(c), signal(justes === pool.length ? 'juste' : 'faux'))} />
+          </HoloPanel>
+        )}
+        {conf && (
+          <Verdict
+            issue={justes === pool.length ? 'juste' : 'faux'}
+            playKey={tour}
+            attendu={`${justes} / ${pool.length} bien rangés`}
+            ecart={justes === pool.length ? 'Ordre de bataille complet.' : 'Les escadrons mal rangés indiquent leur vraie place.'}
+            pourquoi="Le chiffre après la barre donne l’escadre d’origine. Il ne suffit pas toujours : sans escadre active (EC 1/7, EC 3/11, ET 3/61), l’unité est rattachée à sa base."
+            source={<SourceTag statut="secondaire" sources={sourcesDe(['ep-synthese-aae-2025'])} date={pool[0]?.verifie ?? ''} />}
+            actions={
+              <button type="button" className="btn" onClick={() => recommencer()}>
+                Rejouer
+              </button>
+            }
+          />
+        )}
+        {!fini && (
+          <HoloPanel kicker="Méthode" title="Ranger, c’est comprendre" from="right">
+            <p className="muted">
+              Une escadre regroupe des escadrons sur une base. Retire un escadron posé en le touchant. La case « sans escadre » existe toujours : certaines
+              unités n’en ont pas.
+            </p>
           </HoloPanel>
         )}
       </aside>
