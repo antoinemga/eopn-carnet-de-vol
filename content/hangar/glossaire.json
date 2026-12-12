@@ -674,6 +674,39 @@
    "sources": [
     "hg-minarm-reaper-lpm"
    ]
+  },
+  {
+   "id": "viseur-tete-haute",
+   "terme": "Viseur tête haute (HUD)",
+   "definition": "Écran transparent placé devant le pare-brise, sur lequel s'affichent vitesse, altitude, cap ou visée : le pilote lit ses informations sans baisser les yeux. Le PC-21 en est équipé, comme les avions de combat.",
+   "sources": [
+    "hg-pilatus-pc21-brochure"
+   ]
+  },
+  {
+   "id": "train-classique",
+   "terme": "Train classique (roulette de queue)",
+   "definition": "Train d'atterrissage avec deux roues principales à l'avant et une petite roue sous la queue, au lieu d'une roue de nez. Au sol, l'avion est cabré. L'Extra 330 en est équipé.",
+   "sources": [
+    "hg-extra-330sc"
+   ]
+  },
+  {
+   "id": "siege-zero-zero",
+   "terme": "Siège éjectable « zéro-zéro »",
+   "definition": "Siège éjectable capable de sauver l'équipage même à vitesse nulle et à hauteur nulle, par exemple avion arrêté sur la piste. Le PC-21 en a deux.",
+   "sources": [
+    "hg-pilatus-pc21-brochure"
+   ]
+  },
+  {
+   "id": "places-en-tandem",
+   "terme": "Places en tandem",
+   "definition": "Deux sièges l'un derrière l'autre, comme sur un vélo tandem : l'élève devant, l'instructeur derrière (ou l'inverse). C'est la disposition du PC-21 et de l'Alphajet, comme d'un biplace de combat.",
+   "sources": [
+    "hg-pilatus-pc21-brochure",
+    "hg-aae-eac-alphajet"
+   ]
   }
  ]
 }

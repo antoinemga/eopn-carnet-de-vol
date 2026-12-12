@@ -1,0 +1,298 @@
+{
+ "contenu": "eopn-contenu/1",
+ "id": "emb-121-xingu",
+ "nom": "Embraer EMB 121 Xingu",
+ "nomCourt": "Xingu",
+ "famille": "formation",
+ "constructeur": "Embraer",
+ "pays": "Brésil",
+ "enService": true,
+ "service": {
+  "depuis": {
+   "valeur": null,
+   "precision": "exacte",
+   "statut": "incertain",
+   "sources": [],
+   "note": "Choisi en septembre 1980, livraisons achevées fin 1983 (source secondaire) ; année de la première livraison non trouvée."
+  },
+  "effectif": {
+   "valeur": 22,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-chiffres-cles-2026"
+   ],
+   "unite": "unités",
+   "date": "2025-12-31"
+  },
+  "unites": [
+   "eat-319-capitaine-jean-dartigues"
+  ],
+  "remarques": "École de l'aviation de transport 319 Capitaine Jean Dartigues, base aérienne 702 d'Avord (synthèse 2025)."
+ },
+ "resume": "Un petit bimoteur brésilien à turbopropulseurs et empennage en T. À Avord, il sert à former les équipages de l'aviation de transport. 22 exemplaires fin 2025.",
+ "roles": [
+  "Formation des pilotes de transport",
+  "Liaison"
+ ],
+ "specs": {
+  "longueur": {
+   "valeur": 12.25,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-wiki-xingu-en"
+   ],
+   "unite": "m",
+   "libelle": "Longueur"
+  },
+  "envergure": {
+   "valeur": 14.05,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-wiki-xingu-en"
+   ],
+   "unite": "m",
+   "libelle": "Envergure"
+  },
+  "hauteur": {
+   "valeur": 4.84,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-wiki-xingu-en"
+   ],
+   "unite": "m",
+   "libelle": "Hauteur"
+  },
+  "masseVide": {
+   "valeur": 3710,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-wiki-xingu-en"
+   ],
+   "unite": "kg",
+   "libelle": "Masse à vide"
+  },
+  "masseMax": {
+   "valeur": 5670,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-wiki-xingu-en"
+   ],
+   "unite": "kg",
+   "libelle": "Masse maximale au décollage"
+  },
+  "moteurs": {
+   "valeur": 2,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-wiki-xingu-en"
+   ],
+   "unite": "unités",
+   "note": "Turbopropulseurs Pratt & Whitney Canada PT6A-135.",
+   "libelle": "Nombre de moteurs"
+  },
+  "puissanceUnitaire": {
+   "valeur": 559,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-wiki-xingu-en"
+   ],
+   "unite": "kW",
+   "libelle": "Puissance par moteur"
+  },
+  "vitesseMax": {
+   "valeur": 467,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-wiki-xingu-en"
+   ],
+   "unite": "km/h",
+   "libelle": "Vitesse maximale"
+  },
+  "vitesseCroisiere": {
+   "valeur": 380,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-wiki-xingu-en"
+   ],
+   "unite": "km/h",
+   "libelle": "Vitesse de croisière"
+  },
+  "distanceFranchissable": {
+   "valeur": 1230,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-wiki-xingu-en"
+   ],
+   "unite": "km",
+   "libelle": "Distance franchissable"
+  },
+  "plafond": {
+   "valeur": 8500,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-wiki-xingu-en"
+   ],
+   "unite": "m",
+   "libelle": "Plafond"
+  },
+  "passagers": {
+   "valeur": 9,
+   "precision": "jusqua",
+   "statut": "secondaire",
+   "sources": [
+    "hg-wiki-xingu-en"
+   ],
+   "unite": "personnes",
+   "libelle": "Passagers"
+  }
+ },
+ "sections": [
+  {
+   "titre": "L'école des pilotes de transport",
+   "blocs": [
+    {
+     "texte": "À Avord, l'École de l'aviation de transport 319 forme sur Xingu les équipages de l'aviation de transport (synthèse 2025).",
+     "termes": [],
+     "sources": [
+      "hg-aae-chiffres-2025"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Un bimoteur à empennage en T",
+   "blocs": [
+    {
+     "texte": "Deux [[turbopropulseur|turbopropulseurs]] PT6A-135 de 559 kW, [[empennage-en-t|empennage en T]], cabine pressurisée jusqu'à 9 passagers. Croisière à 380 km/h, plafond de 8 500 m (source secondaire).",
+     "termes": [
+      "turbopropulseur",
+      "empennage-en-t"
+     ],
+     "sources": [
+      "hg-wiki-xingu-en"
+     ]
+    },
+    {
+     "texte": "Choisi par la France en septembre 1980 : 25 pour l'armée de l'Air et 16 pour la Marine, livrés jusqu'à fin 1983 (source secondaire).",
+     "termes": [],
+     "sources": [
+      "hg-wiki-xingu-en"
+     ]
+    }
+   ]
+  }
+ ],
+ "differences": [
+  {
+   "avec": "pc-21",
+   "sujet": "Deux écoles, deux métiers",
+   "ici": "2 moteurs, pilotes côte à côte, travail en équipage.",
+   "laBas": "1 moteur, tandem, voltige et tactique.",
+   "pourquoi": "Le Xingu prépare au transport (Avord), le PC-21 à la chasse (Cognac).",
+   "sources": [
+    "hg-wiki-xingu-en",
+    "hg-pilatus-pc21-brochure",
+    "hg-aae-chiffres-2025"
+   ]
+  }
+ ],
+ "reperes": [
+  {
+   "id": "helice",
+   "nom": "Hélice et moteur",
+   "x": 0.64,
+   "y": 0.66,
+   "court": "PT6A-135, 559 kW.",
+   "explication": "Un des deux [[turbopropulseur|turbopropulseurs]] PT6A-135 de 559 kW, dans sa nacelle sur l'aile.",
+   "termes": [
+    "turbopropulseur"
+   ],
+   "sources": [
+    "hg-wiki-xingu-en"
+   ]
+  },
+  {
+   "id": "cockpit",
+   "nom": "Poste de pilotage",
+   "x": 0.72,
+   "y": 0.46,
+   "court": "2 pilotes côte à côte.",
+   "explication": "Deux places de pilote côte à côte, comme sur les avions de transport.",
+   "termes": [],
+   "sources": [
+    "hg-wiki-xingu-en",
+    "hg-aae-chiffres-2025"
+   ]
+  },
+  {
+   "id": "cabine",
+   "nom": "Cabine",
+   "x": 0.5,
+   "y": 0.48,
+   "court": "Jusqu'à 9 passagers.",
+   "explication": "Cabine pressurisée pour 9 passagers au maximum.",
+   "termes": [],
+   "sources": [
+    "hg-wiki-xingu-en"
+   ]
+  },
+  {
+   "id": "empennage",
+   "nom": "Empennage en T",
+   "x": 0.1,
+   "y": 0.06,
+   "court": "Gouverne de profondeur en haut.",
+   "explication": "Le plan horizontal est perché en haut de la dérive : c'est un [[empennage-en-t|empennage en T]].",
+   "termes": [
+    "empennage-en-t"
+   ],
+   "sources": [
+    "hg-wiki-xingu-en"
+   ]
+  },
+  {
+   "id": "train",
+   "nom": "Train principal",
+   "x": 0.42,
+   "y": 0.9,
+   "court": "Rentrant.",
+   "explication": "Train rentrant, ici sorti au sol.",
+   "termes": [],
+   "sources": [
+    "hg-wiki-xingu-en"
+   ]
+  }
+ ],
+ "anecdotes": [],
+ "photo": {
+  "fichier": "assets/appareils/emb-121-xingu.webp",
+  "alt": "Xingu gris clair de l'armée de l'Air au sol, vu de trois quarts avant, nez à droite, empennage en T, détouré.",
+  "legende": "Xingu n° 078 (code YE), Kleine-Brogel (Belgique), 8 septembre 2018. Détourage pour l'appli.",
+  "auteur": "Alf van Beem",
+  "licence": "Domaine public (versé par l’auteur)",
+  "url": "https://commons.wikimedia.org/wiki/File:Embraer_EMB121_Xingu_YE078_pic1.jpg",
+  "largeur": 990,
+  "hauteur": 432
+ },
+ "photos": [],
+ "verifie": {
+  "date": "2026-12-11",
+  "par": "fil Hangar",
+  "pointsOuverts": [
+   "Caractéristiques de Wikipédia (secondaire) ; pas de fiche officielle trouvée.",
+   "Repères placés à la main : à contrôler visuellement."
+  ]
+ }
+}

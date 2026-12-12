@@ -1,0 +1,333 @@
+{
+ "contenu": "eopn-contenu/1",
+ "id": "pc-21",
+ "nom": "Pilatus PC-21",
+ "nomCourt": "PC-21",
+ "famille": "formation",
+ "constructeur": "Pilatus Aircraft",
+ "pays": "Suisse",
+ "enService": true,
+ "service": {
+  "depuis": {
+   "valeur": 2018,
+   "precision": "exacte",
+   "statut": "constructeur",
+   "sources": [
+    "hg-pilatus-pc21-2021"
+   ],
+   "note": "En service à Cognac depuis 2018 ; premiers pilotes formés en 2020 (Pilatus, 2021)."
+  },
+  "effectif": {
+   "valeur": 26,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-chiffres-cles-2026",
+    "hg-pilatus-pc21-2021"
+   ],
+   "unite": "unités",
+   "date": "2025-12-31",
+   "note": "17 achetés en 2017, puis 9 de plus commandés en juillet 2021 (Pilatus)."
+  },
+  "unites": [],
+  "remarques": "Base aérienne 709 de Cognac-Châteaubernard, où l'École de l'aviation de chasse s'est installée après son départ de Tours (2020). Avions fournis et entretenus par F-AIR 21 (Cognac Formation Aéro) sous contrat de la DGA, Pilatus sous-traitant (Pilatus, 2021). L'escadron d'instruction n'a pas encore d'identifiant dans l'appli."
+ },
+ "resume": "L'avion d'entraînement des futurs pilotes de chasse : un turbopropulseur suisse de 1 600 shp dont le cockpit reproduit celui d'un avion de combat (viseur tête haute, écrans, commandes HOTAS). 26 exemplaires à Cognac.",
+ "roles": [
+  "Formation avancée des pilotes",
+  "Préparation au vol sur avion de combat"
+ ],
+ "specs": {
+  "envergure": {
+   "valeur": 9.11,
+   "precision": "exacte",
+   "statut": "constructeur",
+   "sources": [
+    "hg-pilatus-pc21-brochure"
+   ],
+   "unite": "m",
+   "libelle": "Envergure"
+  },
+  "longueur": {
+   "valeur": 11.22,
+   "precision": "exacte",
+   "statut": "constructeur",
+   "sources": [
+    "hg-pilatus-pc21-brochure"
+   ],
+   "unite": "m",
+   "libelle": "Longueur du fuselage"
+  },
+  "diametreHelice": {
+   "valeur": 2.39,
+   "precision": "exacte",
+   "statut": "constructeur",
+   "sources": [
+    "hg-pilatus-pc21-brochure"
+   ],
+   "unite": "m",
+   "note": "Hélice à 5 pales.",
+   "libelle": "Diamètre de l'hélice"
+  },
+  "masseMax": {
+   "valeur": 4250,
+   "precision": "exacte",
+   "statut": "constructeur",
+   "sources": [
+    "hg-pilatus-pc21-brochure"
+   ],
+   "unite": "kg",
+   "note": "Avec charges sous les ailes. En configuration voltige : 3 100 kg.",
+   "libelle": "Masse maximale au décollage"
+  },
+  "moteurs": {
+   "valeur": 1,
+   "precision": "exacte",
+   "statut": "constructeur",
+   "sources": [
+    "hg-pilatus-pc21-brochure"
+   ],
+   "unite": "unités",
+   "note": "Turbopropulseur Pratt & Whitney Canada PT6A-68B.",
+   "libelle": "Nombre de moteurs"
+  },
+  "puissanceUnitaire": {
+   "valeur": 1600,
+   "precision": "exacte",
+   "statut": "constructeur",
+   "sources": [
+    "hg-pilatus-pc21-brochure"
+   ],
+   "unite": "shp",
+   "libelle": "Puissance"
+  },
+  "vitesseMax": {
+   "valeur": 620,
+   "precision": "environ",
+   "statut": "constructeur",
+   "sources": [
+    "hg-pilatus-pc21-brochure"
+   ],
+   "unite": "km/h",
+   "note": "335 kt (vitesse vraie) à 10 000 ft.",
+   "libelle": "Vitesse maximale"
+  },
+  "plafond": {
+   "valeur": 25000,
+   "precision": "exacte",
+   "statut": "constructeur",
+   "sources": [
+    "hg-pilatus-pc21-brochure"
+   ],
+   "unite": "ft",
+   "libelle": "Altitude maximale d’utilisation"
+  },
+  "montee": {
+   "valeur": 4250,
+   "precision": "exacte",
+   "statut": "constructeur",
+   "sources": [
+    "hg-pilatus-pc21-brochure"
+   ],
+   "unite": "ft/min",
+   "libelle": "Vitesse ascensionnelle"
+  },
+  "facteurCharge": {
+   "valeur": "+8 g / −4 g",
+   "precision": "exacte",
+   "statut": "constructeur",
+   "sources": [
+    "hg-pilatus-pc21-brochure"
+   ],
+   "libelle": "Facteur de charge"
+  },
+  "roulis": {
+   "valeur": 200,
+   "precision": "exacte",
+   "statut": "constructeur",
+   "sources": [
+    "hg-pilatus-pc21-brochure"
+   ],
+   "unite": "°",
+   "note": "200° par seconde.",
+   "libelle": "Taux de roulis"
+  },
+  "equipage": {
+   "valeur": 2,
+   "precision": "exacte",
+   "statut": "constructeur",
+   "sources": [
+    "hg-pilatus-pc21-brochure"
+   ],
+   "unite": "personnes",
+   "note": "Élève et instructeur en tandem.",
+   "libelle": "Équipage"
+  }
+ },
+ "sections": [
+  {
+   "titre": "Un cockpit de chasseur sur un avion à hélice",
+   "blocs": [
+    {
+     "texte": "Écrans à la place des cadrans, [[viseur-tete-haute|viseur tête haute]] et commandes [[hotas|HOTAS]] : l'élève apprend à lire et à manipuler les mêmes systèmes que sur un avion de combat. Une simulation de radar intégrée permet de s'entraîner à des missions tactiques sans vrai radar.",
+     "termes": [
+      "viseur-tete-haute",
+      "hotas"
+     ],
+     "sources": [
+      "hg-pilatus-pc21-brochure"
+     ]
+    },
+    {
+     "texte": "Deux [[siege-zero-zero|sièges éjectables zéro-zéro]] [[places-en-tandem|en tandem]], cabine pressurisée.",
+     "termes": [
+      "siege-zero-zero",
+      "places-en-tandem"
+     ],
+     "sources": [
+      "hg-pilatus-pc21-brochure"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Des performances proches du jet",
+   "blocs": [
+    {
+     "texte": "Un [[turbopropulseur]] PT6A-68B de 1 600 shp entraîne une hélice à cinq pales : 335 kt (environ 620 km/h) à 10 000 ft, montée à 4 250 ft/min, roulis à 200° par seconde et [[facteur-de-charge|facteur de charge]] de +8 g à −4 g (constructeur).",
+     "termes": [
+      "turbopropulseur",
+      "puissance-shp",
+      "facteur-de-charge"
+     ],
+     "sources": [
+      "hg-pilatus-pc21-brochure"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Cognac, école de la chasse",
+   "blocs": [
+    {
+     "texte": "La France a acheté 17 PC-21 en 2017, puis 9 de plus en juillet 2021, soit 26 avions. Ils volent à Cognac depuis 2018 ; les premiers pilotes y ont été formés en 2020 (Pilatus).",
+     "termes": [],
+     "sources": [
+      "hg-pilatus-pc21-2021",
+      "hg-chiffres-cles-2026"
+     ]
+    },
+    {
+     "texte": "Le 2 juillet 2020, l'École de l'aviation de chasse a remis à Tours ses derniers brevets (12 pilotes et 6 navigateurs) avant de rejoindre Cognac (ministère des Armées).",
+     "termes": [],
+     "sources": [
+      "hg-minarm-eac-cognac-2020"
+     ]
+    }
+   ]
+  }
+ ],
+ "differences": [
+  {
+   "avec": "alphajet",
+   "sujet": "Hélice ou réacteurs",
+   "ici": "1 turbopropulseur, cockpit à écrans et viseur tête haute.",
+   "laBas": "2 réacteurs Larzac, Mach 0,85, plafond 45 000 ft.",
+   "pourquoi": "L'Alphajet formait les pilotes de chasse à Tours ; c'est maintenant le PC-21 à Cognac, l'Alphajet restant à la Patrouille de France.",
+   "sources": [
+    "hg-pilatus-pc21-brochure",
+    "hg-aae-eac-alphajet",
+    "hg-minarm-eac-cognac-2020"
+   ]
+  }
+ ],
+ "reperes": [
+  {
+   "id": "helice",
+   "nom": "Hélice à 5 pales",
+   "x": 0.97,
+   "y": 0.53,
+   "court": "2,39 m de diamètre.",
+   "explication": "Hélice à cinq pales de 2,39 m, entraînée par un [[turbopropulseur]] PT6A-68B de 1 600 shp.",
+   "termes": [
+    "turbopropulseur"
+   ],
+   "sources": [
+    "hg-pilatus-pc21-brochure"
+   ]
+  },
+  {
+   "id": "cockpit",
+   "nom": "Cockpit en tandem",
+   "x": 0.6,
+   "y": 0.3,
+   "court": "Élève et instructeur.",
+   "explication": "Deux places [[places-en-tandem|en tandem]] sous une verrière unique, avec écrans, [[viseur-tete-haute|viseur tête haute]] et [[siege-zero-zero|sièges éjectables zéro-zéro]].",
+   "termes": [
+    "places-en-tandem",
+    "viseur-tete-haute",
+    "siege-zero-zero"
+   ],
+   "sources": [
+    "hg-pilatus-pc21-brochure"
+   ]
+  },
+  {
+   "id": "aile",
+   "nom": "Aile",
+   "x": 0.5,
+   "y": 0.64,
+   "court": "9,11 m d’envergure.",
+   "explication": "Aile basse de 9,11 m d'envergure ; roulis à 200° par seconde.",
+   "termes": [],
+   "sources": [
+    "hg-pilatus-pc21-brochure"
+   ]
+  },
+  {
+   "id": "train",
+   "nom": "Train principal",
+   "x": 0.58,
+   "y": 0.92,
+   "court": "Rentrant.",
+   "explication": "Train d'atterrissage rentrant, ici sorti.",
+   "termes": [],
+   "sources": [
+    "hg-pilatus-pc21-brochure"
+   ]
+  },
+  {
+   "id": "derive",
+   "nom": "Dérive",
+   "x": 0.13,
+   "y": 0.2,
+   "court": "Stabilité de route.",
+   "explication": "La dérive empêche l'avion de déraper ; la gouverne de direction, à son bord arrière, se commande au palonnier.",
+   "termes": [],
+   "sources": [
+    "hg-pilatus-pc21-brochure"
+   ]
+  }
+ ],
+ "anecdotes": [],
+ "photo": {
+  "fichier": "assets/appareils/pc-21.webp",
+  "alt": "PC-21 bleu et blanc de l'armée de l'Air au sol, vu de profil, nez à droite, deux pilotes dans le cockpit, détouré.",
+  "legende": "PC-21 n° 02 (code 709-FD), Fairford (Royaume-Uni), 14 juillet 2022. Détourage pour l'appli.",
+  "auteur": "Colin Cooke",
+  "licence": "CC BY-SA 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:02_709-FD_Pilatus_PC-21_French_Air_Force_RAF_Fairford_14.7.22_(52476233286).jpg",
+  "largeur": 1249,
+  "hauteur": 400
+ },
+ "photos": [],
+ "verifie": {
+  "date": "2026-12-11",
+  "par": "fil Hangar",
+  "pointsOuverts": [
+   "Caractéristiques du constructeur (brochure Pilatus) ; pas de fiche officielle française trouvée.",
+   "Identifiant de l'escadron d'instruction de Cognac à créer par le fil Épreuves.",
+   "Repères placés à la main : à contrôler visuellement."
+  ]
+ }
+}

@@ -28,8 +28,10 @@
    "date": "2025-12-31",
    "note": "La LPM 2019-2025 prévoyait 8 ALSR en 2030 ; un troisième était attendu « d'ici 2026 » (source secondaire, 2023)."
   },
-  "unites": [],
-  "remarques": "Escadron de reconnaissance 4/33 Périgord, réactivé le 21 août 2023 à la base aérienne 709 de Cognac, au sein de la 33e escadre (source secondaire) ; auparavant escadron électronique aéroporté 1/54 Dunkerque, à Évreux. Identifiant d'unité à créer."
+  "unites": [
+   "er-4-33-perigord"
+  ],
+  "remarques": "Escadron de reconnaissance 4/33 Périgord, réactivé le 21 août 2023 à la base aérienne 709 de Cognac, au sein de la 33e escadre (source secondaire) ; auparavant escadron électronique aéroporté 1/54 Dunkerque, à Évreux."
  },
  "resume": "Un avion d'affaires King Air 350 transformé en avion espion léger : discret, rapide à déployer, il observe, écoute et désigne des cibles au laser pour le renseignement militaire. Deux avions fin 2025, basés à Cognac.",
  "roles": [
