@@ -1,0 +1,667 @@
+import { useMemo, useState } from 'react';
+import unitesJson from '../../../content/epreuves/unites.json';
+import sourcesJson from '../../../content/epreuves/sources.json';
+import { BASES, FRANCE_PATH, VOISINS_PATH } from '../../../src/geo/carte-data';
+import { ConfidencePicker, HoloPanel, SourceTag, Verdict, type Confiance, type Issue, type SourceRef, type Statut } from '../../stark/components';
+import { signal } from '../../stark/feedback';
+import { Bilan } from './Entrainement';
+
+// Planche Escadres et escadrons. Données : content/epreuves/unites.json (fil Épreuves, bientôt enrichi
+// par le fil Escadres : escadrilles de tradition, devises, histoire). Rien n'est affiché sans donnée.
+
+interface Unite {
+  id: string;
+  designation: string;
+  type: 'chasse' | 'transport' | 'ravitaillement' | 'helicoptere' | 'drone' | 'renseignement' | 'formation' | 'autre';
+  base: string;
+  appareils: string[];
+  missions: string[];
+  statut: Statut;
+  sources: string[];
+  verifie: string;
+}
+const UNITES = (unitesJson.unites as Unite[]).filter((u) => !u.id.includes('escadre') && !u.id.includes('31e-'));
+const ESCADRES = (unitesJson.unites as Unite[]).filter((u) => u.id.includes('escadre') || u.id.startsWith('31e-'));
+const SRC = new Map(
+  (
+    sourcesJson.sources as {
+      id: string;
+      titre: string;
+      editeur?: string;
+      url?: string;
+    }[]
+  ).map((s) => [s.id, s]),
+);
+const sourcesDe = (ids: string[]): SourceRef[] =>
+  ids
+    .map((i) => SRC.get(i))
+    .filter(Boolean)
+    .map((s) => ({ titre: s!.titre, editeur: s!.editeur, url: s!.url }));
+
+const appareilsMods = import.meta.glob('../../../content/hangar/appareils/*.json', { eager: true, import: 'default' }) as Record<
+  string,
+  { id: string; nomCourt: string }
+>;
+const NOM_AV = new Map(Object.values(appareilsMods).map((a) => [a.id, a.nomCourt]));
+
+const TYPES: { id: Unite['type']; label: string; sigle: string }[] = [
+  { id: 'chasse', label: 'Chasse', sigle: 'CH' },
+  { id: 'transport', label: 'Transport', sigle: 'TR' },
+  { id: 'ravitaillement', label: 'Ravitaillement', sigle: 'RV' },
+  { id: 'helicoptere', label: 'Hélicoptères', sigle: 'HE' },
+  { id: 'drone', label: 'Drones', sigle: 'DR' },
+  { id: 'renseignement', label: 'Renseignement', sigle: 'RE' },
+  { id: 'formation', label: 'Formation', sigle: 'FO' },
+  { id: 'autre', label: 'Présentation', sigle: 'PR' },
+];
+
+// Bases hors de la carte de métropole
+const HORS: Record<string, string> = {
+  ba104: 'BA 104 Al Dhafra (Émirats arabes unis)',
+  ba188: 'BA 188 Djibouti',
+};
+const nomBase = (id: string) => {
+  const b = BASES.find((x) => x.id === id);
+  return b ? `BA ${b.num} ${b.nom}` : (HORS[id] ?? id);
+};
+
+/* ---------- Lire un nom d'unité ---------- */
+// Développements sûrs seulement ; un sigle absent de cette liste reste affiché sans développement.
+const SIGLES: Record<string, string> = {
+  EC: 'escadron de chasse',
+  ET: 'escadron de transport',
+  EH: 'escadron d’hélicoptères',
+  ED: 'escadron de drones',
+  ETR: 'escadron de transformation Rafale',
+  ECE: 'escadron de chasse et d’expérimentation',
+  ERVTS: 'escadron de ravitaillement en vol et de transport stratégiques',
+  EDCA: 'escadron de détection et de contrôle aéroportés',
+  RC: 'régiment de chasse, appellation de tradition',
+  GC: 'groupe de chasse, appellation de tradition',
+  CIET: 'centre d’instruction des équipages de transport',
+  CFAMI: 'centre de formation aéronautique militaire initiale',
+};
+interface Lecture {
+  sigle?: string;
+  escadron?: string;
+  escadre?: string;
+  numero?: string;
+  nom?: string;
+}
+// Sigles dont le « n/m » se lit escadron n de la m-ième escadre (convention de numérotation).
+// Ailleurs (CFAMI 5/312…), le nombre est seulement le numéro de l'unité.
+const SIGLES_ESCADRE = new Set(['EC', 'ET', 'EH', 'ED', 'ER', 'ETR', 'ECE', 'ERVTS', 'RC', 'GC']);
+function lire(d: string): Lecture {
+  let m = d.match(/^([A-ZÉ]+)\s+(\d+)\/(\d+)\s+(.+)$/);
+  if (m && SIGLES_ESCADRE.has(m[1])) return { sigle: m[1], escadron: m[2], escadre: m[3], nom: m[4] };
+  m = d.match(/^([A-ZÉ]+)\s+(\d+(?:\/\d+)?)\s*(.*)$/);
+  if (m) return { sigle: m[1], numero: m[2], nom: m[3] || undefined };
+  return {};
+}
+const ordinal = (n: string) => (n === '1' ? '1er' : `${n}e`);
+
+/* ---------- Écran ---------- */
+type Mode = 'decouvrir' | 'entrainer';
+
+export function Escadrons() {
+  const [mode, setMode] = useState<Mode>('decouvrir');
+  return (
+    <div className="esc">
+      <div className="hg-top">
+        <div className="hg-id">
+          <span className="cap accent">
+            {UNITES.length} unités · {new Set(UNITES.map((u) => u.base)).size} bases
+          </span>
+          <h2 className="serif hg-nom">Ordre de bataille</h2>
+        </div>
+        <div className="seg mini hg-mode" role="tablist" aria-label="Mode" style={{ ['--n' as string]: 2 }}>
+          {(
+            [
+              ['decouvrir', 'Découvrir'],
+              ['entrainer', 'S’entraîner'],
+            ] as const
+          ).map(([m, l]) => (
+            <button
+              key={m}
+              type="button"
+              role="tab"
+              aria-selected={mode === m}
+              className={mode === m ? 'on' : ''}
+              onClick={() => (setMode(m), signal('projeter'))}
+            >
+              {l}
+            </button>
+          ))}
+        </div>
+      </div>
+      {mode === 'decouvrir' ? <Decouvrir /> : <Entrainer />}
+    </div>
+  );
+}
+
+function Decouvrir() {
+  const [type, setType] = useState<Unite['type'] | null>(null);
+  const [base, setBase] = useState<string | null>('ba133');
+  const [unite, setUnite] = useState<string | null>('ec-1-3-navarre');
+  const filtrees = UNITES.filter((u) => !type || u.type === type);
+  const parBase = useMemo(() => {
+    const m = new Map<string, Unite[]>();
+    for (const u of filtrees) m.set(u.base, [...(m.get(u.base) ?? []), u]);
+    return m;
+  }, [filtrees]);
+  const ici = base ? (parBase.get(base) ?? []) : [];
+  const u = UNITES.find((x) => x.id === unite) ?? null;
+  const sel = BASES.find((b) => b.id === base && parBase.has(b.id));
+
+  return (
+    <div className="esc-grid">
+      <section className="esc-carte-col">
+        <div className="hg-familles" role="group" aria-label="Type d’unité">
+          <button type="button" className={`chip${!type ? ' on' : ''}`} onClick={() => setType(null)}>
+            Toutes
+          </button>
+          {TYPES.filter((t) => UNITES.some((u) => u.type === t.id)).map((t) => (
+            <button
+              key={t.id}
+              type="button"
+              className={`chip${type === t.id ? ' on' : ''}`}
+              aria-pressed={type === t.id}
+              onClick={() => (setType((x) => (x === t.id ? null : t.id)), signal('tick'))}
+            >
+              {t.label} <span className="mono faint">{UNITES.filter((u) => u.type === t.id).length}</span>
+            </button>
+          ))}
+        </div>
+        <div className="esc-carte">
+          <svg viewBox="20 0 1200 1060" role="img" aria-label="Carte des bases et de leurs unités">
+            <path d={VOISINS_PATH} className="m-voisins" />
+            <path d={FRANCE_PATH} className="m-france" />
+            {BASES.map((b) => {
+              const n = parBase.get(b.id)?.length ?? 0;
+              if (!n) return <circle key={b.id} cx={b.x} cy={b.y} r={3.5} className="esc-vide" />;
+              const on = base === b.id;
+              const r = 12 + n * 2.6;
+              const choisir = () => (setBase(b.id), setUnite(parBase.get(b.id)![0].id), signal('lock'));
+              return (
+                <g
+                  key={b.id}
+                  className={`esc-b${on ? ' on' : ''}`}
+                  role="button"
+                  tabIndex={0}
+                  aria-pressed={on}
+                  aria-label={`BA ${b.num} ${b.nom} : ${n} unité${n > 1 ? 's' : ''}`}
+                  onClick={choisir}
+                  onKeyDown={(e) => (e.key === 'Enter' || e.key === ' ') && (e.preventDefault(), choisir())}
+                >
+                  <title>{`BA ${b.num} ${b.nom}`}</title>
+                  <circle cx={b.x} cy={b.y} r={Math.max(26, r + 6)} className="m-hit" />
+                  <circle cx={b.x} cy={b.y} r={r} className="esc-dot" />
+                  <text x={b.x} y={b.y + 5.5} textAnchor="middle" className="esc-n">
+                    {n}
+                  </text>
+                </g>
+              );
+            })}
+            {sel && (
+              <g key={sel.id} className="esc-lock" transform={`translate(${sel.x} ${sel.y})`} aria-hidden="true">
+                {[0, 90, 180, 270].map((a) => (
+                  <path key={a} d="M -34 -22 L -34 -34 L -22 -34" transform={`rotate(${a})`} style={{ ['--r' as string]: `${a}deg` }} />
+                ))}
+                <text x={0} y={-46} textAnchor="middle" className="esc-lock-l">{`BA ${sel.num} ${sel.nom}`}</text>
+              </g>
+            )}
+          </svg>
+          <div className="esc-hors">
+            {Object.keys(HORS)
+              .filter((k) => parBase.get(k)?.length)
+              .map((k) => (
+                <button
+                  key={k}
+                  type="button"
+                  className={`chip${base === k ? ' on' : ''}`}
+                  onClick={() => (setBase(k), setUnite(parBase.get(k)![0].id), signal('lock'))}
+                >
+                  {HORS[k]} · {parBase.get(k)!.length}
+                </button>
+              ))}
+          </div>
+        </div>
+        {base && (
+          <div className="esc-liste">
+            <span className="cap faint">{nomBase(base)}</span>
+            <div className="esc-cartes">
+              {ici.map((x, i) => (
+                <button
+                  key={x.id}
+                  type="button"
+                  className={`esc-u lock-hover${unite === x.id ? ' on' : ''}`}
+                  style={{ animationDelay: `${i * 50}ms` }}
+                  onClick={() => (setUnite(x.id), signal('tick'))}
+                >
+                  <span className="mono esc-sig">{TYPES.find((t) => t.id === x.type)!.sigle}</span>
+                  <span className="esc-u-nom">{x.designation}</span>
+                  <span className="esc-u-av">{x.appareils.map((a) => NOM_AV.get(a) ?? a).join(' · ') || ' '}</span>
+                </button>
+              ))}
+            </div>
+          </div>
+        )}
+      </section>
+      <aside className="hg-side">{u ? <Decodeur u={u} key={u.id} /> : null}</aside>
+    </div>
+  );
+}
+
+/** Le nom d'une unité, éclaté en ses morceaux : chaque morceau dit ce qu'il signifie. */
+function Decodeur({ u }: { u: Unite }) {
+  const l = lire(u.designation);
+  const morceaux: { t: string; l: string }[] = [];
+  if (l.sigle)
+    morceaux.push({
+      t: l.sigle,
+      l: SIGLES[l.sigle] ?? 'sigle (développement non sourcé ici)',
+    });
+  if (l.escadron && l.escadre) {
+    morceaux.push({
+      t: l.escadron,
+      l: `rang dans l’escadre : ${ordinal(l.escadron)} escadron`,
+    });
+    morceaux.push({
+      t: `/${l.escadre}`,
+      l: `numéro d’escadre : ${ordinal(l.escadre)}`,
+    });
+  }
+  if (l.numero) morceaux.push({ t: l.numero, l: 'numéro de l’unité' });
+  if (l.nom) morceaux.push({ t: l.nom, l: 'nom de tradition' });
+  const escadre = l.escadre ? ESCADRES.find((e) => e.designation.startsWith(`${l.escadre}e escadre`) || e.id.startsWith(`${l.escadre}e-`)) : undefined;
+  const soeurs = l.escadre ? UNITES.filter((x) => x.id !== u.id && lire(x.designation).escadre === l.escadre) : [];
+  return (
+    <HoloPanel kicker="Lire le nom" title={TYPES.find((t) => t.id === u.type)!.label} from="right">
+      {morceaux.length === 0 ? (
+        <>
+          <p className="esc-tokens">
+            <span className="esc-tok entier">{u.designation}</span>
+          </p>
+          <p className="muted esc-rien">Pas de sigle ni de numéro dans ce nom : rien à décomposer.</p>
+        </>
+      ) : (
+        <>
+          <div className="esc-tokens" aria-hidden="true">
+            {morceaux.map((m, i) => (
+              <span key={i} className={`esc-tok${i === morceaux.length - 1 && l.nom ? ' nom' : ''}`} style={{ animationDelay: `${i * 70}ms` }}>
+                {m.t}
+                <sup className="mono">{i + 1}</sup>
+              </span>
+            ))}
+          </div>
+          <div className="esc-dec" aria-label={`Décomposition : ${morceaux.map((m) => `${m.t}, ${m.l}`).join(' ; ')}`}>
+            {morceaux.map((m, i) => (
+              <div key={i} className="esc-m" style={{ animationDelay: `${120 + i * 110}ms` }}>
+                <span className="mono esc-m-i">{i + 1}</span>
+                <span className={`esc-m-t${i === morceaux.length - 1 && l.nom ? ' serif' : ' mono'}`}>{m.t}</span>
+                <span className="esc-m-l">{m.l}</span>
+              </div>
+            ))}
+          </div>
+        </>
+      )}
+      <dl className="esc-faits">
+        <div>
+          <dt className="cap faint">Base</dt>
+          <dd>{nomBase(u.base)}</dd>
+        </div>
+        {u.appareils.length > 0 && (
+          <div>
+            <dt className="cap faint">Appareils</dt>
+            <dd>
+              {u.appareils.map((a) => (
+                <a key={a} className="chip esc-av" href="#hangar" title="Ouvrir au Hangar">
+                  {NOM_AV.get(a) ?? a}
+                </a>
+              ))}
+            </dd>
+          </div>
+        )}
+        {u.missions[0] && (
+          <div>
+            <dt className="cap faint">Mission</dt>
+            <dd>{u.missions[0]}</dd>
+          </div>
+        )}
+        {soeurs.length > 0 && (
+          <div>
+            <dt className="cap faint">Même escadre{escadre ? ` · ${escadre.designation}` : ''}</dt>
+            <dd>{soeurs.map((s) => s.designation).join(' · ')}</dd>
+          </div>
+        )}
+      </dl>
+      <SourceTag statut={u.statut} sources={sourcesDe(u.sources)} date={u.verifie} />
+    </HoloPanel>
+  );
+}
+
+/* ---------- S'entraîner : « Qui suis-je ? », indices gradués ---------- */
+interface Q {
+  u: Unite;
+  indices: string[];
+  choix: Unite[];
+}
+const N_Q = 6;
+function indicesDe(u: Unite): string[] {
+  const t = TYPES.find((x) => x.id === u.type)!.label.toLowerCase();
+  const l = lire(u.designation);
+  const out: string[] = [];
+  out.push(u.appareils.length ? `Unité de ${t} sur ${u.appareils.map((a) => NOM_AV.get(a) ?? a).join(' et ')}.` : `Unité de ${t}.`);
+  out.push(`Basée sur la ${nomBase(u.base)}.`);
+  if (l.escadre) out.push(`${ordinal(l.escadron!)} escadron de la ${ordinal(l.escadre)} escadre.`);
+  if (l.nom) out.push(`Son nom de tradition commence par « ${l.nom.slice(0, 1)} » et compte ${l.nom.replace(/[^\p{L}]/gu, '').length} lettres.`);
+  return out;
+}
+function tirer(): Q[] {
+  const pool = UNITES.filter((u) => u.statut !== 'incertain')
+    .sort(() => Math.random() - 0.5)
+    .slice(0, N_Q);
+  return pool.map((u) => {
+    // distracteurs : même type d'abord (le piège utile), puis les autres
+    const meme = UNITES.filter((x) => x.id !== u.id && x.type === u.type).sort(() => Math.random() - 0.5);
+    const autres = UNITES.filter((x) => x.id !== u.id && x.type !== u.type).sort(() => Math.random() - 0.5);
+    const choix = [u, ...meme.slice(0, 4), ...autres].slice(0, 6).sort(() => Math.random() - 0.5);
+    return { u, indices: indicesDe(u), choix };
+  });
+}
+
+function QuiSuisJe() {
+  const [qs, setQs] = useState<Q[]>(tirer);
+  const [i, setI] = useState(0);
+  const [vus, setVus] = useState(1);
+  const [rep, setRep] = useState<string | null>(null);
+  const [conf, setConf] = useState<Confiance | null>(null);
+  const [res, setRes] = useState<{ issue: Issue; conf: Confiance }[]>([]);
+  const [points, setPoints] = useState(0);
+  const [fini, setFini] = useState(false);
+  const q = qs[i];
+  const ok = rep === q?.u.id;
+  const gain = ok ? Math.max(1, q.indices.length - vus + 1) : 0;
+
+  if (fini)
+    return (
+      <div className="esc-train">
+        <Bilan
+          res={res}
+          titre={`Qui suis-je ? ${points} points sur ${qs.reduce((n, x) => n + x.indices.length, 0)}`}
+          rejouer={() => {
+            setQs(tirer());
+            setI(0);
+            setVus(1);
+            setRep(null);
+            setConf(null);
+            setRes([]);
+            setPoints(0);
+            setFini(false);
+          }}
+        />
+      </div>
+    );
+
+  return (
+    <div className="esc-train hg-grid">
+      <section className="esc-qsj">
+        <span className="cap accent">
+          Unité {i + 1} / {N_Q} · moins d’indices, plus de points
+        </span>
+        <h3 className="serif q-title">Qui suis-je ?</h3>
+        <ol className="esc-indices">
+          {q.indices.map((t, k) => (
+            <li key={k} className={k < vus ? 'on' : ''} style={{ animationDelay: '0ms' }}>
+              <span className="mono">
+                {q.indices.length - k} pt{q.indices.length - k > 1 ? 's' : ''}
+              </span>
+              <span>{k < vus || conf ? t : 'Indice verrouillé'}</span>
+            </li>
+          ))}
+        </ol>
+        {!conf && vus < q.indices.length && (
+          <button type="button" className="btn ghost" onClick={() => (setVus(vus + 1), signal('tick'))}>
+            Indice suivant (−1 pt)
+          </button>
+        )}
+        <div className="choices esc-choix">
+          {q.choix.map((c) => (
+            <button
+              key={c.id}
+              type="button"
+              disabled={!!conf}
+              className={`choice${rep === c.id ? ' picked' : ''}${conf && c.id === q.u.id ? ' ok' : ''}${conf && rep === c.id && c.id !== q.u.id ? ' bad' : ''}`}
+              onClick={() => (setRep(c.id), signal('tick'))}
+            >
+              {c.designation}
+            </button>
+          ))}
+        </div>
+      </section>
+      <aside className="hg-side">
+        {rep && !conf && (
+          <HoloPanel kicker="Avant la correction" title="Ta confiance ?" from="right">
+            <ConfidencePicker
+              value={conf}
+              onChange={(c) => {
+                setConf(c);
+                setRes((r) => [...r, { issue: ok ? 'juste' : 'faux', conf: c }]);
+                setPoints((p) => p + gain);
+                signal(ok ? 'juste' : 'faux');
+              }}
+            />
+          </HoloPanel>
+        )}
+        {conf && (
+          <Verdict
+            issue={ok ? 'juste' : 'faux'}
+            playKey={i}
+            attendu={q.u.designation}
+            ecart={
+              ok ? `+${gain} pt${gain > 1 ? 's' : ''} avec ${vus} indice${vus > 1 ? 's' : ''}` : `Ta réponse : ${UNITES.find((x) => x.id === rep)?.designation}`
+            }
+            pourquoi={`${q.indices.join(' ')}`}
+            source={<SourceTag statut={q.u.statut} sources={sourcesDe(q.u.sources)} date={q.u.verifie} />}
+            actions={
+              <button
+                type="button"
+                className="btn"
+                onClick={() => {
+                  if (i + 1 >= N_Q) setFini(true);
+                  else {
+                    setI(i + 1);
+                    setVus(1);
+                    setRep(null);
+                    setConf(null);
+                  }
+                }}
+              >
+                {i + 1 < N_Q ? 'Unité suivante' : 'Débriefing'}
+              </button>
+            }
+          />
+        )}
+        {!rep && (
+          <HoloPanel kicker="Méthode" title="Rappeler avant de reconnaître" from="right">
+            <p className="muted">
+              Essaie de nommer l’unité de tête avant de regarder la liste. Un indice de plus coûte un point : c’est le prix de l’aide, pas une punition.
+            </p>
+          </HoloPanel>
+        )}
+      </aside>
+    </div>
+  );
+}
+
+/* ---------- S'entraîner : choix de l'exercice ---------- */
+function Entrainer() {
+  const [ex, setEx] = useState<'qsj' | 'ou'>('qsj');
+  return (
+    <div className="esc-ent">
+      <div className="seg mini" role="tablist" aria-label="Exercice" style={{ ['--n' as string]: 2 }}>
+        {(
+          [
+            ['qsj', 'Qui suis-je ?'],
+            ['ou', 'Où est-elle basée ?'],
+          ] as const
+        ).map(([k, l]) => (
+          <button key={k} type="button" role="tab" aria-selected={ex === k} className={ex === k ? 'on' : ''} onClick={() => (setEx(k), signal('tick'))}>
+            {l}
+          </button>
+        ))}
+      </div>
+      {ex === 'qsj' ? <QuiSuisJe /> : <OuBasee />}
+    </div>
+  );
+}
+
+/* ---------- S'entraîner : « Où est-elle basée ? », pointer la base sur la carte ---------- */
+const N_OU = 6;
+const tirerOu = () =>
+  UNITES.filter((u) => u.statut !== 'incertain' && BASES.some((b) => b.id === u.base))
+    .sort(() => Math.random() - 0.5)
+    .slice(0, N_OU);
+
+function OuBasee() {
+  const [qs, setQs] = useState<Unite[]>(tirerOu);
+  const [i, setI] = useState(0);
+  const [choix, setChoix] = useState<string | null>(null);
+  const [conf, setConf] = useState<Confiance | null>(null);
+  const [res, setRes] = useState<{ issue: Issue; conf: Confiance }[]>([]);
+  const [fini, setFini] = useState(false);
+  const u = qs[i];
+  const vraie = BASES.find((b) => b.id === u?.base)!;
+  const pris = BASES.find((b) => b.id === choix);
+  const ok = choix === u?.base;
+  const km = pris ? Math.round(Math.hypot(pris.x - vraie.x, pris.y - vraie.y)) : 0;
+
+  if (fini)
+    return (
+      <div className="esc-train">
+        <Bilan
+          res={res}
+          titre="Où est-elle basée ?"
+          rejouer={() => {
+            setQs(tirerOu());
+            setI(0);
+            setChoix(null);
+            setConf(null);
+            setRes([]);
+            setFini(false);
+          }}
+        />
+      </div>
+    );
+
+  return (
+    <div className="esc-train hg-grid">
+      <section className="esc-qsj">
+        <span className="cap accent">
+          Unité {i + 1} / {N_OU} · touche sa base sur la carte
+        </span>
+        <h3 className="serif q-title esc-cible">{u.designation}</h3>
+        <div className="esc-carte">
+          <svg
+            viewBox="20 0 1200 1060"
+            role="group"
+            aria-label="Carte des bases : touche celle de l’unité"
+            onClick={(e) => {
+              // au doigt, la base la plus proche du point touché (moins de 80 km) : une cible de 9 km serait trop petite
+              if (conf) return;
+              const svg = e.currentTarget;
+              const m = svg.getScreenCTM();
+              if (!m) return;
+              const pt = new DOMPoint(e.clientX, e.clientY).matrixTransform(m.inverse());
+              const proche = BASES.map((b) => ({ b, d: Math.hypot(b.x - pt.x, b.y - pt.y) })).sort((a, z) => a.d - z.d)[0];
+              if (proche && proche.d < 80) (setChoix(proche.b.id), signal('lock'));
+            }}
+          >
+            <path d={VOISINS_PATH} className="m-voisins" />
+            <path d={FRANCE_PATH} className="m-france" />
+            {conf && !ok && pris && <line x1={pris.x} y1={pris.y} x2={vraie.x} y2={vraie.y} className="esc-ecart" />}
+            {BASES.map((b) => {
+              const etat = conf ? (b.id === vraie.id ? ' vraie' : b.id === choix ? ' fausse' : '') : b.id === choix ? ' on' : '';
+              return (
+                <g
+                  key={b.id}
+                  className={`esc-b esc-p${etat}`}
+                  role="button"
+                  tabIndex={conf ? -1 : 0}
+                  aria-label={`Base ${b.num}`}
+                  aria-pressed={b.id === choix}
+                  onKeyDown={(e) => !conf && (e.key === 'Enter' || e.key === ' ') && (e.preventDefault(), setChoix(b.id))}
+                >
+                  <circle cx={b.x} cy={b.y} r={26} className="m-hit" />
+                  <circle cx={b.x} cy={b.y} r={11} className="esc-dot" />
+                </g>
+              );
+            })}
+            {(conf ? vraie : pris) && (
+              <g
+                key={`${i}-${conf ? 'v' : choix}`}
+                className="esc-lock"
+                transform={`translate(${(conf ? vraie : pris)!.x} ${(conf ? vraie : pris)!.y})`}
+                aria-hidden="true"
+              >
+                {[0, 90, 180, 270].map((a) => (
+                  <path key={a} d="M -30 -18 L -30 -30 L -18 -30" transform={`rotate(${a})`} style={{ ['--r' as string]: `${a}deg` }} />
+                ))}
+                {conf && (
+                  <text x={0} y={-42} textAnchor="middle" className="esc-lock-l">
+                    {nomBase(vraie.id)}
+                  </text>
+                )}
+              </g>
+            )}
+          </svg>
+        </div>
+      </section>
+      <aside className="hg-side">
+        {choix && !conf && (
+          <HoloPanel kicker="Avant la correction" title="Ta confiance ?" from="right">
+            <ConfidencePicker
+              value={conf}
+              onChange={(c) => {
+                setConf(c);
+                setRes((r) => [...r, { issue: ok ? 'juste' : 'faux', conf: c }]);
+                signal(ok ? 'juste' : 'faux');
+              }}
+            />
+          </HoloPanel>
+        )}
+        {conf && (
+          <Verdict
+            issue={ok ? 'juste' : 'faux'}
+            playKey={i}
+            attendu={nomBase(vraie.id)}
+            ecart={ok ? 'Bonne base.' : `Tu as touché la ${nomBase(choix!)}, à ${km.toLocaleString('fr-FR')} km.`}
+            pourquoi={`${u.designation} : ${u.missions[0] ?? nomBase(u.base)}`}
+            source={<SourceTag statut={u.statut} sources={sourcesDe(u.sources)} date={u.verifie} />}
+            actions={
+              <button
+                type="button"
+                className="btn"
+                onClick={() => {
+                  if (i + 1 >= N_OU) setFini(true);
+                  else {
+                    setI(i + 1);
+                    setChoix(null);
+                    setConf(null);
+                  }
+                }}
+              >
+                {i + 1 < N_OU ? 'Unité suivante' : 'Débriefing'}
+              </button>
+            }
+          />
+        )}
+        {!choix && (
+          <HoloPanel kicker="Méthode" title="Situer avant de nommer" from="right">
+            <p className="muted">Aucun nom de base sur la carte : retrouve-la par sa position. Les distances sont mesurées sur la carte en Lambert-93.</p>
+          </HoloPanel>
+        )}
+      </aside>
+    </div>
+  );
+}

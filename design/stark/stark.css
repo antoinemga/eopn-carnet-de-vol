@@ -337,26 +337,134 @@
 .lock-hover:focus-visible::after { opacity: 1; transform: none; }
 .chrono .lock-hover::after { display: none; }
 
-/* Séquence de pré-vol */
+/* Séquence de mise en route (PreVol) : contact, autotest des instruments, carte, prêt, iris */
+@property --iris { syntax: '<length-percentage>'; inherits: false; initial-value: 0%; }
 .prevol {
+  --k: 1; /* facteur de durée : 1 = version longue */
   position: fixed;
   inset: 0;
   z-index: 100;
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   place-items: center;
-  background: var(--bg);
-  transition: opacity 400ms var(--ease), clip-path 400ms var(--ease-in-out);
-  clip-path: inset(0 0 0 0);
+  align-content: center;
+  gap: 28px;
+  background: radial-gradient(70% 60% at 50% 45%, color-mix(in srgb, var(--holo) 6%, var(--bg)) 0%, var(--bg) 70%);
+  -webkit-mask: radial-gradient(circle at 50% 42%, transparent var(--iris), #000 calc(var(--iris) + 1px));
+  mask: radial-gradient(circle at 50% 42%, transparent var(--iris), #000 calc(var(--iris) + 1px));
 }
-.prevol.out { opacity: 0; clip-path: inset(0 0 100% 0); pointer-events: none; }
-.prevol-box { width: min(520px, calc(100vw - 48px)); display: grid; gap: 16px; }
-.prevol-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; font-size: 13px; letter-spacing: .08em; }
-.prevol-list li { display: grid; grid-template-columns: auto minmax(20px, 1fr) auto; gap: 10px; align-items: baseline; color: var(--faint); opacity: .25; transition: opacity var(--t-instant), color var(--t-instant); }
-.prevol-list li.on { opacity: 1; color: var(--muted); }
+.prevol-courte { --k: .3; }
+.prevol.iris { animation: prevol-iris 550ms cubic-bezier(.7, 0, .2, 1) forwards; pointer-events: none; }
+@keyframes prevol-iris { to { --iris: 150%; } }
+.prevol-scene { position: relative; width: min(56vh, 78vw, 440px); aspect-ratio: 1; }
+.prevol-inst { width: 100%; height: 100%; overflow: visible; }
+.prevol-horizon { stroke: var(--accent); stroke-width: 1.5; stroke-dasharray: 1; stroke-dashoffset: 1; animation: prevol-trace calc(500ms * var(--k)) var(--ease) forwards; }
+.prevol-ring { fill: none; stroke: var(--holo); stroke-dasharray: 1; stroke-dashoffset: 1; transform: rotate(-90deg); }
+.prevol-ring.r1 { stroke-width: 1.2; animation: prevol-trace calc(700ms * var(--k)) var(--ease) calc(300ms * var(--k)) forwards; }
+.prevol-ring.r2 { stroke-width: .8; stroke: var(--holo-dim); animation: prevol-trace calc(700ms * var(--k)) var(--ease) calc(420ms * var(--k)) forwards; }
+@keyframes prevol-trace { to { stroke-dashoffset: 0; } }
+.prevol-ticks line { stroke: var(--holo); stroke-width: 1.4; opacity: 0; animation: prevol-on 1ms linear forwards; }
+@keyframes prevol-on { to { opacity: 1; } }
+/* Autotest : l'aiguille balaie toute l'échelle puis revient au repos, comme un instrument qu'on alimente. */
+.prevol-aiguille { fill: var(--accent); opacity: 0; transform: rotate(-150deg); animation: prevol-bit calc(900ms * var(--k)) cubic-bezier(.5, 0, .2, 1) calc(850ms * var(--k)) forwards; }
+@keyframes prevol-bit {
+  0% { opacity: 1; transform: rotate(-150deg); }
+  55% { opacity: 1; transform: rotate(150deg); }
+  100% { opacity: 1; transform: rotate(0deg); }
+}
+.prevol-carte { opacity: .55; }
+.prevol-france { fill: none; stroke: var(--holo); stroke-width: 3; stroke-dasharray: 1; stroke-dashoffset: 1; animation: prevol-trace 1100ms var(--ease-in-out) 1150ms forwards; }
+.prevol-pt { fill: var(--accent); opacity: 0; transform-box: fill-box; transform-origin: center; transform: scale(3); animation: prevol-pop 260ms var(--ease) forwards; }
+@keyframes prevol-pop { to { opacity: 1; transform: none; } }
+.prevol-centre { position: absolute; inset: 0; display: grid; place-content: center; justify-items: center; gap: 6px; pointer-events: none; }
+.prevol-mark { font-size: clamp(44px, 9vh, 72px); font-style: italic; color: var(--text); opacity: 0; transform: scale(.92); letter-spacing: .02em; transition: opacity 260ms var(--ease), transform 420ms var(--ease-spring, var(--ease)); }
+.prevol-mark.on { opacity: 1; transform: none; }
+.prevol-sub { font-size: 11px; letter-spacing: .3em; color: var(--accent); }
+.prevol-list { list-style: none; margin: 0; padding: 0; width: min(520px, calc(100vw - 48px)); display: grid; gap: 8px; font-size: 12.5px; letter-spacing: .08em; }
+.prevol-list li { display: grid; grid-template-columns: auto minmax(20px, 1fr) auto; gap: 10px; align-items: baseline; color: var(--faint); opacity: .18; transform: translateX(-6px); transition: opacity var(--t-instant), transform var(--t-quick) var(--ease), color var(--t-instant); }
+.prevol-list li.on { opacity: 1; color: var(--muted); transform: none; }
 .prevol-dots { border-bottom: 1px dotted var(--rule2); transform: translateY(-3px); }
 .prevol-list b { font-weight: 500; color: var(--holo); }
 .prevol-list b.att { color: var(--accent); }
-.prevol-go { margin: 6px 0 0; font-size: 44px; font-style: italic; color: var(--text); opacity: 0; transform: translateY(6px); transition: opacity var(--t-quick), transform var(--t-quick) var(--ease); }
-.prevol-go.on { opacity: 1; transform: none; }
-.prevol-skip { font-size: 11px; color: var(--faint); letter-spacing: .08em; }
+.prevol-skip { position: absolute; bottom: 18px; left: 50%; transform: translateX(-50%); font-size: 11px; color: var(--faint); letter-spacing: .08em; }
+.prevol-courte .prevol-carte { display: none; }
 @media (prefers-reduced-motion: reduce) { .prevol { display: none; } }
+
+/* Changement de planche : balayage de 420 ms, la planche est déjà là et cliquable. */
+.tp { position: relative; }
+.tp-avant, .tp-arriere { animation: tp-revele 420ms cubic-bezier(.6, 0, .2, 1) both; }
+.tp-avant { --from: inset(0 100% 0 0); }
+.tp-arriere { --from: inset(0 0 0 100%); }
+@keyframes tp-revele { from { clip-path: var(--from); } to { clip-path: inset(0 0 0 0); } }
+.tp-avant::before, .tp-arriere::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  z-index: 5;
+  background: var(--accent);
+  box-shadow: 0 0 18px 2px color-mix(in srgb, var(--accent) 50%, transparent);
+  pointer-events: none;
+  animation: tp-scan 420ms cubic-bezier(.6, 0, .2, 1) both;
+}
+.tp-avant::before { --a: 0%; --b: 100%; }
+.tp-arriere::before { --a: 100%; --b: 0%; }
+@keyframes tp-scan { from { left: var(--a); opacity: 1; } 90% { opacity: 1; } to { left: var(--b); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .tp-avant, .tp-arriere, .tp-avant::before, .tp-arriere::before { animation: none; } }
+/* Mise en route, couches ajoutées en S-3 : grille qui se révèle, cadre d'écran, rose des caps, balayage unique, jauges et légendes en orbite */
+@property --g { syntax: '<length-percentage>'; inherits: false; initial-value: 0%; }
+.prevol-grille {
+  position: absolute; inset: 0; pointer-events: none;
+  background:
+    linear-gradient(var(--holo-faint) 1px, transparent 1px) 50% 42% / 48px 48px,
+    linear-gradient(90deg, var(--holo-faint) 1px, transparent 1px) 50% 42% / 48px 48px;
+  -webkit-mask: radial-gradient(circle at 50% 42%, #000 var(--g), transparent calc(var(--g) + 12%));
+  mask: radial-gradient(circle at 50% 42%, #000 var(--g), transparent calc(var(--g) + 12%));
+  animation: prevol-grille calc(1600ms * var(--k)) var(--ease-in-out) calc(150ms * var(--k)) forwards;
+}
+@keyframes prevol-grille { to { --g: 110%; } }
+.prevol-cadre { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.prevol-cadre path { fill: none; stroke: var(--accent); stroke-width: 1.5; vector-effect: non-scaling-stroke; stroke-dasharray: 1; stroke-dashoffset: 1; animation: prevol-trace calc(900ms * var(--k)) var(--ease) calc(100ms * var(--k)) forwards; }
+.prevol-coins { position: absolute; inset: 0; pointer-events: none; font-size: 10.5px; letter-spacing: .16em; color: var(--faint); }
+.prevol-coins span { position: absolute; opacity: 0; animation: fadein 300ms var(--ease) calc(500ms * var(--k)) forwards; }
+.prevol-coins span:nth-child(1) { left: 3.2%; top: 3.2%; }
+.prevol-coins span:nth-child(2) { right: 3.2%; top: 3.2%; }
+.prevol-coins span:nth-child(3) { left: 3.2%; bottom: 3.2%; color: var(--accent); }
+.prevol-coins span:nth-child(4) { right: 3.2%; bottom: 3.2%; }
+.prevol-fil { stroke: var(--holo-faint); stroke-width: 1; stroke-dasharray: 1; stroke-dashoffset: -1; animation: prevol-trace calc(700ms * var(--k)) var(--ease) calc(250ms * var(--k)) forwards; }
+.prevol-fil.d { stroke-dashoffset: 1; }
+.prevol-rose { transform: rotate(140deg); opacity: 0; animation: prevol-rose calc(1400ms * var(--k)) cubic-bezier(.3, 0, .2, 1) calc(400ms * var(--k)) forwards; }
+@keyframes prevol-rose { 0% { opacity: 0; transform: rotate(140deg); } 20% { opacity: 1; } 78% { transform: rotate(-7deg); } 100% { opacity: 1; transform: rotate(0deg); } }
+.prevol-rose line { stroke: var(--holo-dim); stroke-width: 1; }
+.prevol-rose text { font: 500 10px 'IBM Plex Mono', monospace; fill: var(--holo-dim); text-anchor: middle; }
+.prevol-rose text.card { font-size: 13px; fill: var(--holo); }
+.prevol-balayage { opacity: 0; transform: rotate(0deg); animation: prevol-balaye calc(1100ms * var(--k)) linear calc(1150ms * var(--k)) forwards; }
+.prevol-balayage path { fill: var(--holo); opacity: .12; }
+@keyframes prevol-balaye { 0% { opacity: 1; transform: rotate(0deg); } 85% { opacity: 1; } 100% { opacity: 0; transform: rotate(360deg); } }
+.prevol-arc { fill: none; stroke: var(--holo); stroke-width: 3; stroke-dasharray: 1; stroke-dashoffset: 1; opacity: .35; transition: stroke-dashoffset 300ms var(--ease), opacity 200ms; }
+.prevol-arc.on { stroke-dashoffset: 0; opacity: 1; }
+.prevol-arc.att { stroke: var(--accent); }
+.prevol-scene { --w: min(56vh, 78vw, 440px); }
+.prevol-orbite { list-style: none; margin: 0; padding: 0; position: absolute; inset: 0; pointer-events: none; }
+.prevol-orbite li {
+  position: absolute; left: 50%; top: 50%;
+  transform: rotate(var(--a)) translateX(calc(var(--w) * .62)) rotate(calc(var(--a) * -1)) translateY(-50%);
+  display: grid; gap: 2px; white-space: nowrap; font-size: 11px; letter-spacing: .1em; color: var(--faint);
+  opacity: 0; translate: -8px 0; transition: opacity 160ms, translate 260ms var(--ease);
+}
+.prevol-orbite li.on { opacity: 1; translate: 0 0; }
+.prevol-orbite b { font-weight: 500; color: var(--holo); font-size: 12.5px; }
+.prevol-orbite b.att { color: var(--accent); }
+@media (min-width: 900px) { .prevol-list.avec-orbite { visibility: hidden; height: 0; } .prevol-scene { margin-right: calc(var(--w) * .45); } }
+@media (max-width: 899px) { .prevol-orbite, .prevol-arc { display: none; } }
+
+/* Changement de planche : les blocs de la nouvelle planche montent l'un après l'autre (40 ms d'écart). */
+.tp-avant > * > *, .tp-arriere > * > * { animation: tp-monte 380ms var(--ease) both; }
+.tp-avant > * > :nth-child(2), .tp-arriere > * > :nth-child(2) { animation-delay: 40ms; }
+.tp-avant > * > :nth-child(3), .tp-arriere > * > :nth-child(3) { animation-delay: 80ms; }
+.tp-avant > * > :nth-child(n+4), .tp-arriere > * > :nth-child(n+4) { animation-delay: 120ms; }
+@keyframes tp-monte { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .tp-avant > * > *, .tp-arriere > * > * { animation: none; } }
+.prevol.pret .prevol-aiguille, .prevol.pret .prevol-horizon { opacity: .2 !important; transition: opacity 240ms; }
+@media (max-width: 899px) { .prevol-coins span:nth-child(1), .prevol-coins span:nth-child(4) { display: none; } }

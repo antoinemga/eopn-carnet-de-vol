@@ -1,8 +1,10 @@
 import { useEffect, useMemo, useState } from 'react';
 import { applyTheme, type ThemeName } from '../../src/theme/tokens';
 import { Icon, ICON_PATHS } from '../../src/shell/icons';
-import { CommandPalette, PreVol, type Commande, type LignePreVol } from '../stark/components';
-import { BASES } from '../../src/geo/carte-data';
+import { CommandPalette, DecodeTexte, PreVol, TransitionPlanche, type CartePreVol, type Commande, type LignePreVol } from '../stark/components';
+import { BASES, FRANCE_PATH } from '../../src/geo/carte-data';
+import { Hangar } from './screens/Hangar';
+import { Escadrons } from './screens/Escadrons';
 import { getPrefs, onPrefs, setPrefs, signal } from '../stark/feedback';
 import { Ouverture } from './screens/Ouverture';
 import { Mission } from './screens/Mission';
@@ -11,7 +13,7 @@ import { Entrainement, type ExoId } from './screens/Entrainement';
 import { Patrons } from './screens/Patrons';
 import { Systeme } from './screens/Systeme';
 
-export type Vue = 'ouverture' | 'mission' | 'decouverte' | 'entrainement' | 'patrons' | 'systeme';
+export type Vue = 'ouverture' | 'mission' | 'hangar' | 'escadrons' | 'decouverte' | 'entrainement' | 'patrons' | 'systeme';
 
 const VUES: { id: Vue; num: string; label: string; titre: string; aide: string; icon: string }[] = [
   { id: 'ouverture', num: '00', label: 'Cockpit', titre: 'Système Stark', aide: '', icon: ICON_PATHS.cockpit },
@@ -24,8 +26,24 @@ const VUES: { id: Vue; num: string; label: string; titre: string; aide: string; 
     icon: ICON_PATHS.carte,
   },
   {
-    id: 'decouverte',
+    id: 'hangar',
     num: '02',
+    label: 'Hangar',
+    titre: 'Planche technique',
+    aide: 'Le plan de l’avion en trois vues : touche un repère, la caméra s’approche et l’explique. Les cotes sont celles de la fiche.',
+    icon: ICON_PATHS.hangar,
+  },
+  {
+    id: 'escadrons',
+    num: '03',
+    label: 'Escadrons',
+    titre: 'Escadres et escadrons',
+    aide: 'Décoder un nom d’unité, la situer, relier escadron, base et avion. Puis s’entraîner à les retrouver.',
+    icon: ICON_PATHS.epreuves,
+  },
+  {
+    id: 'decouverte',
+    num: '04',
     label: 'Découvrir',
     titre: 'Leçon : l’altimètre',
     aide: 'Une leçon type en cinq étapes : tu prédis, tu démontes, tu manipules, tu vérifies, tu retiens.',
@@ -33,7 +51,7 @@ const VUES: { id: Vue; num: string; label: string; titre: string; aide: string; 
   },
   {
     id: 'entrainement',
-    num: '03',
+    num: '05',
     label: 'S’entraîner',
     titre: 'Exercices',
     aide: 'Trois formats du moteur, version Stark. Ta confiance est demandée avant la correction.',
@@ -41,7 +59,7 @@ const VUES: { id: Vue; num: string; label: string; titre: string; aide: string; 
   },
   {
     id: 'patrons',
-    num: '04',
+    num: '06',
     label: 'Patrons',
     titre: 'Catalogue des patrons',
     aide: 'Chaque format de leçon et d’exercice, son rendu Stark et la raison pédagogique.',
@@ -49,7 +67,7 @@ const VUES: { id: Vue; num: string; label: string; titre: string; aide: string; 
   },
   {
     id: 'systeme',
-    num: '05',
+    num: '07',
     label: 'Système',
     titre: 'Système de design',
     aide: 'Matières, mouvement, son, composants. Tout ce que le fil Plateforme intègre.',
@@ -71,6 +89,8 @@ const lignesPreVol = (son: boolean, haptique: boolean): LignePreVol[] => [
   { label: 'SON · VIBRATION', etat: `${son ? 'ACTIF' : 'COUPÉ'} · ${haptique ? 'ACTIVE' : 'COUPÉE'}`, attention: son || haptique },
   { label: 'RÉVISIONS DU JOUR', etat: 'MAQUETTE : AUCUNE', attention: true },
 ];
+
+const CARTE_PREVOL: CartePreVol = { viewBox: '20 0 1200 1060', path: FRANCE_PATH, points: BASES.map((b) => ({ x: b.x, y: b.y })) };
 
 export function App() {
   const [vue, setVue] = useState<Vue>(lireVue);
@@ -105,6 +125,9 @@ export function App() {
       { id: 'e-estim', groupe: 'Exercices', label: 'Estime : ordres de grandeur', mots: 'rafale envergure masse distance nombre', hint: 'nombre', run: () => (setExo('estim'), aller('entrainement')) },
       { id: 'p-cat', groupe: 'Système', label: 'Catalogue des patrons', mots: 'patron format etape', run: () => aller('patrons') },
       { id: 's-sys', groupe: 'Système', label: 'Matières, mouvement et composants', mots: 'design jetons tokens couleurs', run: () => aller('systeme') },
+      { id: 'r-init', groupe: 'Réglages', label: 'Rejouer la mise en route', mots: 'demarrage initialisation boot prevol', run: () => setRejouer((n) => n + 1) },
+      { id: 'h-raf', groupe: 'Hangar', label: 'Rafale B : planche technique', mots: 'rafale avion chasse hangar', run: () => aller('hangar') },
+      { id: 'u-dec', groupe: 'Escadrons', label: 'Décoder un nom d’escadron', mots: 'escadre escadron unite base', run: () => aller('escadrons') },
       { id: 'r-theme', groupe: 'Réglages', label: theme === 'nuit' ? 'Passer en thème jour' : 'Passer en thème nuit', mots: 'theme nuit jour clair sombre', run: () => setTheme((t) => (t === 'nuit' ? 'jour' : 'nuit')) },
       { id: 'r-son', groupe: 'Réglages', label: son ? 'Couper le son' : 'Activer le son', mots: 'son audio volume', run: () => setPrefs({ son: !son }) },
       { id: 'r-hap', groupe: 'Réglages', label: getPrefs().haptique ? 'Couper les vibrations' : 'Activer les vibrations', mots: 'haptique vibration iphone', run: () => setPrefs({ haptique: !getPrefs().haptique }) },
@@ -113,6 +136,7 @@ export function App() {
   );
 
   const [preVol] = useState(() => lignesPreVol(getPrefs().son, getPrefs().haptique));
+  const [rejouer, setRejouer] = useState(0);
   const cur = VUES.find((v) => v.id === vue)!;
 
   return (
@@ -169,7 +193,9 @@ export function App() {
           <div className="band-title">
             <span className="serif band-num">{cur.num}</span>
             <span className="band-sep" aria-hidden="true" />
-            <h1 className="serif band-h">{cur.titre}</h1>
+            <h1 className="serif band-h">
+              <DecodeTexte key={cur.id} texte={cur.titre} />
+            </h1>
           </div>
           <p className="band-hint">
             <Icon d={ICON_PATHS.info} size={18} />
@@ -179,12 +205,16 @@ export function App() {
       )}
 
       <main className="main">
+        <TransitionPlanche cle={vue} rang={VUES.findIndex((v) => v.id === vue)}>
         {vue === 'ouverture' && <Ouverture aller={aller} />}
         {vue === 'mission' && <Mission />}
         {vue === 'decouverte' && <Decouverte allerEntrainement={() => (setExo('estim'), aller('entrainement'))} />}
         {vue === 'entrainement' && <Entrainement exo={exo} setExo={setExo} />}
         {vue === 'patrons' && <Patrons />}
+        {vue === 'hangar' && <Hangar />}
+        {vue === 'escadrons' && <Escadrons />}
         {vue === 'systeme' && <Systeme ouvrirCmd={() => setCmd(true)} />}
+        </TransitionPlanche>
       </main>
 
       <nav className="tabbar stark-tabbar" aria-label="Planches">
@@ -198,16 +228,16 @@ export function App() {
 
       <footer className="foot mono">
         <span>
-          <span className="accent">■</span>&nbsp; PLANCHE {cur.num} / 05 · {cur.label.toUpperCase()}
+          <span className="accent">■</span>&nbsp; PLANCHE {cur.num} / 07 · {cur.label.toUpperCase()}
         </span>
         <span className="foot-mid">EOPN · SYSTÈME STARK · MAQUETTE DE DESIGN, NON OFFICIELLE</span>
-        <span className="foot-right">RÉV. S-2 · DA V4 + COUCHE HOLO</span>
+        <span className="foot-right">RÉV. S-3 · DA V4 + COUCHE HOLO</span>
       </footer>
       <svg className="corners" aria-hidden="true" viewBox="0 0 100 100" preserveAspectRatio="none">
         <path d="M0.8 2.4 V0.8 H2.4 M97.6 0.8 H99.2 V2.4 M0.8 97.6 V99.2 H2.4 M97.6 99.2 H99.2 V97.6" vectorEffect="non-scaling-stroke" />
       </svg>
       <CommandPalette commandes={commandes} open={cmd} setOpen={setCmd} />
-      <PreVol titre="Pré-vol · système Stark" lignes={preVol} />
+      <PreVol key={rejouer} titre="Mise en route" lignes={preVol} carte={CARTE_PREVOL} force={rejouer ? 'longue' : undefined} />
     </div>
   );
 }
