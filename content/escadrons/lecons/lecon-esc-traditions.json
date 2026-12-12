@@ -1,0 +1,124 @@
+{
+ "contenu": "eopn-contenu/1",
+ "id": "lecon-esc-traditions",
+ "titre": "Cigognes, Sioux et sanglier : les traditions",
+ "domaine": "culture-aae",
+ "eopn": [
+  "EOPN-020",
+  "EOPN-017"
+ ],
+ "niveau": 2,
+ "dureeMin": 7,
+ "objectifs": [
+  "Reconnaître les escadrilles les plus célèbres",
+  "Raconter l'origine de trois escadrons devant un jury",
+  "Comprendre comment se transmet une tradition"
+ ],
+ "prerequis": [],
+ "competences": [
+  "esc-traditions"
+ ],
+ "etapes": [
+  {
+   "type": "predis",
+   "question": "La tête de Sioux peinte sur les Rafale du 2/4 La Fayette vient…",
+   "choix": [
+    "d'un pilote amérindien de 1944",
+    "des volontaires américains de l'escadrille La Fayette, en 1914-1918",
+    "d'un jumelage avec l'US Air Force"
+   ],
+   "revelation": "**Des volontaires américains de l'escadrille La Fayette** (N 124), qui ont combattu pour la France avant l'entrée en guerre des États-Unis.",
+   "sources": [
+    "es-wp-ec-2-4"
+   ]
+  },
+  {
+   "type": "widget",
+   "widget": "esc-insignes",
+   "params": {
+    "unites": [
+     "ec-2-4-la-fayette",
+     "ec-1-2-cigognes",
+     "ec-3-3-ardennes"
+    ]
+   },
+   "consigne": "Touche un insigne sur l'avion pour faire apparaître son escadrille, son histoire et l'escadron qui le porte.",
+   "sources": [
+    "es-wp-ec-2-4",
+    "es-wp-ec-1-2",
+    "es-wp-ec-3-3"
+   ]
+  },
+  {
+   "type": "cartes-memoire",
+   "cartes": [
+    {
+     "recto": "SPA 3 et SPA 103",
+     "verso": "Cigognes de Guynemer et René Fonck : GC 1/2 Cigognes, Luxeuil"
+    },
+    {
+     "recto": "N 124, tête de Sioux",
+     "verso": "Escadrille La Fayette : EC 2/4 La Fayette, Saint-Dizier"
+    },
+    {
+     "recto": "Sanglier, « Ne recule ni ne dévie »",
+     "verso": "EC 3/3 Ardennes, Nancy ; nom donné par de Gaulle en 1943"
+    },
+    {
+     "recto": "Normandie-Niémen",
+     "verso": "Né à Rayak en 1942 ; front de l'Est ; Compagnon de la Libération"
+    },
+    {
+     "recto": "SAL 22, louve romaine",
+     "verso": "ETP 3/31 Landes, Istres : 110 ans fêtés à Rome en 2024"
+    },
+    {
+     "recto": "Pégase noir et Pégase blanc",
+     "verso": "EH 3/67 Parisis depuis le 12 février 2026"
+    }
+   ],
+   "sources": [
+    "es-wp-ec-1-2",
+    "es-wp-ec-2-4",
+    "es-wp-ec-3-3",
+    "es-wp-rc-2-30",
+    "es-aae-landes-2024",
+    "es-bo-156-2026"
+   ]
+  },
+  {
+   "type": "texte",
+   "texte": "**Une tradition se transmet par décision.** Le chef d'état-major institue une unité « héritière » d'une autre, en filiation directe ou indirecte : en 2026, les escadrilles du 3/67 Parisis reçoivent les Pégase de l'ancien EC 1/10 ; l'escadron de très haute altitude, les traditions de la 1re compagnie d'aérostiers.",
+   "sources": [
+    "es-bo-156-2026",
+    "es-bo-449-2026"
+   ]
+  },
+  {
+   "type": "check",
+   "item": "ese-trad-sioux"
+  },
+  {
+   "type": "check",
+   "item": "ese-trad-guynemer"
+  },
+  {
+   "type": "check",
+   "item": "ese-trad-rayak"
+  },
+  {
+   "type": "resume",
+   "points": [
+    "Cigognes : Guynemer (SPA 3) et Fonck (SPA 103) au 1/2.",
+    "Tête de Sioux : N 124, au 2/4 La Fayette.",
+    "Normandie-Niémen et Ardennes : nés à Rayak, France libre.",
+    "Les traditions passent par décision publiée au Bulletin officiel."
+   ]
+  }
+ ],
+ "verifie": {
+  "date": "2026-12-12",
+  "par": "fil Escadres et escadrons",
+  "pointsOuverts": []
+ }
+}

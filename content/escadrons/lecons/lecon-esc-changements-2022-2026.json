@@ -1,0 +1,166 @@
+{
+ "contenu": "eopn-contenu/1",
+ "id": "lecon-esc-changements-2022-2026",
+ "titre": "Ce qui a bougé depuis 2022",
+ "domaine": "culture-aae",
+ "eopn": [
+  "EOPN-020",
+  "EOPN-017"
+ ],
+ "niveau": 3,
+ "dureeMin": 8,
+ "objectifs": [
+  "Dater les créations et mises en sommeil récentes",
+  "Citer la source officielle d'un changement",
+  "Répondre à un jury avec une information à jour"
+ ],
+ "prerequis": [],
+ "competences": [
+  "esc-actualite"
+ ],
+ "etapes": [
+  {
+   "type": "predis",
+   "question": "La base aérienne 110 de Creil existe-t-elle encore ?",
+   "choix": [
+    "Oui",
+    "Non"
+   ],
+   "revelation": "**Non.** Elle est dissoute depuis le 1er août 2024 et la BA 921 de Taverny créée le même jour (décision 350/ARM/CEMAAE du 12 juin 2025, qui remplace la décision 224 de 2024).",
+   "sources": [
+    "es-bo-350-2025"
+   ]
+  },
+  {
+   "type": "chronologie",
+   "evenements": [
+    {
+     "date": "2022-06-03",
+     "titre": "62e escadre et ETO 2/61 Franche-Comté en sommeil",
+     "sources": [
+      "es-aae-62e-2022"
+     ]
+    },
+    {
+     "date": "2022-07-05",
+     "titre": "ETO 2/8 Nice en sommeil ; le 3/8 reprend l'Alphajet",
+     "sources": [
+      "es-wp-eto-2-8"
+     ]
+    },
+    {
+     "date": "2024-07-18",
+     "titre": "5e escadre et EC 1/5 Vendée recréés à Orange",
+     "sources": [
+      "es-aae-orange-2024"
+     ]
+    },
+    {
+     "date": "2024-08-01",
+     "titre": "BA 110 Creil dissoute, BA 921 Taverny créée",
+     "sources": [
+      "es-bo-350-2025"
+     ]
+    },
+    {
+     "date": "2025-06-30",
+     "titre": "Retrait du C-135, ERV 4/31 Sologne en sommeil",
+     "sources": [
+      "es-note-kc135-2025"
+     ]
+    },
+    {
+     "date": "2025-11-18",
+     "titre": "Le 3/8 Côte d'Or devient escadron de chasse",
+     "sources": [
+      "es-bo-2958-2025"
+     ]
+    },
+    {
+     "date": "2026-01-01",
+     "titre": "Vercors et Ventoux deviennent 1/64 et 2/64",
+     "sources": [
+      "es-bo-72-2026"
+     ]
+    },
+    {
+     "date": "2026-07-31",
+     "titre": "Dernier vol du Puma en Guyane, remplacé par le Caracal",
+     "sources": [
+      "es-aae-puma-guyane-2026"
+     ]
+    },
+    {
+     "date": "2026-08-31",
+     "titre": "Création de l'escadron de très haute altitude à Cazaux",
+     "sources": [
+      "es-bo-455-2026"
+     ]
+    },
+    {
+     "date": "2026-09-03",
+     "titre": "Le 3/61 Poitou annonce son passage du C-130H à l'A400M",
+     "sources": [
+      "es-aae-poitou-2026"
+     ]
+    }
+   ],
+   "sources": [
+    "es-bo-350-2025"
+   ]
+  },
+  {
+   "type": "widget",
+   "widget": "esc-frise",
+   "params": {
+    "depuis": "2022-01-01"
+   },
+   "consigne": "Replace chaque événement sur la frise ; la frise se corrige en fantôme et te montre l'écart en mois.",
+   "sources": [
+    "es-aae-62e-2022",
+    "es-aae-orange-2024",
+    "es-note-kc135-2025",
+    "es-bo-72-2026",
+    "es-bo-455-2026"
+   ]
+  },
+  {
+   "type": "texte",
+   "texte": "**« En sommeil » n'est pas « dissous ».** Une unité mise en sommeil garde son drapeau et ses traditions et peut être réactivée : le Vendée, dissous en 2007, est revenu en 2024 ; le Touraine, en sommeil en 2012, est revenu pour l'A400M en 2014.",
+   "sources": [
+    "es-wp-ec-1-5",
+    "es-wp-et-1-61"
+   ]
+  },
+  {
+   "type": "check",
+   "item": "ese-actu-frise"
+  },
+  {
+   "type": "check",
+   "item": "ese-actu-creil"
+  },
+  {
+   "type": "check",
+   "item": "ese-actu-cote-dor"
+  },
+  {
+   "type": "piege",
+   "texte": "Devant un jury, date ton information et cite sa source : « d'après le Bulletin officiel du 16 janvier 2026… ». Une liste d'escadrons d'avant 2022 est fausse sur au moins cinq points."
+  },
+  {
+   "type": "resume",
+   "points": [
+    "2022 : la 62e escadre, le Franche-Comté et le 2/8 Nice s'endorment.",
+    "2024 : Orange devient base Rafale ; Creil disparaît.",
+    "2025 : fin du C-135 ; le 3/8 devient escadron de chasse.",
+    "2026 : Vercors 1/64, Ventoux 2/64 ; Caracal outre-mer ; ETHA à Cazaux ; Poitou vers l'A400M."
+   ]
+  }
+ ],
+ "verifie": {
+  "date": "2026-12-12",
+  "par": "fil Escadres et escadrons",
+  "pointsOuverts": []
+ }
+}

@@ -1,0 +1,1756 @@
+{
+ "contenu": "eopn-contenu/1",
+ "competences": [
+  {
+   "id": "esc-organisation",
+   "nom": "Lire l'organisation",
+   "domaine": "culture-aae",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "description": "Escadre, escadron, escadrille : lire une désignation (EC 2/30, ET 1/64), les préfixes des escadrilles de 1914-1918 et les codes des avions."
+  },
+  {
+   "id": "esc-ordre-de-bataille",
+   "nom": "Qui vole quoi et où",
+   "domaine": "culture-aae",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "description": "Associer chaque escadre et escadron à sa base, ses appareils et sa mission, en métropole et outre-mer."
+  },
+  {
+   "id": "esc-traditions",
+   "nom": "Traditions et insignes",
+   "domaine": "culture-aae",
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "description": "Escadrilles, insignes, devises et grandes figures : ce qu'un jury attend d'un futur officier qui connaît ses unités."
+  },
+  {
+   "id": "esc-actualite",
+   "nom": "Ce qui a changé depuis 2022",
+   "domaine": "culture-aae",
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "description": "Créations, mises en sommeil, changements d'appareils et de numéros, datés et sourcés au Bulletin officiel."
+  },
+  {
+   "id": "esc-mission",
+   "nom": "Composer une mission",
+   "domaine": "culture-aae",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "description": "Choisir les unités à engager pour une mission donnée : raisonner par capacités plutôt que réciter une liste."
+  }
+ ],
+ "items": [
+  {
+   "id": "ese-org-numero",
+   "format": "qcm",
+   "competence": "esc-organisation",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 1,
+   "enonce": "Dans « EC 2/30 Normandie-Niémen », que signifie 2/30 ?",
+   "explication": "Lis « x/y » comme « escadron x de la y-ième escadre » : 1/4 Gascogne = 1er escadron de la 4e escadre. Forme administrative : 02.030.",
+   "tempsCible": 15,
+   "choix": [
+    {
+     "texte": "Escadron créé en 1930",
+     "juste": false,
+     "pourquoi": "Le numéro ne date rien : Normandie-Niémen est né en 1942."
+    },
+    {
+     "texte": "2e escadron de la 30e escadre",
+     "juste": true
+    },
+    {
+     "texte": "30e escadron de la 2e escadre",
+     "juste": false,
+     "pourquoi": "Ordre inversé : le premier chiffre est l'escadron, le second l'escadre.",
+     "piege": "inversion-numero"
+    },
+    {
+     "texte": "2e escadrille du 30e escadron",
+     "juste": false,
+     "pourquoi": "L'escadrille est sous l'escadron ; elle porte un autre nom (ici SPA 91, 93, 97)."
+    }
+   ],
+   "pieges": [
+    "inversion-numero"
+   ],
+   "sources": [
+    "es-wp-aae",
+    "es-wp-rc-2-30"
+   ],
+   "verifie": {
+    "date": "2026-12-12",
+    "statut": "secondaire"
+   }
+  },
+  {
+   "id": "ese-org-echelons",
+   "format": "ordre",
+   "competence": "esc-organisation",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 1,
+   "enonce": "Range du plus grand au plus petit échelon d'une unité navigante.",
+   "ordre": [
+    "Escadre",
+    "Escadron",
+    "Escadrille"
+   ],
+   "explication": "L'escadre regroupe des escadrons de même mission ; l'escadron est l'unité opérationnelle de base ; il compte en général deux ou trois escadrilles.",
+   "tempsCible": 15,
+   "pieges": [],
+   "sources": [
+    "es-wp-aae"
+   ],
+   "verifie": {
+    "date": "2026-12-12",
+    "statut": "secondaire"
+   }
+  },
+  {
+   "id": "ese-org-escadrille-avions",
+   "format": "vrai-faux",
+   "competence": "esc-organisation",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 2,
+   "enonce": "Les avions d'un escadron de chasse sont affectés chacun à une escadrille.",
+   "reponse": false,
+   "justification": "Faux : le pilote est affecté à une escadrille, l'avion à l'escadron, et même à la base depuis la création des escadrons de soutien technique aéronautique (ESTA).",
+   "explication": "L'escadrille garde un rôle administratif et de tradition ; l'essentiel des opérations se gère au niveau de l'escadron.",
+   "tempsCible": 12,
+   "pieges": [],
+   "sources": [
+    "es-wp-aae"
+   ],
+   "verifie": {
+    "date": "2026-12-12",
+    "statut": "secondaire"
+   }
+  },
+  {
+   "id": "ese-org-escadre-retablie",
+   "format": "qcm",
+   "competence": "esc-organisation",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 2,
+   "enonce": "Quel échelon, supprimé au début des années 1990, a été rétabli à partir de 2014 ?",
+   "explication": "Supprimée avec le plan Armées 2000, l'escadre revient en 2014 : 31e (Istres) le 27 août 2014, puis 3e, 36e, et sept autres en 2015.",
+   "tempsCible": 15,
+   "choix": [
+    {
+     "texte": "L'escadre",
+     "juste": true
+    },
+    {
+     "texte": "L'escadrille",
+     "juste": false,
+     "pourquoi": "Les escadrilles n'ont jamais disparu : elles portent les traditions de 1914-1918."
+    },
+    {
+     "texte": "La brigade aérienne",
+     "juste": false,
+     "pourquoi": "Les brigades sont des échelons de commandement, pas d'unités navigantes."
+    },
+    {
+     "texte": "Le groupe de chasse",
+     "juste": false,
+     "pourquoi": "« Groupe » a été remplacé par « escadron » à partir de 1949, même si quelques unités gardent ce terme, comme le groupe de chasse 1/2 Cigognes."
+    }
+   ],
+   "pieges": [],
+   "sources": [
+    "es-wp-aae"
+   ],
+   "verifie": {
+    "date": "2026-12-12",
+    "statut": "secondaire"
+   }
+  },
+  {
+   "id": "ese-org-prefixes",
+   "format": "association",
+   "competence": "esc-organisation",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 2,
+   "enonce": "Relie chaque préfixe d'escadrille de 1914-1918 à l'avion qui l'a nommée.",
+   "paires": [
+    [
+     "SPA",
+     "SPAD"
+    ],
+    [
+     "N",
+     "Nieuport"
+    ],
+    [
+     "BR",
+     "Breguet"
+    ],
+    [
+     "SAL",
+     "Salmson"
+    ],
+    [
+     "SOP",
+     "Sopwith"
+    ]
+   ],
+   "explication": "Une escadrille de 1914-1918 changeait de préfixe en changeant d'avion : la 79 passe de N 79 (Nieuport) à SPA 79 (SPAD) en 1918 ; la 28 devient SOP 28 puis SAL 28.",
+   "tempsCible": 35,
+   "pieges": [],
+   "sources": [
+    "es-wp-ec-1-4"
+   ],
+   "verifie": {
+    "date": "2026-12-12",
+    "statut": "secondaire"
+   }
+  },
+  {
+   "id": "ese-org-vercors-2026",
+   "format": "qcm",
+   "competence": "esc-organisation",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 2,
+   "enonce": "Depuis le 1er janvier 2026, l'escadron de transport Vercors s'appelle…",
+   "explication": "Décision 2026/72 : Vercors 01.062 devient 01.064, Ventoux 03.062 devient 02.064, Dunkerque 01.054 devient 05.064 : les numéros s'alignent sur la 64e escadre d'Évreux.",
+   "tempsCible": 15,
+   "choix": [
+    {
+     "texte": "ET 3/62 Vercors",
+     "juste": false,
+     "pourquoi": "3/62 était l'ancien code du Ventoux."
+    },
+    {
+     "texte": "ET 1/61 Vercors",
+     "juste": false,
+     "pourquoi": "La 61e escadre est celle des A400M d'Orléans ; le Vercors vole sur CN-235 à Évreux."
+    },
+    {
+     "texte": "ET 1/62 Vercors",
+     "juste": false,
+     "pourquoi": "C'était son code jusqu'au 31 décembre 2025.",
+     "piege": "info-perimee"
+    },
+    {
+     "texte": "ET 1/64 Vercors",
+     "juste": true
+    }
+   ],
+   "pieges": [
+    "info-perimee"
+   ],
+   "sources": [
+    "es-bo-72-2026"
+   ],
+   "verifie": {
+    "date": "2026-12-12",
+    "statut": "officiel"
+   },
+   "attention": "Les numéros changent : vérifie toujours la date d'une information."
+  },
+  {
+   "id": "ese-org-codes",
+   "format": "qcm",
+   "competence": "esc-organisation",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 3,
+   "enonce": "Un Rafale porte sur la dérive le code « 4-GD ». De quelle escadre est-il ?",
+   "explication": "Codes relevés : 4-xx Saint-Dizier, 30-xx Mont-de-Marsan, 3-xx Nancy, 2-xx Luxeuil, 188-xx Djibouti.",
+   "tempsCible": 15,
+   "choix": [
+    {
+     "texte": "4e escadre de chasse, Saint-Dizier",
+     "juste": true
+    },
+    {
+     "texte": "2e escadre, Luxeuil",
+     "juste": false,
+     "pourquoi": "Luxeuil code en 2-xx (Mirage 2000-5F)."
+    },
+    {
+     "texte": "30e escadre, Mont-de-Marsan",
+     "juste": false,
+     "pourquoi": "Mont-de-Marsan code en 30-xx."
+    },
+    {
+     "texte": "4e escadron de la 30e escadre",
+     "juste": false,
+     "pourquoi": "Le code de dérive commence par le numéro de l'escadre, pas de l'escadron.",
+     "piege": "inversion-numero"
+    }
+   ],
+   "pieges": [
+    "inversion-numero"
+   ],
+   "sources": [
+    "es-wp-ec-1-4",
+    "es-wp-ec-2-4",
+    "es-wp-ece-1-30",
+    "es-wp-ec-3-11",
+    "es-wp-ec-2-3",
+    "es-wp-ec-1-2"
+   ],
+   "verifie": {
+    "date": "2026-12-12",
+    "statut": "secondaire"
+   }
+  },
+  {
+   "id": "ese-oob-escadres-bases",
+   "format": "association",
+   "competence": "esc-ordre-de-bataille",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 1,
+   "enonce": "Relie chaque escadre à sa base.",
+   "paires": [
+    [
+     "2e escadre de chasse",
+     "Luxeuil"
+    ],
+    [
+     "3e escadre de chasse",
+     "Nancy-Ochey"
+    ],
+    [
+     "4e escadre de chasse",
+     "Saint-Dizier"
+    ],
+    [
+     "5e escadre de chasse",
+     "Orange"
+    ],
+    [
+     "30e escadre de chasse",
+     "Mont-de-Marsan"
+    ],
+    [
+     "31e escadre (ravitaillement)",
+     "Istres"
+    ]
+   ],
+   "explication": "Cinq escadres de chasse en métropole, une escadre de ravitaillement : l'ossature de l'aviation de combat.",
+   "tempsCible": 35,
+   "pieges": [],
+   "sources": [
+    "es-wp-2e",
+    "es-wp-3e",
+    "es-wp-4e",
+    "es-aae-orange-2024",
+    "es-wp-30e",
+    "es-wp-31e"
+   ],
+   "verifie": {
+    "date": "2026-12-12",
+    "statut": "secondaire"
+   }
+  },
+  {
+   "id": "ese-oob-escadres-avions",
+   "format": "association",
+   "competence": "esc-ordre-de-bataille",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 2,
+   "enonce": "Relie chaque escadre à l'appareil qu'elle met en œuvre.",
+   "paires": [
+    [
+     "2e escadre",
+     "Mirage 2000-5F"
+    ],
+    [
+     "3e escadre",
+     "Mirage 2000D"
+    ],
+    [
+     "4e escadre",
+     "Rafale (dissuasion)"
+    ],
+    [
+     "31e escadre",
+     "A330 MRTT Phénix"
+    ],
+    [
+     "61e escadre",
+     "A400M Atlas"
+    ],
+    [
+     "33e escadre",
+     "Drone MQ-9 Reaper"
+    ]
+   ],
+   "explication": "Une escadre = une mission et, en général, un type d'appareil.",
+   "tempsCible": 35,
+   "pieges": [],
+   "sources": [
+    "es-wp-2e",
+    "es-wp-3e",
+    "es-wp-4e",
+    "es-wp-31e",
+    "es-wp-61e",
+    "es-wp-33e"
+   ],
+   "verifie": {
+    "date": "2026-12-12",
+    "statut": "secondaire"
+   }
+  },
+  {
+   "id": "ese-oob-outre-mer",
+   "format": "association",
+   "competence": "esc-ordre-de-bataille",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 3,
+   "enonce": "Relie chaque escadron de transport d'outre-mer à son territoire.",
+   "paires": [
+    [
+     "ET 50 Réunion",
+     "La Réunion"
+    ],
+    [
+     "ET 52 Tontouta",
+     "Nouvelle-Calédonie"
+    ],
+    [
+     "ET 68 Antilles-Guyane",
+     "Guyane"
+    ],
+    [
+     "ET 82 Maine",
+     "Polynésie française (Tahiti)"
+    ],
+    [
+     "ET 88 Larzac",
+     "Djibouti"
+    ]
+   ],
+   "explication": "Piège classique : le Maine est à Tahiti. Leurs moyens : CN-235 partout, plus des hélicoptères (Caracal en Guyane et en Nouvelle-Calédonie depuis 2026, Puma à Djibouti).",
+   "tempsCible": 30,
+   "pieges": [
+    "escadron-nom-trompeur"
+   ],
+   "sources": [
+    "es-wp-et-50",
+    "es-aae-et52-2026",
+    "es-aae-guyane-2025",
+    "es-aae-casa-tahiti-2026",
+    "es-wp-et-88"
+   ],
+   "verifie": {
+    "date": "2026-12-12",
+    "statut": "secondaire"
+   }
+  },
+  {
+   "id": "ese-oob-maine",
+   "format": "qcm",
+   "competence": "esc-ordre-de-bataille",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 2,
+   "enonce": "Où est stationné l'escadron de transport 82 Maine ?",
+   "explication": "Le Maine vole sur CN-235 au détachement air 190 de Tahiti-Faa'a ; le CN-235 y a fêté ses 30 ans de service en avril 2026.",
+   "tempsCible": 15,
+   "choix": [
+    {
+     "texte": "À Tahiti-Faa'a, en Polynésie française",
+     "juste": true
+    },
+    {
+     "texte": "À Évreux",
+     "juste": false,
+     "pourquoi": "Évreux accueille les CN-235 de métropole (Vercors, Ventoux)."
+    },
+    {
+     "texte": "À La Réunion",
+     "juste": false,
+     "pourquoi": "C'est l'ET 50 Réunion."
+    },
+    {
+     "texte": "Au Mans",
+     "juste": false,
+     "pourquoi": "Piège du nom : le nom d'un escadron est un nom de tradition.",
+     "piege": "escadron-nom-trompeur"
+    }
+   ],
+   "pieges": [
+    "escadron-nom-trompeur"
+   ],
+   "sources": [
+    "es-aae-casa-tahiti-2026"
+   ],
+   "verifie": {
+    "date": "2026-12-12",
+    "statut": "officiel"
+   }
+  },
+  {
+   "id": "ese-oob-rafale",
+   "format": "multi",
+   "competence": "esc-ordre-de-bataille",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 2,
+   "enonce": "Parmi ces escadrons, lesquels volent sur Rafale ?",
+   "explication": "Bases Rafale : Saint-Dizier, Mont-de-Marsan, Orange en métropole, plus Al Dhafra. Mirage 2000 : Nancy (D), Luxeuil et Djibouti (-5F).",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "EC 1/5 Vendée",
+     "juste": true,
+     "pourquoi": "Orange, depuis 2024."
+    },
+    {
+     "texte": "EC 1/4 Gascogne",
+     "juste": true,
+     "pourquoi": "Saint-Dizier, dissuasion nucléaire."
+    },
+    {
+     "texte": "EC 3/11 Corse",
+     "juste": false,
+     "pourquoi": "Mirage 2000-5F à Djibouti."
+    },
+    {
+     "texte": "EC 1/7 Provence",
+     "juste": true,
+     "pourquoi": "Al Dhafra, Émirats arabes unis."
+    },
+    {
+     "texte": "GC 1/2 Cigognes",
+     "juste": false,
+     "pourquoi": "Mirage 2000-5F à Luxeuil."
+    },
+    {
+     "texte": "EC 1/3 Navarre",
+     "juste": false,
+     "pourquoi": "Mirage 2000D à Nancy."
+    }
+   ],
+   "pieges": [],
+   "sources": [
+    "es-wp-ec-1-4",
+    "es-aae-orange-2024",
+    "es-wp-ec-1-7",
+    "es-wp-ec-1-2",
+    "es-wp-ec-1-3",
+    "es-wp-ec-3-11"
+   ],
+   "verifie": {
+    "date": "2026-12-12",
+    "statut": "secondaire"
+   }
+  },
+  {
+   "id": "ese-oob-intrus-istres",
+   "format": "qcm",
+   "competence": "esc-ordre-de-bataille",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 2,
+   "enonce": "Trouve l'intrus : Bretagne, Estérel, Landes, Touraine.",
+   "explication": "Bretagne, Estérel et Landes forment la 31e escadre d'Istres. Touraine (ET 1/61) vole sur A400M à Orléans.",
+   "tempsCible": 15,
+   "choix": [
+    {
+     "texte": "Estérel",
+     "juste": false,
+     "pourquoi": "ERVTS 2/31, Istres, A330.",
+     "piege": "intrus-propriete"
+    },
+    {
+     "texte": "Landes",
+     "juste": false,
+     "pourquoi": "ETP 3/31, Istres : il forme sur Phénix.",
+     "piege": "intrus-propriete"
+    },
+    {
+     "texte": "Bretagne",
+     "juste": false,
+     "pourquoi": "ERVTS 1/31, Istres, A330 Phénix.",
+     "piege": "intrus-propriete"
+    },
+    {
+     "texte": "Touraine",
+     "juste": true
+    }
+   ],
+   "pieges": [
+    "intrus-propriete"
+   ],
+   "sources": [
+    "es-wp-ervts-1-31",
+    "es-wp-ervts-2-31",
+    "es-aae-landes-2024",
+    "es-wp-et-1-61"
+   ],
+   "verifie": {
+    "date": "2026-12-12",
+    "statut": "secondaire"
+   }
+  },
+  {
+   "id": "ese-oob-aquitaine",
+   "format": "qcm",
+   "competence": "esc-ordre-de-bataille",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 2,
+   "enonce": "Quel escadron forme tous les futurs équipages de Rafale, de l'armée de l'Air et de l'Espace comme de la Marine ?",
+   "explication": "L'Aquitaine (ETR = escadron de transformation Rafale) forme aussi les clients étrangers du Rafale.",
+   "tempsCible": 15,
+   "choix": [
+    {
+     "texte": "ETR 3/4 Aquitaine, à Saint-Dizier",
+     "juste": true
+    },
+    {
+     "texte": "ECE 1/30 Côte d'Argent",
+     "juste": false,
+     "pourquoi": "Il expérimente les nouveaux standards ; il ne forme pas les équipages."
+    },
+    {
+     "texte": "EC 3/8 Côte d'Or",
+     "juste": false,
+     "pourquoi": "Alphajet à Cazaux."
+    },
+    {
+     "texte": "RC 2/30 Normandie-Niémen",
+     "juste": false,
+     "pourquoi": "Escadron de combat."
+    }
+   ],
+   "pieges": [],
+   "sources": [
+    "es-wp-etr-3-4"
+   ],
+   "verifie": {
+    "date": "2026-12-12",
+    "statut": "secondaire"
+   }
+  },
+  {
+   "id": "ese-oob-cote-argent",
+   "format": "qcm",
+   "competence": "esc-ordre-de-bataille",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 3,
+   "enonce": "Quel escadron met au point en unité les nouveaux standards d'avions de chasse et d'armements ?",
+   "explication": "ECE = escadron de chasse et d'expérimentation, rattaché au Centre d'expertise aérienne militaire : Rafale, Mirage 2000D, Alphajet et TBM 700.",
+   "tempsCible": 15,
+   "choix": [
+    {
+     "texte": "ETR 3/4 Aquitaine",
+     "juste": false,
+     "pourquoi": "Il forme les équipages sur Rafale."
+    },
+    {
+     "texte": "ETP 3/31 Landes",
+     "juste": false,
+     "pourquoi": "Il forme sur A330 Phénix."
+    },
+    {
+     "texte": "ECE 1/30 Côte d'Argent",
+     "juste": true
+    },
+    {
+     "texte": "EC 2/3 Champagne",
+     "juste": false,
+     "pourquoi": "Il assure la transformation sur Mirage 2000, pas l'expérimentation."
+    }
+   ],
+   "pieges": [],
+   "sources": [
+    "es-wp-ece-1-30",
+    "ep-synthese-aae-2025"
+   ],
+   "verifie": {
+    "date": "2026-12-12",
+    "statut": "secondaire"
+   }
+  },
+  {
+   "id": "ese-oob-corse",
+   "format": "vrai-faux",
+   "competence": "esc-ordre-de-bataille",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 2,
+   "enonce": "L'escadron de chasse 3/11 Corse est basé à Solenzara, en Corse.",
+   "reponse": false,
+   "justification": "Faux : il vole sur Mirage 2000-5F à Djibouti (BA 188). Solenzara accueille l'escadron d'hélicoptères 1/44.",
+   "explication": "Le nom d'un escadron est un nom de tradition, jamais une adresse.",
+   "tempsCible": 12,
+   "pieges": [
+    "escadron-nom-trompeur"
+   ],
+   "sources": [
+    "es-wp-ec-3-11",
+    "es-wp-eh-1-44"
+   ],
+   "verifie": {
+    "date": "2026-12-12",
+    "statut": "secondaire"
+   }
+  },
+  {
+   "id": "ese-oob-et60",
+   "format": "qcm",
+   "competence": "esc-ordre-de-bataille",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 1,
+   "enonce": "Quelle unité assure le transport du président de la République ?",
+   "explication": "ET 60 : A330, Falcon 7X, 900 et 2000, Super Puma, à la BA 107 Villacoublay.",
+   "tempsCible": 15,
+   "choix": [
+    {
+     "texte": "L'ERVTS 2/31 Estérel",
+     "juste": false,
+     "pourquoi": "Il a transporté des délégations sur A330, mais le transport présidentiel relève de l'ET 60."
+    },
+    {
+     "texte": "L'ET 60, à Villacoublay",
+     "juste": true
+    },
+    {
+     "texte": "L'EH 3/67 Parisis",
+     "juste": false,
+     "pourquoi": "Hélicoptères Fennec à Villacoublay."
+    },
+    {
+     "texte": "L'ET 41 Verdun",
+     "juste": false,
+     "pourquoi": "TBM 700 de liaison à Villacoublay."
+    }
+   ],
+   "pieges": [],
+   "sources": [
+    "es-wp-et-60",
+    "ep-synthese-aae-2025"
+   ],
+   "verifie": {
+    "date": "2026-12-12",
+    "statut": "secondaire"
+   }
+  },
+  {
+   "id": "ese-carte-landes",
+   "format": "carte",
+   "mode": "placer",
+   "base": "ba125",
+   "toleranceKm": 50,
+   "competence": "esc-ordre-de-bataille",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 2,
+   "enonce": "Place sur la carte la base de : l'ETP 3/31 Landes.",
+   "explication": "l'ETP 3/31 Landes : Istres-Le Tubé (BA 125), avec toute la 31e escadre.",
+   "tempsCible": 10,
+   "pieges": [],
+   "sources": [
+    "es-aae-landes-2024"
+   ],
+   "verifie": {
+    "date": "2026-12-12",
+    "statut": "officiel"
+   }
+  },
+  {
+   "id": "ese-carte-cote-dor",
+   "format": "carte",
+   "mode": "placer",
+   "base": "ba120",
+   "toleranceKm": 50,
+   "competence": "esc-ordre-de-bataille",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 2,
+   "enonce": "Place sur la carte la base de : l'EC 3/8 Côte d'Or.",
+   "explication": "l'EC 3/8 Côte d'Or : Cazaux (BA 120), et non en Bourgogne : il a quitté Dijon en 2014.",
+   "tempsCible": 10,
+   "pieges": [
+    "escadron-nom-trompeur"
+   ],
+   "sources": [
+    "es-wp-ec-3-8",
+    "es-bo-2958-2025"
+   ],
+   "verifie": {
+    "date": "2026-12-12",
+    "statut": "secondaire"
+   }
+  },
+  {
+   "id": "ese-carte-ventoux",
+   "format": "carte",
+   "mode": "placer",
+   "base": "ba105",
+   "toleranceKm": 50,
+   "competence": "esc-ordre-de-bataille",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 2,
+   "enonce": "Place sur la carte la base de : l'ET 2/64 Ventoux.",
+   "explication": "l'ET 2/64 Ventoux : Évreux-Fauville (BA 105), et non en Provence.",
+   "tempsCible": 10,
+   "pieges": [
+    "escadron-nom-trompeur"
+   ],
+   "sources": [
+    "es-bo-72-2026",
+    "es-wp-et-2-64"
+   ],
+   "verifie": {
+    "date": "2026-12-12",
+    "statut": "secondaire"
+   }
+  },
+  {
+   "id": "ese-carte-alpilles",
+   "format": "carte",
+   "mode": "placer",
+   "base": "ba115",
+   "toleranceKm": 50,
+   "competence": "esc-ordre-de-bataille",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 3,
+   "enonce": "Place sur la carte la base de : l'EH 1/65 Alpilles.",
+   "explication": "l'EH 1/65 Alpilles : Orange-Caritat (BA 115).",
+   "tempsCible": 10,
+   "pieges": [],
+   "sources": [
+    "es-wp-eh-1-65"
+   ],
+   "verifie": {
+    "date": "2026-12-12",
+    "statut": "secondaire"
+   }
+  },
+  {
+   "id": "ese-carte-savoie",
+   "format": "carte",
+   "mode": "placer",
+   "base": "ba709",
+   "toleranceKm": 50,
+   "competence": "esc-ordre-de-bataille",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 3,
+   "enonce": "Place sur la carte la base de : l'ED 2/33 Savoie.",
+   "explication": "l'ED 2/33 Savoie : Cognac-Châteaubernard (BA 709), avec toute la 33e escadre.",
+   "tempsCible": 10,
+   "pieges": [
+    "escadron-nom-trompeur"
+   ],
+   "sources": [
+    "es-wp-ed-2-33"
+   ],
+   "verifie": {
+    "date": "2026-12-12",
+    "statut": "secondaire"
+   }
+  },
+  {
+   "id": "ese-carte-etha",
+   "format": "carte",
+   "mode": "placer",
+   "base": "ba120",
+   "toleranceKm": 50,
+   "competence": "esc-ordre-de-bataille",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 3,
+   "enonce": "Place sur la carte la base de : l'escadron de très haute altitude.",
+   "explication": "l'escadron de très haute altitude : Cazaux (BA 120), depuis le 31 août 2026.",
+   "tempsCible": 10,
+   "pieges": [],
+   "sources": [
+    "es-bo-455-2026"
+   ],
+   "verifie": {
+    "date": "2026-12-12",
+    "statut": "officiel"
+   }
+  },
+  {
+   "id": "ese-trad-sioux",
+   "format": "qcm",
+   "competence": "esc-traditions",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 2,
+   "enonce": "Quel escadron porte la tête de Sioux de l'escadrille N 124, choisie par les volontaires américains de 1914-1918 ?",
+   "explication": "N 124 = escadrille La Fayette, formée de volontaires américains avant l'entrée en guerre des États-Unis.",
+   "tempsCible": 15,
+   "choix": [
+    {
+     "texte": "EC 1/4 Gascogne",
+     "juste": false,
+     "pourquoi": "Ses escadrilles : BR 66, SAL 28, SPA 37, SPA 79."
+    },
+    {
+     "texte": "ETR 3/4 Aquitaine",
+     "juste": false,
+     "pourquoi": "Sa SPA 160 porte un diable rouge."
+    },
+    {
+     "texte": "GC 1/2 Cigognes",
+     "juste": false,
+     "pourquoi": "Les cigognes de Guynemer et Fonck."
+    },
+    {
+     "texte": "EC 2/4 La Fayette",
+     "juste": true
+    }
+   ],
+   "pieges": [],
+   "sources": [
+    "es-wp-ec-2-4"
+   ],
+   "verifie": {
+    "date": "2026-12-12",
+    "statut": "secondaire"
+   }
+  },
+  {
+   "id": "ese-trad-guynemer",
+   "format": "qcm",
+   "competence": "esc-traditions",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 1,
+   "enonce": "L'escadrille SPA 3, celle de Guynemer, appartient aujourd'hui à…",
+   "explication": "Plusieurs escadrons portent une cigogne ; celle de Guynemer (SPA 3) et celle de Fonck (SPA 103) sont au 1/2 Cigognes.",
+   "tempsCible": 15,
+   "choix": [
+    {
+     "texte": "EC 2/4 La Fayette",
+     "juste": false,
+     "pourquoi": "Sa SPA 167 porte la cigogne de Romanet."
+    },
+    {
+     "texte": "EC 2/3 Champagne",
+     "juste": false,
+     "pourquoi": "Sa SPA 67 porte la cigogne de Navarre."
+    },
+    {
+     "texte": "EC 1/5 Vendée",
+     "juste": false,
+     "pourquoi": "Le Vendée a reçu une autre cigogne, la SPA 26, en 2024."
+    },
+    {
+     "texte": "GC 1/2 Cigognes",
+     "juste": true
+    }
+   ],
+   "pieges": [],
+   "sources": [
+    "es-wp-ec-1-2",
+    "es-wp-ec-1-5",
+    "es-wp-ec-2-3",
+    "es-wp-ec-2-4"
+   ],
+   "verifie": {
+    "date": "2026-12-12",
+    "statut": "secondaire"
+   },
+   "attention": "Il y a des cigognes dans au moins quatre escadrons."
+  },
+  {
+   "id": "ese-trad-sanglier",
+   "format": "qcm",
+   "competence": "esc-traditions",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 2,
+   "enonce": "« Ne recule ni ne dévie », avec un sanglier pour insigne : de quel escadron s'agit-il ?",
+   "explication": "Le sanglier des Ardennes ; le nom « Ardennes » a été donné par le général de Gaulle en 1943.",
+   "tempsCible": 15,
+   "choix": [
+    {
+     "texte": "RC 2/30 Normandie-Niémen",
+     "juste": false,
+     "pourquoi": "Aigle, canard, fanion aux hermines."
+    },
+    {
+     "texte": "ED 1/33 Belfort",
+     "juste": false,
+     "pourquoi": "Hache, Petit Prince, léopard."
+    },
+    {
+     "texte": "EC 3/3 Ardennes",
+     "juste": true
+    },
+    {
+     "texte": "EC 1/3 Navarre",
+     "juste": false,
+     "pourquoi": "Martinet, gypaète et coq de combat."
+    }
+   ],
+   "pieges": [],
+   "sources": [
+    "es-wp-ec-3-3"
+   ],
+   "verifie": {
+    "date": "2026-12-12",
+    "statut": "secondaire"
+   }
+  },
+  {
+   "id": "ese-trad-escadrilles",
+   "format": "association",
+   "competence": "esc-traditions",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 3,
+   "enonce": "Relie chaque escadrille à l'escadron qui la porte aujourd'hui.",
+   "paires": [
+    [
+     "SAL 22 Louve romaine",
+     "ETP 3/31 Landes"
+    ],
+    [
+     "SPA 160 Diable rouge",
+     "ETR 3/4 Aquitaine"
+    ],
+    [
+     "SPA 15 Casque de Bayard",
+     "EC 1/7 Provence"
+    ],
+    [
+     "SPA 97 Fanion aux hermines",
+     "RC 2/30 Normandie-Niémen"
+    ],
+    [
+     "SPA 69 Tête de chat",
+     "EC 3/11 Corse"
+    ]
+   ],
+   "explication": "Les escadrilles portent les insignes peints sur les avions : les connaître, c'est reconnaître un escadron d'un coup d'œil.",
+   "tempsCible": 40,
+   "pieges": [],
+   "sources": [
+    "es-aae-landes-2024",
+    "es-wp-etr-3-4",
+    "es-wp-ec-1-7",
+    "es-wp-rc-2-30",
+    "es-wp-ec-3-11"
+   ],
+   "verifie": {
+    "date": "2026-12-12",
+    "statut": "secondaire"
+   }
+  },
+  {
+   "id": "ese-trad-rayak",
+   "format": "multi",
+   "competence": "esc-traditions",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 3,
+   "enonce": "Deux unités de chasse actuelles sont nées à Rayak, au Liban, dans les Forces aériennes françaises libres. Lesquelles ?",
+   "explication": "Rayak, base de la France libre au Levant, a vu naître le Normandie (1942) et l'Ardennes (1943).",
+   "tempsCible": 25,
+   "choix": [
+    {
+     "texte": "Normandie-Niémen",
+     "juste": true,
+     "pourquoi": "Groupe de chasse n° 3 Normandie, créé le 1er septembre 1942 à Rayak."
+    },
+    {
+     "texte": "Ardennes",
+     "juste": true,
+     "pourquoi": "Né en octobre 1943 à Rayak, sur avions britanniques."
+    },
+    {
+     "texte": "Provence",
+     "juste": false,
+     "pourquoi": "Groupe de chasse I/7 créé en 1932."
+    },
+    {
+     "texte": "Vendée",
+     "juste": false,
+     "pourquoi": "Escadron créé en 1949."
+    },
+    {
+     "texte": "Cigognes",
+     "juste": false,
+     "pourquoi": "Groupe de chasse 1/2 créé en 1933, héritier des Cigognes de 1914-1918."
+    }
+   ],
+   "pieges": [],
+   "sources": [
+    "es-wp-rc-2-30",
+    "es-wp-ec-3-3",
+    "es-wp-ec-1-5",
+    "es-wp-ec-1-7",
+    "es-wp-ec-1-2"
+   ],
+   "verifie": {
+    "date": "2026-12-12",
+    "statut": "secondaire"
+   }
+  },
+  {
+   "id": "ese-trad-ardennes-1418",
+   "format": "vrai-faux",
+   "competence": "esc-traditions",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 3,
+   "enonce": "L'escadron Ardennes perpétue une escadrille de 1914-1918 depuis sa création.",
+   "reponse": false,
+   "justification": "Faux : le groupe Ardennes est une unité nouvelle née en 1943 ; la BR 44, escadrille de 1914-1918, ne l'a rejoint qu'en 1995.",
+   "explication": "Les traditions se transmettent par décision : une unité peut recevoir une escadrille bien après sa naissance.",
+   "tempsCible": 12,
+   "pieges": [],
+   "sources": [
+    "es-wp-ec-3-3",
+    "es-wp-erv-4-31"
+   ],
+   "verifie": {
+    "date": "2026-12-12",
+    "statut": "secondaire"
+   }
+  },
+  {
+   "id": "ese-trad-parisis",
+   "format": "qcm",
+   "competence": "esc-traditions",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 3,
+   "enonce": "En février 2026, quelle unité a reçu les traditions des escadrilles Pégase noir et Pégase blanc de l'ancien EC 1/10 Parisis ?",
+   "explication": "Décision 156/ARM/CEMAAE du 12 février 2026 : filiation directe des deux escadrilles du 3/67.",
+   "tempsCible": 15,
+   "choix": [
+    {
+     "texte": "L'ET 60",
+     "juste": false,
+     "pourquoi": "Transport gouvernemental, sans lien avec le Parisis."
+    },
+    {
+     "texte": "L'ET 41 Verdun",
+     "juste": false,
+     "pourquoi": "TBM 700 à Villacoublay."
+    },
+    {
+     "texte": "Le GC 1/2 Cigognes",
+     "juste": false,
+     "pourquoi": "Ses escadrilles sont des cigognes."
+    },
+    {
+     "texte": "L'escadron d'hélicoptères 3/67 Parisis",
+     "juste": true
+    }
+   ],
+   "pieges": [],
+   "sources": [
+    "es-bo-156-2026"
+   ],
+   "verifie": {
+    "date": "2026-12-12",
+    "statut": "officiel"
+   }
+  },
+  {
+   "id": "ese-trad-aerostiers",
+   "format": "qcm",
+   "competence": "esc-traditions",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 3,
+   "enonce": "De quelle unité historique l'escadron de très haute altitude, créé en 2026, hérite-t-il les traditions ?",
+   "explication": "Décision 449/ARM/CEMAAE du 4 juin 2026 : filiation indirecte avec la 1re compagnie d'aérostiers. Création de l'escadron : 31 août 2026, à Cazaux.",
+   "tempsCible": 15,
+   "choix": [
+    {
+     "texte": "L'escadrille La Fayette",
+     "juste": false,
+     "pourquoi": "Ses traditions sont au 2/4 La Fayette (N 124)."
+    },
+    {
+     "texte": "Le groupe Lorraine",
+     "juste": false,
+     "pourquoi": "Ses traditions sont au 3/30 Lorraine."
+    },
+    {
+     "texte": "L'escadrille des Cigognes",
+     "juste": false,
+     "pourquoi": "Ses traditions sont au 1/2 Cigognes."
+    },
+    {
+     "texte": "La 1re compagnie d'aérostiers",
+     "juste": true
+    }
+   ],
+   "pieges": [],
+   "sources": [
+    "es-bo-449-2026",
+    "es-bo-455-2026"
+   ],
+   "verifie": {
+    "date": "2026-12-12",
+    "statut": "officiel"
+   }
+  },
+  {
+   "id": "ese-actu-frise",
+   "format": "ordre",
+   "competence": "esc-actualite",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 2,
+   "enonce": "Remets ces événements dans l'ordre chronologique.",
+   "ordre": [
+    "Mise en sommeil de la 62e escadre et du Franche-Comté",
+    "Recréation de la 5e escadre à Orange",
+    "Dernier vol du C-135 et mise en sommeil du Sologne",
+    "Vercors et Ventoux passent à la 64e (1/64 et 2/64)",
+    "Création de l'escadron de très haute altitude"
+   ],
+   "explication": "3 juin 2022 ; 18 juillet 2024 ; 30 juin 2025 ; 1er janvier 2026 ; 31 août 2026.",
+   "tempsCible": 40,
+   "pieges": [],
+   "sources": [
+    "es-aae-62e-2022",
+    "es-aae-orange-2024",
+    "es-aae-c135-2025",
+    "es-bo-72-2026",
+    "es-bo-455-2026"
+   ],
+   "verifie": {
+    "date": "2026-12-12",
+    "statut": "officiel"
+   }
+  },
+  {
+   "id": "ese-actu-c135",
+   "format": "qcm",
+   "competence": "esc-actualite",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 2,
+   "enonce": "Quel escadron a été mis en sommeil avec le retrait du dernier ravitailleur C-135, le 30 juin 2025 ?",
+   "explication": "Le C-135 a servi plus de 60 ans, depuis 1964, d'abord pour les Mirage IV de la dissuasion.",
+   "tempsCible": 15,
+   "choix": [
+    {
+     "texte": "ETP 3/31 Landes",
+     "juste": false,
+     "pourquoi": "Il forme sur Phénix ; créé en 2020."
+    },
+    {
+     "texte": "ERV 4/31 Sologne",
+     "juste": true
+    },
+    {
+     "texte": "ERVTS 2/31 Estérel",
+     "juste": false,
+     "pourquoi": "A330 et Phénix, toujours actif."
+    },
+    {
+     "texte": "ERVTS 1/31 Bretagne",
+     "juste": false,
+     "pourquoi": "Il vole sur A330 Phénix, le successeur."
+    }
+   ],
+   "pieges": [],
+   "sources": [
+    "es-note-kc135-2025",
+    "es-aae-c135-2025"
+   ],
+   "verifie": {
+    "date": "2026-12-12",
+    "statut": "officiel"
+   }
+  },
+  {
+   "id": "ese-actu-creil",
+   "format": "vrai-faux",
+   "competence": "esc-actualite",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 2,
+   "enonce": "La base aérienne 110 de Creil est toujours une base de l'armée de l'Air et de l'Espace.",
+   "reponse": false,
+   "justification": "Faux : elle est dissoute depuis le 1er août 2024 (décision 350/ARM/CEMAAE du 12 juin 2025, qui remplace la décision 224 de 2024).",
+   "explication": "L'Estérel, longtemps à Creil, a rejoint Istres en 2023. La liste officielle des bases est fixée par l'arrêté 620 du 1er octobre 2025.",
+   "tempsCible": 12,
+   "pieges": [
+    "info-perimee"
+   ],
+   "sources": [
+    "es-bo-350-2025",
+    "es-bo-620-2025"
+   ],
+   "verifie": {
+    "date": "2026-12-12",
+    "statut": "officiel"
+   }
+  },
+  {
+   "id": "ese-actu-caracal",
+   "format": "qcm",
+   "competence": "esc-actualite",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 2,
+   "enonce": "Quel hélicoptère remplace le Puma en Guyane et en Nouvelle-Calédonie en 2026 ?",
+   "explication": "Derniers vols du Puma : 31 juillet 2026 en Guyane (après 47 ans), 13 août 2026 en Nouvelle-Calédonie (après 50 ans).",
+   "tempsCible": 15,
+   "choix": [
+    {
+     "texte": "Le Super Puma",
+     "juste": false,
+     "pourquoi": "Il sert au transport gouvernemental à l'ET 60."
+    },
+    {
+     "texte": "Le Fennec",
+     "juste": false,
+     "pourquoi": "Hélicoptère léger, il reste en service mais ne remplace pas le Puma."
+    },
+    {
+     "texte": "Le H225M Caracal",
+     "juste": true
+    }
+   ],
+   "pieges": [],
+   "sources": [
+    "es-aae-puma-guyane-2026",
+    "es-aae-puma-nc-2026"
+   ],
+   "verifie": {
+    "date": "2026-12-12",
+    "statut": "officiel"
+   }
+  },
+  {
+   "id": "ese-actu-poitou",
+   "format": "qcm",
+   "competence": "esc-actualite",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 2,
+   "enonce": "Vers quel avion l'escadron de transport 3/61 Poitou, celui des forces spéciales, a-t-il commencé à basculer en septembre 2026 ?",
+   "explication": "Annonce du 3 septembre 2026 à Orléans : les C-130H, en service au Poitou depuis 2006, cèdent la place à l'A400M.",
+   "tempsCible": 15,
+   "choix": [
+    {
+     "texte": "L'A400M Atlas",
+     "juste": true
+    },
+    {
+     "texte": "Le C-130J",
+     "juste": false,
+     "pourquoi": "Les C-130J sont à l'escadron franco-allemand d'Évreux."
+    },
+    {
+     "texte": "Le KC-130J",
+     "juste": false,
+     "pourquoi": "Ravitailleur de l'escadron franco-allemand d'Évreux."
+    },
+    {
+     "texte": "Le CN-235",
+     "juste": false,
+     "pourquoi": "Avion des escadrons Vercors et Ventoux."
+    }
+   ],
+   "pieges": [],
+   "sources": [
+    "es-aae-poitou-2026"
+   ],
+   "verifie": {
+    "date": "2026-12-12",
+    "statut": "officiel"
+   }
+  },
+  {
+   "id": "ese-actu-orange",
+   "format": "qcm",
+   "competence": "esc-actualite",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 1,
+   "enonce": "Quelle base est devenue la troisième base Rafale de métropole en 2024 ?",
+   "explication": "18 juillet 2024 : recréation de la 5e escadre et de l'EC 1/5 Vendée, après Saint-Dizier et Mont-de-Marsan.",
+   "tempsCible": 15,
+   "choix": [
+    {
+     "texte": "Nancy-Ochey",
+     "juste": false,
+     "pourquoi": "Mirage 2000D."
+    },
+    {
+     "texte": "Orange",
+     "juste": true
+    },
+    {
+     "texte": "Istres",
+     "juste": false,
+     "pourquoi": "Base des ravitailleurs A330 Phénix."
+    },
+    {
+     "texte": "Luxeuil",
+     "juste": false,
+     "pourquoi": "Mirage 2000-5F aujourd'hui."
+    }
+   ],
+   "pieges": [],
+   "sources": [
+    "es-aae-orange-2024"
+   ],
+   "verifie": {
+    "date": "2026-12-12",
+    "statut": "officiel"
+   }
+  },
+  {
+   "id": "ese-actu-cote-dor",
+   "format": "vrai-faux",
+   "competence": "esc-actualite",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 3,
+   "enonce": "Le 3/8 Côte d'Or est aujourd'hui un « escadron d'entraînement ».",
+   "reponse": false,
+   "justification": "Faux : une décision du 18 novembre 2025, publiée au Bulletin officiel le 16 janvier 2026, lui donne l'appellation d'escadron de chasse 3/8 Côte d'Or.",
+   "explication": "Il vole sur Alphajet à Cazaux, au sein de la 8e escadre.",
+   "tempsCible": 12,
+   "pieges": [
+    "info-perimee"
+   ],
+   "sources": [
+    "es-bo-2958-2025"
+   ],
+   "verifie": {
+    "date": "2026-12-12",
+    "statut": "officiel"
+   }
+  },
+  {
+   "id": "ese-actu-franche-comte",
+   "format": "qcm",
+   "competence": "esc-actualite",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 3,
+   "enonce": "Que s'est-il passé le 3 juin 2022 à Orléans ?",
+   "explication": "Une unité « en sommeil » garde son drapeau et ses traditions : elle peut être réactivée, comme le Vendée en 2024.",
+   "tempsCible": 15,
+   "choix": [
+    {
+     "texte": "La 62e escadre de transport et l'escadron Franche-Comté ont été mis en sommeil",
+     "juste": true
+    },
+    {
+     "texte": "Le premier A400M est arrivé",
+     "juste": false,
+     "pourquoi": "Le Touraine a été réactivé pour l'A400M dès 2014."
+    },
+    {
+     "texte": "Le Poitou a reçu ses A400M",
+     "juste": false,
+     "pourquoi": "Annonce de septembre 2026."
+    },
+    {
+     "texte": "La 61e escadre a été recréée",
+     "juste": false,
+     "pourquoi": "Elle l'a été le 1er septembre 2015."
+    }
+   ],
+   "pieges": [],
+   "sources": [
+    "es-aae-62e-2022",
+    "es-aae-orange-2024"
+   ],
+   "verifie": {
+    "date": "2026-12-12",
+    "statut": "officiel"
+   }
+  },
+  {
+   "id": "ese-mis-dissuasion",
+   "format": "multi",
+   "competence": "esc-mission",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 3,
+   "enonce": "Exercice de raid nucléaire simulé : quelles unités engages-tu ?",
+   "explication": "Composante aéroportée : Rafale des deux escadrons des FAS à Saint-Dizier + ravitailleurs de la 31e escadre. Raisonne par capacités : frappe, allonge, protection.",
+   "tempsCible": 30,
+   "choix": [
+    {
+     "texte": "EC 1/4 Gascogne",
+     "juste": true,
+     "pourquoi": "Rafale des Forces aériennes stratégiques."
+    },
+    {
+     "texte": "EC 1/3 Navarre",
+     "juste": false,
+     "pourquoi": "Mirage 2000D, assaut conventionnel."
+    },
+    {
+     "texte": "ET 1/61 Touraine",
+     "juste": false,
+     "pourquoi": "Transport A400M."
+    },
+    {
+     "texte": "GC 1/2 Cigognes",
+     "juste": false,
+     "pourquoi": "Défense aérienne sur Mirage 2000-5F."
+    },
+    {
+     "texte": "ERVTS 1/31 Bretagne",
+     "juste": true,
+     "pourquoi": "Les Phénix ravitaillent les chasseurs de la dissuasion."
+    },
+    {
+     "texte": "EC 2/4 La Fayette",
+     "juste": true,
+     "pourquoi": "Rafale des Forces aériennes stratégiques."
+    }
+   ],
+   "pieges": [],
+   "sources": [
+    "es-wp-ec-1-4",
+    "es-wp-ec-2-4",
+    "es-wp-31e",
+    "es-wp-ec-1-3",
+    "es-wp-ec-1-2"
+   ],
+   "verifie": {
+    "date": "2026-12-12",
+    "statut": "secondaire"
+   }
+  },
+  {
+   "id": "ese-mis-guyane",
+   "format": "qcm",
+   "competence": "esc-mission",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 2,
+   "enonce": "Un homme est en détresse vitale près de Saül, village isolé au cœur de l'Amazonie guyanaise. Quelle unité décolle ?",
+   "explication": "En mai 2025, c'est un hélicoptère d'alerte de l'ET 68, avec le SAMU 973, qui a porté secours près de Saül.",
+   "tempsCible": 15,
+   "choix": [
+    {
+     "texte": "L'ET 50 Réunion",
+     "juste": false,
+     "pourquoi": "Il couvre l'océan Indien."
+    },
+    {
+     "texte": "L'EH 1/67 Pyrénées",
+     "juste": false,
+     "pourquoi": "Il assure la recherche et le sauvetage depuis Cazaux, en métropole."
+    },
+    {
+     "texte": "L'ET 68 Antilles-Guyane, depuis Cayenne",
+     "juste": true
+    },
+    {
+     "texte": "L'ET 60",
+     "juste": false,
+     "pourquoi": "Transport gouvernemental."
+    }
+   ],
+   "pieges": [],
+   "sources": [
+    "es-aae-guyane-2025"
+   ],
+   "verifie": {
+    "date": "2026-12-12",
+    "statut": "officiel"
+   }
+  },
+  {
+   "id": "ese-mis-sud-est",
+   "format": "qcm",
+   "competence": "esc-mission",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 2,
+   "enonce": "Un avion de tourisme ne répond plus à la radio au-dessus du Vaucluse. Quel escadron de chasse est le plus proche pour la police du ciel ?",
+   "explication": "La 5e escadre d'Orange assure notamment la posture permanente de sûreté aérienne dans le quart sud-est.",
+   "tempsCible": 15,
+   "choix": [
+    {
+     "texte": "EC 1/7 Provence",
+     "juste": false,
+     "pourquoi": "Aux Émirats arabes unis, malgré son nom.",
+     "piege": "escadron-nom-trompeur"
+    },
+    {
+     "texte": "EC 1/4 Gascogne",
+     "juste": false,
+     "pourquoi": "Saint-Dizier, Haute-Marne."
+    },
+    {
+     "texte": "EC 1/5 Vendée, à Orange",
+     "juste": true
+    },
+    {
+     "texte": "EC 3/30 Lorraine",
+     "juste": false,
+     "pourquoi": "Mont-de-Marsan, dans les Landes."
+    }
+   ],
+   "pieges": [
+    "escadron-nom-trompeur"
+   ],
+   "sources": [
+    "es-aae-orange-2024"
+   ],
+   "verifie": {
+    "date": "2026-12-12",
+    "statut": "officiel"
+   }
+  },
+  {
+   "id": "ese-mis-commandos",
+   "format": "qcm",
+   "competence": "esc-mission",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 3,
+   "enonce": "Infiltration de commandos de nuit, posé d'assaut sur terrain sommaire : quel escadron de transport est taillé pour ça ?",
+   "explication": "Le Poitou est mis à disposition du Commandement des opérations spéciales : infiltration, largage, posé d'assaut sous jumelles de vision nocturne.",
+   "tempsCible": 15,
+   "choix": [
+    {
+     "texte": "ET 3/61 Poitou",
+     "juste": true
+    },
+    {
+     "texte": "ET 41 Verdun",
+     "juste": false,
+     "pourquoi": "Liaison sur TBM 700."
+    },
+    {
+     "texte": "ET 60",
+     "juste": false,
+     "pourquoi": "Transport gouvernemental."
+    },
+    {
+     "texte": "ERVTS 2/31 Estérel",
+     "juste": false,
+     "pourquoi": "Transport stratégique et ravitaillement."
+    }
+   ],
+   "pieges": [],
+   "sources": [
+    "es-aae-poitou-2026"
+   ],
+   "verifie": {
+    "date": "2026-12-12",
+    "statut": "officiel"
+   }
+  },
+  {
+   "id": "ese-mis-awacs",
+   "format": "qcm",
+   "competence": "esc-mission",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 2,
+   "enonce": "Il faut détecter un raid à très longue distance et coordonner les chasseurs depuis le ciel. Quelle unité ?",
+   "explication": "E-3F = détection et contrôle aéroportés (AWACS).",
+   "tempsCible": 15,
+   "choix": [
+    {
+     "texte": "ECE 1/30 Côte d'Argent",
+     "juste": false,
+     "pourquoi": "Expérimentation."
+    },
+    {
+     "texte": "ER 4/33 Périgord",
+     "juste": false,
+     "pourquoi": "Renseignement sur avion léger de surveillance et de reconnaissance Vador."
+    },
+    {
+     "texte": "EDCA 36 Berry, sur E-3F, à Avord",
+     "juste": true
+    },
+    {
+     "texte": "ED 1/33 Belfort",
+     "juste": false,
+     "pourquoi": "Drones Reaper."
+    }
+   ],
+   "pieges": [],
+   "sources": [
+    "es-wp-edca-36",
+    "ep-synthese-aae-2025"
+   ],
+   "verifie": {
+    "date": "2026-12-12",
+    "statut": "secondaire"
+   }
+  }
+ ]
+}
