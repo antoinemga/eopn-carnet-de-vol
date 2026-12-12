@@ -68,7 +68,7 @@ export function HudVue() {
     () => (ctx: CanvasRenderingContext2D, g: Geo) => {
       if (mode !== 'piloter') return;
       const r = g.mob ? 20 : 26;
-      dessinerManche(ctx, manche.brut, 24 + r, g.H - 30 - r, r, g.HOLO, g.FAINT, g.ACC);
+      dessinerManche(ctx, manche.brut, g.W - 44 - r, g.H - 44 - r, r, g.HOLO, g.FAINT, g.ACC); // en bas à droite : la légende occupe le bas
     },
     [mode, manche],
   );
