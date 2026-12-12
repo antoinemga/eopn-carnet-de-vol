@@ -587,6 +587,40 @@
               "type": "string",
               "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
             }
+          },
+          "essentiel": {
+            "type": "boolean"
+          },
+          "cadre": {
+            "type": "object",
+            "properties": {
+              "x": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "y": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "l": {
+                "type": "number",
+                "exclusiveMinimum": 0,
+                "maximum": 1
+              },
+              "h": {
+                "type": "number",
+                "exclusiveMinimum": 0,
+                "maximum": 1
+              }
+            },
+            "required": [
+              "x",
+              "y",
+              "l",
+              "h"
+            ]
           }
         },
         "required": [
@@ -720,6 +754,184 @@
           "url",
           "largeur",
           "hauteur"
+        ]
+      }
+    },
+    "vues": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          "type": {
+            "type": "string",
+            "enum": [
+              "profil",
+              "dessus",
+              "avant",
+              "trois-quarts",
+              "vol",
+              "detail"
+            ]
+          },
+          "titre": {
+            "type": "string",
+            "minLength": 1
+          },
+          "image": {
+            "type": "object",
+            "properties": {
+              "fichier": {
+                "type": "string",
+                "pattern": "^assets\\/[a-z0-9-/]+\\.(webp|jpg|png|svg)$"
+              },
+              "alt": {
+                "type": "string",
+                "minLength": 1
+              },
+              "legende": {
+                "type": "string"
+              },
+              "auteur": {
+                "type": "string",
+                "minLength": 1
+              },
+              "licence": {
+                "type": "string",
+                "minLength": 1
+              },
+              "url": {
+                "type": "string",
+                "format": "uri"
+              },
+              "largeur": {
+                "type": "integer",
+                "exclusiveMinimum": 0,
+                "maximum": 9007199254740991
+              },
+              "hauteur": {
+                "type": "integer",
+                "exclusiveMinimum": 0,
+                "maximum": 9007199254740991
+              }
+            },
+            "required": [
+              "fichier",
+              "alt",
+              "auteur",
+              "licence",
+              "url",
+              "largeur",
+              "hauteur"
+            ]
+          },
+          "detoure": {
+            "type": "boolean"
+          },
+          "reperes": {
+            "default": [],
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+                },
+                "nom": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "x": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 1
+                },
+                "y": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 1
+                },
+                "court": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "explication": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "termes": {
+                  "default": [],
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+                  }
+                },
+                "sources": {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+                  }
+                },
+                "essentiel": {
+                  "type": "boolean"
+                },
+                "cadre": {
+                  "type": "object",
+                  "properties": {
+                    "x": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1
+                    },
+                    "y": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1
+                    },
+                    "l": {
+                      "type": "number",
+                      "exclusiveMinimum": 0,
+                      "maximum": 1
+                    },
+                    "h": {
+                      "type": "number",
+                      "exclusiveMinimum": 0,
+                      "maximum": 1
+                    }
+                  },
+                  "required": [
+                    "x",
+                    "y",
+                    "l",
+                    "h"
+                  ]
+                }
+              },
+              "required": [
+                "id",
+                "nom",
+                "x",
+                "y",
+                "court",
+                "explication",
+                "sources"
+              ]
+            }
+          }
+        },
+        "required": [
+          "id",
+          "type",
+          "titre",
+          "image",
+          "detoure"
         ]
       }
     },

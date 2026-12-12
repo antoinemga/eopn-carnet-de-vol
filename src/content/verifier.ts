@@ -102,8 +102,9 @@ export function verifierContenu(racine: string): Rapport {
     if (rel.endsWith('/sources.json')) (d.sources as { id: string }[]).forEach((s) => add('source', s.id, rel));
     else if (rel.endsWith('/glossaire.json')) (d.termes as { id: string }[]).forEach((t) => add('terme', t.id, rel));
     else if (rel.endsWith('/unites.json'))
-      (d.unites as { id: string; base: string; appareils: string[] }[]).forEach((u) => {
+      (d.unites as { id: string; base: string; appareils: string[]; parent?: string }[]).forEach((u) => {
         add('unite', u.id, rel);
+        if (u.parent) unitesRefs.push([`${rel} (parent de ${u.id})`, [u.parent]]);
         if (!bases.has(u.base) && !BASES_OUTRE.some((b) => b.id === u.base)) avert.push(`${rel} : unité ${u.id} : base « ${u.base} » absente de la carte de l'appli (outre-mer ou étranger : à ajouter côté code)`);
       });
     else if (rel.includes('/appareils/')) {
@@ -129,11 +130,22 @@ export function verifierContenu(racine: string): Rapport {
   // Références croisées
   for (const [rel, refs] of refsSources) for (const s of new Set(refs)) if (!ids.source.has(s)) erreurs.push(`${rel} : source « ${s} » absente des registres sources.json`);
   for (const [rel, refs] of refsTermes) for (const t of new Set(refs)) if (!ids.terme.has(t)) erreurs.push(`${rel} : terme « ${t} » absent des glossaires`);
-  for (const [rel, refs] of unitesRefs) for (const u of refs) if (!ids.unite.has(u)) avert.push(`${rel} : unité « ${u} » pas encore dans unites.json (fil Épreuves)`);
+  for (const [rel, refs] of unitesRefs) for (const u of refs) if (!ids.unite.has(u)) avert.push(`${rel} : unité « ${u} » pas encore dans unites.json`);
   for (const [rel, fil, p] of images) if (!existsSync(join(racine, fil, p))) erreurs.push(`${rel} : image ${fil}/${p} introuvable`);
 
   for (const [rel, a] of appareils) {
     for (const d of a.differences) if (!ids.appareil.has(d.avec)) avert.push(`${rel} : différence avec « ${d.avec} », fiche pas encore livrée`);
+    if (a.vues?.length) {
+      if (a.vues[0].type !== 'profil') erreurs.push(`${rel} : la première vue doit être le profil`);
+      const vu = new Set<string>();
+      for (const v of a.vues) {
+        if (vu.has(v.id)) erreurs.push(`${rel} : vue « ${v.id} » en double`);
+        vu.add(v.id);
+        const ess = v.reperes.filter((r) => r.essentiel).length;
+        if (v.reperes.length > 6 && (ess < 4 || ess > 6)) avert.push(`${rel} : vue ${v.id} : ${v.reperes.length} repères dont ${ess} essentiels (4 à 6 attendus)`);
+        if (v.image.largeur < 1600) avert.push(`${rel} : vue ${v.id} : image de ${v.image.largeur} px, floue en 2x sur grand écran (2 400 px conseillés)`);
+      }
+    }
     for (const [k, v] of Object.entries(a.specs)) if (v.statut === 'incertain') avert.push(`${rel} : spec ${k} incertaine, affichée avec avertissement et exclue des exercices`);
   }
 

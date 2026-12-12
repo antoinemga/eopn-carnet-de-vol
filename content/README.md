@@ -13,7 +13,8 @@ Chaque fil n'écrit que dans son dossier. Il n'y a jamais de conflit entre branc
 | Fil | Dossier | Branche de livraison |
 |---|---|---|
 | Hangar | `content/hangar/` | `claude/project-thread-xe2alp` |
-| Épreuves (leçons, exercices, escadrons) | `content/epreuves/` | `claude/project-thread-4r7572` |
+| Épreuves (leçons, exercices) | `content/epreuves/` | `claude/project-thread-4r7572` |
+| Escadres et escadrons (unités, leçons, exercices) | `content/escadrons/` | branche du fil 09, à signaler au fil Plateforme |
 | Design | aucun fichier de contenu ; maquette et jetons livrés à part | à convenir |
 
 Pars de `main` à jour. Ne modifie ni `src/` ni la racine. Le fil Plateforme relit, lance `npm run contenu` puis fusionne.
@@ -24,7 +25,8 @@ Pars de `main` à jour. Ne modifie ni `src/` ni la racine. Le fil Plateforme rel
 content/<fil>/
   sources.json          registre des sources du fil
   glossaire.json        termes du fil
-  unites.json           (Épreuves seulement) escadrons et unités
+  unites.json           (Escadrons seulement) escadres, escadrons et unités ; champs du 12/12 : rang, parent, numero,
+                        nomTradition, escadrilles, jalons, devise, insigne, photos, reperes (tous facultatifs)
   appareils/<id>.json   (Hangar) une fiche par appareil, le nom du fichier = id
   lecons/<id>.json      leçons du mode Découvrir
   exercices/<nom>.json  banques d'items du mode S'entraîner, avec leurs compétences

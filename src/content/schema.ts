@@ -108,6 +108,21 @@ export const Unite_ = z.object({
   missions: z.array(Texte),
   depuis: Valeur.optional(),
   traditions: Texte.optional(),
+  // Ajouts du 12/12 pour le menu Escadres et escadrons (facultatifs, compatibles avec eopn-contenu/1)
+  rang: z.enum(['escadre', 'escadron', 'groupement', 'autre']).optional(), // place dans l'organisation
+  parent: Id.optional(), // id de l'escadre ou du commandement de rattachement (présent dans unites.json)
+  numero: z.string().regex(/^\d+\/\d+$/).optional(), // ex. « 1/4 » : escadron 1 de la 4e escadre
+  nomTradition: z.string().min(1).optional(), // ex. « Gascogne »
+  escadrilles: z
+    .array(z.object({ id: Id, nom: z.string().min(1), heritage: Texte.optional(), statut: Statut, sources: Refs }))
+    .optional(), // escadrilles et leurs traditions (ex. SPA 124)
+  jalons: z
+    .array(z.object({ date: z.string().regex(/^\d{4}(-\d{2}(-\d{2})?)?$/, 'AAAA, AAAA-MM ou AAAA-MM-JJ'), texte: Texte, statut: Statut, sources: Refs }))
+    .optional(), // création, dissolution, déménagement, changement d'appareil, opérations
+  devise: z.object({ texte: z.string().min(1), statut: Statut, sources: Refs }).optional(),
+  insigne: Image.optional(), // licence libre vérifiée ; jamais de signe officiel de l'État
+  photos: z.array(Image).optional(),
+  reperes: z.array(z.string().min(1)).max(5).optional(), // moyens mnémotechniques ou faits clés, une ligne chacun
   statut: Statut,
   sources: Refs,
   verifie: Jour,
@@ -124,6 +139,21 @@ export const Repere = z.object({
   explication: Texte,
   termes: z.array(Id).default([]),
   sources: Refs,
+  essentiel: z.boolean().optional(), // 4 à 6 par vue, montrés d'abord ; les autres à la demande
+  cadre: z
+    .object({ x: z.number().min(0).max(1), y: z.number().min(0).max(1), l: z.number().gt(0).max(1), h: z.number().gt(0).max(1) })
+    .refine((c) => c.x + c.l <= 1.0001 && c.y + c.h <= 1.0001, { message: 'le cadre doit rester dans l’image' })
+    .optional(), // zone relative de l'image sur laquelle la vue zoome quand on touche le repère
+});
+
+/** Une vue d'appareil (ajout du 12/12). La première est le profil ; photo et reperes de la fiche restent le profil de référence. */
+export const Vue = z.object({
+  id: Id,
+  type: z.enum(['profil', 'dessus', 'avant', 'trois-quarts', 'vol', 'detail']),
+  titre: z.string().min(1),
+  image: Image,
+  detoure: z.boolean(), // false : photo plein cadre (vol, gros plan)
+  reperes: z.array(Repere).default([]),
 });
 
 export const Appareil = z.object({
@@ -159,6 +189,7 @@ export const Appareil = z.object({
   anecdotes: z.array(z.object({ texte: Texte, sources: Refs })).default([]),
   photo: Image,
   photos: z.array(Image).default([]),
+  vues: z.array(Vue).optional(), // ajout du 12/12 : plusieurs angles, la première est le profil
   verifie: z.object({ date: Jour, par: z.string().min(1), pointsOuverts: z.array(z.string()).default([]) }),
 });
 
@@ -354,6 +385,8 @@ export type TTerme = z.infer<typeof Terme>;
 export type TValeur = z.infer<typeof Valeur>;
 export type TUnite = z.infer<typeof Unite_>;
 export type TAppareil = z.infer<typeof Appareil>;
+export type TVue = z.infer<typeof Vue>;
+export type TRepere = z.infer<typeof Repere>;
 export type TEtape = z.infer<typeof Etape>;
 export type TLecon = z.infer<typeof Lecon>;
 export type TCompetence = z.infer<typeof Competence>;
