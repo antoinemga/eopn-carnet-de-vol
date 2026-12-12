@@ -243,3 +243,21 @@
   .mode-switch.compact .thumb { width: calc(50% - 3px); border-radius: 19px; }
   .mode-switch.compact[data-quiz='true'] .thumb { left: 50%; width: calc(50% - 3px); }
 }
+
+/* Changement de planche (Design S-3). Le clip-path ne reste pas après l'animation : sinon il couperait
+   les panneaux en position fixe (glossaire, gros plans) ouverts depuis la planche. */
+.main .tp-avant, .main .tp-arriere { animation-fill-mode: backwards; }
+.band-entre .ruler path { stroke-dasharray: 1; stroke-dashoffset: 1; animation: band-regle 520ms cubic-bezier(.6, 0, .2, 1) forwards; }
+.band-entre .band-num { animation: band-num 420ms cubic-bezier(.2, .8, .2, 1) both; }
+.band-entre .band-sep { transform-origin: top; animation: band-sep 360ms cubic-bezier(.6, 0, .2, 1) 60ms both; }
+@keyframes band-regle { to { stroke-dashoffset: 0; } }
+@keyframes band-num { from { opacity: 0; transform: translateY(-14px); } to { opacity: 1; transform: none; } }
+@keyframes band-sep { from { transform: scaleY(0); } to { transform: none; } }
+@media (prefers-reduced-motion: reduce) {
+  .band-entre .ruler path, .band-entre .band-num, .band-entre .band-sep { animation: none; stroke-dasharray: none; }
+}
+
+/* Mise en route : la légende centrale reste lisible au-dessus de la carte ; au téléphone, « Touche pour passer »
+   ne chevauche plus le relevé du coin. */
+.prevol .prevol-sub { background: color-mix(in srgb, var(--bg) 82%, transparent); padding: 3px 8px; }
+@media (max-width: 899px) { .prevol .prevol-skip { bottom: 52px; } }

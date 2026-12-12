@@ -8,6 +8,9 @@ import { stockageEnMemoire } from '../engine/db';
 import { dueRevisions } from '../engine/state';
 import { MODULES } from '../engine/types';
 import { localDay } from '../lib/day';
+import { BASES, CARTE, FRANCE_PATH } from '../geo/carte-data';
+
+const CARTE_PREVOL = { viewBox: `0 0 ${CARTE.w} ${CARTE.h}`, path: FRANCE_PATH, points: BASES.map((b) => ({ x: b.x, y: b.y })) };
 
 export function lignesPreVol(p: {
   dues: number;
@@ -45,5 +48,5 @@ export function PreVolEtat() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
     [],
   );
-  return <PreVol lignes={lignes} />;
+  return <PreVol lignes={lignes} carte={CARTE_PREVOL} />;
 }

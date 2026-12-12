@@ -1,5 +1,5 @@
 import { useMemo, useState, type ReactNode } from 'react';
-import { CommandPalette, type Commande } from '../../design/stark/components';
+import { CommandPalette, DecodeTexte, type Commande } from '../../design/stark/components';
 import { getPrefs, setPrefs } from '../../design/stark/feedback';
 import { REGISTRE } from '../content/registry';
 import { SUITE_SKILLS } from '../gen/suites';
@@ -12,6 +12,7 @@ import { useCarnet } from '../engine/carnet';
 import { stockageEnMemoire } from '../engine/db';
 import { go, type Route } from '../lib/router';
 import { Icon, ICON_PATHS } from './icons';
+import { useSensPlanche } from './transition';
 import './shell.css';
 
 export interface Planche {
@@ -32,6 +33,7 @@ export const PLANCHES: Planche[] = [
   { route: 'carnet', num: '07', label: 'Carnet', title: 'Progression et sauvegarde', icon: ICON_PATHS.carnet },
 ];
 
+const ORDRE: Route[] = PLANCHES.map((p) => p.route);
 const REV = 'RÉV. 2.1 · SPRINT 2';
 const TOTAL = String(PLANCHES.length).padStart(2, '0');
 
@@ -76,6 +78,7 @@ interface ShellProps {
 export function Shell({ route, children, focus = false, hint, showBand = true }: ShellProps) {
   const { mode } = useCarnet();
   const current = PLANCHES.find((p) => p.route === route) ?? PLANCHES[0];
+  const sens = useSensPlanche(route, ORDRE, focus);
   return (
     <div className={`shell blueprint${focus ? ' focus' : ''}`}>
       <div className="glow" aria-hidden="true" />
@@ -103,11 +106,11 @@ export function Shell({ route, children, focus = false, hint, showBand = true }:
       </header>
 
       {showBand && !focus && route !== 'accueil' && (
-        <div className="band">
+        <div className={`band${sens === 'aucun' ? '' : ' band-entre'}`}>
           <div className="band-title">
             <span className="serif band-num">{current.num}</span>
             <span className="band-sep" aria-hidden="true" />
-            <h1 className="serif band-h">{current.title}</h1>
+            <h1 className="serif band-h">{sens === 'aucun' ? current.title : <DecodeTexte texte={current.title} duree={360} />}</h1>
           </div>
           {hint && (
             <p className="band-hint">
@@ -121,7 +124,7 @@ export function Shell({ route, children, focus = false, hint, showBand = true }:
             </div>
           )}
           <svg className="ruler" aria-hidden="true" preserveAspectRatio="none" viewBox="0 0 1440 10">
-            <path d={RULER} stroke="currentColor" strokeWidth="1" />
+            <path d={RULER} stroke="currentColor" strokeWidth="1" pathLength={1} />
           </svg>
         </div>
       )}
@@ -131,7 +134,9 @@ export function Shell({ route, children, focus = false, hint, showBand = true }:
           Aperçu sans stockage durable : la progression disparaît à la fermeture. Exporte-la depuis le Carnet, ou utilise l’application installée.
         </p>
       )}
-      <main className="main">{children}</main>
+      <main className="main">
+        <div className={`tp${sens === 'aucun' ? '' : ` tp-${sens}`}`}>{children}</div>
+      </main>
 
       {!focus && (
         <nav className="tabbar" aria-label="Navigation">
