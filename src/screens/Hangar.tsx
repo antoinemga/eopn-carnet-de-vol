@@ -6,6 +6,7 @@ import { SourceLine } from '../components/ItemView';
 import { RichText } from '../components/RichText';
 import { SkillChips, SkillTable } from '../components/Skills';
 import { REGISTRE, imageUrl } from '../content/registry';
+import { VuesAppareil } from '../components/VuesAppareil';
 import type { TAppareil, TValeur } from '../content/schema';
 import { useCarnet } from '../engine/carnet';
 import { consumeParam } from '../lib/router';
@@ -129,10 +130,8 @@ function Explorer({ onLecon }: { onLecon: (id: string) => void }) {
 }
 
 function Fiche({ a, b, cmp, setCmp, others, onOpen }: { a: TAppareil; b?: TAppareil; cmp: string; setCmp: (s: string) => void; others: TAppareil[]; onOpen: (id: string) => void }) {
-  const [rep, setRep] = useState<string | null>(null);
   const [terme, setTerme] = useState<string | null>(null);
   const fil = REGISTRE.fil.get(a.id) ?? '';
-  const r = a.reperes.find((x) => x.id === rep);
   const t = terme ? REGISTRE.termes.get(terme) : undefined;
   const keys = useMemo(() => [...new Set([...Object.keys(a.specs), ...(b ? Object.keys(b.specs) : [])])], [a, b]);
 
@@ -155,57 +154,12 @@ function Fiche({ a, b, cmp, setCmp, others, onOpen }: { a: TAppareil; b?: TAppar
         </div>
       </header>
 
-      <figure className="fiche-photo rise d1">
-        <div className="fiche-stage" style={{ aspectRatio: `${a.photo.largeur} / ${a.photo.hauteur}`, width: `min(100%, ${Math.round((420 * a.photo.largeur) / a.photo.hauteur)}px)` }}>
-          <img src={imageUrl(fil, a.photo.fichier)} alt={a.photo.alt} />
-          {a.reperes.map((x, i) => (
-            <button
-              key={x.id}
-              type="button"
-              className={`pastille${rep === x.id ? ' on' : ''}`}
-              style={{ left: `${x.x * 100}%`, top: `${x.y * 100}%` }}
-              onClick={() => setRep(rep === x.id ? null : x.id)}
-              aria-label={`${i + 1}. ${x.nom}`}
-              aria-pressed={rep === x.id}
-            >
-              {i + 1}
-            </button>
-          ))}
-        </div>
-        <figcaption className="mono faint">
-          {a.photo.legende ? `${a.photo.legende} · ` : ''}
-          Photo {a.photo.auteur} ·{' '}
-          <a href={a.photo.url} target="_blank" rel="noreferrer noopener">
-            {a.photo.licence}, Wikimedia Commons
-          </a>
-        </figcaption>
-      </figure>
+      <div className="rise d1">
+        <VuesAppareil a={a} fil={fil} onTerme={setTerme} />
+      </div>
 
       <div className="fiche-cols">
         <div className="fiche-main">
-          {r ? (
-            <div className="panel info-box pop" key={r.id}>
-              <span className="mono accent info-kick">
-                REPÈRE {a.reperes.indexOf(r) + 1} · {r.court.toUpperCase()}
-              </span>
-              <span className="serif info-h">{r.nom}</span>
-              <p className="info-text">
-                <RichText text={r.explication} onTerme={setTerme} />
-              </p>
-              <SourceLine ids={r.sources} />
-            </div>
-          ) : a.reperes.length === 0 ? (
-            <p className="sim-note">Pas de repères sur cette photo : la seule image libre disponible ne permet pas de les placer avec certitude.</p>
-          ) : (
-            <div className="fiche-legend">
-              {a.reperes.map((x, i) => (
-                <button key={x.id} type="button" className="fiche-leg" onClick={() => setRep(x.id)}>
-                  <span className="mono accent">{i + 1}</span> {x.nom}
-                </button>
-              ))}
-            </div>
-          )}
-
           {t && (
             <div className="panel info-box terme-box pop" key={t.id}>
               <span className="mono accent info-kick">GLOSSAIRE</span>
