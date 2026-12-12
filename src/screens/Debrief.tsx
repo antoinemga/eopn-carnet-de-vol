@@ -22,6 +22,8 @@ import { CODAGE_SKILLS, type CodageSkill } from '../gen/codage';
 import { COMPARAISON_SKILLS } from '../gen/comparaison';
 import { ROTATION_SKILL, ROTATION_SKILLS, makeRotItem } from '../gen/rotation';
 import { RotationQuestion } from './Rotation';
+import { MATRICES_SKILL, MATRICES_SKILLS, makeMatItem } from '../gen/matrices';
+import { MatricesQuestion } from './Matrices';
 import { go } from '../lib/router';
 import { Shell, SectionHead } from '../shell/Shell';
 import { Icon, ICON_PATHS } from '../shell/icons';
@@ -60,6 +62,11 @@ function regen(t: Tentative): Regen {
   if (t.module === 'banque' && t.itemKey.startsWith('rotation:')) {
     const it = makeRotItem(t.echelon, t.seed);
     return { prompt: it.propose ? 'Même figure ou figure retournée ?' : `Rotation mentale · ${it.echelon >= 4 ? 'cubes en 3D' : 'forme plane'}`, answer: it.choix.find((c) => c.juste)?.libelle ?? 'la figure tournée', why: it.explication, skillName: ROTATION_SKILLS[ROTATION_SKILL].name, carte: null };
+  }
+  if (t.module === 'banque' && t.itemKey.startsWith('matrices:')) {
+    const it = makeMatItem(t.echelon, t.seed);
+    const rep = it.choix.findIndex((c) => c.juste) + 1;
+    return { prompt: `Matrices · échelon ${it.echelon}${it.echelon === 5 ? ' · superposition' : ''}`, answer: `choix ${rep}`, why: it.explication, skillName: MATRICES_SKILLS[MATRICES_SKILL].name, carte: null };
   }
   if (t.module === 'banque' && t.itemKey.startsWith('suites:')) {
     const it = makeSuiteItem(t.skill as SuiteSkill, t.echelon, t.seed);
@@ -311,6 +318,32 @@ function Revanche({ errors, onEnd }: { errors: Tentative[]; onEnd: () => void })
             key={t.id}
             it={it}
             head="ROTATION MENTALE"
+            onAnswer={(ok, reponse, ms, piege) => record({ ...t, reponse, resultat: ok ? 'juste' : 'faux', tempsMs: ms, revision: true, ...(piege ? { piege } : {}) })}
+            onNext={next}
+            nextLabel={i + 1 >= errors.length ? 'Terminer la revanche' : 'Suivant'}
+          />
+        </div>
+      </Shell>
+    );
+  }
+  if (t.module === 'banque' && t.itemKey.startsWith('matrices:')) {
+    const it = makeMatItem(t.echelon, t.seed);
+    return (
+      <Shell route="accueil" focus>
+        <div className="debrief revanche">
+          <div className="run-head revanche-head">
+            <span className="mono muted">
+              REVANCHE · {i + 1}/{errors.length}
+            </span>
+            <button type="button" className="route-abort" aria-label="Arrêter" onClick={onEnd}>
+              <Icon d={ICON_PATHS.fermer} size={14} />
+              <span>Arrêter</span>
+            </button>
+          </div>
+          <MatricesQuestion
+            key={t.id}
+            it={it}
+            head={`MATRICES · ÉCHELON ${it.echelon}`}
             onAnswer={(ok, reponse, ms, piege) => record({ ...t, reponse, resultat: ok ? 'juste' : 'faux', tempsMs: ms, revision: true, ...(piege ? { piege } : {}) })}
             onNext={next}
             nextLabel={i + 1 >= errors.length ? 'Terminer la revanche' : 'Suivant'}
