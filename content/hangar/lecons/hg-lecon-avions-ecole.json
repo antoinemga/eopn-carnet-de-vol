@@ -1,0 +1,288 @@
+{
+ "contenu": "eopn-contenu/1",
+ "id": "hg-lecon-avions-ecole",
+ "titre": "Du premier vol au brevet : les avions école",
+ "domaine": "hangar",
+ "eopn": [
+  "EOPN-020",
+  "EOPN-017"
+ ],
+ "niveau": 2,
+ "dureeMin": 8,
+ "objectifs": [
+  "Citer les avions de formation de l’AAE et leurs bases",
+  "Distinguer formation initiale, chasse et transport",
+  "Connaître le remplaçant des Cirrus et Grob 120A"
+ ],
+ "etapes": [
+  {
+   "type": "predis",
+   "question": "Sur quel avion un élève pilote de chasse vole-t-il juste avant le Rafale ?",
+   "choix": [
+    "Alphajet",
+    "PC-21",
+    "Mirage 2000",
+    "Extra 330"
+   ],
+   "revelation": "Le **PC-21**, à Cognac : un avion à hélice dont le cockpit reproduit celui d'un avion de combat. L'Alphajet a joué ce rôle à Tours jusqu'en 2020.",
+   "sources": [
+    "hg-pilatus-pc21-2021",
+    "hg-minarm-eac-cognac-2020",
+    "hg-pilatus-pc21-brochure"
+   ]
+  },
+  {
+   "type": "texte",
+   "texte": "**Étage 1, la formation initiale.** On commence sur avion léger : Cirrus SR20 et Grob 120A. 22 **PC-7 MKX** doivent les remplacer à partir de 2027 ; la formation sera assurée par Babcock France (contrat « Mentor 2 », 2025, 17 ans), selon AIN.",
+   "sources": [
+    "hg-ain-pc7mkx-2026"
+   ]
+  },
+  {
+   "type": "texte",
+   "texte": "**Étage 2, la spécialisation.** Les futurs pilotes de chasse partent à Cognac sur **PC-21** ; les équipages de transport se forment à Avord sur **Xingu**, à l'École de l'aviation de transport 319.",
+   "sources": [
+    "hg-pilatus-pc21-2021",
+    "hg-aae-chiffres-2025"
+   ]
+  },
+  {
+   "type": "image",
+   "image": {
+    "fichier": "assets/appareils/pc-21.webp",
+    "alt": "PC-21 bleu et blanc de l'armée de l'Air au sol, vu de profil, nez à droite, deux pilotes dans le cockpit, détouré.",
+    "legende": "PC-21 n° 02 (code 709-FD), Fairford (Royaume-Uni), 14 juillet 2022. Détourage pour l'appli.",
+    "auteur": "Colin Cooke",
+    "licence": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:02_709-FD_Pilatus_PC-21_French_Air_Force_RAF_Fairford_14.7.22_(52476233286).jpg",
+    "largeur": 1249,
+    "hauteur": 400
+   },
+   "reperes": [
+    {
+     "id": "cockpit",
+     "nom": "Cockpit en tandem",
+     "x": 0.6,
+     "y": 0.3,
+     "court": "Élève et instructeur.",
+     "explication": "Deux places [[places-en-tandem|en tandem]] sous une verrière unique, avec écrans, [[viseur-tete-haute|viseur tête haute]] et [[siege-zero-zero|sièges éjectables zéro-zéro]].",
+     "termes": [
+      "places-en-tandem",
+      "viseur-tete-haute",
+      "siege-zero-zero"
+     ],
+     "sources": [
+      "hg-pilatus-pc21-brochure"
+     ]
+    },
+    {
+     "id": "helice",
+     "nom": "Hélice à 5 pales",
+     "x": 0.97,
+     "y": 0.53,
+     "court": "2,39 m de diamètre.",
+     "explication": "Hélice à cinq pales de 2,39 m, entraînée par un [[turbopropulseur]] PT6A-68B de 1 600 shp.",
+     "termes": [
+      "turbopropulseur"
+     ],
+     "sources": [
+      "hg-pilatus-pc21-brochure"
+     ]
+    },
+    {
+     "id": "derive",
+     "nom": "Dérive",
+     "x": 0.13,
+     "y": 0.2,
+     "court": "Stabilité de route.",
+     "explication": "La dérive empêche l'avion de déraper ; la gouverne de direction, à son bord arrière, se commande au palonnier.",
+     "termes": [],
+     "sources": [
+      "hg-pilatus-pc21-brochure"
+     ]
+    }
+   ],
+   "sources": [
+    "hg-pilatus-pc21-brochure"
+   ]
+  },
+  {
+   "type": "exemple",
+   "enonce": "Un turbopropulseur de l'A400M développe environ 11 000 shp. Combien de fois plus que celui d'un PC-21 ?",
+   "etapes": [
+    {
+     "texte": "1. PC-21 : 1 600 shp (Pilatus).",
+     "resultat": "1 600 shp"
+    },
+    {
+     "texte": "2. 11 000 ÷ 1 600 ≈ 6,9.",
+     "resultat": "≈ 7 fois"
+    },
+    {
+     "texte": "3. Et l'A400M en a quatre : environ 27 fois la puissance d'un PC-21 au total.",
+     "resultat": "44 000 ÷ 1 600 ≈ 27"
+    }
+   ],
+   "sources": [
+    "hg-pilatus-pc21-brochure",
+    "hg-airbus-a400m-brochure"
+   ]
+  },
+  {
+   "type": "comparaison",
+   "titre": "Les avions de formation et de présentation",
+   "colonnes": [
+    "PC-21",
+    "Xingu",
+    "Alphajet",
+    "Extra 330"
+   ],
+   "lignes": [
+    {
+     "libelle": "Moteur",
+     "cellules": [
+      "1 turbopropulseur, 1 600 shp",
+      "2 turbopropulseurs, 559 kW chacun",
+      "2 réacteurs Larzac 04",
+      "1 moteur à pistons, 315 ch"
+     ]
+    },
+    {
+     "libelle": "Places",
+     "cellules": [
+      "2 en tandem",
+      "2 pilotes côte à côte, 9 passagers",
+      "2 en tandem",
+      "1"
+     ]
+    },
+    {
+     "libelle": "Rôle",
+     "cellules": [
+      "École de chasse",
+      "École de transport",
+      "Patrouille de France",
+      "Équipe de voltige"
+     ]
+    },
+    {
+     "libelle": "Base",
+     "cellules": [
+      "Cognac",
+      "Avord",
+      "Salon-de-Provence",
+      "Salon-de-Provence"
+     ]
+    },
+    {
+     "libelle": "Nombre (31/12/2025)",
+     "cellules": [
+      "26",
+      "22",
+      "42",
+      "3"
+     ]
+    }
+   ],
+   "sources": [
+    "hg-pilatus-pc21-brochure",
+    "hg-wiki-xingu-en",
+    "hg-aae-eac-alphajet",
+    "hg-extra-330sc",
+    "hg-chiffres-cles-2026",
+    "hg-aae-chiffres-2025",
+    "hg-pilatus-pc21-2021"
+   ]
+  },
+  {
+   "type": "carte",
+   "bases": [
+    "ba701",
+    "ba702",
+    "ba709"
+   ],
+   "legende": "**Salon-de-Provence** (Patrouille de France, voltige), **Avord** (Xingu) et **Cognac** (PC-21).",
+   "sources": [
+    "hg-aae-chiffres-2025",
+    "hg-pilatus-pc21-2021"
+   ]
+  },
+  {
+   "type": "piege",
+   "texte": "Deux Pilatus, deux rôles : le **PC-7 MKX** remplace les Cirrus et Grob 120A de la formation initiale ; il ne remplace **pas** le PC-21. Et l'Alphajet n'est plus l'avion de l'école de chasse : c'est celui de la Patrouille de France.",
+   "sources": [
+    "hg-ain-pc7mkx-2026",
+    "hg-pilatus-pc21-2021",
+    "hg-minarm-eac-cognac-2020"
+   ]
+  },
+  {
+   "type": "check",
+   "item": "hg-diff-pc7mkx"
+  },
+  {
+   "type": "check",
+   "item": "hg-tech-cockpit-pc21"
+  },
+  {
+   "type": "cartes-memoire",
+   "cartes": [
+    {
+     "recto": "PC-21",
+     "verso": "Pilatus, 1 600 shp, cockpit type avion de combat (viseur tête haute, HOTAS), 26 à Cognac."
+    },
+    {
+     "recto": "PC-7 MKX",
+     "verso": "22 livrables en 2027, remplacent Cirrus SR20 et Grob 120A en formation initiale (AIN)."
+    },
+    {
+     "recto": "Xingu",
+     "verso": "Bimoteur Embraer à empennage en T, école de transport 319 à Avord, 22 fin 2025."
+    },
+    {
+     "recto": "Alphajet",
+     "verso": "Biréacteur franco-allemand, Mach 0,85, en service depuis 1979 ; Patrouille de France ; 42 fin 2025."
+    },
+    {
+     "recto": "Extra 330",
+     "verso": "Monoplace de voltige, ± 10 g, train classique ; équipe de voltige de Salon."
+    }
+   ],
+   "sources": [
+    "hg-pilatus-pc21-brochure",
+    "hg-pilatus-pc21-2021",
+    "hg-chiffres-cles-2026",
+    "hg-ain-pc7mkx-2026",
+    "hg-wiki-xingu-en",
+    "hg-aae-chiffres-2025",
+    "hg-aae-eac-alphajet",
+    "hg-extra-330sc"
+   ]
+  },
+  {
+   "type": "resume",
+   "points": [
+    "Initiale : Cirrus et Grob 120A, puis PC-7 MKX dès 2027.",
+    "Chasse : PC-21 à Cognac. Transport : Xingu à Avord.",
+    "Salon : Alphajet de la Patrouille de France et Extra de l’équipe de voltige."
+   ],
+   "sources": [
+    "hg-ain-pc7mkx-2026",
+    "hg-pilatus-pc21-2021",
+    "hg-aae-chiffres-2025"
+   ]
+  }
+ ],
+ "competences": [
+  "hangar-technique",
+  "hangar-differences"
+ ],
+ "verifie": {
+  "date": "2026-12-11",
+  "par": "fil Hangar",
+  "pointsOuverts": [
+   "Lieu de la formation initiale (Salon ou Cognac selon l'avion) non tranché par les sources lues.",
+   "Le parcours décrit est simplifié : étapes intermédiaires (écoles d'officiers, Rafale B) non détaillées."
+  ]
+ }
+}

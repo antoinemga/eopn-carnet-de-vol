@@ -789,6 +789,72 @@
    "publie": null,
    "consulte": "2026-12-11",
    "note": "Colonne « Series 300 » du tableau de caractéristiques"
+  },
+  {
+   "id": "hg-aae-eac-alphajet",
+   "titre": "Alphajet : caractéristiques et performances",
+   "editeur": "Armée de l'air, école de chasse, Groupement école 314 (Tours)",
+   "url": "https://www.traditions-air.fr/texte/documents_pdf/CP_Alphajet_EAC.pdf",
+   "type": "primaire",
+   "publie": null,
+   "consulte": "2026-12-11",
+   "note": "Document ancien non daté, copie hébergée par traditions-air.fr ; liste d'unités dépassée"
+  },
+  {
+   "id": "hg-minarm-eac-cognac-2020",
+   "titre": "Dernier macaronnage de l'École de l'aviation de chasse à Tours (communiqué)",
+   "editeur": "Ministère des Armées",
+   "url": "https://archives.defense.gouv.fr/content/download/589174/9999650/Dernier_macaronnage_ecole_aviation_chasse_ba705_Tours.pdf",
+   "type": "primaire",
+   "publie": "2020-07-02",
+   "consulte": "2026-12-11"
+  },
+  {
+   "id": "hg-aae-zcard-2021",
+   "titre": "L'armée de l'Air et de l'Espace en chiffres (édition 2020-2021)",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace",
+   "url": "https://archives.defense.gouv.fr/content/download/606090/10184494/Z-card-2021_AAE.pdf",
+   "type": "primaire",
+   "publie": null,
+   "consulte": "2026-12-11",
+   "note": "Tableau de flotte illisible à la lecture automatique : seules les unités sont reprises"
+  },
+  {
+   "id": "hg-pilatus-pc21-brochure",
+   "titre": "PC-21 (brochure, réf. STA1216E)",
+   "editeur": "Pilatus Aircraft",
+   "url": "https://www.pilatus-aircraft.com/data/document/Pilatus-Aircraft-Ltd-PC-21-Brochure.pdf",
+   "type": "primaire",
+   "publie": null,
+   "consulte": "2026-12-11"
+  },
+  {
+   "id": "hg-pilatus-pc21-2021",
+   "titre": "The French Air Force buys another nine PC-21",
+   "editeur": "Pilatus Aircraft",
+   "url": "https://pilatus-aircraft.com/en/news/the-french-air-force-buys-another-nine-pc-21",
+   "type": "primaire",
+   "publie": "2021-07-16",
+   "consulte": "2026-12-11"
+  },
+  {
+   "id": "hg-extra-330sc",
+   "titre": "EXTRA 330SC",
+   "editeur": "Extra Aircraft",
+   "url": "https://extraaircraft.com/330sc",
+   "type": "primaire",
+   "publie": null,
+   "consulte": "2026-12-11"
+  },
+  {
+   "id": "hg-wiki-xingu-en",
+   "titre": "Embraer EMB 121 Xingu",
+   "editeur": "Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Embraer_EMB_121_Xingu",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-11",
+   "note": "Caractéristiques de la version à moteurs PT6A-135"
   }
  ]
 }

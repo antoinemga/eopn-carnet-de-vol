@@ -1,0 +1,306 @@
+{
+ "contenu": "eopn-contenu/1",
+ "id": "extra-330",
+ "nom": "Extra 330SC",
+ "nomCourt": "Extra 330",
+ "famille": "formation",
+ "constructeur": "Extra Aircraft",
+ "pays": "Allemagne",
+ "enService": true,
+ "service": {
+  "depuis": {
+   "valeur": null,
+   "precision": "exacte",
+   "statut": "incertain",
+   "sources": [],
+   "note": "Date d'entrée en service à l'équipe de voltige non trouvée dans les sources consultées."
+  },
+  "effectif": {
+   "valeur": 3,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-chiffres-cles-2026"
+   ],
+   "unite": "unités",
+   "date": "2025-12-31",
+   "note": "« Extra 300/330 » comptés ensemble."
+  },
+  "unites": [
+   "evaae"
+  ],
+  "remarques": "Équipe de voltige de l'armée de l'Air et de l'Espace, Salon-de-Provence."
+ },
+ "resume": "Un monoplace de voltige allemand, léger et très solide : il encaisse ± 10 g. L'équipe de voltige de l'armée de l'Air et de l'Espace l'utilise en compétition et en meeting. 3 Extra fin 2025.",
+ "roles": [
+  "Voltige de compétition",
+  "Présentation en vol"
+ ],
+ "specs": {
+  "envergure": {
+   "valeur": 7.5,
+   "precision": "exacte",
+   "statut": "constructeur",
+   "sources": [
+    "hg-extra-330sc"
+   ],
+   "unite": "m",
+   "libelle": "Envergure"
+  },
+  "longueur": {
+   "valeur": 6.7,
+   "precision": "exacte",
+   "statut": "constructeur",
+   "sources": [
+    "hg-extra-330sc"
+   ],
+   "unite": "m",
+   "libelle": "Longueur"
+  },
+  "hauteur": {
+   "valeur": 2.6,
+   "precision": "exacte",
+   "statut": "constructeur",
+   "sources": [
+    "hg-extra-330sc"
+   ],
+   "unite": "m",
+   "libelle": "Hauteur"
+  },
+  "masseVide": {
+   "valeur": 585,
+   "precision": "exacte",
+   "statut": "constructeur",
+   "sources": [
+    "hg-extra-330sc"
+   ],
+   "unite": "kg",
+   "libelle": "Masse à vide"
+  },
+  "masseMax": {
+   "valeur": 780,
+   "precision": "exacte",
+   "statut": "constructeur",
+   "sources": [
+    "hg-extra-330sc"
+   ],
+   "unite": "kg",
+   "note": "870 kg en catégorie normale.",
+   "libelle": "Masse maximale en voltige"
+  },
+  "moteurs": {
+   "valeur": 1,
+   "precision": "exacte",
+   "statut": "constructeur",
+   "sources": [
+    "hg-extra-330sc"
+   ],
+   "unite": "unités",
+   "note": "Moteur à pistons Lycoming AEIO-580-B1A, hélice tripale.",
+   "libelle": "Nombre de moteurs"
+  },
+  "puissanceUnitaire": {
+   "valeur": "315 ch",
+   "precision": "exacte",
+   "statut": "constructeur",
+   "sources": [
+    "hg-extra-330sc"
+   ],
+   "libelle": "Puissance"
+  },
+  "vne": {
+   "valeur": 220,
+   "precision": "exacte",
+   "statut": "constructeur",
+   "sources": [
+    "hg-extra-330sc"
+   ],
+   "unite": "kt",
+   "libelle": "Vitesse à ne jamais dépasser"
+  },
+  "carburant": {
+   "valeur": 224,
+   "precision": "exacte",
+   "statut": "constructeur",
+   "sources": [
+    "hg-extra-330sc"
+   ],
+   "unite": "L",
+   "libelle": "Carburant"
+  },
+  "facteurCharge": {
+   "valeur": "± 10 g",
+   "precision": "exacte",
+   "statut": "constructeur",
+   "sources": [
+    "hg-extra-330sc"
+   ],
+   "libelle": "Facteur de charge en voltige"
+  },
+  "equipage": {
+   "valeur": 1,
+   "precision": "exacte",
+   "statut": "constructeur",
+   "sources": [
+    "hg-extra-330sc"
+   ],
+   "unite": "personnes",
+   "libelle": "Équipage"
+  }
+ },
+ "sections": [
+  {
+   "titre": "Fait pour la voltige",
+   "blocs": [
+    {
+     "texte": "Monoplace à aile basse, aile en carbone et fuselage en tubes d'acier, l'Extra 330SC est certifié à ± 10 g en voltige. Son moteur à pistons Lycoming de 315 ch entraîne une hélice tripale.",
+     "termes": [
+      "facteur-de-charge"
+     ],
+     "sources": [
+      "hg-extra-330sc"
+     ]
+    },
+    {
+     "texte": "Il a un [[train-classique|train classique]] : deux roues à l'avant, une roulette sous la queue. Au sol, l'avion est cabré.",
+     "termes": [
+      "train-classique"
+     ],
+     "sources": [
+      "hg-extra-330sc"
+     ]
+    },
+    {
+     "texte": "Vitesse à ne jamais dépasser (VNE) : 220 kt. C'est une limite que le pilote ne doit jamais franchir.",
+     "termes": [],
+     "sources": [
+      "hg-extra-330sc"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "L'équipe de voltige",
+   "blocs": [
+    {
+     "texte": "Fin 2025, l'armée de l'Air et de l'Espace comptait 3 Extra 300/330 (Chiffres clés de la Défense 2026), à l'équipe de voltige de Salon-de-Provence.",
+     "termes": [],
+     "sources": [
+      "hg-chiffres-cles-2026"
+     ]
+    }
+   ]
+  }
+ ],
+ "differences": [
+  {
+   "avec": "alphajet",
+   "sujet": "Voltige solo ou patrouille",
+   "ici": "Monoplace à hélice, ± 10 g, voltige individuelle.",
+   "laBas": "Biréacteur, vol en formation à la Patrouille de France.",
+   "pourquoi": "Les deux équipes de Salon se présentent en meeting, avec des programmes très différents.",
+   "sources": [
+    "hg-extra-330sc",
+    "hg-aae-eac-alphajet"
+   ]
+  }
+ ],
+ "reperes": [
+  {
+   "id": "helice",
+   "nom": "Hélice tripale",
+   "x": 0.96,
+   "y": 0.45,
+   "court": "Lycoming, 315 ch.",
+   "explication": "Hélice à trois pales, entraînée par un moteur à pistons Lycoming AEIO-580 de 315 ch.",
+   "termes": [],
+   "sources": [
+    "hg-extra-330sc"
+   ]
+  },
+  {
+   "id": "cockpit",
+   "nom": "Cockpit monoplace",
+   "x": 0.48,
+   "y": 0.42,
+   "court": "1 pilote.",
+   "explication": "Un seul pilote, sous une verrière.",
+   "termes": [],
+   "sources": [
+    "hg-extra-330sc"
+   ]
+  },
+  {
+   "id": "aile",
+   "nom": "Aile en carbone",
+   "x": 0.75,
+   "y": 0.58,
+   "court": "7,50 m d’envergure.",
+   "explication": "Aile basse en carbone de 7,50 m d'envergure.",
+   "termes": [],
+   "sources": [
+    "hg-extra-330sc"
+   ]
+  },
+  {
+   "id": "train",
+   "nom": "Train principal fixe",
+   "x": 0.78,
+   "y": 0.86,
+   "court": "Ne rentre pas.",
+   "explication": "Deux roues principales fixes, carénées.",
+   "termes": [
+    "train-classique"
+   ],
+   "sources": [
+    "hg-extra-330sc"
+   ]
+  },
+  {
+   "id": "roulette",
+   "nom": "Roulette de queue",
+   "x": 0.06,
+   "y": 0.94,
+   "court": "Train classique.",
+   "explication": "Petite roue sous la queue : c'est un [[train-classique|train classique]].",
+   "termes": [
+    "train-classique"
+   ],
+   "sources": [
+    "hg-extra-330sc"
+   ]
+  },
+  {
+   "id": "derive",
+   "nom": "Dérive",
+   "x": 0.08,
+   "y": 0.45,
+   "court": "Grande gouverne de direction.",
+   "explication": "Dérive et gouverne de direction, commandée au palonnier.",
+   "termes": [],
+   "sources": [
+    "hg-extra-330sc"
+   ]
+  }
+ ],
+ "anecdotes": [],
+ "photo": {
+  "fichier": "assets/appareils/extra-330.webp",
+  "alt": "Extra 330SC bleu, blanc et rouge de l'équipe de voltige au sol, vu de profil, nez à droite, détouré.",
+  "legende": "Extra 330SC F-TGCJ (n° 05) de l'équipe de voltige, La Ferté-Alais, 17 mai 2013. Détourage pour l'appli.",
+  "auteur": "Aldo Bidini",
+  "licence": "GFDL 1.2",
+  "url": "https://commons.wikimedia.org/wiki/File:Extra_330SC,_France_-_Air_Force_JP7619835.jpg",
+  "largeur": 1223,
+  "hauteur": 464
+ },
+ "photos": [],
+ "verifie": {
+  "date": "2026-12-11",
+  "par": "fil Hangar",
+  "pointsOuverts": [
+   "Caractéristiques du constructeur pour la version 330SC ; les versions exactes en service ne sont pas publiées (« Extra 300/330 »).",
+   "Repères placés à la main : à contrôler visuellement."
+  ]
+ }
+}
