@@ -369,8 +369,8 @@
   {
    "id": "nez",
    "nom": "Nez et radar",
-   "x": 0.96,
-   "y": 0.2,
+   "x": 0.9,
+   "y": 0.63,
    "court": "Radar de navigation et d’attaque.",
    "explication": "Le nez abrite le radar qui sert notamment au [[suivi-de-terrain|suivi de terrain]] à très basse altitude.",
    "termes": [
@@ -378,13 +378,21 @@
    ],
    "sources": [
     "hg-aae-mirage-2000d"
-   ]
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.78,
+    "y": 0.48,
+    "l": 0.22,
+    "h": 0.3
+   },
+   "famille": "capteurs"
   },
   {
    "id": "perche",
    "nom": "Perche de ravitaillement",
    "x": 0.87,
-   "y": 0.06,
+   "y": 0.52,
    "court": "Pour faire le plein en vol.",
    "explication": "Perche fixe devant le pare-brise : le 2000D est ravitaillable en vol, par exemple par l'A330 Phénix.",
    "termes": [
@@ -393,13 +401,21 @@
    "sources": [
     "hg-aae-mirage-2000d",
     "hg-aae-guepe-2026"
-   ]
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.8,
+    "y": 0.42,
+    "l": 0.14,
+    "h": 0.18
+   },
+   "famille": "ravitaillement"
   },
   {
    "id": "verriere",
    "nom": "Verrière biplace",
-   "x": 0.66,
-   "y": 0.12,
+   "x": 0.69,
+   "y": 0.46,
    "court": "Pilote devant, NOSA derrière.",
    "explication": "Deux places en tandem : le [[nosa|navigateur officier systèmes d'armes]] gère nacelle, navigation et armement.",
    "termes": [
@@ -407,13 +423,21 @@
    ],
    "sources": [
     "hg-aae-mirage-2000d"
-   ]
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.56,
+    "y": 0.36,
+    "l": 0.26,
+    "h": 0.22
+   },
+   "famille": "cabine"
   },
   {
    "id": "souris",
    "nom": "Entrée d'air à souris fixe",
-   "x": 0.645,
-   "y": 0.38,
+   "x": 0.705,
+   "y": 0.63,
    "court": "Souris fixe : Mach 1,4 maximum.",
    "explication": "Dans chaque [[entree-d-air|entrée d'air]], un demi-cône, la [[souris]]. Sur le 2000D elle est **fixe** : elle ne peut pas suivre les [[onde-de-choc|ondes de choc]] à haute vitesse, d'où Mach 1,4 au lieu de Mach 2,2 pour le 2000-5F.",
    "termes": [
@@ -425,25 +449,21 @@
     "hg-aviatechno-m2000",
     "hg-wiki-souris",
     "hg-aae-mirage-2000d"
-   ]
-  },
-  {
-   "id": "code",
-   "nom": "Code 133",
-   "x": 0.76,
-   "y": 0.33,
-   "court": "BA 133 Nancy-Ochey.",
-   "explication": "Le code peint commence par le numéro de la base : 133 pour Nancy-Ochey, où vole la 3e escadre de chasse.",
-   "termes": [],
-   "sources": [
-    "hg-aae-mirage-2000d"
-   ]
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.62,
+    "y": 0.5,
+    "l": 0.16,
+    "h": 0.26
+   },
+   "famille": "motorisation"
   },
   {
    "id": "aile",
    "nom": "Aile delta",
    "x": 0.4,
-   "y": 0.52,
+   "y": 0.7,
    "court": "Delta pur, sans canard.",
    "explication": "Toute la famille Mirage 2000 a une [[aile-delta|aile delta]] sans plan canard : c'est ce qui la distingue du Rafale au premier coup d'œil.",
    "termes": [
@@ -451,13 +471,20 @@
    ],
    "sources": [
     "hg-aviatechno-m2000"
-   ]
+   ],
+   "cadre": {
+    "x": 0.16,
+    "y": 0.6,
+    "l": 0.54,
+    "h": 0.16
+   },
+   "famille": "voilure"
   },
   {
    "id": "emport",
    "nom": "Charges sous le fuselage",
-   "x": 0.45,
-   "y": 0.82,
+   "x": 0.5,
+   "y": 0.78,
    "court": "Bombes guidées, SCALP, nacelles.",
    "explication": "Sous le fuselage et les ailes : [[bombe-guidee|bombes guidées]], [[scalp|SCALP]], nacelles de désignation et réservoirs.",
    "termes": [
@@ -466,25 +493,40 @@
    ],
    "sources": [
     "hg-aae-mirage-2000d"
-   ]
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.22,
+    "y": 0.7,
+    "l": 0.52,
+    "h": 0.16
+   },
+   "famille": "emports"
   },
   {
    "id": "derive",
    "nom": "Dérive",
-   "x": 0.1,
-   "y": 0.15,
+   "x": 0.2,
+   "y": 0.3,
    "court": "Dérive unique.",
    "explication": "Une grande dérive et pas de plan horizontal arrière, comme sur tous les Mirage à aile delta.",
    "termes": [],
    "sources": [
     "hg-aviatechno-m2000"
-   ]
+   ],
+   "cadre": {
+    "x": 0.06,
+    "y": 0.02,
+    "l": 0.28,
+    "h": 0.46
+   },
+   "famille": "voilure"
   },
   {
    "id": "tuyere",
    "nom": "Tuyère du M53-P2",
-   "x": 0.05,
-   "y": 0.75,
+   "x": 0.07,
+   "y": 0.6,
    "court": "Un seul réacteur, 9,7 t avec PC.",
    "explication": "Un seul réacteur M53-P2, 9,7 t de poussée avec [[postcombustion]].",
    "termes": [
@@ -492,7 +534,15 @@
    ],
    "sources": [
     "hg-aae-mirage-2000d"
-   ]
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.03,
+    "y": 0.46,
+    "l": 0.14,
+    "h": 0.26
+   },
+   "famille": "motorisation"
   }
  ],
  "anecdotes": [
@@ -505,14 +555,14 @@
   }
  ],
  "photo": {
-  "fichier": "assets/appareils/mirage-2000d.webp",
-  "alt": "Mirage 2000D de la 3e escadre au décollage, vu de profil, nez à droite, détouré.",
-  "legende": "Mirage 2000D 133-XZ au décollage, Salon-de-Provence, mai 2013. Détourage et étalonnage pour l'appli.",
-  "auteur": "Laurent Errera",
+  "fichier": "assets/vues/mirage-2000d/profil.webp",
+  "alt": "Mirage 2000D vert et gris au roulage, vu exactement de profil, nez à droite : deux membres d'équipage sous la verrière, perche de ravitaillement, réservoir et charges sous le fuselage.",
+  "legende": "Mirage 2000D n° 683 (code 3-IV) au roulage, 20 mai 2016. Recadré.",
+  "auteur": "Alan Wilson",
   "licence": "CC BY-SA 2.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Dassault_Mirage_2000D_Arm%C3%A9e_de_lAir_(FAF)_685_133-XZ_-_MSN_559_(9686851929).jpg",
-  "largeur": 1179,
-  "hauteur": 354
+  "url": "https://commons.wikimedia.org/wiki/File:Dassault_Mirage_2000D_%E2%80%98683_-_3-IV%E2%80%99_(31657111401).jpg",
+  "largeur": 2400,
+  "hauteur": 912
  },
  "photos": [],
  "verifie": {
@@ -522,7 +572,724 @@
    "Souris fixes du 2000D : sources secondaires seulement (Aviatechno, Wikipédia) ; chercher une source Dassault ou AAE.",
    "Photo de 2013 (avant RMV) : chercher une photo libre d'un 2000D RMV avec nacelle canon.",
    "Points d'emport du 2000D : non publiés par la page officielle.",
-   "Repères placés à la main : à contrôler visuellement."
+   "Photos « vol » et « dessous » : identification des charges d'après la légende de l'auteur, pas d'une source officielle. Photo « vol » : 1 920 px de large, l'original n'a pas pu être téléchargé."
   ]
- }
+ },
+ "vues": [
+  {
+   "id": "profil",
+   "type": "profil",
+   "titre": "Profil",
+   "image": {
+    "fichier": "assets/vues/mirage-2000d/profil.webp",
+    "alt": "Mirage 2000D vert et gris au roulage, vu exactement de profil, nez à droite : deux membres d'équipage sous la verrière, perche de ravitaillement, réservoir et charges sous le fuselage.",
+    "legende": "Mirage 2000D n° 683 (code 3-IV) au roulage, 20 mai 2016. Recadré.",
+    "auteur": "Alan Wilson",
+    "licence": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Dassault_Mirage_2000D_%E2%80%98683_-_3-IV%E2%80%99_(31657111401).jpg",
+    "largeur": 2400,
+    "hauteur": 912
+   },
+   "detoure": false,
+   "reperes": [
+    {
+     "id": "nez",
+     "nom": "Nez et radar",
+     "x": 0.9,
+     "y": 0.63,
+     "court": "Radar de navigation et d’attaque.",
+     "explication": "Le nez abrite le radar qui sert notamment au [[suivi-de-terrain|suivi de terrain]] à très basse altitude.",
+     "termes": [
+      "suivi-de-terrain"
+     ],
+     "sources": [
+      "hg-aae-mirage-2000d"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.78,
+      "y": 0.48,
+      "l": 0.22,
+      "h": 0.3
+     },
+     "famille": "capteurs"
+    },
+    {
+     "id": "perche",
+     "nom": "Perche de ravitaillement",
+     "x": 0.87,
+     "y": 0.52,
+     "court": "Pour faire le plein en vol.",
+     "explication": "Perche fixe devant le pare-brise : le 2000D est ravitaillable en vol, par exemple par l'A330 Phénix.",
+     "termes": [
+      "ravitaillement-en-vol"
+     ],
+     "sources": [
+      "hg-aae-mirage-2000d",
+      "hg-aae-guepe-2026"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.8,
+      "y": 0.42,
+      "l": 0.14,
+      "h": 0.18
+     },
+     "famille": "ravitaillement"
+    },
+    {
+     "id": "verriere",
+     "nom": "Verrière biplace",
+     "x": 0.69,
+     "y": 0.46,
+     "court": "Pilote devant, NOSA derrière.",
+     "explication": "Deux places en tandem : le [[nosa|navigateur officier systèmes d'armes]] gère nacelle, navigation et armement.",
+     "termes": [
+      "nosa"
+     ],
+     "sources": [
+      "hg-aae-mirage-2000d"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.56,
+      "y": 0.36,
+      "l": 0.26,
+      "h": 0.22
+     },
+     "famille": "cabine"
+    },
+    {
+     "id": "souris",
+     "nom": "Entrée d'air à souris fixe",
+     "x": 0.705,
+     "y": 0.63,
+     "court": "Souris fixe : Mach 1,4 maximum.",
+     "explication": "Dans chaque [[entree-d-air|entrée d'air]], un demi-cône, la [[souris]]. Sur le 2000D elle est **fixe** : elle ne peut pas suivre les [[onde-de-choc|ondes de choc]] à haute vitesse, d'où Mach 1,4 au lieu de Mach 2,2 pour le 2000-5F.",
+     "termes": [
+      "souris",
+      "onde-de-choc",
+      "entree-d-air"
+     ],
+     "sources": [
+      "hg-aviatechno-m2000",
+      "hg-wiki-souris",
+      "hg-aae-mirage-2000d"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.62,
+      "y": 0.5,
+      "l": 0.16,
+      "h": 0.26
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "aile",
+     "nom": "Aile delta",
+     "x": 0.4,
+     "y": 0.7,
+     "court": "Delta pur, sans canard.",
+     "explication": "Toute la famille Mirage 2000 a une [[aile-delta|aile delta]] sans plan canard : c'est ce qui la distingue du Rafale au premier coup d'œil.",
+     "termes": [
+      "aile-delta"
+     ],
+     "sources": [
+      "hg-aviatechno-m2000"
+     ],
+     "cadre": {
+      "x": 0.16,
+      "y": 0.6,
+      "l": 0.54,
+      "h": 0.16
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "emport",
+     "nom": "Charges sous le fuselage",
+     "x": 0.5,
+     "y": 0.78,
+     "court": "Bombes guidées, SCALP, nacelles.",
+     "explication": "Sous le fuselage et les ailes : [[bombe-guidee|bombes guidées]], [[scalp|SCALP]], nacelles de désignation et réservoirs.",
+     "termes": [
+      "bombe-guidee",
+      "scalp"
+     ],
+     "sources": [
+      "hg-aae-mirage-2000d"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.22,
+      "y": 0.7,
+      "l": 0.52,
+      "h": 0.16
+     },
+     "famille": "emports"
+    },
+    {
+     "id": "derive",
+     "nom": "Dérive",
+     "x": 0.2,
+     "y": 0.3,
+     "court": "Dérive unique.",
+     "explication": "Une grande dérive et pas de plan horizontal arrière, comme sur tous les Mirage à aile delta.",
+     "termes": [],
+     "sources": [
+      "hg-aviatechno-m2000"
+     ],
+     "cadre": {
+      "x": 0.06,
+      "y": 0.02,
+      "l": 0.28,
+      "h": 0.46
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "tuyere",
+     "nom": "Tuyère du M53-P2",
+     "x": 0.07,
+     "y": 0.6,
+     "court": "Un seul réacteur, 9,7 t avec PC.",
+     "explication": "Un seul réacteur M53-P2, 9,7 t de poussée avec [[postcombustion]].",
+     "termes": [
+      "postcombustion"
+     ],
+     "sources": [
+      "hg-aae-mirage-2000d"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.03,
+      "y": 0.46,
+      "l": 0.14,
+      "h": 0.26
+     },
+     "famille": "motorisation"
+    }
+   ]
+  },
+  {
+   "id": "face",
+   "type": "avant",
+   "titre": "De face",
+   "image": {
+    "fichier": "assets/vues/mirage-2000d/face.webp",
+    "alt": "Mirage 2000D vu exactement de face en sortie d'abri : perche de ravitaillement, deux entrées d'air avec leur demi-cône, radôme, réservoirs sous les ailes.",
+    "legende": "Mirage 2000D de l'escadron 1/3 Navarre sortant de son abri à Kandahar (Afghanistan), 11 novembre 2010.",
+    "auteur": "Tech. Sgt. Chad Chisholm, US Air Force",
+    "licence": "Domaine public (US Air Force)",
+    "url": "https://commons.wikimedia.org/wiki/File:US,_French_exchange_pilots_DVIDS339521.jpg",
+    "largeur": 2400,
+    "hauteur": 1597
+   },
+   "detoure": false,
+   "reperes": [
+    {
+     "id": "souris",
+     "nom": "Entrée d'air à souris fixe",
+     "x": 0.425,
+     "y": 0.51,
+     "court": "Souris fixe : Mach 1,4 maximum.",
+     "explication": "Dans chaque [[entree-d-air|entrée d'air]], un demi-cône, la [[souris]]. Sur le 2000D elle est **fixe** : elle ne peut pas suivre les [[onde-de-choc|ondes de choc]] à haute vitesse, d'où Mach 1,4 au lieu de Mach 2,2 pour le 2000-5F.",
+     "termes": [
+      "souris",
+      "onde-de-choc",
+      "entree-d-air"
+     ],
+     "sources": [
+      "hg-aviatechno-m2000",
+      "hg-wiki-souris",
+      "hg-aae-mirage-2000d"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.37,
+      "y": 0.42,
+      "l": 0.12,
+      "h": 0.18
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "perche",
+     "nom": "Perche de ravitaillement",
+     "x": 0.44,
+     "y": 0.4,
+     "court": "Pour faire le plein en vol.",
+     "explication": "Perche fixe devant le pare-brise : le 2000D est ravitaillable en vol, par exemple par l'A330 Phénix.",
+     "termes": [
+      "ravitaillement-en-vol"
+     ],
+     "sources": [
+      "hg-aae-mirage-2000d",
+      "hg-aae-guepe-2026"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.4,
+      "y": 0.33,
+      "l": 0.1,
+      "h": 0.15
+     },
+     "famille": "ravitaillement"
+    },
+    {
+     "id": "nez",
+     "nom": "Nez et radar",
+     "x": 0.5,
+     "y": 0.55,
+     "court": "Radar de navigation et d’attaque.",
+     "explication": "Le nez abrite le radar qui sert notamment au [[suivi-de-terrain|suivi de terrain]] à très basse altitude.",
+     "termes": [
+      "suivi-de-terrain"
+     ],
+     "sources": [
+      "hg-aae-mirage-2000d"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.44,
+      "y": 0.44,
+      "l": 0.12,
+      "h": 0.2
+     },
+     "famille": "capteurs"
+    },
+    {
+     "id": "verriere",
+     "nom": "Verrière biplace",
+     "x": 0.5,
+     "y": 0.37,
+     "court": "Pilote devant, NOSA derrière.",
+     "explication": "Deux places en tandem : le [[nosa|navigateur officier systèmes d'armes]] gère nacelle, navigation et armement.",
+     "termes": [
+      "nosa"
+     ],
+     "sources": [
+      "hg-aae-mirage-2000d"
+     ],
+     "cadre": {
+      "x": 0.45,
+      "y": 0.3,
+      "l": 0.11,
+      "h": 0.14
+     },
+     "famille": "cabine"
+    },
+    {
+     "id": "aile",
+     "nom": "Aile delta",
+     "x": 0.25,
+     "y": 0.6,
+     "court": "Delta pur, sans canard.",
+     "explication": "Toute la famille Mirage 2000 a une [[aile-delta|aile delta]] sans plan canard : c'est ce qui la distingue du Rafale au premier coup d'œil.",
+     "termes": [
+      "aile-delta"
+     ],
+     "sources": [
+      "hg-aviatechno-m2000"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.05,
+      "y": 0.56,
+      "l": 0.4,
+      "h": 0.1
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "reservoir",
+     "nom": "Réservoirs sous les ailes",
+     "x": 0.23,
+     "y": 0.7,
+     "court": "Du carburant en plus.",
+     "explication": "Deux réservoirs accrochés sous les ailes : ils allongent le rayon d'action. La capacité officielle donnée pour le 2000D est de 6,2 t de carburant, sans distinction entre interne et externe.",
+     "termes": [
+      "point-d-emport"
+     ],
+     "sources": [
+      "hg-aae-mirage-2000d"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.16,
+      "y": 0.6,
+      "l": 0.16,
+      "h": 0.18
+     },
+     "famille": "emports"
+    }
+   ],
+   "repere": "souris"
+  },
+  {
+   "id": "dessous",
+   "type": "vol",
+   "titre": "Vu de dessous : les charges",
+   "image": {
+    "fichier": "assets/vues/mirage-2000d/dessous.webp",
+    "alt": "Mirage 2000D vu exactement par-dessous en vol : aile delta, trois bombes, une nacelle de désignation laser et deux grands réservoirs sous les ailes.",
+    "legende": "Configuration d'emport d'un Mirage 2000D : trois bombes Mk 82 Airburst, une nacelle de désignation laser PDL-CTS et des réservoirs sous voilure (légende de l'auteur), 2 mai 2013.",
+    "auteur": "Bobdenard57",
+    "licence": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:M2000D_avec_3_Mk_82_Airburst.JPG",
+    "largeur": 2400,
+    "hauteur": 1800
+   },
+   "detoure": false,
+   "reperes": [
+    {
+     "id": "aile",
+     "nom": "Aile delta",
+     "x": 0.3,
+     "y": 0.4,
+     "court": "Delta pur, sans canard.",
+     "explication": "Toute la famille Mirage 2000 a une [[aile-delta|aile delta]] sans plan canard : c'est ce qui la distingue du Rafale au premier coup d'œil.",
+     "termes": [
+      "aile-delta"
+     ],
+     "sources": [
+      "hg-aviatechno-m2000"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.16,
+      "y": 0.3,
+      "l": 0.36,
+      "h": 0.3
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "bombes",
+     "nom": "Bombes",
+     "x": 0.435,
+     "y": 0.47,
+     "court": "Trois bombes Mk 82 sur cette photo.",
+     "explication": "Selon la légende de la photo, trois bombes Mk 82 « Airburst » (réglées pour exploser au-dessus du sol). Le 2000D emporte aussi des [[bombe-guidee|bombes guidées]] et le missile [[scalp|SCALP]].",
+     "termes": [
+      "bombe-guidee",
+      "scalp"
+     ],
+     "sources": [
+      "hg-aae-mirage-2000d"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.38,
+      "y": 0.36,
+      "l": 0.24,
+      "h": 0.42
+     },
+     "famille": "emports"
+    },
+    {
+     "id": "nacelle",
+     "nom": "Nacelle de désignation laser",
+     "x": 0.548,
+     "y": 0.74,
+     "court": "Voir et éclairer la cible.",
+     "explication": "Une [[nacelle-designation|nacelle de désignation]] (PDL-CTS selon la légende de la photo) : le navigateur y voit la cible de jour comme de nuit et l'éclaire au laser pour guider une bombe.",
+     "termes": [
+      "nacelle-designation",
+      "nosa"
+     ],
+     "sources": [
+      "hg-aae-mirage-2000d"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.5,
+      "y": 0.64,
+      "l": 0.1,
+      "h": 0.2
+     },
+     "famille": "capteurs"
+    },
+    {
+     "id": "reservoir",
+     "nom": "Réservoirs sous les ailes",
+     "x": 0.35,
+     "y": 0.62,
+     "court": "Du carburant en plus.",
+     "explication": "Deux grands réservoirs sous les ailes allongent le rayon d'action.",
+     "termes": [
+      "point-d-emport"
+     ],
+     "sources": [
+      "hg-aae-mirage-2000d"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.3,
+      "y": 0.42,
+      "l": 0.1,
+      "h": 0.36
+     },
+     "famille": "emports"
+    },
+    {
+     "id": "tuyere",
+     "nom": "Tuyère du M53-P2",
+     "x": 0.5,
+     "y": 0.13,
+     "court": "Un seul réacteur, 9,7 t avec PC.",
+     "explication": "Un seul réacteur M53-P2, 9,7 t de poussée avec [[postcombustion]].",
+     "termes": [
+      "postcombustion"
+     ],
+     "sources": [
+      "hg-aae-mirage-2000d"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.44,
+      "y": 0.06,
+      "l": 0.12,
+      "h": 0.16
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "nez",
+     "nom": "Nez et radar",
+     "x": 0.5,
+     "y": 0.86,
+     "court": "Radar de navigation et d’attaque.",
+     "explication": "Le nez abrite le radar qui sert notamment au [[suivi-de-terrain|suivi de terrain]] à très basse altitude.",
+     "termes": [
+      "suivi-de-terrain"
+     ],
+     "sources": [
+      "hg-aae-mirage-2000d"
+     ],
+     "cadre": {
+      "x": 0.45,
+      "y": 0.76,
+      "l": 0.1,
+      "h": 0.16
+     },
+     "famille": "capteurs"
+    }
+   ]
+  },
+  {
+   "id": "ravitaillement",
+   "type": "vol",
+   "titre": "Ravitaillement en vol",
+   "image": {
+    "fichier": "assets/vues/mirage-2000d/ravitaillement.webp",
+    "alt": "Mirage 2000D vu d'en haut depuis un ravitailleur, perche engagée dans le panier fixé au bout de la perche rigide du KC-135, au-dessus d'un désert.",
+    "legende": "Mirage 2000D ravitaillé par un KC-135 de l'US Air Force au-dessus de l'Irak, 8 avril 2016.",
+    "auteur": "Staff Sgt. Corey Hook, US Air Force",
+    "licence": "Domaine public (US Air Force)",
+    "url": "https://commons.wikimedia.org/wiki/File:French_Mirage_2000D_Refueling_(25786379793).jpg",
+    "largeur": 2400,
+    "hauteur": 1597
+   },
+   "detoure": false,
+   "reperes": [
+    {
+     "id": "perche",
+     "nom": "Perche dans le panier",
+     "x": 0.57,
+     "y": 0.68,
+     "court": "Le carburant passe.",
+     "explication": "La [[ravitaillement-en-vol|perche]] fixe du Mirage est plantée dans le panier du ravitailleur : le carburant passe. Ici le ravitailleur est un KC-135 américain.",
+     "termes": [
+      "ravitaillement-en-vol",
+      "tuyau-panier"
+     ],
+     "sources": [
+      "hg-aae-mirage-2000d"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.5,
+      "y": 0.6,
+      "l": 0.14,
+      "h": 0.16
+     },
+     "famille": "ravitaillement"
+    },
+    {
+     "id": "verriere",
+     "nom": "Verrière biplace",
+     "x": 0.62,
+     "y": 0.5,
+     "court": "Pilote devant, NOSA derrière.",
+     "explication": "Deux places en tandem : le [[nosa|navigateur officier systèmes d'armes]] gère nacelle, navigation et armement.",
+     "termes": [
+      "nosa"
+     ],
+     "sources": [
+      "hg-aae-mirage-2000d"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.56,
+      "y": 0.4,
+      "l": 0.12,
+      "h": 0.22
+     },
+     "famille": "cabine"
+    },
+    {
+     "id": "reservoir",
+     "nom": "Réservoir sous l’aile",
+     "x": 0.79,
+     "y": 0.69,
+     "court": "Du carburant en plus.",
+     "explication": "Un réservoir sous l'aile allonge le rayon d'action.",
+     "termes": [
+      "point-d-emport"
+     ],
+     "sources": [
+      "hg-aae-mirage-2000d"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.74,
+      "y": 0.56,
+      "l": 0.1,
+      "h": 0.22
+     },
+     "famille": "emports"
+    },
+    {
+     "id": "aile",
+     "nom": "Aile delta",
+     "x": 0.8,
+     "y": 0.46,
+     "court": "Delta pur, sans canard.",
+     "explication": "Toute la famille Mirage 2000 a une [[aile-delta|aile delta]] sans plan canard : c'est ce qui la distingue du Rafale au premier coup d'œil.",
+     "termes": [
+      "aile-delta"
+     ],
+     "sources": [
+      "hg-aviatechno-m2000"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.64,
+      "y": 0.4,
+      "l": 0.28,
+      "h": 0.16
+     },
+     "famille": "voilure"
+    }
+   ],
+   "repere": "perche"
+  },
+  {
+   "id": "vol",
+   "type": "vol",
+   "titre": "En vol",
+   "image": {
+    "fichier": "assets/vues/mirage-2000d/vol.webp",
+    "alt": "Mirage 2000D vert et gris en montée, vu de trois quarts dessous, deux membres d'équipage visibles, réservoir sous l'aile.",
+    "legende": "Mirage 2000D n° 675 (code 3-JI) en vol, 2016.",
+    "auteur": "Alan Wilson",
+    "licence": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Dassault_Mirage_2000D_%E2%80%98675_-_3-JI%E2%80%99_(31462260122).jpg",
+    "largeur": 1920,
+    "hauteur": 1280
+   },
+   "detoure": false,
+   "reperes": [
+    {
+     "id": "perche",
+     "nom": "Perche de ravitaillement",
+     "x": 0.18,
+     "y": 0.13,
+     "court": "Pour faire le plein en vol.",
+     "explication": "Perche fixe devant le pare-brise : le 2000D est ravitaillable en vol, par exemple par l'A330 Phénix.",
+     "termes": [
+      "ravitaillement-en-vol"
+     ],
+     "sources": [
+      "hg-aae-mirage-2000d",
+      "hg-aae-guepe-2026"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.12,
+      "y": 0.06,
+      "l": 0.12,
+      "h": 0.16
+     },
+     "famille": "ravitaillement"
+    },
+    {
+     "id": "verriere",
+     "nom": "Verrière biplace",
+     "x": 0.33,
+     "y": 0.29,
+     "court": "Pilote devant, NOSA derrière.",
+     "explication": "Deux places en tandem : le [[nosa|navigateur officier systèmes d'armes]] gère nacelle, navigation et armement.",
+     "termes": [
+      "nosa"
+     ],
+     "sources": [
+      "hg-aae-mirage-2000d"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.2,
+      "y": 0.18,
+      "l": 0.26,
+      "h": 0.2
+     },
+     "famille": "cabine"
+    },
+    {
+     "id": "tuyere",
+     "nom": "Tuyère du M53-P2",
+     "x": 0.86,
+     "y": 0.82,
+     "court": "Un seul réacteur, 9,7 t avec PC.",
+     "explication": "Un seul réacteur M53-P2, 9,7 t de poussée avec [[postcombustion]].",
+     "termes": [
+      "postcombustion"
+     ],
+     "sources": [
+      "hg-aae-mirage-2000d"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.8,
+      "y": 0.72,
+      "l": 0.12,
+      "h": 0.18
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "derive",
+     "nom": "Dérive",
+     "x": 0.86,
+     "y": 0.6,
+     "court": "Dérive unique.",
+     "explication": "Une grande dérive et pas de plan horizontal arrière, comme sur tous les Mirage à aile delta.",
+     "termes": [],
+     "sources": [
+      "hg-aviatechno-m2000"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.68,
+      "y": 0.5,
+      "l": 0.28,
+      "h": 0.24
+     },
+     "famille": "voilure"
+    }
+   ]
+  }
+ ]
 }
