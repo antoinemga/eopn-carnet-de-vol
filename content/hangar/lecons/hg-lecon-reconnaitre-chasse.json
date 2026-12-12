@@ -31,21 +31,21 @@
   {
    "type": "image",
    "image": {
-    "fichier": "assets/appareils/rafale-b.webp",
-    "alt": "Rafale B de l'armée de l'Air en approche, train sorti, vu de profil, nez à gauche, détouré.",
-    "legende": "Rafale B (code 118) en approche, mai 2012. Détourage et étalonnage pour l'appli.",
-    "auteur": "Aldo Bidini",
-    "licence": "GFDL 1.2",
-    "url": "https://commons.wikimedia.org/wiki/File:Dassault_Rafale_B,_France_-_Air_Force_JP7401141.jpg",
-    "largeur": 937,
-    "hauteur": 316
+    "fichier": "assets/vues/rafale-b/profil.png",
+    "alt": "Plan technique en trait d'un Rafale B biplace vu de profil, nez à gauche : perche, double verrière, plan canard, entrée d'air, dérive, tuyère ; roues dessinées sous l'avion.",
+    "legende": "Plan trois vues « Dassault Rafale 3-view line drawing » : vue de profil extraite et recadrée au plus près. Échelle contrôlée : 15,30 m de long (fiche) et 5,26 m de haut mesurés pour 5,30 m.",
+    "auteur": "Kaboldy",
+    "licence": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Dassault_Rafale_3-view_line_drawing.svg",
+    "largeur": 2733,
+    "hauteur": 939
    },
    "reperes": [
     {
      "id": "canard",
      "nom": "Plan canard",
-     "x": 0.455,
-     "y": 0.255,
+     "x": 0.39,
+     "y": 0.555,
      "court": "Petite aile mobile devant l’aile.",
      "explication": "Les [[plan-canard|canards]] couplés à l'[[aile-delta|aile delta]] rendent le Rafale agile à basse vitesse et forte incidence.",
      "termes": [
@@ -53,13 +53,21 @@
      ],
      "sources": [
       "hg-dassault-rafale-concevoir"
-     ]
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.31,
+      "y": 0.5,
+      "l": 0.16,
+      "h": 0.1
+     },
+     "famille": "voilure"
     },
     {
      "id": "tuyeres",
      "nom": "Deux réacteurs M88",
-     "x": 0.89,
-     "y": 0.66,
+     "x": 0.93,
+     "y": 0.62,
      "court": "2 × 7,5 t avec postcombustion.",
      "explication": "Deux Safran M88, 5 t à sec et 7,5 t avec [[postcombustion]] chacun.",
      "termes": [
@@ -69,13 +77,20 @@
      "sources": [
       "hg-dassault-rafale-concevoir",
       "hg-aae-rafale-f4"
-     ]
+     ],
+     "cadre": {
+      "x": 0.86,
+      "y": 0.5,
+      "l": 0.14,
+      "h": 0.24
+     },
+     "famille": "motorisation"
     },
     {
      "id": "verriere",
      "nom": "Verrière biplace",
-     "x": 0.31,
-     "y": 0.24,
+     "x": 0.32,
+     "y": 0.44,
      "court": "Pilote devant, NOSA derrière.",
      "explication": "Deux places en tandem sous une verrière unique. Le [[viseur-de-casque|viseur de casque]] sert aux deux équipiers.",
      "termes": [
@@ -85,7 +100,15 @@
      "sources": [
       "hg-dassault-rafale-concevoir",
       "hg-dassault-rafale-detecter"
-     ]
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.14,
+      "y": 0.34,
+      "l": 0.3,
+      "h": 0.22
+     },
+     "famille": "cabine"
     }
    ],
    "sources": [

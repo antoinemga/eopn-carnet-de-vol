@@ -360,14 +360,14 @@
    "media": [
     {
      "image": {
-      "fichier": "assets/appareils/rafale-b.webp",
-      "alt": "Rafale B de l'armée de l'Air en approche, train sorti, vu de profil, nez à gauche, détouré.",
-      "legende": "Rafale B (code 118) en approche, mai 2012. Détourage et étalonnage pour l'appli.",
-      "auteur": "Aldo Bidini",
-      "licence": "GFDL 1.2",
-      "url": "https://commons.wikimedia.org/wiki/File:Dassault_Rafale_B,_France_-_Air_Force_JP7401141.jpg",
-      "largeur": 937,
-      "hauteur": 316
+      "fichier": "assets/vues/rafale-b/profil.png",
+      "alt": "Plan technique en trait d'un Rafale B biplace vu de profil, nez à gauche : perche, double verrière, plan canard, entrée d'air, dérive, tuyère ; roues dessinées sous l'avion.",
+      "legende": "Plan trois vues « Dassault Rafale 3-view line drawing » : vue de profil extraite et recadrée au plus près. Échelle contrôlée : 15,30 m de long (fiche) et 5,26 m de haut mesurés pour 5,30 m.",
+      "auteur": "Kaboldy",
+      "licence": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Dassault_Rafale_3-view_line_drawing.svg",
+      "largeur": 2733,
+      "hauteur": 939
      },
      "appareil": "rafale-b"
     }
@@ -386,8 +386,8 @@
    "tempsCible": 8,
    "enonce": "Touche un plan canard.",
    "cible": {
-    "x": 0.455,
-    "y": 0.255,
+    "x": 0.39,
+    "y": 0.555,
     "rayon": 0.06
    },
    "repere": "canard",
@@ -405,14 +405,14 @@
    "media": [
     {
      "image": {
-      "fichier": "assets/appareils/rafale-b.webp",
-      "alt": "Rafale B de l'armée de l'Air en approche, train sorti, vu de profil, nez à gauche, détouré.",
-      "legende": "Rafale B (code 118) en approche, mai 2012. Détourage et étalonnage pour l'appli.",
-      "auteur": "Aldo Bidini",
-      "licence": "GFDL 1.2",
-      "url": "https://commons.wikimedia.org/wiki/File:Dassault_Rafale_B,_France_-_Air_Force_JP7401141.jpg",
-      "largeur": 937,
-      "hauteur": 316
+      "fichier": "assets/vues/rafale-b/profil.png",
+      "alt": "Plan technique en trait d'un Rafale B biplace vu de profil, nez à gauche : perche, double verrière, plan canard, entrée d'air, dérive, tuyère ; roues dessinées sous l'avion.",
+      "legende": "Plan trois vues « Dassault Rafale 3-view line drawing » : vue de profil extraite et recadrée au plus près. Échelle contrôlée : 15,30 m de long (fiche) et 5,26 m de haut mesurés pour 5,30 m.",
+      "auteur": "Kaboldy",
+      "licence": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Dassault_Rafale_3-view_line_drawing.svg",
+      "largeur": 2733,
+      "hauteur": 939
      },
      "appareil": "rafale-b"
     }
@@ -431,8 +431,8 @@
    "tempsCible": 8,
    "enonce": "Touche la perche de ravitaillement en vol.",
    "cible": {
-    "x": 0.12,
-    "y": 0.22,
+    "x": 0.135,
+    "y": 0.46,
     "rayon": 0.06
    },
    "repere": "perche",
