@@ -47,7 +47,7 @@ export function Palonnier({ onPied, position, touches = true }: { onPied: (p: -1
   );
 
   return (
-    <div className="palo">
+    <div className={`palo${position === undefined ? ' sans-pos' : ''}`}>
       {pedale(-1, 'Pied gauche', 'Q')}
       {position !== undefined && (
         <div className="palo-pos" aria-label="Position des palonniers">
