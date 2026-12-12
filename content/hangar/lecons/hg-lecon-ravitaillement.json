@@ -41,20 +41,20 @@
   {
    "type": "image",
    "image": {
-    "fichier": "assets/appareils/a330-mrtt-phenix.webp",
-    "alt": "A330 MRTT Phénix de l'armée de l'Air au roulage, vu de profil, nez à gauche, détouré.",
-    "legende": "A330 MRTT Phénix F-UJCO (numéro 049), juin 2024. Détourage pour l'appli.",
-    "auteur": "Anna Zvereva",
+    "fichier": "assets/vues/a330-mrtt-phenix/dessous.webp",
+    "alt": "A330 MRTT vu de face et de dessous en vol, ailes en flèche : deux gros réacteurs, une nacelle sous chaque aile, trait jaune sous le fuselage.",
+    "legende": "A330 MRTT Phénix (MSN 1735) en vol, défilé du 14 juillet 2018 à Paris.",
+    "auteur": "Eric Salard",
     "licence": "CC BY-SA 2.0",
-    "url": "https://commons.wikimedia.org/wiki/File:French_Air_Force,_F-UJCO,_Airbus_A330-243MRTT_(53777156972).jpg",
-    "largeur": 1237,
-    "hauteur": 358
+    "url": "https://commons.wikimedia.org/wiki/File:A330_MRTT_FRENCH_AIR_FORCE_14_JUILLET_2018_(41593907690).jpg",
+    "largeur": 2400,
+    "hauteur": 1355
    },
    "reperes": [
     {
      "id": "nacelle",
      "nom": "Nacelle de ravitaillement",
-     "x": 0.53,
+     "x": 0.21,
      "y": 0.67,
      "court": "Tuyau et panier sous l’aile.",
      "explication": "Une [[nacelle-ravitaillement|nacelle]] sous chaque aile : deux chasseurs peuvent être ravitaillés en même temps.",
@@ -65,21 +65,15 @@
      "sources": [
       "hg-sirpa-phenix-2018",
       "hg-airbus-mrtt-2025"
-     ]
-    },
-    {
-     "id": "perche",
-     "nom": "Perche rigide",
-     "x": 0.9,
-     "y": 0.6,
-     "court": "Sous la queue, repliée.",
-     "explication": "La [[perche-rigide|perche rigide]] de l'A330 MRTT, pilotée depuis le cockpit : 4 500 L/min selon Airbus.",
-     "termes": [
-      "perche-rigide"
      ],
-     "sources": [
-      "hg-airbus-mrtt-2025"
-     ]
+     "essentiel": true,
+     "cadre": {
+      "x": 0.16,
+      "y": 0.58,
+      "l": 0.12,
+      "h": 0.18
+     },
+     "famille": "ravitaillement"
     }
    ],
    "sources": [
@@ -97,14 +91,14 @@
   {
    "type": "image",
    "image": {
-    "fichier": "assets/appareils/kc-130j.webp",
-    "alt": "Sous l'aile d'un KC-130J français, le tuyau de ravitaillement est déroulé sur le tarmac pendant une intervention de maintenance.",
-    "legende": "KC-130J de l'armée de l'Air et de l'Espace : entretien de l'équipement de ravitaillement avec des aviateurs américains, Royaume-Uni, mars 2021.",
+    "fichier": "assets/vues/kc-130j/nacelle.webp",
+    "alt": "Nacelle de ravitaillement sous l'aile d'un KC-130J au parking : un tuyau noir et gris, déroulé sur le tarmac, relie la nacelle à un équipement de maintenance ; des aviateurs sont groupés autour d'un chariot.",
+    "legende": "Entretien de l'équipement de ravitaillement d'un KC-130J de l'armée de l'Air et de l'Espace avec des aviateurs américains de la 352d Special Operations Wing, Royaume-Uni, mars 2021.",
     "auteur": "Staff Sgt. Brandon Nelson, US Air Force",
     "licence": "Domaine public (armée américaine)",
     "url": "https://commons.wikimedia.org/wiki/File:352d_Special_Operations_Wing_assist_in_repairing_air-to-air_refueling_equipment_on_an_Arm%C3%A9e_de_l'Air_et_de_l%E2%80%99Espace_(French_Air_and_Space_Force)_KC-130J_(6555589).jpg",
-    "largeur": 1280,
-    "hauteur": 852
+    "largeur": 2400,
+    "hauteur": 1597
    },
    "reperes": [
     {
@@ -121,13 +115,21 @@
      "sources": [
       "hg-sirpa-c130j-2021",
       "hg-janes-kc130j-2020"
-     ]
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.56,
+      "y": 0.2,
+      "l": 0.2,
+      "h": 0.18
+     },
+     "famille": "ravitaillement"
     },
     {
      "id": "tuyau",
      "nom": "Tuyau de ravitaillement",
-     "x": 0.8,
-     "y": 0.66,
+     "x": 0.78,
+     "y": 0.68,
      "court": "Ici déroulé au sol pour l’entretien.",
      "explication": "Le tuyau sort de la nacelle ; en vol, son panier stabilise l'extrémité pour que le receveur y plante sa perche. Ici, des aviateurs français et américains entretiennent l'équipement (mars 2021).",
      "termes": [
@@ -135,7 +137,15 @@
      ],
      "sources": [
       "hg-sirpa-c130j-2021"
-     ]
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.64,
+      "y": 0.52,
+      "l": 0.3,
+      "h": 0.46
+     },
+     "famille": "ravitaillement"
     }
    ],
    "sources": [

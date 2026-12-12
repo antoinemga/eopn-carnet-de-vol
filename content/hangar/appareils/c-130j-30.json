@@ -292,20 +292,27 @@
   {
    "id": "radome",
    "nom": "Nez (radôme)",
-   "x": 0.96,
-   "y": 0.72,
+   "x": 0.955,
+   "y": 0.64,
    "court": "Radôme noir.",
    "explication": "Le nez abrite le radar ; il est transparent aux ondes.",
    "termes": [],
    "sources": [
     "hg-sirpa-c130j-2021"
-   ]
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.84,
+    "y": 0.5,
+    "l": 0.16,
+    "h": 0.26
+   }
   },
   {
    "id": "cockpit",
    "nom": "Poste de pilotage",
-   "x": 0.86,
-   "y": 0.53,
+   "x": 0.83,
+   "y": 0.5,
    "court": "2 ou 3 personnes en cabine.",
    "explication": "2 ou 3 membres d'équipage en cabine selon la mission, plus le chef de soute.",
    "termes": [
@@ -313,26 +320,84 @@
    ],
    "sources": [
     "hg-sirpa-c130j-2021"
-   ]
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.76,
+    "y": 0.42,
+    "l": 0.14,
+    "h": 0.14
+   },
+   "famille": "cabine"
   },
   {
    "id": "helices",
    "nom": "Hélices à six pales",
-   "x": 0.33,
-   "y": 0.33,
+   "x": 0.11,
+   "y": 0.42,
    "court": "Signe distinctif du J.",
    "explication": "Six pales au lieu de quatre sur le C-130H (comparez les photos) : le moyen le plus rapide de reconnaître un C-130J.",
    "termes": [],
    "sources": [
     "hg-sirpa-c130j-2021",
     "hg-usaf-c130h"
-   ]
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.0,
+    "y": 0.2,
+    "l": 0.42,
+    "h": 0.5
+   },
+   "famille": "motorisation"
+  },
+  {
+   "id": "fuselage",
+   "nom": "Fuselage allongé",
+   "x": 0.5,
+   "y": 0.58,
+   "court": "34,4 m de long.",
+   "explication": "Version « -30 », allongée : jusqu'à 7 palettes en soute plus une sur la rampe.",
+   "termes": [
+    "palette"
+   ],
+   "sources": [
+    "hg-sirpa-c130j-2021"
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.25,
+    "y": 0.45,
+    "l": 0.55,
+    "h": 0.3
+   }
+  },
+  {
+   "id": "train",
+   "nom": "Train avant",
+   "x": 0.79,
+   "y": 0.76,
+   "court": "Robuste, pour terrains sommaires.",
+   "explication": "Le Super Hercules opère jusque sur des terrains peu aménagés et non revêtus (Bundeswehr).",
+   "termes": [
+    "piste-sommaire"
+   ],
+   "sources": [
+    "hg-bundeswehr-rhin-rhein"
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.72,
+    "y": 0.68,
+    "l": 0.12,
+    "h": 0.18
+   }
   },
   {
    "id": "moteurs",
    "nom": "Turbopropulseurs AE 2100D3",
-   "x": 0.2,
-   "y": 0.55,
+   "x": 0.1,
+   "y": 0.62,
    "court": "4 × 4 760 ch.",
    "explication": "Quatre Rolls-Royce AE 2100D3 de 4 760 ch.",
    "termes": [
@@ -341,35 +406,14 @@
    ],
    "sources": [
     "hg-sirpa-c130j-2021"
-   ]
-  },
-  {
-   "id": "fuselage",
-   "nom": "Fuselage allongé",
-   "x": 0.6,
-   "y": 0.65,
-   "court": "34,4 m de long.",
-   "explication": "Version « -30 », allongée : jusqu'à 7 palettes en soute plus une sur la rampe.",
-   "termes": [
-    "palette"
    ],
-   "sources": [
-    "hg-sirpa-c130j-2021"
-   ]
-  },
-  {
-   "id": "train",
-   "nom": "Train avant",
-   "x": 0.82,
-   "y": 0.95,
-   "court": "Robuste, pour terrains sommaires.",
-   "explication": "Le Super Hercules opère jusque sur des terrains peu aménagés et non revêtus (Bundeswehr).",
-   "termes": [
-    "piste-sommaire"
-   ],
-   "sources": [
-    "hg-bundeswehr-rhin-rhein"
-   ]
+   "cadre": {
+    "x": 0.0,
+    "y": 0.52,
+    "l": 0.2,
+    "h": 0.2
+   },
+   "famille": "motorisation"
   }
  ],
  "anecdotes": [
@@ -381,14 +425,14 @@
   }
  ],
  "photo": {
-  "fichier": "assets/appareils/c-130j-30.webp",
-  "alt": "C-130J-30 de l'armée de l'Air exposé au sol, vu de trois quarts avant, nez à droite, détouré.",
-  "legende": "C-130J-30 n° 5836 (code 61-PO) au salon ILA de Berlin, avril 2018. Détourage pour l'appli.",
+  "fichier": "assets/vues/c-130j-30/profil.webp",
+  "alt": "C-130J-30 gris au parking, vu de côté, nez à droite : fuselage long, deux hélices à six pales à gauche, radôme noir et cockpit, train avant.",
+  "legende": "C-130J-30 n° 5836 (code 61-PO) au salon ILA de Berlin-Schönefeld, 28 avril 2018. La photo est coupée à gauche : l'aile et les deux moteurs de droite ne sont pas dans le cadre.",
   "auteur": "André Gerwing",
   "licence": "CC BY-SA 4.0",
   "url": "https://commons.wikimedia.org/wiki/File:Lockheed_C-130J-30_(cn_382-5836,_61-PO)_2018-04-28_Andre_Gerwing_Collection_ID_010313.jpg",
-  "largeur": 1240,
-  "hauteur": 492
+  "largeur": 1920,
+  "hauteur": 1280
  },
  "photos": [],
  "verifie": {
@@ -396,7 +440,358 @@
   "par": "fil Hangar",
   "pointsOuverts": [
    "Photo de trois quarts, nez à droite : aucune photo libre de profil d'un C-130J-30 français trouvée sur Commons.",
-   "Repères placés à la main : à contrôler visuellement."
+   "Pas de plan libre du C-130J-30 (fuselage allongé) ni de photo de profil complète d'un exemplaire français : la vue « profil » est coupée à gauche. Photos prises en 2018 à Berlin."
   ]
- }
+ },
+ "vues": [
+  {
+   "id": "profil",
+   "type": "profil",
+   "titre": "Vue latérale (partielle)",
+   "image": {
+    "fichier": "assets/vues/c-130j-30/profil.webp",
+    "alt": "C-130J-30 gris au parking, vu de côté, nez à droite : fuselage long, deux hélices à six pales à gauche, radôme noir et cockpit, train avant.",
+    "legende": "C-130J-30 n° 5836 (code 61-PO) au salon ILA de Berlin-Schönefeld, 28 avril 2018. La photo est coupée à gauche : l'aile et les deux moteurs de droite ne sont pas dans le cadre.",
+    "auteur": "André Gerwing",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Lockheed_C-130J-30_(cn_382-5836,_61-PO)_2018-04-28_Andre_Gerwing_Collection_ID_010313.jpg",
+    "largeur": 1920,
+    "hauteur": 1280
+   },
+   "detoure": false,
+   "reperes": [
+    {
+     "id": "radome",
+     "nom": "Nez (radôme)",
+     "x": 0.955,
+     "y": 0.64,
+     "court": "Radôme noir.",
+     "explication": "Le nez abrite le radar ; il est transparent aux ondes.",
+     "termes": [],
+     "sources": [
+      "hg-sirpa-c130j-2021"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.84,
+      "y": 0.5,
+      "l": 0.16,
+      "h": 0.26
+     }
+    },
+    {
+     "id": "cockpit",
+     "nom": "Poste de pilotage",
+     "x": 0.83,
+     "y": 0.5,
+     "court": "2 ou 3 personnes en cabine.",
+     "explication": "2 ou 3 membres d'équipage en cabine selon la mission, plus le chef de soute.",
+     "termes": [
+      "chef-de-soute"
+     ],
+     "sources": [
+      "hg-sirpa-c130j-2021"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.76,
+      "y": 0.42,
+      "l": 0.14,
+      "h": 0.14
+     },
+     "famille": "cabine"
+    },
+    {
+     "id": "helices",
+     "nom": "Hélices à six pales",
+     "x": 0.11,
+     "y": 0.42,
+     "court": "Signe distinctif du J.",
+     "explication": "Six pales au lieu de quatre sur le C-130H (comparez les photos) : le moyen le plus rapide de reconnaître un C-130J.",
+     "termes": [],
+     "sources": [
+      "hg-sirpa-c130j-2021",
+      "hg-usaf-c130h"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.0,
+      "y": 0.2,
+      "l": 0.42,
+      "h": 0.5
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "fuselage",
+     "nom": "Fuselage allongé",
+     "x": 0.5,
+     "y": 0.58,
+     "court": "34,4 m de long.",
+     "explication": "Version « -30 », allongée : jusqu'à 7 palettes en soute plus une sur la rampe.",
+     "termes": [
+      "palette"
+     ],
+     "sources": [
+      "hg-sirpa-c130j-2021"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.25,
+      "y": 0.45,
+      "l": 0.55,
+      "h": 0.3
+     }
+    },
+    {
+     "id": "train",
+     "nom": "Train avant",
+     "x": 0.79,
+     "y": 0.76,
+     "court": "Robuste, pour terrains sommaires.",
+     "explication": "Le Super Hercules opère jusque sur des terrains peu aménagés et non revêtus (Bundeswehr).",
+     "termes": [
+      "piste-sommaire"
+     ],
+     "sources": [
+      "hg-bundeswehr-rhin-rhein"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.72,
+      "y": 0.68,
+      "l": 0.12,
+      "h": 0.18
+     }
+    },
+    {
+     "id": "moteurs",
+     "nom": "Turbopropulseurs AE 2100D3",
+     "x": 0.1,
+     "y": 0.62,
+     "court": "4 × 4 760 ch.",
+     "explication": "Quatre Rolls-Royce AE 2100D3 de 4 760 ch.",
+     "termes": [
+      "turbopropulseur",
+      "puissance-shp"
+     ],
+     "sources": [
+      "hg-sirpa-c130j-2021"
+     ],
+     "cadre": {
+      "x": 0.0,
+      "y": 0.52,
+      "l": 0.2,
+      "h": 0.2
+     },
+     "famille": "motorisation"
+    }
+   ]
+  },
+  {
+   "id": "nez",
+   "type": "trois-quarts",
+   "titre": "Trois quarts avant",
+   "image": {
+    "fichier": "assets/vues/c-130j-30/nez.webp",
+    "alt": "C-130J-30 vu de trois quarts avant : grand radôme noir, cockpit à grandes vitres, hélice à six pales, train avant à roues blanches.",
+    "legende": "C-130J-30 n° 5836 (code 61-PO) au salon ILA de Berlin-Schönefeld, 28 avril 2018.",
+    "auteur": "André Gerwing",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Lockheed_C-130J-30_(cn_382-5836,_61-PO)_2018-04-28_Andre_Gerwing_Collection_ID_010316.jpg",
+    "largeur": 1920,
+    "hauteur": 1280
+   },
+   "detoure": false,
+   "reperes": [
+    {
+     "id": "radome",
+     "nom": "Nez (radôme)",
+     "x": 0.85,
+     "y": 0.6,
+     "court": "Radôme noir.",
+     "explication": "Le nez abrite le radar ; il est transparent aux ondes.",
+     "termes": [],
+     "sources": [
+      "hg-sirpa-c130j-2021"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.7,
+      "y": 0.48,
+      "l": 0.3,
+      "h": 0.28
+     }
+    },
+    {
+     "id": "cockpit",
+     "nom": "Poste de pilotage",
+     "x": 0.72,
+     "y": 0.37,
+     "court": "2 ou 3 personnes en cabine.",
+     "explication": "2 ou 3 membres d'équipage en cabine selon la mission, plus le chef de soute.",
+     "termes": [
+      "chef-de-soute"
+     ],
+     "sources": [
+      "hg-sirpa-c130j-2021"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.55,
+      "y": 0.28,
+      "l": 0.3,
+      "h": 0.18
+     },
+     "famille": "cabine"
+    },
+    {
+     "id": "helices",
+     "nom": "Hélices à six pales",
+     "x": 0.13,
+     "y": 0.42,
+     "court": "Signe distinctif du J.",
+     "explication": "Six pales au lieu de quatre sur le C-130H (comparez les photos) : le moyen le plus rapide de reconnaître un C-130J.",
+     "termes": [],
+     "sources": [
+      "hg-sirpa-c130j-2021",
+      "hg-usaf-c130h"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.03,
+      "y": 0.18,
+      "l": 0.28,
+      "h": 0.46
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "train",
+     "nom": "Train avant",
+     "x": 0.72,
+     "y": 0.87,
+     "court": "Robuste, pour terrains sommaires.",
+     "explication": "Le Super Hercules opère jusque sur des terrains peu aménagés et non revêtus (Bundeswehr).",
+     "termes": [
+      "piste-sommaire"
+     ],
+     "sources": [
+      "hg-bundeswehr-rhin-rhein"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.6,
+      "y": 0.76,
+      "l": 0.2,
+      "h": 0.22
+     }
+    }
+   ]
+  },
+  {
+   "id": "arriere",
+   "type": "trois-quarts",
+   "titre": "Arrière, rampe et dérive",
+   "image": {
+    "fichier": "assets/vues/c-130j-30/arriere.webp",
+    "alt": "Arrière d'un C-130J-30 : grande dérive grise, empennage horizontal bas, rampe arrière abaissée, aile haute et carénage de train ; derrière, le dôme radar d'un E-3F.",
+    "legende": "C-130J-30 n° 5836 (code 61-PO), rampe baissée, au salon ILA de Berlin-Schönefeld, 28 avril 2018. Recadré.",
+    "auteur": "André Gerwing",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Lockheed_C-130J-30_(cn_382-5836,_61-PO)_2018-04-28_Andre_Gerwing_Collection_ID_010317.jpg",
+    "largeur": 2400,
+    "hauteur": 1315
+   },
+   "detoure": false,
+   "reperes": [
+    {
+     "id": "derive",
+     "nom": "Dérive",
+     "x": 0.69,
+     "y": 0.3,
+     "court": "Dérive unique, empennage horizontal bas.",
+     "explication": "Une grande dérive unique, avec le plan horizontal placé en bas du fuselage, et non en T comme sur l'A400M.",
+     "termes": [
+      "empennage-en-t"
+     ],
+     "sources": [
+      "hg-usaf-c130h"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.54,
+      "y": 0.08,
+      "l": 0.2,
+      "h": 0.56
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "rampe",
+     "nom": "Rampe arrière",
+     "x": 0.6,
+     "y": 0.85,
+     "court": "Chargement et largage.",
+     "explication": "La [[rampe-cargo|rampe]] s'abaisse au sol pour charger des palettes et des véhicules, et s'ouvre en vol pour les [[largage|largages]].",
+     "termes": [
+      "rampe-cargo",
+      "largage"
+     ],
+     "sources": [
+      "hg-sirpa-c130j-2021"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.42,
+      "y": 0.62,
+      "l": 0.34,
+      "h": 0.3
+     }
+    },
+    {
+     "id": "moteurs",
+     "nom": "Turbopropulseurs AE 2100D3",
+     "x": 0.1,
+     "y": 0.7,
+     "court": "4 × 4 760 ch.",
+     "explication": "Quatre Rolls-Royce AE 2100D3 de 4 760 ch.",
+     "termes": [
+      "turbopropulseur",
+      "puissance-shp"
+     ],
+     "sources": [
+      "hg-sirpa-c130j-2021"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.02,
+      "y": 0.55,
+      "l": 0.22,
+      "h": 0.25
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "train",
+     "nom": "Carénage de train",
+     "x": 0.31,
+     "y": 0.8,
+     "court": "Le train se loge dans le flanc.",
+     "explication": "Le train principal se rétracte dans un carénage sur le flanc du fuselage, ce qui dégage la soute.",
+     "termes": [],
+     "sources": [
+      "hg-usaf-c130h"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.24,
+      "y": 0.66,
+      "l": 0.14,
+      "h": 0.24
+     }
+    }
+   ]
+  }
+ ]
 }
