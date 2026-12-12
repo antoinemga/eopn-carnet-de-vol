@@ -24,6 +24,7 @@ import { PatronsRun } from './Patrons';
 import { SalleOpsRun } from './SalleOps';
 import { PalonnierRun } from './PalonnierEp';
 import { MultitacheRun } from './Multitache';
+import { PoursuiteRun } from './Poursuite';
 import { SALLEOPS_SKILL } from '../gen/salleops';
 import { PATRONS_SKILL } from '../gen/patrons';
 import { MATRICES_SKILL } from '../gen/matrices';
@@ -90,7 +91,7 @@ const nbItems = (c: string) => [...REGISTRE.items.values()].filter((i) => i.comp
 const competencesDe = (d: Dom) => [...REGISTRE.competences.values()].filter((c) => c.domaine === d && nbItems(c.id) > 0);
 const leconsDe = (d: Dom) => [...REGISTRE.lecons.values()].filter((l) => l.domaine === d).sort((a, b) => a.niveau - b.niveau);
 
-type Run = { kind: 'banque'; c: string[]; n?: number } | { kind: 'suites'; s: SuiteSkill[] } | { kind: 'codage'; s: CodageSkill } | { kind: 'barrage' } | { kind: 'comparaison' } | { kind: 'rotation' } | { kind: 'matrices' } | { kind: 'patrons' } | { kind: 'salleops' } | { kind: 'palonnier' } | { kind: 'multitache' } | { kind: 'lecon'; id: string };
+type Run = { kind: 'banque'; c: string[]; n?: number } | { kind: 'suites'; s: SuiteSkill[] } | { kind: 'codage'; s: CodageSkill } | { kind: 'barrage' } | { kind: 'comparaison' } | { kind: 'rotation' } | { kind: 'matrices' } | { kind: 'patrons' } | { kind: 'salleops' } | { kind: 'palonnier' } | { kind: 'multitache' } | { kind: 'poursuite' } | { kind: 'lecon'; id: string };
 
 export function Epreuves() {
   const { mode } = useCarnet();
@@ -109,6 +110,7 @@ export function Epreuves() {
     if (t === 'salle-operations') return { kind: 'salleops' };
     if (t === 'palonnier') return { kind: 'palonnier' };
     if (t === 'multitache') return { kind: 'multitache' };
+    if (t === 'poursuite') return { kind: 'poursuite' };
     if (t && nbItems(t) > 0) return { kind: 'banque', c: [t], n: Math.min(10, nbItems(t)) };
     return null;
   });
@@ -124,6 +126,7 @@ export function Epreuves() {
   if (run?.kind === 'salleops') return <SalleOpsRun route="epreuves" onExit={exit} />;
   if (run?.kind === 'palonnier') return <PalonnierRun route="epreuves" onExit={exit} />;
   if (run?.kind === 'multitache') return <MultitacheRun route="epreuves" onExit={exit} />;
+  if (run?.kind === 'poursuite') return <PoursuiteRun route="epreuves" onExit={exit} />;
   if (run?.kind === 'lecon') return <LeconRun id={run.id} route="epreuves" onExit={exit} />;
   const presentes = EPREUVES.filter((e) => leconsDe(e.dom).length > 0 || competencesDe(e.dom).length > 0 || GENERATEURS[e.dom] || (e.dom === 'culture-aae' && REGISTRE.unites.size > 0));
   return (
@@ -288,6 +291,7 @@ function Lanceur({ e, k, onRun }: { e: (typeof EPREUVES)[number]; k: number; onR
       {e.dom === 'psychotechnique' && <SalleOpsBloc onRun={onRun} />}
       {e.dom === 'psychotechnique' && <MultitacheBloc onRun={onRun} />}
       {e.dom === 'psychotechnique' && <PalonnierBloc onRun={onRun} />}
+      {e.dom === 'psychotechnique' && <PoursuiteBloc onRun={onRun} />}
       <ol className="howto ep-howto">
         {e.methode.map((m) => (
           <li key={m}>{m}</li>
@@ -395,6 +399,23 @@ function MultitacheBloc({ onRun }: { onRun: (r: Run) => void }) {
       <div className="launch-row">
         <button type="button" className="btn ghost" onClick={() => onRun({ kind: 'multitache' })}>
           Lancer un essai
+          <Icon d={ICON_PATHS.fleche} size={20} width={2} />
+        </button>
+      </div>
+    </div>
+  );
+}
+
+function PoursuiteBloc({ onRun }: { onRun: (r: Run) => void }) {
+  const { etats } = useCarnet();
+  const e = Math.floor(etats.banque.skills.poursuite?.echelon ?? 1);
+  return (
+    <div className="ep-block ep-gen">
+      <span className="mono muted ep-block-h">GÉNÉRATEUR · POURSUITE EN DOUBLE TÂCHE · ÉCH. {e}</span>
+      <p className="ep-gen-p">Inspiré du SECPIL : 8 essais de 50 s, manche en commande de vitesse, puis bille au palonnier, calcul mental et alarme à ignorer. On mesure ta progression d’un essai à l’autre (environ 8 min).</p>
+      <div className="launch-row">
+        <button type="button" className="btn ghost" onClick={() => onRun({ kind: 'poursuite' })}>
+          Lancer une séance
           <Icon d={ICON_PATHS.fleche} size={20} width={2} />
         </button>
       </div>
