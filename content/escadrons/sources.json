@@ -1,0 +1,739 @@
+{
+ "contenu": "eopn-contenu/1",
+ "sources": [
+  {
+   "id": "es-wp-ec-1-4",
+   "titre": "Escadron de chasse 1/4 Gascogne",
+   "editeur": "Wikipédia (français)",
+   "url": "https://fr.wikipedia.org/wiki/Escadron_de_chasse_1/4_Gascogne",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-12",
+   "note": "Révision lue datée du 22/11/2026. Encyclopédie collaborative : recoupée avec le Bulletin officiel et les actualités AAE quand c'était possible."
+  },
+  {
+   "id": "es-wp-ec-2-4",
+   "titre": "Escadron de chasse 2/4 La Fayette",
+   "editeur": "Wikipédia (français)",
+   "url": "https://fr.wikipedia.org/wiki/Escadron_de_chasse_2/4_La_Fayette",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-12",
+   "note": "Révision lue datée du 14/09/2026. Encyclopédie collaborative : recoupée avec le Bulletin officiel et les actualités AAE quand c'était possible."
+  },
+  {
+   "id": "es-wp-etr-3-4",
+   "titre": "Escadron de transformation Rafale 3/4 Aquitaine",
+   "editeur": "Wikipédia (français)",
+   "url": "https://fr.wikipedia.org/wiki/Escadron_de_transformation_Rafale_3/4_Aquitaine",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-12",
+   "note": "Révision lue datée du 19/09/2026. Encyclopédie collaborative : recoupée avec le Bulletin officiel et les actualités AAE quand c'était possible."
+  },
+  {
+   "id": "es-wp-ec-1-2",
+   "titre": "Escadron de chasse 1/2 Cigognes",
+   "editeur": "Wikipédia (français)",
+   "url": "https://fr.wikipedia.org/wiki/Escadron_de_chasse_1/2_Cigognes",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-12",
+   "note": "Révision lue datée du 04/12/2026. Encyclopédie collaborative : recoupée avec le Bulletin officiel et les actualités AAE quand c'était possible."
+  },
+  {
+   "id": "es-wp-ec-1-3",
+   "titre": "Escadron de chasse 1/3 Navarre",
+   "editeur": "Wikipédia (français)",
+   "url": "https://fr.wikipedia.org/wiki/Escadron_de_chasse_1/3_Navarre",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-12",
+   "note": "Révision lue datée du 15/11/2026. Encyclopédie collaborative : recoupée avec le Bulletin officiel et les actualités AAE quand c'était possible."
+  },
+  {
+   "id": "es-wp-ec-2-3",
+   "titre": "Escadron de chasse 2/3 Champagne",
+   "editeur": "Wikipédia (français)",
+   "url": "https://fr.wikipedia.org/wiki/Escadron_de_chasse_2/3_Champagne",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-12",
+   "note": "Révision lue datée du 21/10/2026. Encyclopédie collaborative : recoupée avec le Bulletin officiel et les actualités AAE quand c'était possible."
+  },
+  {
+   "id": "es-wp-ec-3-3",
+   "titre": "Escadron de chasse 3/3 Ardennes",
+   "editeur": "Wikipédia (français)",
+   "url": "https://fr.wikipedia.org/wiki/Escadron_de_chasse_3/3_Ardennes",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-12",
+   "note": "Révision lue datée du 21/04/2026. Encyclopédie collaborative : recoupée avec le Bulletin officiel et les actualités AAE quand c'était possible."
+  },
+  {
+   "id": "es-wp-ece-1-30",
+   "titre": "Escadron de chasse et d'expérimentation 1/30 Côte d'Argent",
+   "editeur": "Wikipédia (français)",
+   "url": "https://fr.wikipedia.org/wiki/Escadron_de_chasse_et_d'expérimentation_1/30_Côte_d'Argent",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-12",
+   "note": "Révision lue datée du 03/12/2026. Encyclopédie collaborative : recoupée avec le Bulletin officiel et les actualités AAE quand c'était possible."
+  },
+  {
+   "id": "es-wp-rc-2-30",
+   "titre": "Régiment de chasse 2/30 Normandie-Niémen",
+   "editeur": "Wikipédia (français)",
+   "url": "https://fr.wikipedia.org/wiki/Régiment_de_chasse_2/30_Normandie-Niémen",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-12",
+   "note": "Révision lue datée du 29/11/2026. Encyclopédie collaborative : recoupée avec le Bulletin officiel et les actualités AAE quand c'était possible."
+  },
+  {
+   "id": "es-wp-ec-3-30",
+   "titre": "Escadron de chasse 3/30 Lorraine",
+   "editeur": "Wikipédia (français)",
+   "url": "https://fr.wikipedia.org/wiki/Escadron_de_chasse_3/30_Lorraine",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-12",
+   "note": "Révision lue datée du 08/04/2026. Encyclopédie collaborative : recoupée avec le Bulletin officiel et les actualités AAE quand c'était possible."
+  },
+  {
+   "id": "es-wp-ec-3-11",
+   "titre": "Escadron de chasse 3/11 Corse",
+   "editeur": "Wikipédia (français)",
+   "url": "https://fr.wikipedia.org/wiki/Escadron_de_chasse_3/11_Corse",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-12",
+   "note": "Révision lue datée du 04/09/2026. Encyclopédie collaborative : recoupée avec le Bulletin officiel et les actualités AAE quand c'était possible."
+  },
+  {
+   "id": "es-wp-ec-1-7",
+   "titre": "Escadron de chasse 1/7 Provence",
+   "editeur": "Wikipédia (français)",
+   "url": "https://fr.wikipedia.org/wiki/Escadron_de_chasse_1/7_Provence",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-12",
+   "note": "Révision lue datée du 13/09/2026. Encyclopédie collaborative : recoupée avec le Bulletin officiel et les actualités AAE quand c'était possible."
+  },
+  {
+   "id": "es-wp-ec-1-5",
+   "titre": "Escadron de chasse 1/5 Vendée",
+   "editeur": "Wikipédia (français)",
+   "url": "https://fr.wikipedia.org/wiki/Escadron_de_chasse_1/5_Vendée",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-12",
+   "note": "Révision lue datée du 09/12/2026. Encyclopédie collaborative : recoupée avec le Bulletin officiel et les actualités AAE quand c'était possible."
+  },
+  {
+   "id": "es-wp-ec-3-8",
+   "titre": "Escadron d'entraînement 3/8 Côte d'Or",
+   "editeur": "Wikipédia (français)",
+   "url": "https://fr.wikipedia.org/wiki/Escadron_d'entraînement_3/8_Côte_d'Or",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-12",
+   "note": "Révision lue datée du 11/11/2026. Encyclopédie collaborative : recoupée avec le Bulletin officiel et les actualités AAE quand c'était possible."
+  },
+  {
+   "id": "es-wp-eto-2-8",
+   "titre": "Escadron de transition opérationnelle 2/8 Nice",
+   "editeur": "Wikipédia (français)",
+   "url": "https://fr.wikipedia.org/wiki/Escadron_de_transition_opérationnelle_2/8_Nice",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-12",
+   "note": "Révision lue datée du 30/09/2026. Encyclopédie collaborative : recoupée avec le Bulletin officiel et les actualités AAE quand c'était possible."
+  },
+  {
+   "id": "es-wp-ervts-1-31",
+   "titre": "Escadron de ravitaillement en vol et de transport stratégique 1/31 Bretagne",
+   "editeur": "Wikipédia (français)",
+   "url": "https://fr.wikipedia.org/wiki/Escadron_de_ravitaillement_en_vol_et_de_transport_stratégique_1/31_Bretagne",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-12",
+   "note": "Révision lue datée du 22/11/2026. Encyclopédie collaborative : recoupée avec le Bulletin officiel et les actualités AAE quand c'était possible."
+  },
+  {
+   "id": "es-wp-ervts-2-31",
+   "titre": "Escadron de ravitaillement en vol et de transport stratégique 2/31 Esterel",
+   "editeur": "Wikipédia (français)",
+   "url": "https://fr.wikipedia.org/wiki/Escadron_de_ravitaillement_en_vol_et_de_transport_stratégique_2/31_Esterel",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-12",
+   "note": "Révision lue datée du 22/11/2026. Encyclopédie collaborative : recoupée avec le Bulletin officiel et les actualités AAE quand c'était possible."
+  },
+  {
+   "id": "es-wp-etp-3-31",
+   "titre": "Escadron de transformation Phénix 3/31 Landes",
+   "editeur": "Wikipédia (français)",
+   "url": "https://fr.wikipedia.org/wiki/Escadron_de_transformation_Phénix_3/31_Landes",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-12",
+   "note": "Révision lue datée du 26/11/2026. Encyclopédie collaborative : recoupée avec le Bulletin officiel et les actualités AAE quand c'était possible."
+  },
+  {
+   "id": "es-wp-erv-4-31",
+   "titre": "Escadron de ravitaillement en vol 4/31 Sologne",
+   "editeur": "Wikipédia (français)",
+   "url": "https://fr.wikipedia.org/wiki/Escadron_de_ravitaillement_en_vol_4/31_Sologne",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-12",
+   "note": "Révision lue datée du 08/04/2026. Encyclopédie collaborative : recoupée avec le Bulletin officiel et les actualités AAE quand c'était possible."
+  },
+  {
+   "id": "es-wp-31e",
+   "titre": "31e escadre aérienne de ravitaillement et de transport stratégiques",
+   "editeur": "Wikipédia (français)",
+   "url": "https://fr.wikipedia.org/wiki/31e_escadre_aérienne_de_ravitaillement_et_de_transport_stratégiques",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-12",
+   "note": "Révision lue datée du 07/10/2026. Encyclopédie collaborative : recoupée avec le Bulletin officiel et les actualités AAE quand c'était possible."
+  },
+  {
+   "id": "es-wp-et-1-61",
+   "titre": "Escadron de transport 1/61 Touraine",
+   "editeur": "Wikipédia (français)",
+   "url": "https://fr.wikipedia.org/wiki/Escadron_de_transport_1/61_Touraine",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-12",
+   "note": "Révision lue datée du 22/11/2026. Encyclopédie collaborative : recoupée avec le Bulletin officiel et les actualités AAE quand c'était possible."
+  },
+  {
+   "id": "es-wp-et-2-61",
+   "titre": "Escadron de transport 2/61 Franche-Comté",
+   "editeur": "Wikipédia (français)",
+   "url": "https://fr.wikipedia.org/wiki/Escadron_de_transport_2/61_Franche-Comté",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-12",
+   "note": "Révision lue datée du 15/11/2026. Encyclopédie collaborative : recoupée avec le Bulletin officiel et les actualités AAE quand c'était possible."
+  },
+  {
+   "id": "es-wp-et-3-61",
+   "titre": "Escadron de transport 3/61 Poitou",
+   "editeur": "Wikipédia (français)",
+   "url": "https://fr.wikipedia.org/wiki/Escadron_de_transport_3/61_Poitou",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-12",
+   "note": "Révision lue datée du 13/09/2026. Encyclopédie collaborative : recoupée avec le Bulletin officiel et les actualités AAE quand c'était possible."
+  },
+  {
+   "id": "es-wp-et-4-61",
+   "titre": "Escadron de transport 4/61 Béarn",
+   "editeur": "Wikipédia (français)",
+   "url": "https://fr.wikipedia.org/wiki/Escadron_de_transport_4/61_Béarn",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-12",
+   "note": "Révision lue datée du 19/08/2026. Encyclopédie collaborative : recoupée avec le Bulletin officiel et les actualités AAE quand c'était possible."
+  },
+  {
+   "id": "es-wp-61e",
+   "titre": "61e escadre de transport",
+   "editeur": "Wikipédia (français)",
+   "url": "https://fr.wikipedia.org/wiki/61e_escadre_de_transport",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-12",
+   "note": "Révision lue datée du 15/08/2026. Encyclopédie collaborative : recoupée avec le Bulletin officiel et les actualités AAE quand c'était possible."
+  },
+  {
+   "id": "es-wp-62e",
+   "titre": "62e escadre de transport",
+   "editeur": "Wikipédia (français)",
+   "url": "https://fr.wikipedia.org/wiki/62e_escadre_de_transport",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-12",
+   "note": "Révision lue datée du 20/05/2026. Encyclopédie collaborative : recoupée avec le Bulletin officiel et les actualités AAE quand c'était possible."
+  },
+  {
+   "id": "es-wp-64e",
+   "titre": "64e escadre de transport",
+   "editeur": "Wikipédia (français)",
+   "url": "https://fr.wikipedia.org/wiki/64e_escadre_de_transport",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-12",
+   "note": "Révision lue datée du 21/08/2026. Encyclopédie collaborative : recoupée avec le Bulletin officiel et les actualités AAE quand c'était possible."
+  },
+  {
+   "id": "es-wp-et-1-64",
+   "titre": "Escadron de transport 1/62 Vercors",
+   "editeur": "Wikipédia (français)",
+   "url": "https://fr.wikipedia.org/wiki/Escadron_de_transport_1/62_Vercors",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-12",
+   "note": "Révision lue datée du 06/11/2026. Encyclopédie collaborative : recoupée avec le Bulletin officiel et les actualités AAE quand c'était possible."
+  },
+  {
+   "id": "es-wp-et-2-64",
+   "titre": "Escadron de transport 3/62 Ventoux",
+   "editeur": "Wikipédia (français)",
+   "url": "https://fr.wikipedia.org/wiki/Escadron_de_transport_3/62_Ventoux",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-12",
+   "note": "Révision lue datée du 27/07/2026. Encyclopédie collaborative : recoupée avec le Bulletin officiel et les actualités AAE quand c'était possible."
+  },
+  {
+   "id": "es-wp-et-60",
+   "titre": "Escadron de transport 60",
+   "editeur": "Wikipédia (français)",
+   "url": "https://fr.wikipedia.org/wiki/Escadron_de_transport_60",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-12",
+   "note": "Révision lue datée du 01/11/2026. Encyclopédie collaborative : recoupée avec le Bulletin officiel et les actualités AAE quand c'était possible."
+  },
+  {
+   "id": "es-wp-et-50",
+   "titre": "Escadron de transport 50 Réunion",
+   "editeur": "Wikipédia (français)",
+   "url": "https://fr.wikipedia.org/wiki/Escadron_de_transport_50_Réunion",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-12",
+   "note": "Révision lue datée du 14/10/2026. Encyclopédie collaborative : recoupée avec le Bulletin officiel et les actualités AAE quand c'était possible."
+  },
+  {
+   "id": "es-wp-et-52",
+   "titre": "Escadron de transport 52 La Tontouta",
+   "editeur": "Wikipédia (français)",
+   "url": "https://fr.wikipedia.org/wiki/Escadron_de_transport_52_La_Tontouta",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-12",
+   "note": "Révision lue datée du 08/04/2026. Encyclopédie collaborative : recoupée avec le Bulletin officiel et les actualités AAE quand c'était possible."
+  },
+  {
+   "id": "es-wp-et-68",
+   "titre": "Escadron de transport 68 Antilles-Guyane",
+   "editeur": "Wikipédia (français)",
+   "url": "https://fr.wikipedia.org/wiki/Escadron_de_transport_68_Antilles-Guyane",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-12",
+   "note": "Révision lue datée du 12/06/2026. Encyclopédie collaborative : recoupée avec le Bulletin officiel et les actualités AAE quand c'était possible."
+  },
+  {
+   "id": "es-wp-et-82",
+   "titre": "Escadron de transport 82 Maine",
+   "editeur": "Wikipédia (français)",
+   "url": "https://fr.wikipedia.org/wiki/Escadron_de_transport_82_Maine",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-12",
+   "note": "Révision lue datée du 08/04/2026. Encyclopédie collaborative : recoupée avec le Bulletin officiel et les actualités AAE quand c'était possible."
+  },
+  {
+   "id": "es-wp-et-88",
+   "titre": "Escadron de transport 88 Larzac",
+   "editeur": "Wikipédia (français)",
+   "url": "https://fr.wikipedia.org/wiki/Escadron_de_transport_88_Larzac",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-12",
+   "note": "Révision lue datée du 12/11/2026. Encyclopédie collaborative : recoupée avec le Bulletin officiel et les actualités AAE quand c'était possible."
+  },
+  {
+   "id": "es-wp-eh-1-44",
+   "titre": "Escadron d'hélicoptères 01.044 Solenzara",
+   "editeur": "Wikipédia (français)",
+   "url": "https://fr.wikipedia.org/wiki/Escadron_d'hélicoptères_01.044_Solenzara",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-12",
+   "note": "Révision lue datée du 10/11/2026. Encyclopédie collaborative : recoupée avec le Bulletin officiel et les actualités AAE quand c'était possible."
+  },
+  {
+   "id": "es-wp-eh-1-67",
+   "titre": "Escadron d'hélicoptères 1/67 Pyrénées",
+   "editeur": "Wikipédia (français)",
+   "url": "https://fr.wikipedia.org/wiki/Escadron_d'hélicoptères_1/67_Pyrénées",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-12",
+   "note": "Révision lue datée du 23/09/2026. Encyclopédie collaborative : recoupée avec le Bulletin officiel et les actualités AAE quand c'était possible."
+  },
+  {
+   "id": "es-wp-eh-3-67",
+   "titre": "Escadron d'hélicoptères 3/67 Parisis",
+   "editeur": "Wikipédia (français)",
+   "url": "https://fr.wikipedia.org/wiki/Escadron_d'hélicoptères_3/67_Parisis",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-12",
+   "note": "Révision lue datée du 24/08/2026. Encyclopédie collaborative : recoupée avec le Bulletin officiel et les actualités AAE quand c'était possible."
+  },
+  {
+   "id": "es-wp-eh-1-65",
+   "titre": "Escadron d'hélicoptères 1/65 Alpilles",
+   "editeur": "Wikipédia (français)",
+   "url": "https://fr.wikipedia.org/wiki/Escadron_d'hélicoptères_1/65_Alpilles",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-12",
+   "note": "Révision lue datée du 08/04/2026. Encyclopédie collaborative : recoupée avec le Bulletin officiel et les actualités AAE quand c'était possible."
+  },
+  {
+   "id": "es-wp-33e",
+   "titre": "33e escadre de surveillance, de reconnaissance et d'attaque",
+   "editeur": "Wikipédia (français)",
+   "url": "https://fr.wikipedia.org/wiki/33e_escadre_de_surveillance,_de_reconnaissance_et_d'attaque",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-12",
+   "note": "Révision lue datée du 24/12/2025. Encyclopédie collaborative : recoupée avec le Bulletin officiel et les actualités AAE quand c'était possible."
+  },
+  {
+   "id": "es-wp-ed-1-33",
+   "titre": "Escadron de drones 1/33 Belfort",
+   "editeur": "Wikipédia (français)",
+   "url": "https://fr.wikipedia.org/wiki/Escadron_de_drones_1/33_Belfort",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-12",
+   "note": "Révision lue datée du 08/04/2026. Encyclopédie collaborative : recoupée avec le Bulletin officiel et les actualités AAE quand c'était possible."
+  },
+  {
+   "id": "es-wp-ed-2-33",
+   "titre": "Escadron de drones 2/33 Savoie",
+   "editeur": "Wikipédia (français)",
+   "url": "https://fr.wikipedia.org/wiki/Escadron_de_drones_2/33_Savoie",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-12",
+   "note": "Révision lue datée du 04/12/2026. Encyclopédie collaborative : recoupée avec le Bulletin officiel et les actualités AAE quand c'était possible."
+  },
+  {
+   "id": "es-wp-er-4-33",
+   "titre": "Escadron de reconnaissance 4/33 Périgord",
+   "editeur": "Wikipédia (français)",
+   "url": "https://fr.wikipedia.org/wiki/Escadron_de_reconnaissance_4/33_Périgord",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-12",
+   "note": "Révision lue datée du 06/12/2026. Encyclopédie collaborative : recoupée avec le Bulletin officiel et les actualités AAE quand c'était possible."
+  },
+  {
+   "id": "es-wp-edca-36",
+   "titre": "36e escadron de détection et de contrôle aéroportés Berry",
+   "editeur": "Wikipédia (français)",
+   "url": "https://fr.wikipedia.org/wiki/36e_escadron_de_détection_et_de_contrôle_aéroportés_Berry",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-12",
+   "note": "Révision lue datée du 10/08/2026. Encyclopédie collaborative : recoupée avec le Bulletin officiel et les actualités AAE quand c'était possible."
+  },
+  {
+   "id": "es-wp-2e",
+   "titre": "2e escadre de chasse",
+   "editeur": "Wikipédia (français)",
+   "url": "https://fr.wikipedia.org/wiki/2e_escadre_de_chasse",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-12",
+   "note": "Révision lue datée du 18/09/2026. Encyclopédie collaborative : recoupée avec le Bulletin officiel et les actualités AAE quand c'était possible."
+  },
+  {
+   "id": "es-wp-3e",
+   "titre": "3e escadre de chasse",
+   "editeur": "Wikipédia (français)",
+   "url": "https://fr.wikipedia.org/wiki/3e_escadre_de_chasse",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-12",
+   "note": "Révision lue datée du 24/10/2026. Encyclopédie collaborative : recoupée avec le Bulletin officiel et les actualités AAE quand c'était possible."
+  },
+  {
+   "id": "es-wp-4e",
+   "titre": "4e escadre de chasse",
+   "editeur": "Wikipédia (français)",
+   "url": "https://fr.wikipedia.org/wiki/4e_escadre_de_chasse",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-12",
+   "note": "Révision lue datée du 27/08/2026. Encyclopédie collaborative : recoupée avec le Bulletin officiel et les actualités AAE quand c'était possible."
+  },
+  {
+   "id": "es-wp-5e",
+   "titre": "5e escadre de chasse",
+   "editeur": "Wikipédia (français)",
+   "url": "https://fr.wikipedia.org/wiki/5e_escadre_de_chasse",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-12",
+   "note": "Révision lue datée du 16/04/2026. Encyclopédie collaborative : recoupée avec le Bulletin officiel et les actualités AAE quand c'était possible."
+  },
+  {
+   "id": "es-wp-8e",
+   "titre": "8e escadre de chasse",
+   "editeur": "Wikipédia (français)",
+   "url": "https://fr.wikipedia.org/wiki/8e_escadre_de_chasse",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-12",
+   "note": "Révision lue datée du 02/06/2026. Encyclopédie collaborative : recoupée avec le Bulletin officiel et les actualités AAE quand c'était possible."
+  },
+  {
+   "id": "es-wp-30e",
+   "titre": "30e escadre de chasse",
+   "editeur": "Wikipédia (français)",
+   "url": "https://fr.wikipedia.org/wiki/30e_escadre_de_chasse",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-12",
+   "note": "Révision lue datée du 26/10/2026. Encyclopédie collaborative : recoupée avec le Bulletin officiel et les actualités AAE quand c'était possible."
+  },
+  {
+   "id": "es-wp-aae",
+   "titre": "Armée de l'air et de l'espace (France)",
+   "editeur": "Wikipédia (français)",
+   "url": "https://fr.wikipedia.org/wiki/Armée_de_l'air_et_de_l'espace_(France)",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-12",
+   "note": "Révision lue datée du 12/12/2026. Encyclopédie collaborative : recoupée avec le Bulletin officiel et les actualités AAE quand c'était possible."
+  },
+  {
+   "id": "es-bo-350-2025",
+   "titre": "Décision n° 350/ARM/CEMAAE du 12 juin 2025 portant création, dissolution et changements de rattachement",
+   "editeur": "Ministère des Armées, Bulletin officiel des armées",
+   "url": "https://www.defense.gouv.fr/sites/default/files/bulletin-officiel/D%C3%A9cision%20n%C2%B0%20350%20ARM%20CEMAAE%20du%2012%20juin%202025%20portant%20cr%C3%A9ation%2C%20dissolution%20et%20changements%20de%20rattachement.pdf",
+   "type": "primaire",
+   "publie": "2025-07-04",
+   "consulte": "2026-12-12",
+   "note": "BOC n° 50 du 04/07/2025. Abroge et remplace la décision n° 224 du 13/05/2024 : BA 110 Creil dissoute et BA 921 Taverny créée au 1er août 2024."
+  },
+  {
+   "id": "es-bo-620-2025",
+   "titre": "Arrêté n° 620/ARM/CEMAAE du 1er octobre 2025 fixant la liste des formations administratives relevant du CEMAAE",
+   "editeur": "Ministère des Armées, Bulletin officiel des armées",
+   "url": "https://www.defense.gouv.fr/sites/default/files/bulletin-officiel/Arr%C3%AAt%C3%A9%20N%C2%B0%20620%20ARM%20CEMAAE%20du%2001%20octobre%202025%20fixant%20la%20liste%20des%20formations%20administratives.pdf",
+   "type": "primaire",
+   "publie": "2025-10-24",
+   "consulte": "2026-12-12",
+   "note": "BOC n° 81 du 24/10/2025. Annexe : liste officielle des bases aériennes et détachements."
+  },
+  {
+   "id": "es-bo-2958-2025",
+   "titre": "Décision n° 2025/2958/ARM/EMAAE/MGAAE du 18 novembre 2025 portant changement d'appellation de l'escadron d'entraînement 03.008",
+   "editeur": "Ministère des Armées, Bulletin officiel des armées",
+   "url": "https://www.defense.gouv.fr/sites/default/files/bulletin-officiel/D%C3%A9cision%20N%C2%B0%202025%202958%20ARM%20EMAAE%20MGAAE%20du%2018%20novembre%202025.pdf",
+   "type": "primaire",
+   "publie": "2026-01-16",
+   "consulte": "2026-12-12",
+   "note": "BOC n° 4 du 16/01/2026. Date d'effet imprimée « 1er décembre 2020 », probablement une coquille pour 2025 : seule la date de la décision est retenue."
+  },
+  {
+   "id": "es-bo-72-2026",
+   "titre": "Décision n° 2026/72/ARM/MGAAE du 8 janvier 2026 (changement de code des escadrons Vercors, Ventoux et Dunkerque)",
+   "editeur": "Ministère des Armées, Bulletin officiel des armées",
+   "url": "https://www.defense.gouv.fr/sites/default/files/bulletin-officiel/D%C3%A9cision%20N%C2%B0%202026%2072%20ARM%20MGAAE%20du%2008%20janvier%202026.pdf",
+   "type": "primaire",
+   "publie": "2026-01-08",
+   "consulte": "2026-12-12",
+   "note": "Au 1er janvier 2026 : ET 01.062 Vercors devient ET 01.064 ; ET 03.062 Ventoux devient ET 02.064 ; EEA 01.054 Dunkerque devient EEA 05.064."
+  },
+  {
+   "id": "es-bo-156-2026",
+   "titre": "Décision n° 156/ARM/CEMAAE du 12 février 2026 portant filiation et héritage de tradition (EH 3/67 Parisis)",
+   "editeur": "Ministère des Armées, Bulletin officiel des armées",
+   "url": "https://www.defense.gouv.fr/sites/default/files/bulletin-officiel/D%C3%A9cision%20N%C2%B0%20156%20ARM%20CEMAAE%20du%2012%20f%C3%A9vrier%202026%20portant%20filiation%20et%20h%C3%A9ritage%20de%20tradition..pdf",
+   "type": "primaire",
+   "publie": "2026-02-12",
+   "consulte": "2026-12-12",
+   "note": "Escadrilles 1 et 2 du 3/67 héritières des escadrilles « Pégase noir » et « Pégase blanc » de l'ex-EC 1/10 Parisis."
+  },
+  {
+   "id": "es-bo-455-2026",
+   "titre": "Décision n° 2026/455/ARM/MGAAE du 9 février 2026 (création de l'escadron de très haute altitude)",
+   "editeur": "Ministère des Armées, Bulletin officiel des armées",
+   "url": "https://www.defense.gouv.fr/sites/default/files/bulletin-officiel/D%C3%A9cision%20N%C2%B0%202026%20455%20ARM%20MGAAE%20du%2009%20f%C3%A9vrier%202026.pdf",
+   "type": "primaire",
+   "publie": "2026-02-09",
+   "consulte": "2026-12-12",
+   "note": "ETHA créé le 31 août 2026 à la BA 120 Cazaux."
+  },
+  {
+   "id": "es-bo-449-2026",
+   "titre": "Décision n° 449/ARM/CEMAAE du 4 juin 2026 portant filiation et héritage de tradition (ETHA)",
+   "editeur": "Ministère des Armées, Bulletin officiel des armées",
+   "url": "https://www.defense.gouv.fr/sites/default/files/bulletin-officiel/D%C3%A9cision%20N%C2%B0%20449%20ARM%20CEMAAE%20du%2004%20juin%202026%20portant%20filiation%20et%20h%C3%A9ritage%20de%20tradition..pdf",
+   "type": "primaire",
+   "publie": "2026-06-04",
+   "consulte": "2026-12-12",
+   "note": "ETHA héritier, en filiation indirecte, des traditions de la 1re compagnie d'aérostiers."
+  },
+  {
+   "id": "es-bo-373-2025",
+   "titre": "Décision n° 373/ARM/CEMAAE du 30 juin 2025 portant filiation et transmission de patrimoine (EAT 319)",
+   "editeur": "Ministère des Armées, Bulletin officiel des armées",
+   "url": "https://www.defense.gouv.fr/sites/default/files/bulletin-officiel/D%C3%A9cision%20N%C2%B0%20373%20ARM%20CEMAAE%20du%2030%20juin%202025%20portant%20filiation%20et%20transmission%20de%20patrimoine..pdf",
+   "type": "primaire",
+   "publie": "2025-06-30",
+   "consulte": "2026-12-12",
+   "note": "2e escadron d'instruction en vol de l'EAT 319 héritier de l'ex-EISPN."
+  },
+  {
+   "id": "es-note-kc135-2025",
+   "titre": "Note aux rédactions : modernisation des avions de ravitaillement en vol, retrait du service des KC-135",
+   "editeur": "Ministère des Armées",
+   "url": "https://prod-site-internet-minarm-admin.cloud.defense.gouv.fr/sites/default/files/ministere-armees/Note%20aux%20r%C3%A9dactions_Modernisation%20des%20avions%20de%20ravitaillement%20en%20vol%20%E2%80%93%20retrait%20du%20service%20des%20KC-135.pdf",
+   "type": "primaire",
+   "publie": "2025-06-26",
+   "consulte": "2026-12-12",
+   "note": "Retrait le 30/06/2025 à Istres ; mise en sommeil de l'ERV 4/31 Sologne."
+  },
+  {
+   "id": "es-aae-orange-2024",
+   "titre": "Les Rafale sont arrivés à Orange",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace (actualités)",
+   "url": "https://www.defense.gouv.fr/air/actualites/rafale-sont-arrives-orange",
+   "type": "primaire",
+   "publie": "2024-07-19",
+   "consulte": "2026-12-12",
+   "note": "Cérémonie du 18/07/2024 : 5e escadre de chasse recréée avec l'EC 1/5 Vendée et l'ESTA 15.005 Baronnies."
+  },
+  {
+   "id": "es-aae-62e-2022",
+   "titre": "La 62e ET et l'ETO « Franche-Comté » tirent leur révérence",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace (actualités)",
+   "url": "https://www.defense.gouv.fr/air/actualites/62e-leto-franche-comte-tirent-leur-reverence",
+   "type": "primaire",
+   "publie": "2022-06-15",
+   "consulte": "2026-12-12",
+   "note": "Mise en sommeil le 03/06/2022 à Orléans."
+  },
+  {
+   "id": "es-aae-c135-2025",
+   "titre": "Le C-135 tire sa révérence : clap de fin pour un géant du ciel",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace (actualités)",
+   "url": "https://www.defense.gouv.fr/air/actualites/c-135-tire-sa-reverence-clap-fin-geant-du-ciel",
+   "type": "primaire",
+   "publie": "2025-07-02",
+   "consulte": "2026-12-12"
+  },
+  {
+   "id": "es-aae-poitou-2026",
+   "titre": "L'escadron de transport 3/61 « Poitou » bascule sur A400M",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace (actualités)",
+   "url": "https://www.defense.gouv.fr/air/actualites/lescadron-transport-361-poitou-bascule-a400m",
+   "type": "primaire",
+   "publie": "2026-09-07",
+   "consulte": "2026-12-12",
+   "note": "Annonce du 03/09/2026 ; C-130H au Poitou depuis 2006 ; 80 ans de l'unité en octobre 2025."
+  },
+  {
+   "id": "es-aae-puma-guyane-2026",
+   "titre": "Le Puma tire sa révérence en Guyane après 47 ans de mission",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace (actualités)",
+   "url": "https://www.defense.gouv.fr/air/actualites/puma-tire-sa-reverence-guyane-47-ans-mission",
+   "type": "primaire",
+   "publie": "2026-08-11",
+   "consulte": "2026-12-12",
+   "note": "Dernier vol des Puma de la BA 367 le 31/07/2026, remplacés par le H225M Caracal."
+  },
+  {
+   "id": "es-aae-puma-nc-2026",
+   "titre": "Après la Guyane, le Puma fait ses adieux à la Nouvelle-Calédonie",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace (actualités)",
+   "url": "https://www.defense.gouv.fr/air/actualites/guyane-puma-fait-ses-adieux-nouvelle-caledonie",
+   "type": "primaire",
+   "publie": "2026-08-19",
+   "consulte": "2026-12-12",
+   "note": "Dernier vol du Puma de l'ET 52 le 13/08/2026 ; deux Caracal arrivés le 13/07/2026."
+  },
+  {
+   "id": "es-aae-et52-2026",
+   "titre": "Nouvelle-Calédonie : l'escadron de transport 52 « Tontouta » célèbre ses 50 ans",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace (actualités)",
+   "url": "https://www.defense.gouv.fr/air/actualites/nouvelle-caledonie-lescadron-transport-52-tontouta-celebre-ses-50-ans",
+   "type": "primaire",
+   "publie": "2026-04-09",
+   "consulte": "2026-12-12"
+  },
+  {
+   "id": "es-aae-casa-tahiti-2026",
+   "titre": "Casa CN-235 : 30 ans de service en Polynésie française",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace (actualités)",
+   "url": "https://www.defense.gouv.fr/air/actualites/casa-cn-235-30-ans-service-polynesie-francaise",
+   "type": "primaire",
+   "publie": "2026-04-17",
+   "consulte": "2026-12-12",
+   "note": "CN-235 de l'ET 82 « Maine », détachement air 190 de Tahiti-Faa'a."
+  },
+  {
+   "id": "es-aae-landes-2024",
+   "titre": "Déplacement de l'escadron de transformation Phénix à Rome pour le 110e anniversaire de la « Louve romaine »",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace (actualités)",
+   "url": "https://www.defense.gouv.fr/air/actualites/deplacement-lescadron-transformation-phenix-rome-110e-anniversaire-louve-romaine",
+   "type": "primaire",
+   "publie": "2024-11-15",
+   "consulte": "2026-12-12"
+  },
+  {
+   "id": "es-aae-cigognes-2022",
+   "titre": "Les Cigognes sont arrivées dans le ciel balte",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace (actualités)",
+   "url": "https://www.defense.gouv.fr/air/actualites/cigognes-sont-arrivees-ciel-balte",
+   "type": "primaire",
+   "publie": "2022-03-16",
+   "consulte": "2026-12-12",
+   "note": "Désignation officielle employée : « groupe de chasse 1/2 Cigognes »."
+  },
+  {
+   "id": "es-aae-djibouti-2023",
+   "titre": "Trois Mirage 2000 D de la 3e escadre projetés à Djibouti",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace (actualités)",
+   "url": "https://www.defense.gouv.fr/air/actualites/trois-mirage-2000-3e-escadre-projetes-djibouti",
+   "type": "primaire",
+   "publie": "2023-02-20",
+   "consulte": "2026-12-12"
+  },
+  {
+   "id": "es-aae-guyane-2025",
+   "titre": "L'escadron de transport « Antilles-Guyane » mobilisé pour des opérations de sauvetage",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace (actualités)",
+   "url": "https://www.defense.gouv.fr/air/actualites/lescadron-transport-antilles-guyane-mobilise-operations-sauvetage",
+   "type": "primaire",
+   "publie": "2025-06-13",
+   "consulte": "2026-12-12"
+  },
+  {
+   "id": "es-aae-luxeuil-2024",
+   "titre": "Anniversaires sur la base aérienne de Luxeuil",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace (actualités)",
+   "url": "https://www.defense.gouv.fr/air/actualites/anniversaires-base-aerienne-luxeuil",
+   "type": "primaire",
+   "publie": "2024-07-09",
+   "consulte": "2026-12-12"
+  },
+  {
+   "id": "es-bundeswehr-rhin-rhein",
+   "titre": "Binational Air Transport Squadron Rhin/Rhein in Évreux",
+   "editeur": "Bundeswehr (Luftwaffe)",
+   "url": "https://www.bundeswehr.de/en/organization/german-air-force/organization/air-force-forces-command/binational-air-transport-squadron-rhin-rhein-in-%C3%A9vreux-en",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-12",
+   "note": "Source d'État étrangère : classée secondaire selon la règle du projet."
+  }
+ ]
+}

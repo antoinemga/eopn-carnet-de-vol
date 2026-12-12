@@ -1,0 +1,148 @@
+{
+ "contenu": "eopn-contenu/1",
+ "id": "lecon-esc-lire-une-unite",
+ "titre": "Lire une unité : escadre, escadron, escadrille",
+ "domaine": "culture-aae",
+ "eopn": [
+  "EOPN-020"
+ ],
+ "niveau": 1,
+ "dureeMin": 8,
+ "objectifs": [
+  "Décoder une désignation comme EC 2/30 ou ET 1/64",
+  "Placer escadre, escadron, escadrille dans le bon ordre",
+  "Comprendre d'où viennent SPA, BR, SAL ou N"
+ ],
+ "prerequis": [],
+ "competences": [
+  "esc-organisation"
+ ],
+ "etapes": [
+  {
+   "type": "predis",
+   "question": "« EC 2/30 Normandie-Niémen » : que veut dire 2/30 ?",
+   "choix": [
+    "2e escadron de la 30e escadre",
+    "30e escadron de la 2e escadre",
+    "escadron créé en 1930"
+   ],
+   "revelation": "**2e escadron de la 30e escadre.** Le premier chiffre est l'escadron, le second l'escadre. Forme administrative : 02.030.",
+   "sources": [
+    "es-wp-aae",
+    "es-wp-rc-2-30"
+   ]
+  },
+  {
+   "type": "texte",
+   "texte": "**Trois échelons.** L'**escadre** regroupe des escadrons de même mission sur une base. L'**escadron**, commandé en général par un lieutenant-colonel, est l'unité opérationnelle de base. L'**escadrille** est une subdivision de l'escadron : le pilote y est affecté, l'avion appartient à l'escadron.",
+   "sources": [
+    "es-wp-aae"
+   ]
+  },
+  {
+   "type": "widget",
+   "widget": "esc-organigramme",
+   "params": {
+    "escadre": "4e-escadre-de-chasse",
+    "mode": "decouvrir"
+   },
+   "consigne": "Déplie une escadre : touche la 4e escadre pour voir apparaître ses trois escadrons, puis un escadron pour voir ses escadrilles et leurs insignes.",
+   "sources": [
+    "es-wp-4e",
+    "es-wp-ec-1-4",
+    "es-wp-ec-2-4",
+    "es-wp-etr-3-4"
+   ]
+  },
+  {
+   "type": "exemple",
+   "enonce": "Décode « ET 1/64 Vercors ».",
+   "etapes": [
+    {
+     "texte": "ET = escadron de transport (EC chasse, EH hélicoptères, ED drones, ER reconnaissance, ERVTS ravitaillement et transport stratégiques).",
+     "resultat": "type"
+    },
+    {
+     "texte": "1/64 = 1er escadron de la 64e escadre de transport, à Évreux.",
+     "resultat": "place"
+    },
+    {
+     "texte": "Vercors = nom de tradition : il ne dit pas où l'unité est basée.",
+     "resultat": "nom"
+    },
+    {
+     "texte": "Piège : jusqu'au 31 décembre 2025, c'était l'ET 1/62. Les numéros changent ; les noms restent.",
+     "resultat": "date"
+    }
+   ],
+   "sources": [
+    "es-bo-72-2026",
+    "es-wp-et-1-64"
+   ]
+  },
+  {
+   "type": "texte",
+   "texte": "**Les escadrilles portent 1914-1918.** Une escadrille changeait de préfixe en changeant d'avion : la 79 est N 79 sur **N**ieuport, puis SPA 79 sur **SPA**D en 1918 ; la 28 passe de SOP 28 (**Sop**with) à SAL 28 (**Sal**mson). BR = **Br**eguet. Ces préfixes et les insignes peints sur les avions sont la mémoire des unités.",
+   "sources": [
+    "es-wp-ec-1-4"
+   ]
+  },
+  {
+   "type": "cartes-memoire",
+   "cartes": [
+    {
+     "recto": "SPA",
+     "verso": "SPAD (SPA 3, la cigogne de Guynemer)"
+    },
+    {
+     "recto": "N",
+     "verso": "Nieuport (N 124, la tête de Sioux)"
+    },
+    {
+     "recto": "BR",
+     "verso": "Breguet (BR 66, le faucon égyptien)"
+    },
+    {
+     "recto": "SAL",
+     "verso": "Salmson (SAL 22, la louve romaine)"
+    },
+    {
+     "recto": "Codes 4-xx",
+     "verso": "Avions de la 4e escadre, Saint-Dizier"
+    }
+   ],
+   "sources": [
+    "es-wp-ec-1-4",
+    "es-wp-ec-2-4",
+    "es-wp-ec-1-2",
+    "es-aae-landes-2024"
+   ]
+  },
+  {
+   "type": "check",
+   "item": "ese-org-numero"
+  },
+  {
+   "type": "check",
+   "item": "ese-org-prefixes"
+  },
+  {
+   "type": "piege",
+   "texte": "Le nom ne donne jamais la base : Gascogne est à Saint-Dizier, Provence aux Émirats, Corse à Djibouti, Maine à Tahiti."
+  },
+  {
+   "type": "resume",
+   "points": [
+    "x/y = escadron x de la y-ième escadre.",
+    "Escadre > escadron > escadrille.",
+    "SPA, N, BR, SAL : l'avion de 1914-1918 de l'escadrille.",
+    "Les numéros changent (Vercors : 1/62 puis 1/64 en 2026), les noms restent."
+   ]
+  }
+ ],
+ "verifie": {
+  "date": "2026-12-12",
+  "par": "fil Escadres et escadrons",
+  "pointsOuverts": []
+ }
+}

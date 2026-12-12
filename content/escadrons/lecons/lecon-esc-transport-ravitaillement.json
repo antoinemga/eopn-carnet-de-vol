@@ -1,0 +1,195 @@
+{
+ "contenu": "eopn-contenu/1",
+ "id": "lecon-esc-transport-ravitaillement",
+ "titre": "Transport et ravitaillement : la projection",
+ "domaine": "culture-aae",
+ "eopn": [
+  "EOPN-020"
+ ],
+ "niveau": 2,
+ "dureeMin": 9,
+ "objectifs": [
+  "Situer Orléans, Évreux, Istres et Villacoublay et leurs avions",
+  "Associer chaque territoire d'outre-mer à son escadron",
+  "Expliquer le passage du C-135 au Phénix"
+ ],
+ "prerequis": [],
+ "competences": [
+  "esc-ordre-de-bataille",
+  "esc-actualite"
+ ],
+ "etapes": [
+  {
+   "type": "predis",
+   "question": "Depuis le 30 juin 2025, combien de types de ravitailleurs en vol l'AAE met-elle en œuvre ?",
+   "choix": [
+    "Un",
+    "Deux",
+    "Trois"
+   ],
+   "revelation": "**Un seul, l'A330 MRTT Phénix.** Le C-135 a fait son dernier vol actif à Istres le 30 juin 2025, après plus de 60 ans ; l'escadron Sologne a été mis en sommeil.",
+   "sources": [
+    "es-aae-c135-2025",
+    "es-note-kc135-2025"
+   ]
+  },
+  {
+   "type": "carte",
+   "bases": [
+    "ba123",
+    "ba105",
+    "ba125",
+    "ba107",
+    "ba106"
+   ],
+   "legende": "**Les bases de la projection.** Orléans-Bricy (61e escadre, A400M ; Poitou pour les forces spéciales), Évreux (64e escadre, CN-235, escadron franco-allemand sur C-130J), Istres (31e escadre, A330 Phénix), Villacoublay (ET 60, transport gouvernemental), Bordeaux-Mérignac (ET 43, TBM 700).",
+   "sources": [
+    "es-wp-61e",
+    "es-wp-64e",
+    "es-wp-31e",
+    "es-wp-et-60",
+    "ep-synthese-aae-2025"
+   ]
+  },
+  {
+   "type": "comparaison",
+   "titre": "Outre-mer : un escadron par territoire",
+   "colonnes": [
+    "Escadron",
+    "Base",
+    "Moyens"
+   ],
+   "lignes": [
+    {
+     "libelle": "La Réunion",
+     "cellules": [
+      "ET 50 Réunion",
+      "BA 181",
+      "CN-235"
+     ]
+    },
+    {
+     "libelle": "Nouvelle-Calédonie",
+     "cellules": [
+      "ET 52 Tontouta",
+      "BA 186",
+      "CN-235, Caracal (depuis juillet 2026)"
+     ]
+    },
+    {
+     "libelle": "Guyane",
+     "cellules": [
+      "ET 68 Antilles-Guyane",
+      "BA 367",
+      "CN-235, Fennec, Caracal (Puma retiré le 31/07/2026)"
+     ]
+    },
+    {
+     "libelle": "Polynésie",
+     "cellules": [
+      "ET 82 Maine",
+      "DA 190 Tahiti",
+      "CN-235"
+     ]
+    },
+    {
+     "libelle": "Djibouti",
+     "cellules": [
+      "ET 88 Larzac",
+      "BA 188",
+      "Puma, CN-235"
+     ]
+    }
+   ],
+   "sources": [
+    "es-wp-et-50",
+    "es-aae-puma-nc-2026",
+    "es-aae-puma-guyane-2026",
+    "es-aae-casa-tahiti-2026",
+    "es-wp-et-88",
+    "ep-synthese-aae-2025"
+   ]
+  },
+  {
+   "type": "chronologie",
+   "evenements": [
+    {
+     "date": "1964",
+     "titre": "Le C-135 arrive",
+     "texte": "Ravitailleur des Mirage IV de la dissuasion.",
+     "sources": [
+      "es-aae-c135-2025"
+     ]
+    },
+    {
+     "date": "2014-08-27",
+     "titre": "31e escadre créée à Istres",
+     "sources": [
+      "es-wp-31e"
+     ]
+    },
+    {
+     "date": "2018-10-12",
+     "titre": "Premier vol d'un Phénix dans l'armée de l'Air",
+     "sources": [
+      "es-wp-31e"
+     ]
+    },
+    {
+     "date": "2020-09",
+     "titre": "Escadron de transformation Phénix 3/31 Landes",
+     "sources": [
+      "es-aae-landes-2024"
+     ]
+    },
+    {
+     "date": "2023-07-11",
+     "titre": "L'Estérel quitte Creil pour Istres",
+     "sources": [
+      "es-wp-ervts-2-31"
+     ]
+    },
+    {
+     "date": "2025-06-30",
+     "titre": "Dernier vol du C-135, Sologne en sommeil",
+     "sources": [
+      "es-aae-c135-2025"
+     ]
+    }
+   ],
+   "sources": [
+    "es-aae-c135-2025"
+   ]
+  },
+  {
+   "type": "check",
+   "item": "ese-oob-outre-mer"
+  },
+  {
+   "type": "check",
+   "item": "ese-oob-intrus-istres"
+  },
+  {
+   "type": "check",
+   "item": "ese-actu-c135"
+  },
+  {
+   "type": "piege",
+   "texte": "Vercors et Ventoux ont changé de numéro au 1er janvier 2026 (1/64 et 2/64) : une fiche de révision antérieure donne encore 1/62 et 3/62."
+  },
+  {
+   "type": "resume",
+   "points": [
+    "Orléans = A400M ; Évreux = CN-235 et C-130J franco-allemands ; Istres = Phénix.",
+    "Villacoublay = ET 60, transport présidentiel.",
+    "Outre-mer : 50 Réunion, 52 Tontouta, 68 Antilles-Guyane, 82 Maine (Tahiti), 88 Larzac (Djibouti).",
+    "Ravitaillement : tout Phénix depuis le 30 juin 2025."
+   ]
+  }
+ ],
+ "verifie": {
+  "date": "2026-12-12",
+  "par": "fil Escadres et escadrons",
+  "pointsOuverts": []
+ }
+}

@@ -1,0 +1,188 @@
+{
+ "contenu": "eopn-contenu/1",
+ "id": "lecon-esc-chasse-2026",
+ "titre": "La chasse en 2026 : cinq escadres, une carte",
+ "domaine": "culture-aae",
+ "eopn": [
+  "EOPN-020"
+ ],
+ "niveau": 2,
+ "dureeMin": 9,
+ "objectifs": [
+  "Situer les cinq escadres de chasse de métropole et leurs avions",
+  "Nommer les escadrons de chaque base",
+  "Retenir les deux escadrons de chasse hors métropole"
+ ],
+ "prerequis": [],
+ "competences": [
+  "esc-ordre-de-bataille",
+  "esc-organisation"
+ ],
+ "etapes": [
+  {
+   "type": "predis",
+   "question": "Combien de bases de métropole accueillent des escadrons de Rafale en 2026 ?",
+   "choix": [
+    "Une",
+    "Deux",
+    "Trois",
+    "Cinq"
+   ],
+   "revelation": "**Trois** : Saint-Dizier, Mont-de-Marsan et, depuis le 18 juillet 2024, Orange. Nancy vole sur Mirage 2000D, Luxeuil sur Mirage 2000-5F.",
+   "sources": [
+    "es-aae-orange-2024"
+   ]
+  },
+  {
+   "type": "carte",
+   "bases": [
+    "ba113",
+    "ba118",
+    "ba115",
+    "ba133",
+    "ba116",
+    "ba120"
+   ],
+   "legende": "**Les bases de la chasse.** Saint-Dizier (4e escadre, Rafale, dissuasion), Mont-de-Marsan (30e, Rafale), Orange (5e, Rafale), Nancy-Ochey (3e, Mirage 2000D), Luxeuil (2e, Mirage 2000-5F), Cazaux (8e, Alphajet).",
+   "sources": [
+    "es-wp-4e",
+    "es-wp-30e",
+    "es-aae-orange-2024",
+    "es-wp-3e",
+    "es-wp-2e",
+    "es-wp-8e"
+   ]
+  },
+  {
+   "type": "widget",
+   "widget": "esc-organigramme",
+   "params": {
+    "mode": "reconstituer",
+    "filtre": {
+     "type": "chasse"
+    }
+   },
+   "consigne": "Reconstitue la chasse : glisse chaque escadron sous son escadre.",
+   "sources": [
+    "es-wp-4e",
+    "es-wp-30e",
+    "es-wp-3e",
+    "es-wp-2e",
+    "es-aae-orange-2024"
+   ]
+  },
+  {
+   "type": "comparaison",
+   "titre": "Qui vole quoi",
+   "colonnes": [
+    "Escadre",
+    "Base",
+    "Avion",
+    "Escadrons"
+   ],
+   "lignes": [
+    {
+     "libelle": "4e",
+     "cellules": [
+      "4e escadre",
+      "Saint-Dizier",
+      "Rafale",
+      "1/4 Gascogne, 2/4 La Fayette (dissuasion), 3/4 Aquitaine (école)"
+     ]
+    },
+    {
+     "libelle": "30e",
+     "cellules": [
+      "30e escadre",
+      "Mont-de-Marsan",
+      "Rafale",
+      "2/30 Normandie-Niémen, 3/30 Lorraine, 1/30 Côte d'Argent (expérimentation)"
+     ]
+    },
+    {
+     "libelle": "5e",
+     "cellules": [
+      "5e escadre",
+      "Orange",
+      "Rafale",
+      "1/5 Vendée"
+     ]
+    },
+    {
+     "libelle": "3e",
+     "cellules": [
+      "3e escadre",
+      "Nancy-Ochey",
+      "Mirage 2000D",
+      "1/3 Navarre, 2/3 Champagne, 3/3 Ardennes"
+     ]
+    },
+    {
+     "libelle": "2e",
+     "cellules": [
+      "2e escadre",
+      "Luxeuil",
+      "Mirage 2000-5F",
+      "GC 1/2 Cigognes"
+     ]
+    },
+    {
+     "libelle": "8e",
+     "cellules": [
+      "8e escadre",
+      "Cazaux",
+      "Alphajet",
+      "3/8 Côte d'Or"
+     ]
+    }
+   ],
+   "sources": [
+    "es-wp-4e",
+    "es-wp-30e",
+    "es-aae-orange-2024",
+    "es-wp-3e",
+    "es-wp-2e",
+    "es-wp-8e",
+    "es-bo-2958-2025"
+   ]
+  },
+  {
+   "type": "texte",
+   "texte": "**Hors métropole**, deux escadrons de chasse : l'EC 1/7 Provence sur Rafale à Al Dhafra (Émirats arabes unis) et l'EC 3/11 Corse sur Mirage 2000-5F à Djibouti.",
+   "sources": [
+    "es-wp-ec-1-7",
+    "es-wp-ec-3-11"
+   ]
+  },
+  {
+   "type": "check",
+   "item": "ese-oob-escadres-bases"
+  },
+  {
+   "type": "check",
+   "item": "ese-oob-rafale"
+  },
+  {
+   "type": "check",
+   "item": "ese-oob-corse"
+  },
+  {
+   "type": "piege",
+   "texte": "Deux escadrons « école » à ne pas confondre : l'Aquitaine **forme** les équipages Rafale, la Côte d'Argent **expérimente** les nouveaux standards."
+  },
+  {
+   "type": "resume",
+   "points": [
+    "Rafale : Saint-Dizier (4e), Mont-de-Marsan (30e), Orange (5e, depuis 2024).",
+    "Mirage 2000D : Nancy (3e) ; Mirage 2000-5F : Luxeuil (2e) et Djibouti.",
+    "Dissuasion : Gascogne et La Fayette, à Saint-Dizier.",
+    "Hors métropole : Provence (Émirats), Corse (Djibouti)."
+   ]
+  }
+ ],
+ "verifie": {
+  "date": "2026-12-12",
+  "par": "fil Escadres et escadrons",
+  "pointsOuverts": []
+ }
+}
