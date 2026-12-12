@@ -81,3 +81,8 @@
   .pad { height: 180px; }
   .stick-tip { display: none; }
 }
+
+.ext-box { margin: 0; padding: 10px 12px 8px; display: flex; flex-direction: column; gap: 6px; }
+.ext-box .ext-svg { max-height: 360px; }
+.ext-cap { display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; font-size: 10px; letter-spacing: .14em; }
+.ext-credit { font-size: 9px; letter-spacing: .08em; }

@@ -25,6 +25,8 @@ import { RotationQuestion } from './Rotation';
 import { MATRICES_SKILL, MATRICES_SKILLS, makeMatItem } from '../gen/matrices';
 import { MatricesQuestion } from './Matrices';
 import { PATRONS_SKILL, PATRONS_SKILLS, makePatItem } from '../gen/patrons';
+import { ATTITUDE_SKILL, ATTITUDE_SKILLS, makeAttItem, sens, nez } from '../gen/attitude';
+import { AttitudeQuestion } from './Attitude';
 import { PatronsQuestion } from './Patrons';
 import { makeSoItem } from '../gen/salleops';
 import { SalleOpsQuestion } from './SalleOps';
@@ -75,6 +77,12 @@ function regen(t: Tentative): Regen {
     const it = makePatItem(t.echelon, t.seed);
     const j = it.choix.findIndex((c) => c.juste);
     return { prompt: `Patrons de cube · ${it.question}`, answer: it.choix[j].libelle ?? `choix ${j + 1}`, why: it.explication, skillName: PATRONS_SKILLS[PATRONS_SKILL].name, carte: null };
+  }
+  if (t.module === 'banque' && t.itemKey.startsWith('attitude:')) {
+    const it = makeAttItem(t.echelon, t.seed);
+    const v = it.st;
+    const etat = [`${sens(v.bank)} ${Math.abs(v.bank)}°`, it.echelon >= 2 ? `${nez(v.pitch)} ${Math.abs(v.pitch)}°` : '', it.echelon >= 3 ? `cap ${String(v.hdg).padStart(3, '0')}°` : ''].filter(Boolean).join(', ');
+    return { prompt: `Attitude inverse · échelon ${it.echelon}`, answer: `tableau ${'ABCD'[it.choix.findIndex((c) => c.juste)]} (${etat})`, why: it.explication, skillName: ATTITUDE_SKILLS[ATTITUDE_SKILL].name, carte: null };
   }
   if (t.module === 'banque' && t.itemKey.startsWith('matrices:')) {
     const it = makeMatItem(t.echelon, t.seed);
@@ -357,6 +365,32 @@ function Revanche({ errors, onEnd }: { errors: Tentative[]; onEnd: () => void })
             key={t.id}
             it={it}
             head={`MATRICES · ÉCHELON ${it.echelon}`}
+            onAnswer={(ok, reponse, ms, piege) => record({ ...t, reponse, resultat: ok ? 'juste' : 'faux', tempsMs: ms, revision: true, ...(piege ? { piege } : {}) })}
+            onNext={next}
+            nextLabel={i + 1 >= errors.length ? 'Terminer la revanche' : 'Suivant'}
+          />
+        </div>
+      </Shell>
+    );
+  }
+  if (t.module === 'banque' && t.itemKey.startsWith('attitude:')) {
+    const it = makeAttItem(t.echelon, t.seed);
+    return (
+      <Shell route="accueil" focus>
+        <div className="debrief revanche">
+          <div className="run-head revanche-head">
+            <span className="mono muted">
+              REVANCHE · {i + 1}/{errors.length}
+            </span>
+            <button type="button" className="route-abort" aria-label="Arrêter" onClick={onEnd}>
+              <Icon d={ICON_PATHS.fermer} size={14} />
+              <span>Arrêter</span>
+            </button>
+          </div>
+          <AttitudeQuestion
+            key={t.id}
+            it={it}
+            head={`ATTITUDE INVERSE · ÉCHELON ${it.echelon}`}
             onAnswer={(ok, reponse, ms, piege) => record({ ...t, reponse, resultat: ok ? 'juste' : 'faux', tempsMs: ms, revision: true, ...(piege ? { piege } : {}) })}
             onNext={next}
             nextLabel={i + 1 >= errors.length ? 'Terminer la revanche' : 'Suivant'}

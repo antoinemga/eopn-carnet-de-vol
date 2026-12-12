@@ -10,6 +10,11 @@ import { fmtNum } from '../lib/day';
 import { Shell, SectionHead } from '../shell/Shell';
 import { Icon, ICON_PATHS } from '../shell/icons';
 import { FreeRun } from './FreeRun';
+import { AttitudeRun } from './Attitude';
+import { ATTITUDE_SKILL } from '../gen/attitude';
+import { consumeParam } from '../lib/router';
+import { Vue3D } from '../instruments/Exterieur';
+import { CREDIT } from '../gen/rafale-b';
 import './calcul.css';
 import './cockpit.css';
 
@@ -40,6 +45,8 @@ export function Cockpit() {
   const { mode } = useCarnet();
   const quiz = mode === 'entrainer';
   const [run, setRun] = useState<{ skills: InstSkill[]; budget: number } | null>(null);
+  const [att, setAtt] = useState(() => consumeParam('train') === ATTITUDE_SKILL);
+  if (att) return <AttitudeRun route="cockpit" onExit={() => setAtt(false)} />;
   if (run) return <FreeRun kind="cadrans" skills={run.skills} budget={run.budget} route="cockpit" onExit={() => setRun(null)} />;
   return (
     <Shell
@@ -50,7 +57,7 @@ export function Cockpit() {
           : 'Prends le manche : les six cadrans réagissent comme en vol. Touche un cadran pour l’expliquer.'
       }
     >
-      {quiz ? <Entrainer onRun={setRun} /> : <Explorer />}
+      {quiz ? <Entrainer onRun={setRun} onAttitude={() => setAtt(true)} /> : <Explorer />}
     </Shell>
   );
 }
@@ -139,6 +146,14 @@ function Explorer() {
             <dd>{Math.abs(Math.round(sim.bank))}° {Math.round(sim.bank) === 0 ? '' : sim.bank > 0 ? 'D' : 'G'}</dd>
           </div>
         </dl>
+        <figure className="panel ext-box rise d2">
+          <figcaption className="ext-cap">
+            <span className="mono accent">VUE EXTÉRIEURE · RAFALE B</span>
+            <span className="mono muted">L’AVION PENCHE, L’HORIZON DU CADRAN PENCHE À L’INVERSE</span>
+          </figcaption>
+          <Vue3D st={sim} azimut={sim.hdg + 22} site={16} compact />
+          <span className="mono muted ext-credit">{CREDIT.toUpperCase()}</span>
+        </figure>
       </section>
 
       <aside className="cockpit-side">
@@ -210,7 +225,7 @@ function Explorer() {
   );
 }
 
-function Entrainer({ onRun }: { onRun: (r: { skills: InstSkill[]; budget: number }) => void }) {
+function Entrainer({ onRun, onAttitude }: { onRun: (r: { skills: InstSkill[]; budget: number }) => void; onAttitude: () => void }) {
   const { etats } = useCarnet();
   const [skill, setSkill] = useState<string | null>(null);
   const [n, setN] = useState(10);
@@ -241,6 +256,20 @@ function Entrainer({ onRun }: { onRun: (r: { skills: InstSkill[]; budget: number
           </div>
         </section>
         <section className="launch panel rise d2">
+          <span className="mono accent launch-eopn">EOPN-010 · GÉNÉRATEUR · ÉCH. {Math.floor(etats.banque.skills[ATTITUDE_SKILL]?.echelon ?? 1)}</span>
+          <h2 className="serif launch-h">Attitude inverse</h2>
+          <p className="launch-p">
+            Un Rafale B vu de l’extérieur, quatre tableaux de bord : un seul lui correspond. Inclinaison, puis assiette, cap et variomètre ; à l’échelon 5, une vue 3/4 arrière. Le piège
+            classique : l’horizon artificiel penche à l’inverse de l’avion.
+          </p>
+          <div className="launch-row">
+            <button type="button" className="btn" onClick={onAttitude}>
+              Lancer 10 avions
+              <Icon d={ICON_PATHS.fleche} size={20} width={2} />
+            </button>
+          </div>
+        </section>
+        <section className="launch panel rise d3">
           <span className="mono accent launch-eopn">MÉTHODE</span>
           <h2 className="serif launch-h">L’ordre de lecture</h2>
           <ol className="howto">
