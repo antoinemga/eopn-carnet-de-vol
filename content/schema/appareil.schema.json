@@ -621,6 +621,17 @@
               "l",
               "h"
             ]
+          },
+          "famille": {
+            "type": "string",
+            "enum": [
+              "motorisation",
+              "voilure",
+              "capteurs",
+              "emports",
+              "ravitaillement",
+              "cabine"
+            ]
           }
         },
         "required": [
@@ -831,6 +842,14 @@
           "detoure": {
             "type": "boolean"
           },
+          "echelle": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "repere": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+          },
           "reperes": {
             "default": [],
             "type": "array",
@@ -911,6 +930,17 @@
                     "y",
                     "l",
                     "h"
+                  ]
+                },
+                "famille": {
+                  "type": "string",
+                  "enum": [
+                    "motorisation",
+                    "voilure",
+                    "capteurs",
+                    "emports",
+                    "ravitaillement",
+                    "cabine"
                   ]
                 }
               },

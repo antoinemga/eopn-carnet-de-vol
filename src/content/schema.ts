@@ -144,6 +144,7 @@ export const Repere = z.object({
     .object({ x: z.number().min(0).max(1), y: z.number().min(0).max(1), l: z.number().gt(0).max(1), h: z.number().gt(0).max(1) })
     .refine((c) => c.x + c.l <= 1.0001 && c.y + c.h <= 1.0001, { message: 'le cadre doit rester dans l’image' })
     .optional(), // zone relative de l'image sur laquelle la vue zoome quand on touche le repère
+  famille: z.enum(['motorisation', 'voilure', 'capteurs', 'emports', 'ravitaillement', 'cabine']).optional(), // filtres
 });
 
 /** Une vue d'appareil (ajout du 12/12). La première est le profil ; photo et reperes de la fiche restent le profil de référence. */
@@ -152,7 +153,9 @@ export const Vue = z.object({
   type: z.enum(['profil', 'dessus', 'avant', 'trois-quarts', 'vol', 'detail']),
   titre: z.string().min(1),
   image: Image,
-  detoure: z.boolean(), // false : photo plein cadre (vol, gros plan)
+  detoure: z.boolean(), // false : photo plein cadre (vol, gros plan) ; true : planche en trait sur fond transparent
+  echelle: z.number().positive().optional(), // pixels par mètre dans la largeur native (cotes, contrôle avec les specs)
+  repere: Id.optional(), // gros plan lié à un repère de la vue profil (ex. les souris)
   reperes: z.array(Repere).default([]),
 });
 

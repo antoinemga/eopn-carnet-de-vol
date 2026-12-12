@@ -368,6 +368,17 @@
                         "l",
                         "h"
                       ]
+                    },
+                    "famille": {
+                      "type": "string",
+                      "enum": [
+                        "motorisation",
+                        "voilure",
+                        "capteurs",
+                        "emports",
+                        "ravitaillement",
+                        "cabine"
+                      ]
                     }
                   },
                   "required": [

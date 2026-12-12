@@ -143,6 +143,16 @@ export function verifierContenu(racine: string): Rapport {
         vu.add(v.id);
         const ess = v.reperes.filter((r) => r.essentiel).length;
         if (v.reperes.length > 6 && (ess < 4 || ess > 6)) avert.push(`${rel} : vue ${v.id} : ${v.reperes.length} repères dont ${ess} essentiels (4 à 6 attendus)`);
+        if (v.repere && !a.vues[0].reperes.some((r) => r.id === v.repere) && !a.reperes.some((r) => r.id === v.repere)) erreurs.push(`${rel} : vue ${v.id} : repère « ${v.repere} » absent de la vue profil`);
+        if (v.echelle && (v.type === 'profil' || v.type === 'dessus')) {
+          const k = v.type === 'profil' ? 'longueur' : 'envergure';
+          const ref = a.specs[k]?.valeur;
+          if (typeof ref === 'number') {
+            const mesure = v.image.largeur / v.echelle; // la planche est cadrée au plus près de l'appareil
+            const ecart = Math.abs(mesure - ref) / ref;
+            if (ecart > 0.03) avert.push(`${rel} : vue ${v.id} : largeur ÷ échelle = ${mesure.toFixed(2)} m contre ${k} ${ref} m (écart ${(ecart * 100).toFixed(1)} %), à vérifier si l'image est cadrée au plus près`);
+          }
+        }
         if (v.image.largeur < 1600) avert.push(`${rel} : vue ${v.id} : image de ${v.image.largeur} px, floue en 2x sur grand écran (2 400 px conseillés)`);
       }
     }
