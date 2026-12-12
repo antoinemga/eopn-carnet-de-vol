@@ -7,6 +7,12 @@ import { KM_PAR_NM, distanceNm, rose, routeVraie } from '../geo/nav';
 import { fmtNum } from '../lib/day';
 import { makeRng, type Rng } from '../lib/rng';
 
+/** Convergence des méridiens en Lambert-93 (n ≈ 0,7256, méridien central 3° E), arrondie ; null sous 2°. */
+export function convergence(lon: number): number | null {
+  const g = 0.7256 * (lon - 3);
+  return Math.abs(g) < 2 ? null : Math.round(Math.abs(g));
+}
+
 export type CarteSkill = 'loc' | 'ident' | 'dist' | 'cap' | 'temps';
 
 export const CARTE_SKILLS: Record<CarteSkill, { name: string; eopn: string[] }> = {
@@ -143,7 +149,7 @@ export function makeCarteItem(skill: CarteSkill, echelon: number, seed: number):
       show: { dots: true, route: [a.id, b.id] },
       answerText: r(c),
       choices,
-      why: `La ${nomBase(b)} est ${rose(c)} : route vraie d'environ ${fmtCap(c)}. Nord = 000°, est = 090°, sud = 180°, ouest = 270°. Piège : la route inverse, ${fmtCap(c + 180)}, sert au retour.`,
+      why: `La ${nomBase(b)} est ${rose(c)} : route vraie d'environ ${fmtCap(c)}. Nord = 000°, est = 090°, sud = 180°, ouest = 270°. Piège : la route inverse, ${fmtCap(c + 180)}, sert au retour.${convergence(a.lon) ? ` Sur cette carte (Lambert-93), le haut n'est le nord vrai qu'au méridien 3° E : au départ, l'écart est d'environ ${convergence(a.lon)}°. La réponse attendue est la route vraie.` : ''}`,
       limitS: [14, 12, 10, 9, 8][e - 1],
     };
   }
