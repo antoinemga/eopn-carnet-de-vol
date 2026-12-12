@@ -4,8 +4,13 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { HoloPanel, SourceTag } from '../../design/stark/components';
 import { signal } from '../../design/stark/feedback';
-import { Hud, avancer, facteurCharge, incidence, mach, tauxVirage, vario, type Symbole, type Vol } from '../instruments/Hud';
+import { useCarnet } from '../engine/carnet';
+import { PILOTAGE_SKILL, manetteEquilibre, pas, type Avion } from '../gen/pilotage';
+import { Hud, facteurCharge, mach, tauxVirage, vario, type Geo, type Symbole, type Vol } from '../instruments/Hud';
+import { dessinerManche, lireInverse, useManche } from '../instruments/manche';
 import { Stick } from '../instruments/Stick';
+import { go } from '../lib/router';
+import { versVol } from './Pilotage';
 import './hud.css';
 
 type Mode = 'piloter' | 'comprendre';
@@ -24,14 +29,17 @@ const SYMBOLES: { id: Symbole; nom: string; texte: string }[] = [
 
 export function HudVue() {
   const [mode, setMode] = useState<Mode>('piloter');
-  const vol = useRef<Vol>({ pitch: 4, bank: 0, hdg: 47, spd: 360, alt: 12000, thr: 0.62 });
-  const cible = useRef({ pitch: 4, bank: 0 });
-  const dernier = useRef(0); // horodatage de la dernière commande humaine
+  const { setMode: setMode0 } = useCarnet();
+  const stage = useRef<HTMLDivElement>(null);
+  const init = (): Avion => ({ t: 0, n: 0, e: 0, alt: 12000, hdg: 47, spd: 360, bank: 0, gamma: 0, thr: manetteEquilibre(360) });
+  const etat = useRef<Avion>(init());
+  const vol = useRef<Vol>(versVol(etat.current));
+  const [inverse] = useState(lireInverse);
+  const manche = useManche(stage, { actif: mode === 'piloter', thr0: etat.current.thr, inverse });
   const [lu, setLu] = useState<Vol>(vol.current);
   const [sel, setSel] = useState<Symbole | null>(null);
-  const stage = useRef<HTMLDivElement>(null);
 
-  // Simulation hors de React ; l'interface lit l'état 8 fois par seconde.
+  // Simulation hors de React (mêmes lois et mêmes commandes que l'exercice) ; l'interface lit l'état 8 fois par seconde.
   useEffect(() => {
     let raf = 0;
     let t0 = performance.now();
@@ -40,12 +48,11 @@ export function HudVue() {
       raf = requestAnimationFrame(loop);
       const dt = Math.min(0.05, (t - t0) / 1000);
       t0 = t;
-      if (performance.now() - dernier.current > 4000) {
-        // pilote automatique de démonstration : virages en S doux, palier
-        const s = t / 1000;
-        cible.current = { bank: 28 * Math.sin(s / 5), pitch: incidence(vol.current.spd) + 1.5 * Math.sin(s / 7) + (12000 - vol.current.alt) / 2500 };
-      }
-      vol.current = avancer(vol.current, cible.current, dt);
+      const cmd = manche.lire(dt);
+      let s = pas(etat.current, cmd, dt);
+      if (s.alt < 500) s = { ...s, alt: 500, gamma: Math.max(0, s.gamma) }; // plancher : on ne s'écrase pas en découverte
+      etat.current = s;
+      vol.current = versVol(s);
       acc += dt;
       if (acc > 0.12) {
         acc = 0;
@@ -54,49 +61,28 @@ export function HudVue() {
     };
     raf = requestAnimationFrame(loop);
     return () => cancelAnimationFrame(raf);
-  }, []);
+  }, [manche]);
 
-  const commander = (nx: number, ny: number) => {
-    // nx, ny entre -1 et 1 ; ny positif = piqué ; neutre = palier
-    dernier.current = performance.now();
-    cible.current = { bank: Math.max(-1, Math.min(1, nx)) * 60, pitch: incidence(vol.current.spd) - Math.max(-1, Math.min(1, ny)) * 14 };
-  };
-
-  useEffect(() => {
-    const k = (e: KeyboardEvent) => {
-      if (mode !== 'piloter' || !['ArrowLeft', 'ArrowRight', 'ArrowUp', 'ArrowDown'].includes(e.key)) return;
-      if ((e.target as HTMLElement).closest('input, textarea, [role="slider"]')) return;
-      e.preventDefault();
-      dernier.current = performance.now();
-      const c = cible.current;
-      if (e.key === 'ArrowLeft') c.bank = Math.max(-60, c.bank - 10);
-      if (e.key === 'ArrowRight') c.bank = Math.min(60, c.bank + 10);
-      if (e.key === 'ArrowUp') c.pitch = Math.max(-15, c.pitch - 2);
-      if (e.key === 'ArrowDown') c.pitch = Math.min(25, c.pitch + 2);
-    };
-    window.addEventListener('keydown', k);
-    return () => window.removeEventListener('keydown', k);
-  }, [mode]);
+  const commander = (nx: number, ny: number) => manche.externe(nx, ny);
+  const overlay = useMemo(
+    () => (ctx: CanvasRenderingContext2D, g: Geo) => {
+      if (mode !== 'piloter') return;
+      const r = g.mob ? 20 : 26;
+      dessinerManche(ctx, manche.brut, 24 + r, g.H - 30 - r, r, g.HOLO, g.FAINT, g.ACC);
+    },
+    [mode, manche],
+  );
 
   const get = useMemo(() => () => vol.current, []);
   const s = SYMBOLES.find((x) => x.id === sel);
 
   return (
     <section className={`hudv mode-${mode}`}>
-      <div
-        ref={stage}
-        className="hudv-stage"
-        onPointerMove={(e) => {
-          if (mode !== 'piloter' || e.pointerType !== 'mouse') return;
-          const r = stage.current!.getBoundingClientRect();
-          // souris : on pointe le nez (souris en haut = cabré)
-          commander(((e.clientX - r.left) / r.width - 0.5) * 2.4, ((e.clientY - r.top) / r.height - 0.48) * 2.4);
-        }}
-      >
+      <div ref={stage} className="hudv-stage">
         <div className="combiner" aria-hidden="true" />
-        <Hud get={get} sel={mode === 'comprendre' ? sel : null} />
+        <Hud get={get} sel={mode === 'comprendre' ? sel : null} overlay={overlay} />
         <span className="mono accent hudv-kicker">COLLIMATEUR TÊTE HAUTE · SYMBOLOGIE GÉNÉRIQUE</span>
-        {mode === 'piloter' && <p className="hudv-hint mono">Souris : pointe le nez · flèches comme un manche (↑ = piqué) · lâche 4 s : pilote automatique</p>}
+        {mode === 'piloter' && <p className="hudv-hint mono">Glisse sur le collimateur ou flèches / ZQSD (↑ = piqué) · gaz R et F · au neutre, l’avion garde inclinaison et pente</p>}
       </div>
 
       <div className="hudv-side">
@@ -127,7 +113,17 @@ export function HudVue() {
           </div>
         </div>
         {mode === 'piloter' ? (
-          <Lois v={lu} commander={commander} setThr={(t) => (vol.current = { ...vol.current, thr: t })} />
+          <>
+            <Lois v={lu} commander={commander} setThr={(t) => manche.setThr(t)} />
+            <div className="launch-row">
+              <button type="button" className="btn ghost" onClick={() => ((etat.current = { ...etat.current, bank: 0, gamma: 0 }), signal('lock'))}>
+                Remettre ailes à plat et palier
+              </button>
+              <button type="button" className="btn" onClick={() => (setMode0('entrainer'), go('cockpit', { train: PILOTAGE_SKILL }))}>
+                S’entraîner : 4 missions
+              </button>
+            </div>
+          </>
         ) : (
           <div className="hud-learn">
             <span className="mono accent loi-f">TOUCHE UN SYMBOLE : IL S’ALLUME SUR LE HUD</span>

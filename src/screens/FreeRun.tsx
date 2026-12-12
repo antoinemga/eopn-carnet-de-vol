@@ -27,6 +27,7 @@ const NAMES: Record<LegKind, { wp: string; name: string; eopn: string[] }> = {
   cadrans: { wp: 'LIBRE · COCKPIT', name: 'Lecture rapide', eopn: ['EOPN-010', 'EOPN-011'] },
   carte: { wp: 'LIBRE · CARTE', name: 'Navigation', eopn: ['EOPN-012', 'EOPN-019'] },
   problemes: { wp: 'LIBRE · PROBLÈMES', name: 'Problèmes de vol', eopn: ['EOPN-012'] },
+  aptitude: { wp: 'LIBRE · APTITUDES', name: 'Aptitudes', eopn: [] }, // jamais lancé en vol libre : les aptitudes ont leurs propres écrans
 };
 
 export function FreeRun({ kind, skills, budget, route, onExit }: Props) {

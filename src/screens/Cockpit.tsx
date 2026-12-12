@@ -16,6 +16,8 @@ import { consumeParam } from '../lib/router';
 import { Vue3D } from '../instruments/Exterieur';
 import { CREDIT } from '../gen/rafale-b';
 import { HudVue } from './HudVue';
+import { PilotageRun } from './Pilotage';
+import { PILOTAGE_SKILL } from '../gen/pilotage';
 import './calcul.css';
 import './cockpit.css';
 
@@ -46,8 +48,11 @@ export function Cockpit() {
   const { mode } = useCarnet();
   const quiz = mode === 'entrainer';
   const [run, setRun] = useState<{ skills: InstSkill[]; budget: number } | null>(null);
-  const [att, setAtt] = useState(() => consumeParam('train') === ATTITUDE_SKILL);
+  const [train] = useState(() => consumeParam('train'));
+  const [att, setAtt] = useState(() => train === ATTITUDE_SKILL);
+  const [pil, setPil] = useState(() => train === PILOTAGE_SKILL);
   if (att) return <AttitudeRun route="cockpit" onExit={() => setAtt(false)} />;
+  if (pil) return <PilotageRun route="cockpit" onExit={() => setPil(false)} />;
   if (run) return <FreeRun kind="cadrans" skills={run.skills} budget={run.budget} route="cockpit" onExit={() => setRun(null)} />;
   return (
     <Shell
@@ -58,7 +63,7 @@ export function Cockpit() {
           : 'Prends le manche : les six cadrans réagissent comme en vol. Touche un cadran pour l’expliquer.'
       }
     >
-      {quiz ? <Entrainer onRun={setRun} onAttitude={() => setAtt(true)} /> : <Decouvrir />}
+      {quiz ? <Entrainer onRun={setRun} onAttitude={() => setAtt(true)} onPilotage={() => setPil(true)} /> : <Decouvrir />}
     </Shell>
   );
 }
@@ -245,7 +250,7 @@ function Explorer() {
   );
 }
 
-function Entrainer({ onRun, onAttitude }: { onRun: (r: { skills: InstSkill[]; budget: number }) => void; onAttitude: () => void }) {
+function Entrainer({ onRun, onAttitude, onPilotage }: { onRun: (r: { skills: InstSkill[]; budget: number }) => void; onAttitude: () => void; onPilotage: () => void }) {
   const { etats } = useCarnet();
   const [skill, setSkill] = useState<string | null>(null);
   const [n, setN] = useState(10);
@@ -285,6 +290,20 @@ function Entrainer({ onRun, onAttitude }: { onRun: (r: { skills: InstSkill[]; bu
           <div className="launch-row">
             <button type="button" className="btn" onClick={onAttitude}>
               Lancer 10 avions
+              <Icon d={ICON_PATHS.fleche} size={20} width={2} />
+            </button>
+          </div>
+        </section>
+        <section className="launch panel rise d2">
+          <span className="mono accent launch-eopn">EOPN-015 · EOPN-010 · GÉNÉRATEUR · ÉCH. {Math.floor(etats.banque.skills[PILOTAGE_SKILL]?.echelon ?? 1)}</span>
+          <h2 className="serif launch-h">Pilotage tête haute</h2>
+          <p className="launch-p">
+            Quatre missions au collimateur : palier sous turbulence, virage au cap, mise en palier, couloir de portes en 3D, consignes combinées. Tu pilotes au vecteur
+            vitesse, la loi à appliquer est chiffrée au briefing et le débriefing rejoue ta trajectoire en montrant où il fallait anticiper.
+          </p>
+          <div className="launch-row">
+            <button type="button" className="btn" onClick={onPilotage}>
+              Lancer 4 missions
               <Icon d={ICON_PATHS.fleche} size={20} width={2} />
             </button>
           </div>

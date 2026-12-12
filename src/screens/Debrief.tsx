@@ -59,7 +59,7 @@ function regen(t: Tentative): Regen {
   if (t.sprint) {
     return {
       prompt: `Sprint · échelon ${t.echelon}`,
-      answer: ['palonnier', 'multitache', 'poursuite'].includes(t.skill) ? t.reponse : `${t.sprint.justes}/${t.sprint.tentes} justes · ${Math.round(t.sprint.debit)} par min`,
+      answer: ['palonnier', 'multitache', 'poursuite', 'pilotage-hud'].includes(t.skill) ? t.reponse : `${t.sprint.justes}/${t.sprint.tentes} justes · ${Math.round(t.sprint.debit)} par min`,
       why: 'Débit et précision du sprint : le détail des confusions est affiché à la fin du sprint.',
       skillName: CODAGE_SKILLS[t.skill as CodageSkill]?.name ?? COMPARAISON_SKILLS[t.skill]?.name ?? REGISTRE.competences.get(t.skill)?.nom ?? t.skill,
       carte: null,

@@ -16,6 +16,33 @@ export interface Vol {
   spd: number; // vitesse, kt
   alt: number; // altitude, ft
   thr: number; // manette, 0 à 1
+  gamma?: number; // pente, degrés (si absente : assiette − incidence)
+  alpha?: number; // incidence affichée (écart repère avion / vecteur vitesse), degrés
+  nord?: number; // position, ft (si absente, le HUD l'intègre lui-même)
+  est?: number;
+}
+
+/** Repères de consigne (laiton) sur les bandes, l'échelle d'inclinaison et l'échelle de tangage. */
+export interface Bugs {
+  hdg?: number;
+  alt?: number;
+  spd?: number;
+  bank?: number;
+  gamma?: number; // vecteur fantôme : où poser le vecteur vitesse
+}
+
+/** Géométrie du dessin, passée au calque de l'exercice (portes, manche). */
+export interface Geo {
+  cx: number;
+  cy: number;
+  ppd: number; // pixels par degré
+  W: number;
+  H: number;
+  v: Vol;
+  HOLO: string;
+  ACC: string;
+  FAINT: string;
+  mob: boolean;
 }
 
 export type Symbole = 'echelle' | 'horizon' | 'avion' | 'fpm' | 'vitesse' | 'altitude' | 'cap' | 'inclinaison' | 'donnees';
@@ -23,7 +50,7 @@ export type Symbole = 'echelle' | 'horizon' | 'avion' | 'fpm' | 'vitesse' | 'alt
 export const incidence = (spd: number) => 2.5 + 2 * (260 / Math.max(spd, 120)) ** 2;
 export const tauxVirage = (bank: number, spd: number) => (1091 * Math.tan((bank * Math.PI) / 180)) / Math.max(spd, 60);
 export const facteurCharge = (bank: number) => 1 / Math.cos((Math.min(Math.abs(bank), 80) * Math.PI) / 180);
-export const vario = (v: Vol) => 101.27 * v.spd * Math.sin(((v.pitch - incidence(v.spd)) * Math.PI) / 180);
+export const vario = (v: Vol) => 101.27 * v.spd * Math.sin(((v.gamma ?? v.pitch - incidence(v.spd)) * Math.PI) / 180);
 export function mach(spd: number, alt: number) {
   const T = Math.max(216.65, 288.15 - 0.0019812 * alt);
   return spd / (661.47 * Math.sqrt(T / 288.15));
@@ -51,16 +78,20 @@ interface Props {
   masque?: boolean;
   /** Dessine le sol quadrillé en perspective derrière la symbologie. */
   monde?: boolean;
+  /** Consignes affichées en laiton. */
+  bugs?: Bugs | null;
+  /** Calque dessiné par l'exercice entre le monde et la symbologie. */
+  overlay?: ((ctx: CanvasRenderingContext2D, g: Geo) => void) | null;
   className?: string;
 }
 
 const pad3 = (n: number) => String(Math.round(n) % 360).padStart(3, '0');
 
 /** Rendu canvas, redessiné à chaque image. Couleurs lues dans les variables CSS du thème. */
-export function Hud({ get, sel = null, masque = false, monde = true, className = '' }: Props) {
+export function Hud({ get, sel = null, masque = false, monde = true, bugs = null, overlay = null, className = '' }: Props) {
   const cv = useRef<HTMLCanvasElement>(null);
-  const st = useRef({ get, sel, masque, monde });
-  st.current = { get, sel, masque, monde };
+  const st = useRef({ get, sel, masque, monde, bugs, overlay });
+  st.current = { get, sel, masque, monde, bugs, overlay };
 
   useEffect(() => {
     const c = cv.current!;
@@ -85,14 +116,18 @@ export function Hud({ get, sel = null, masque = false, monde = true, className =
       const GND1 = css.getPropertyValue('--hud-gnd1').trim() || 'rgba(141,182,218,.02)';
       const GRID = css.getPropertyValue('--hud-grid').trim() || 'rgba(141,182,218,.22)';
       const HAZE = css.getPropertyValue('--hud-haze').trim() || 'rgba(10,23,41,.9)';
-      const { sel: s, masque: m, monde } = st.current;
+      const { sel: s, masque: m, monde, bugs: bg, overlay: ov } = st.current;
       const v = st.current.get();
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
       ctx.clearRect(0, 0, W, H);
       const now = performance.now();
       const dt = Math.min(0.05, (now - pos.t) / 1000);
       pos.t = now;
-      if (v !== pos.v) {
+      if (v.nord !== undefined && v.est !== undefined) {
+        pos.n = v.nord;
+        pos.e = v.est;
+        pos.v = v;
+      } else if (v !== pos.v) {
         // l'état change : l'avion avance (figé en lecture flash : même objet, pas d'avance)
         const vfs = v.spd * 1.6878; // kt → ft/s
         pos.n += vfs * Math.cos((v.hdg * Math.PI) / 180) * dt;
@@ -162,6 +197,8 @@ export function Hud({ get, sel = null, masque = false, monde = true, className =
         ctx.restore();
       }
 
+      if (ov) ov(ctx, { cx, cy, ppd, W, H, v, HOLO, ACC, FAINT, mob });
+
       // ---- Échelle de tangage et horizon (tournent avec l'inclinaison) ----
       ctx.save();
       ctx.beginPath();
@@ -221,7 +258,8 @@ export function Hud({ get, sel = null, masque = false, monde = true, className =
       ctx.stroke();
 
       // ---- Vecteur vitesse : sous le repère avion de la valeur de l'incidence ----
-      const fy = cy + incidence(v.spd) * ppd;
+      const alpha = v.alpha ?? (v.gamma !== undefined ? v.pitch - v.gamma : incidence(v.spd));
+      const fy = cy + alpha * ppd;
       ctx.strokeStyle = col('fpm');
       ctx.lineWidth = lw('fpm') + 0.3;
       ctx.beginPath();
@@ -233,6 +271,27 @@ export function Hud({ get, sel = null, masque = false, monde = true, className =
       ctx.moveTo(cx, fy - 8);
       ctx.lineTo(cx, fy - 16);
       ctx.stroke();
+
+      // ---- Vecteur fantôme : où poser le vecteur vitesse pour tenir la pente voulue ----
+      if (bg?.gamma !== undefined) {
+        const g = v.gamma ?? v.pitch - alpha;
+        const d = Math.max(-18, Math.min(18, bg.gamma - g)) * ppd;
+        const b = (v.bank * Math.PI) / 180;
+        const gx = cx - Math.sin(b) * d;
+        const gy = fy - Math.cos(b) * d;
+        ctx.save();
+        ctx.strokeStyle = ACC;
+        ctx.lineWidth = 1.6;
+        ctx.setLineDash([3, 3]);
+        ctx.beginPath();
+        ctx.arc(gx, gy, 8, 0, Math.PI * 2);
+        ctx.moveTo(gx - 8, gy);
+        ctx.lineTo(gx - 20, gy);
+        ctx.moveTo(gx + 8, gy);
+        ctx.lineTo(gx + 20, gy);
+        ctx.stroke();
+        ctx.restore();
+      }
 
       // ---- Bande de cap (haut) ----
       const hy = H * 0.07;
@@ -269,9 +328,29 @@ export function Hud({ get, sel = null, masque = false, monde = true, className =
       ctx.textAlign = 'center';
       ctx.strokeRect(cx - 26, hy + 26, 52, 22);
       ctx.fillText(pad3(v.hdg), cx, hy + 37);
+      if (bg?.hdg !== undefined) {
+        // consigne de cap : crochet laiton sur la bande, ou flèche au bord avec la valeur
+        const d = ((((bg.hdg - v.hdg) % 360) + 540) % 360) - 180;
+        const xb = cx + Math.max(-hw / 2, Math.min(hw / 2, d * dpp));
+        ctx.strokeStyle = ACC;
+        ctx.fillStyle = ACC;
+        ctx.lineWidth = 2;
+        ctx.beginPath();
+        ctx.moveTo(xb - 7, hy - 22);
+        ctx.lineTo(xb - 7, hy - 16);
+        ctx.lineTo(xb + 7, hy - 16);
+        ctx.lineTo(xb + 7, hy - 22);
+        ctx.moveTo(xb, hy - 16);
+        ctx.lineTo(xb, hy - 4);
+        ctx.stroke();
+        if (Math.abs(d * dpp) > hw / 2) {
+          ctx.textAlign = d > 0 ? 'left' : 'right';
+          ctx.fillText(`${d > 0 ? '' : '◀ '}${pad3(bg.hdg)}${d > 0 ? ' ▶' : ''}`, xb + (d > 0 ? 10 : -10), hy - 19);
+        }
+      }
 
       // ---- Bandes de vitesse (gauche) et d'altitude (droite) ----
-      const tape = (x: number, val: number, step: number, label: number, k: Symbole, side: -1 | 1, txt: string) => {
+      const tape = (x: number, val: number, step: number, label: number, k: Symbole, side: -1 | 1, txt: string, bug?: number) => {
         const th = H * 0.5;
         const ppu = th / (step * 12);
         ctx.save();
@@ -307,10 +386,31 @@ export function Hud({ get, sel = null, masque = false, monde = true, className =
         ctx.strokeRect(bx, cy - 13, bw, 26);
         ctx.textAlign = 'center';
         ctx.fillText(txt, bx + bw / 2, cy);
+        if (bug !== undefined) {
+          // consigne : crochet laiton côté extérieur, collé au bout de la bande si elle est hors champ
+          const yb = Math.max(cy - th / 2, Math.min(cy + th / 2, cy - (bug - val) * ppu));
+          const hors = Math.abs(bug - val) * ppu > th / 2;
+          ctx.strokeStyle = ACC;
+          ctx.fillStyle = ACC;
+          ctx.lineWidth = 2;
+          ctx.beginPath();
+          ctx.moveTo(x + side * 3, yb - 7);
+          ctx.lineTo(x + side * 11, yb - 7);
+          ctx.lineTo(x + side * 11, yb + 7);
+          ctx.lineTo(x + side * 3, yb + 7);
+          ctx.moveTo(x + side * 11, yb);
+          ctx.lineTo(x + side * 3, yb);
+          ctx.stroke();
+          // valeur écrite seulement loin de la boîte (près du centre, la boîte et le crochet suffisent)
+          if (Math.abs(yb - cy) > 22) {
+            ctx.textAlign = side < 0 ? 'right' : 'left';
+            ctx.fillText((hors ? (bug > val ? '▲ ' : '▼ ') : '') + Math.round(bug).toLocaleString('fr-FR'), x + side * 15, yb + (yb <= cy - th / 2 + 1 ? 12 : yb >= cy + th / 2 - 1 ? -12 : 0));
+          }
+        }
       };
       const tx = Math.min(W * (mob ? 0.28 : 0.33), 330);
-      tape(cx - tx, v.spd, 10, 50, 'vitesse', -1, String(Math.round(v.spd)));
-      tape(cx + tx, v.alt, 100, 500, 'altitude', 1, Math.round(v.alt).toLocaleString('fr-FR'));
+      tape(cx - tx, v.spd, 10, 50, 'vitesse', -1, String(Math.round(v.spd)), bg?.spd);
+      tape(cx + tx, v.alt, 100, 500, 'altitude', 1, Math.round(v.alt).toLocaleString('fr-FR'), bg?.alt);
       ctx.fillStyle = col('altitude');
       ctx.textAlign = 'center';
       const vs = vario(v);
@@ -332,6 +432,24 @@ export function Hud({ get, sel = null, masque = false, monde = true, className =
         ctx.moveTo(cx + r1 * Math.sin(r), by + r1 * Math.cos(r));
         ctx.lineTo(cx + r2 * Math.sin(r), by + r2 * Math.cos(r));
         ctx.stroke();
+      }
+      if (bg?.bank !== undefined) {
+        const rb = (-bg.bank * Math.PI) / 180;
+        ctx.save();
+        ctx.translate(cx + (R + 15) * Math.sin(rb), by + (R + 15) * Math.cos(rb));
+        ctx.rotate(-rb);
+        ctx.strokeStyle = ACC;
+        ctx.lineWidth = 1.8;
+        ctx.beginPath();
+        ctx.moveTo(0, -2);
+        ctx.lineTo(-6, 9);
+        ctx.lineTo(6, 9);
+        ctx.closePath();
+        ctx.stroke();
+        ctx.restore();
+        ctx.strokeStyle = col('inclinaison');
+        ctx.fillStyle = col('inclinaison');
+        ctx.lineWidth = lw('inclinaison');
       }
       const br = (-v.bank * Math.PI) / 180;
       const px = cx + (R - 3) * Math.sin(br);

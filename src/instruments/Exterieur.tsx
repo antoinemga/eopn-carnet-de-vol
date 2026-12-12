@@ -166,10 +166,10 @@ function pieces(st: FlightState, c: Cam): Piece[] {
   const plan = (x: number, y: number) => dot(P(-(x - X_REF), -(y - Y_AXE), 0), c.cf);
   const D = DESSUS, Q = PROFIL;
   return [
-    { key: 'aile-d', depth: plan(X_REF, Y_AXE - 260), matrix: mPlan, clip: [D.ox - 5, D.oy - 5, D.w + 10, Y_AXE - D.oy + 5], path: PATH_DESSUS, img: 'dessus' as const, vue: D, traits: vuDessus, ton: tPlan },
-    { key: 'aile-g', depth: plan(X_REF, Y_AXE + 260), matrix: mPlan, clip: [D.ox - 5, Y_AXE, D.w + 10, D.oy + D.h - Y_AXE + 5], path: PATH_DESSUS, img: 'dessus' as const, vue: D, traits: vuDessus, ton: tPlan },
-    { key: 'dos', depth: prof(X_REF + 150, Z_AILE - 120), matrix: mProf, clip: [Q.ox - 5, Q.oy - 5, Q.w + 10, Z_AILE - Q.oy + 5], path: PATH_PROFIL, img: 'profil' as const, vue: Q, traits: vuGauche, ton: tProf },
-    { key: 'ventre', depth: prof(X_REF, Z_AILE + 30), matrix: mProf, clip: [Q.ox - 5, Z_AILE, Q.w + 10, Q.oy + Q.h - Z_AILE + 5], path: PATH_PROFIL, img: 'profil' as const, vue: Q, traits: vuGauche, ton: tProf },
+    { key: 'aile-d', depth: plan(X_REF, Y_AXE - 260), matrix: mPlan, clip: [D.ox - 5, D.oy - 5, D.w + 10, Y_AXE - D.oy + 5] as [number, number, number, number], path: PATH_DESSUS, img: 'dessus' as const, vue: D, traits: vuDessus, ton: tPlan },
+    { key: 'aile-g', depth: plan(X_REF, Y_AXE + 260), matrix: mPlan, clip: [D.ox - 5, Y_AXE, D.w + 10, D.oy + D.h - Y_AXE + 5] as [number, number, number, number], path: PATH_DESSUS, img: 'dessus' as const, vue: D, traits: vuDessus, ton: tPlan },
+    { key: 'dos', depth: prof(X_REF + 150, Z_AILE - 120), matrix: mProf, clip: [Q.ox - 5, Q.oy - 5, Q.w + 10, Z_AILE - Q.oy + 5] as [number, number, number, number], path: PATH_PROFIL, img: 'profil' as const, vue: Q, traits: vuGauche, ton: tProf },
+    { key: 'ventre', depth: prof(X_REF, Z_AILE + 30), matrix: mProf, clip: [Q.ox - 5, Z_AILE, Q.w + 10, Q.oy + Q.h - Z_AILE + 5] as [number, number, number, number], path: PATH_PROFIL, img: 'profil' as const, vue: Q, traits: vuGauche, ton: tProf },
   ].sort((a, b) => b.depth - a.depth);
 }
 

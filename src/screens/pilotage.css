@@ -1,0 +1,51 @@
+/* Pilotage tête haute (préfixe pil-) */
+.pil-vol { display: grid; }
+.pil-stage { min-height: min(72svh, 680px); border: 1px solid var(--rule2); border-right: 1px solid var(--rule2); cursor: grab; user-select: none; -webkit-user-select: none; }
+.pil-stage:active { cursor: grabbing; }
+.pil-strip { position: absolute; left: 50%; bottom: 14px; transform: translateX(-50%); display: flex; gap: 18px; padding: 6px 14px; border: 1px solid var(--holo-faint); background: var(--panel); font-size: 12px; letter-spacing: .1em; white-space: nowrap; pointer-events: none; }
+.pil-indice { position: absolute; left: 50%; top: 62%; transform: translateX(-50%); padding: 3px 10px; border: 1px solid var(--accent); color: var(--accent); font-size: 12px; letter-spacing: .16em; background: var(--panel); pointer-events: none; }
+.pil-flash { position: absolute; inset: 0; pointer-events: none; box-shadow: inset 0 0 0 3px var(--ok); }
+.pil-flash.rate { box-shadow: inset 0 0 0 3px var(--bad); }
+.pil-go { position: absolute; inset: auto 0 64px 0; display: grid; justify-items: center; gap: 12px; text-align: center; padding: 0 16px; }
+.pil-go p { margin: 0; font-size: 11.5px; letter-spacing: .06em; color: var(--muted); }
+.pil-inv { display: flex; align-items: center; gap: 10px; font-size: 11px; letter-spacing: .12em; margin: 4px 0 12px; cursor: pointer; }
+.pil-inv input { accent-color: var(--accent); width: 18px; height: 18px; }
+.pil-programme { margin: 6px 0 16px; padding-left: 20px; display: grid; gap: 6px; }
+.pil-programme .ok { color: var(--ok); }
+.pil-programme .bad { color: var(--bad); }
+.pil-loi { border: 1px solid var(--rule2); border-left: 2px solid var(--accent); padding: 12px 14px; margin: 8px 0 14px; display: grid; gap: 8px; background: var(--panel); }
+.pil-loi p { margin: 0; line-height: 1.55; }
+.pil-loi .mono { font-size: 10.5px; letter-spacing: .14em; }
+.pil-bilan { display: grid; gap: 10px; }
+.pil-relecture { display: grid; gap: 10px; margin: 6px 0 8px; }
+.pil-graphes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.pil-fig { margin: 0; border: 1px solid var(--rule2); background: var(--panel); padding: 8px 10px 6px; display: grid; gap: 6px; }
+.pil-fig figcaption { font-size: 9.5px; letter-spacing: .12em; }
+.pil-svg { width: 100%; height: auto; display: block; }
+.pil-trace { fill: none; stroke: var(--holo, #B4D7F4); stroke-width: 1.8; stroke-linejoin: round; }
+:root[data-theme='jour'] .pil-trace { stroke: var(--text); }
+.pil-cible { fill: none; stroke: var(--accent); stroke-width: 1; stroke-dasharray: 4 4; }
+.pil-bande { fill: var(--accent-soft); }
+.pil-porte { stroke: var(--faint); stroke-width: 2.4; stroke-linecap: round; }
+.pil-porte.ok { stroke: var(--ok); }
+.pil-porte.rate { stroke: var(--bad); }
+.pil-porte-p { fill: var(--faint); }
+.pil-porte-p.ok { fill: var(--ok); }
+.pil-porte-p.rate { fill: var(--bad); }
+.pil-anti { fill: none; stroke: var(--accent); stroke-width: 2; }
+.pil-anti-l { stroke: var(--accent); stroke-width: 1.4; }
+.pil-dep { fill: var(--bad); }
+.pil-curseur { stroke: var(--text); stroke-width: 1; stroke-dasharray: 2 3; }
+.pil-plot { fill: var(--bg); stroke: var(--text); stroke-width: 1.5; }
+.pil-axe { font: 500 9px var(--mono), monospace; fill: var(--faint); }
+.pil-slider { display: grid; grid-template-columns: auto minmax(0, 1fr) 64px; align-items: center; gap: 12px; font-size: 10.5px; letter-spacing: .12em; }
+.pil-slider input { width: 100%; accent-color: var(--accent); }
+.pil-lu { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.pil-legende { font-size: 10px; letter-spacing: .1em; margin: 0; display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.pil-anti-k, .pil-dep-k { display: inline-block; width: 10px; height: 10px; border-radius: 50%; border: 2px solid var(--accent); }
+.pil-dep-k { border: 0; background: var(--bad); }
+@media (max-width: 760px) {
+  .pil-stage { min-height: calc(100svh - 170px); }
+  .pil-graphes { grid-template-columns: minmax(0, 1fr); }
+  .pil-strip { gap: 10px; font-size: 10.5px; bottom: 8px; }
+}
