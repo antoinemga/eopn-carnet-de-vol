@@ -70,14 +70,14 @@
    "media": [
     {
      "image": {
-      "fichier": "assets/appareils/rafale-c.webp",
-      "alt": "Rafale C de l'armée de l'Air en montée, vu de profil, nez à gauche, détouré.",
-      "legende": "Rafale C (code 113) en montée, août 2010. Détourage et étalonnage pour l'appli.",
-      "auteur": "Aldo Bidini",
-      "licence": "GFDL 1.2",
-      "url": "https://commons.wikimedia.org/wiki/File:Dassault_Rafale_C,_France_-_Air_Force_JP6919856.jpg",
-      "largeur": 923,
-      "hauteur": 324
+      "fichier": "assets/vues/rafale-c/silhouette.png",
+      "alt": "Silhouette du Rafale C, de profil.",
+      "legende": "Silhouette tirée de la photo de profil.",
+      "auteur": "Alan Wilson",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Dassault_Rafale_C_%E2%80%98141_30-GT%E2%80%99_(49358510998).jpg",
+      "largeur": 1600,
+      "hauteur": 638
      },
      "silhouette": true
     }
@@ -450,14 +450,14 @@
    "media": [
     {
      "image": {
-      "fichier": "assets/appareils/rafale-c.webp",
-      "alt": "Rafale C de l'armée de l'Air en montée, vu de profil, nez à gauche, détouré.",
-      "legende": "Rafale C (code 113) en montée, août 2010. Détourage et étalonnage pour l'appli.",
-      "auteur": "Aldo Bidini",
-      "licence": "GFDL 1.2",
-      "url": "https://commons.wikimedia.org/wiki/File:Dassault_Rafale_C,_France_-_Air_Force_JP6919856.jpg",
-      "largeur": 923,
-      "hauteur": 324
+      "fichier": "assets/vues/rafale-c/profil.webp",
+      "alt": "Rafale C gris de l'armée de l'Air au roulage, vu exactement de profil, nez à gauche, pilote dans le cockpit, réservoirs et missiles sous la voilure.",
+      "legende": "Rafale C n° 141 (code 30-GT) de la 30e escadre au roulage, 24 mai 2019.",
+      "auteur": "Alan Wilson",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Dassault_Rafale_C_%E2%80%98141_30-GT%E2%80%99_(49358510998).jpg",
+      "largeur": 2400,
+      "hauteur": 1067
      },
      "appareil": "rafale-c"
     }
@@ -476,8 +476,8 @@
    "tempsCible": 8,
    "enonce": "Touche l'OSF, le capteur optronique qui détecte sans émettre.",
    "cible": {
-    "x": 0.21,
-    "y": 0.09,
+    "x": 0.165,
+    "y": 0.635,
     "rayon": 0.06
    },
    "repere": "osf",

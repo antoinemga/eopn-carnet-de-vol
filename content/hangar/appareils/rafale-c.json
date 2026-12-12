@@ -510,8 +510,8 @@
   {
    "id": "radome",
    "nom": "Radôme",
-   "x": 0.05,
-   "y": 0.06,
+   "x": 0.08,
+   "y": 0.74,
    "court": "Il abrite le radar RBE2 AESA.",
    "explication": "Pointe avant transparente aux ondes. Derrière se trouve l'antenne fixe du [[radar-aesa|RBE2 AESA]], dont le faisceau est orienté électroniquement.",
    "termes": [
@@ -519,13 +519,21 @@
    ],
    "sources": [
     "hg-dassault-rafale-detecter"
-   ]
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.0,
+    "y": 0.52,
+    "l": 0.24,
+    "h": 0.4
+   },
+   "famille": "capteurs"
   },
   {
    "id": "osf",
    "nom": "OSF",
-   "x": 0.21,
-   "y": 0.09,
+   "x": 0.165,
+   "y": 0.635,
    "court": "Capteur optronique passif.",
    "explication": "Devant la verrière, l'[[osf|optronique de secteur frontal]] détecte et suit des cibles en visible et en infrarouge sans rien émettre.",
    "termes": [
@@ -533,13 +541,43 @@
    ],
    "sources": [
     "hg-dassault-rafale-detecter"
-   ]
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.08,
+    "y": 0.48,
+    "l": 0.2,
+    "h": 0.28
+   },
+   "famille": "capteurs"
+  },
+  {
+   "id": "perche",
+   "nom": "Perche de ravitaillement",
+   "x": 0.12,
+   "y": 0.59,
+   "court": "Se branche dans le panier du ravitailleur.",
+   "explication": "La [[ravitaillement-en-vol|perche]] vient se brancher dans le panier au bout du tuyau d'un ravitailleur, comme le Phénix : le Rafale peut ainsi aller beaucoup plus loin.",
+   "termes": [
+    "ravitaillement-en-vol"
+   ],
+   "sources": [
+    "hg-dassault-rafale-adapter"
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.03,
+    "y": 0.46,
+    "l": 0.2,
+    "h": 0.25
+   },
+   "famille": "ravitaillement"
   },
   {
    "id": "verriere",
    "nom": "Verrière monoplace",
-   "x": 0.26,
-   "y": 0.05,
+   "x": 0.33,
+   "y": 0.56,
    "court": "Une seule place.",
    "explication": "Une seule place : la fusion de données et l'interface [[hotas|HOTAS]] permettent à un pilote seul de tenir toute la mission.",
    "termes": [
@@ -547,13 +585,42 @@
    ],
    "sources": [
     "hg-dassault-rafale-synthetiser"
-   ]
+   ],
+   "cadre": {
+    "x": 0.15,
+    "y": 0.42,
+    "l": 0.3,
+    "h": 0.28
+   },
+   "famille": "cabine"
+  },
+  {
+   "id": "canard",
+   "nom": "Plan canard",
+   "x": 0.43,
+   "y": 0.655,
+   "court": "Petite aile mobile devant l’aile.",
+   "explication": "Les [[plan-canard|canards]], couplés à l'[[aile-delta|aile delta]], rendent l'avion très manœuvrant à basse vitesse et forte incidence.",
+   "termes": [
+    "plan-canard"
+   ],
+   "sources": [
+    "hg-dassault-rafale-concevoir"
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.3,
+    "y": 0.52,
+    "l": 0.28,
+    "h": 0.24
+   },
+   "famille": "voilure"
   },
   {
    "id": "entree-air",
    "nom": "Entrée d'air",
-   "x": 0.3,
-   "y": 0.33,
+   "x": 0.385,
+   "y": 0.76,
    "court": "Alimente un réacteur M88.",
    "explication": "Une [[entree-d-air|entrée d'air]] de chaque côté du fuselage, sous le canard. Aucun cône central n'y est visible, contrairement aux [[souris]] des Mirage.",
    "termes": [
@@ -562,27 +629,20 @@
    "sources": [
     "hg-dassault-rafale-concevoir",
     "hg-aae-rafale-f4"
-   ]
-  },
-  {
-   "id": "canard",
-   "nom": "Plan canard",
-   "x": 0.37,
-   "y": 0.21,
-   "court": "Petite aile mobile devant l’aile.",
-   "explication": "Les [[plan-canard|canards]], couplés à l'[[aile-delta|aile delta]], rendent l'avion très manœuvrant à basse vitesse et forte incidence.",
-   "termes": [
-    "plan-canard"
    ],
-   "sources": [
-    "hg-dassault-rafale-concevoir"
-   ]
+   "cadre": {
+    "x": 0.28,
+    "y": 0.6,
+    "l": 0.24,
+    "h": 0.3
+   },
+   "famille": "motorisation"
   },
   {
    "id": "emport",
    "nom": "Charges sous voilure",
-   "x": 0.6,
-   "y": 0.47,
+   "x": 0.52,
+   "y": 0.86,
    "court": "14 points d'emport.",
    "explication": "Missiles, bombes guidées, nacelles ou réservoirs : jusqu'à 9,5 t de charges externes.",
    "termes": [
@@ -591,13 +651,20 @@
    "sources": [
     "hg-aae-rafale-f4",
     "hg-dassault-rafale-adapter"
-   ]
+   ],
+   "cadre": {
+    "x": 0.3,
+    "y": 0.7,
+    "l": 0.42,
+    "h": 0.28
+   },
+   "famille": "emports"
   },
   {
    "id": "aile",
    "nom": "Aile delta",
-   "x": 0.64,
-   "y": 0.64,
+   "x": 0.78,
+   "y": 0.73,
    "court": "Formule delta-canard.",
    "explication": "Grande aile en triangle, avec les « dents de requin » au bord de fuite qui réduisent la [[signature-radar|signature radar]].",
    "termes": [
@@ -606,13 +673,21 @@
    ],
    "sources": [
     "hg-dassault-rafale-concevoir"
-   ]
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.52,
+    "y": 0.6,
+    "l": 0.46,
+    "h": 0.24
+   },
+   "famille": "voilure"
   },
   {
    "id": "derive",
    "nom": "Dérive et SPECTRA",
-   "x": 0.9,
-   "y": 0.31,
+   "x": 0.86,
+   "y": 0.38,
    "court": "Dérive unique, capteurs SPECTRA.",
    "explication": "Pas de plan horizontal arrière. Au sommet, des capteurs du système de guerre électronique [[spectra|SPECTRA]].",
    "termes": [
@@ -621,13 +696,20 @@
    "sources": [
     "hg-dassault-rafale-concevoir",
     "hg-dassault-rafale-detecter"
-   ]
+   ],
+   "cadre": {
+    "x": 0.64,
+    "y": 0.1,
+    "l": 0.34,
+    "h": 0.48
+   },
+   "famille": "capteurs"
   },
   {
    "id": "tuyeres",
    "nom": "Deux réacteurs M88",
-   "x": 0.85,
-   "y": 0.79,
+   "x": 0.915,
+   "y": 0.64,
    "court": "2 × 7,5 t avec postcombustion.",
    "explication": "Deux Safran M88-2 : 5 t à sec, 7,5 t avec [[postcombustion]] chacun.",
    "termes": [
@@ -636,7 +718,15 @@
    "sources": [
     "hg-dassault-rafale-concevoir",
     "hg-aae-rafale-f4"
-   ]
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.78,
+    "y": 0.48,
+    "l": 0.22,
+    "h": 0.28
+   },
+   "famille": "motorisation"
   }
  ],
  "anecdotes": [
@@ -654,14 +744,14 @@
   }
  ],
  "photo": {
-  "fichier": "assets/appareils/rafale-c.webp",
-  "alt": "Rafale C de l'armée de l'Air en montée, vu de profil, nez à gauche, détouré.",
-  "legende": "Rafale C (code 113) en montée, août 2010. Détourage et étalonnage pour l'appli.",
-  "auteur": "Aldo Bidini",
-  "licence": "GFDL 1.2",
-  "url": "https://commons.wikimedia.org/wiki/File:Dassault_Rafale_C,_France_-_Air_Force_JP6919856.jpg",
-  "largeur": 923,
-  "hauteur": 324
+  "fichier": "assets/vues/rafale-c/profil.webp",
+  "alt": "Rafale C gris de l'armée de l'Air au roulage, vu exactement de profil, nez à gauche, pilote dans le cockpit, réservoirs et missiles sous la voilure.",
+  "legende": "Rafale C n° 141 (code 30-GT) de la 30e escadre au roulage, 24 mai 2019.",
+  "auteur": "Alan Wilson",
+  "licence": "CC BY-SA 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Dassault_Rafale_C_%E2%80%98141_30-GT%E2%80%99_(49358510998).jpg",
+  "largeur": 2400,
+  "hauteur": 1067
  },
  "photos": [],
  "verifie": {
@@ -671,7 +761,587 @@
    "Envergure : 10,90 m (Dassault) contre 10,80 m (page AAE) ; écart à faire trancher par une autre source officielle.",
    "Répartition B/C des 112 Rafale et par unité : non publiée.",
    "Escadrons : ids d'unités à aligner sur content/epreuves/unites.json (fil Épreuves).",
-   "Repères placés à la main sur la photo détourée : à contrôler visuellement dans l’appli."
+   "Pas de plan 3 vues libre d'un Rafale C monoplace : vues photographiques. Photo « nez » : version (C ou B) non précisée par la source."
   ]
- }
+ },
+ "vues": [
+  {
+   "id": "profil",
+   "type": "profil",
+   "titre": "Profil",
+   "image": {
+    "fichier": "assets/vues/rafale-c/profil.webp",
+    "alt": "Rafale C gris de l'armée de l'Air au roulage, vu exactement de profil, nez à gauche, pilote dans le cockpit, réservoirs et missiles sous la voilure.",
+    "legende": "Rafale C n° 141 (code 30-GT) de la 30e escadre au roulage, 24 mai 2019.",
+    "auteur": "Alan Wilson",
+    "licence": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Dassault_Rafale_C_%E2%80%98141_30-GT%E2%80%99_(49358510998).jpg",
+    "largeur": 2400,
+    "hauteur": 1067
+   },
+   "detoure": false,
+   "reperes": [
+    {
+     "id": "radome",
+     "nom": "Radôme",
+     "x": 0.08,
+     "y": 0.74,
+     "court": "Il abrite le radar RBE2 AESA.",
+     "explication": "Pointe avant transparente aux ondes. Derrière se trouve l'antenne fixe du [[radar-aesa|RBE2 AESA]], dont le faisceau est orienté électroniquement.",
+     "termes": [
+      "radar-aesa"
+     ],
+     "sources": [
+      "hg-dassault-rafale-detecter"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.0,
+      "y": 0.52,
+      "l": 0.24,
+      "h": 0.4
+     },
+     "famille": "capteurs"
+    },
+    {
+     "id": "osf",
+     "nom": "OSF",
+     "x": 0.165,
+     "y": 0.635,
+     "court": "Capteur optronique passif.",
+     "explication": "Devant la verrière, l'[[osf|optronique de secteur frontal]] détecte et suit des cibles en visible et en infrarouge sans rien émettre.",
+     "termes": [
+      "osf"
+     ],
+     "sources": [
+      "hg-dassault-rafale-detecter"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.08,
+      "y": 0.48,
+      "l": 0.2,
+      "h": 0.28
+     },
+     "famille": "capteurs"
+    },
+    {
+     "id": "perche",
+     "nom": "Perche de ravitaillement",
+     "x": 0.12,
+     "y": 0.59,
+     "court": "Se branche dans le panier du ravitailleur.",
+     "explication": "La [[ravitaillement-en-vol|perche]] vient se brancher dans le panier au bout du tuyau d'un ravitailleur, comme le Phénix : le Rafale peut ainsi aller beaucoup plus loin.",
+     "termes": [
+      "ravitaillement-en-vol"
+     ],
+     "sources": [
+      "hg-dassault-rafale-adapter"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.03,
+      "y": 0.46,
+      "l": 0.2,
+      "h": 0.25
+     },
+     "famille": "ravitaillement"
+    },
+    {
+     "id": "verriere",
+     "nom": "Verrière monoplace",
+     "x": 0.33,
+     "y": 0.56,
+     "court": "Une seule place.",
+     "explication": "Une seule place : la fusion de données et l'interface [[hotas|HOTAS]] permettent à un pilote seul de tenir toute la mission.",
+     "termes": [
+      "hotas"
+     ],
+     "sources": [
+      "hg-dassault-rafale-synthetiser"
+     ],
+     "cadre": {
+      "x": 0.15,
+      "y": 0.42,
+      "l": 0.3,
+      "h": 0.28
+     },
+     "famille": "cabine"
+    },
+    {
+     "id": "canard",
+     "nom": "Plan canard",
+     "x": 0.43,
+     "y": 0.655,
+     "court": "Petite aile mobile devant l’aile.",
+     "explication": "Les [[plan-canard|canards]], couplés à l'[[aile-delta|aile delta]], rendent l'avion très manœuvrant à basse vitesse et forte incidence.",
+     "termes": [
+      "plan-canard"
+     ],
+     "sources": [
+      "hg-dassault-rafale-concevoir"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.3,
+      "y": 0.52,
+      "l": 0.28,
+      "h": 0.24
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "entree-air",
+     "nom": "Entrée d'air",
+     "x": 0.385,
+     "y": 0.76,
+     "court": "Alimente un réacteur M88.",
+     "explication": "Une [[entree-d-air|entrée d'air]] de chaque côté du fuselage, sous le canard. Aucun cône central n'y est visible, contrairement aux [[souris]] des Mirage.",
+     "termes": [
+      "entree-d-air"
+     ],
+     "sources": [
+      "hg-dassault-rafale-concevoir",
+      "hg-aae-rafale-f4"
+     ],
+     "cadre": {
+      "x": 0.28,
+      "y": 0.6,
+      "l": 0.24,
+      "h": 0.3
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "emport",
+     "nom": "Charges sous voilure",
+     "x": 0.52,
+     "y": 0.86,
+     "court": "14 points d'emport.",
+     "explication": "Missiles, bombes guidées, nacelles ou réservoirs : jusqu'à 9,5 t de charges externes.",
+     "termes": [
+      "point-d-emport"
+     ],
+     "sources": [
+      "hg-aae-rafale-f4",
+      "hg-dassault-rafale-adapter"
+     ],
+     "cadre": {
+      "x": 0.3,
+      "y": 0.7,
+      "l": 0.42,
+      "h": 0.28
+     },
+     "famille": "emports"
+    },
+    {
+     "id": "aile",
+     "nom": "Aile delta",
+     "x": 0.78,
+     "y": 0.73,
+     "court": "Formule delta-canard.",
+     "explication": "Grande aile en triangle, avec les « dents de requin » au bord de fuite qui réduisent la [[signature-radar|signature radar]].",
+     "termes": [
+      "aile-delta",
+      "signature-radar"
+     ],
+     "sources": [
+      "hg-dassault-rafale-concevoir"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.52,
+      "y": 0.6,
+      "l": 0.46,
+      "h": 0.24
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "derive",
+     "nom": "Dérive et SPECTRA",
+     "x": 0.86,
+     "y": 0.38,
+     "court": "Dérive unique, capteurs SPECTRA.",
+     "explication": "Pas de plan horizontal arrière. Au sommet, des capteurs du système de guerre électronique [[spectra|SPECTRA]].",
+     "termes": [
+      "spectra"
+     ],
+     "sources": [
+      "hg-dassault-rafale-concevoir",
+      "hg-dassault-rafale-detecter"
+     ],
+     "cadre": {
+      "x": 0.64,
+      "y": 0.1,
+      "l": 0.34,
+      "h": 0.48
+     },
+     "famille": "capteurs"
+    },
+    {
+     "id": "tuyeres",
+     "nom": "Deux réacteurs M88",
+     "x": 0.915,
+     "y": 0.64,
+     "court": "2 × 7,5 t avec postcombustion.",
+     "explication": "Deux Safran M88-2 : 5 t à sec, 7,5 t avec [[postcombustion]] chacun.",
+     "termes": [
+      "postcombustion"
+     ],
+     "sources": [
+      "hg-dassault-rafale-concevoir",
+      "hg-aae-rafale-f4"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.78,
+      "y": 0.48,
+      "l": 0.22,
+      "h": 0.28
+     },
+     "famille": "motorisation"
+    }
+   ]
+  },
+  {
+   "id": "dessus",
+   "type": "dessus",
+   "titre": "Vu de dessus",
+   "image": {
+    "fichier": "assets/vues/rafale-c/dessus.webp",
+    "alt": "Rafale C en virage serré, vu presque exactement de dessus : aile delta, plans canard, verrière et deux tuyères, livrée de présentation bleu nuit.",
+    "legende": "Rafale C de l'équipe de présentation en vol, Royal International Air Tattoo, 16 juillet 2023. Recadré.",
+    "auteur": "Bernardo Fernández Copado",
+    "licence": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Riat_2023_-_Franch_Air_and_Space_Force_-_Dassault_Rafale_C_NZ9_8553_(1)_(53071014336).jpg",
+    "largeur": 2304,
+    "hauteur": 1588
+   },
+   "detoure": false,
+   "reperes": [
+    {
+     "id": "aile",
+     "nom": "Aile delta",
+     "x": 0.3,
+     "y": 0.25,
+     "court": "Formule delta-canard.",
+     "explication": "Grande aile en triangle, avec les « dents de requin » au bord de fuite qui réduisent la [[signature-radar|signature radar]].",
+     "termes": [
+      "aile-delta",
+      "signature-radar"
+     ],
+     "sources": [
+      "hg-dassault-rafale-concevoir"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.12,
+      "y": 0.02,
+      "l": 0.42,
+      "h": 0.44
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "canard",
+     "nom": "Plan canard",
+     "x": 0.58,
+     "y": 0.31,
+     "court": "Petite aile mobile devant l’aile.",
+     "explication": "Les [[plan-canard|canards]], couplés à l'[[aile-delta|aile delta]], rendent l'avion très manœuvrant à basse vitesse et forte incidence.",
+     "termes": [
+      "plan-canard"
+     ],
+     "sources": [
+      "hg-dassault-rafale-concevoir"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.46,
+      "y": 0.22,
+      "l": 0.24,
+      "h": 0.22
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "verriere",
+     "nom": "Verrière monoplace",
+     "x": 0.7,
+     "y": 0.47,
+     "court": "Une seule place.",
+     "explication": "Une seule place : la fusion de données et l'interface [[hotas|HOTAS]] permettent à un pilote seul de tenir toute la mission.",
+     "termes": [
+      "hotas"
+     ],
+     "sources": [
+      "hg-dassault-rafale-synthetiser"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.55,
+      "y": 0.37,
+      "l": 0.3,
+      "h": 0.2
+     },
+     "famille": "cabine"
+    },
+    {
+     "id": "tuyeres",
+     "nom": "Deux réacteurs M88",
+     "x": 0.09,
+     "y": 0.5,
+     "court": "2 × 7,5 t avec postcombustion.",
+     "explication": "Deux Safran M88-2 : 5 t à sec, 7,5 t avec [[postcombustion]] chacun.",
+     "termes": [
+      "postcombustion"
+     ],
+     "sources": [
+      "hg-dassault-rafale-concevoir",
+      "hg-aae-rafale-f4"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.03,
+      "y": 0.34,
+      "l": 0.22,
+      "h": 0.32
+     },
+     "famille": "motorisation"
+    }
+   ]
+  },
+  {
+   "id": "nez",
+   "type": "detail",
+   "titre": "Le nez et ses capteurs",
+   "image": {
+    "fichier": "assets/vues/rafale-c/nez.webp",
+    "alt": "Gros plan sur le nez d'un Rafale au sol, verrière ouverte : radôme gris, perche de ravitaillement, capteurs devant le pare-brise, pilote sur l'échelle.",
+    "legende": "Rafale de l'escadron 2/30 Normandie-Niémen, base de Pirkkala (Finlande), exercice Atlantic Trident 25, 20 juin 2025.",
+    "auteur": "Senior Airman Ashley Talley, US Air Force",
+    "licence": "Domaine public (US Air Force)",
+    "url": "https://commons.wikimedia.org/wiki/File:Allies_train_to_deter,_ready_to_defend_(9126947).jpg",
+    "largeur": 2400,
+    "hauteur": 1597
+   },
+   "detoure": false,
+   "reperes": [
+    {
+     "id": "radome",
+     "nom": "Radôme",
+     "x": 0.2,
+     "y": 0.68,
+     "court": "Il abrite le radar RBE2 AESA.",
+     "explication": "Pointe avant transparente aux ondes. Derrière se trouve l'antenne fixe du [[radar-aesa|RBE2 AESA]], dont le faisceau est orienté électroniquement.",
+     "termes": [
+      "radar-aesa"
+     ],
+     "sources": [
+      "hg-dassault-rafale-detecter"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.0,
+      "y": 0.42,
+      "l": 0.45,
+      "h": 0.5
+     },
+     "famille": "capteurs"
+    },
+    {
+     "id": "perche",
+     "nom": "Perche de ravitaillement",
+     "x": 0.08,
+     "y": 0.26,
+     "court": "Fixée devant la verrière.",
+     "explication": "La [[ravitaillement-en-vol|perche]] de ravitaillement, fixée en avant de la verrière.",
+     "termes": [
+      "ravitaillement-en-vol"
+     ],
+     "sources": [
+      "hg-dassault-rafale-adapter"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.0,
+      "y": 0.14,
+      "l": 0.3,
+      "h": 0.28
+     },
+     "famille": "ravitaillement"
+    },
+    {
+     "id": "osf",
+     "nom": "OSF",
+     "x": 0.29,
+     "y": 0.47,
+     "court": "Capteur optronique passif.",
+     "explication": "Devant la verrière, l'[[osf|optronique de secteur frontal]] détecte et suit des cibles en visible et en infrarouge sans rien émettre.",
+     "termes": [
+      "osf"
+     ],
+     "sources": [
+      "hg-dassault-rafale-detecter"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.17,
+      "y": 0.38,
+      "l": 0.24,
+      "h": 0.18
+     },
+     "famille": "capteurs"
+    },
+    {
+     "id": "canard",
+     "nom": "Plan canard",
+     "x": 0.88,
+     "y": 0.55,
+     "court": "Petite aile mobile devant l’aile.",
+     "explication": "Les [[plan-canard|canards]], couplés à l'[[aile-delta|aile delta]], rendent l'avion très manœuvrant à basse vitesse et forte incidence.",
+     "termes": [
+      "plan-canard"
+     ],
+     "sources": [
+      "hg-dassault-rafale-concevoir"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.74,
+      "y": 0.44,
+      "l": 0.26,
+      "h": 0.26
+     },
+     "famille": "voilure"
+    }
+   ]
+  },
+  {
+   "id": "ravitaillement",
+   "type": "vol",
+   "titre": "Ravitaillement en vol",
+   "image": {
+    "fichier": "assets/vues/rafale-c/ravitaillement.webp",
+    "alt": "Rafale C 30-HE en vol au-dessus des nuages, perche engagée dans le panier d'un ravitailleur, vu depuis le poste de l'opérateur ; nacelle sous l'entrée d'air.",
+    "legende": "Rafale C 30-HE de l'escadron 2/30 Normandie-Niémen ravitaillé par un KC-135 américain au-dessus de la Finlande, 26 juin 2025. Recadré.",
+    "auteur": "Senior Airman Christopher Campbell, US Air Force",
+    "licence": "Domaine public (US Air Force)",
+    "url": "https://commons.wikimedia.org/wiki/File:Atlantic_Trident_25-_100th_ARW_refuels_NATO_Allies_over_Finland_(9137571).jpg",
+    "largeur": 2400,
+    "hauteur": 1216
+   },
+   "detoure": false,
+   "reperes": [
+    {
+     "id": "perche",
+     "nom": "Perche dans le panier",
+     "x": 0.375,
+     "y": 0.42,
+     "court": "Le carburant passe.",
+     "explication": "Le pilote pilote sa [[ravitaillement-en-vol|perche]] jusque dans le panier au bout du tuyau ; une fois branché, le carburant passe. Ici le ravitailleur est un KC-135 américain.",
+     "termes": [
+      "ravitaillement-en-vol"
+     ],
+     "sources": [
+      "hg-dassault-rafale-adapter"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.26,
+      "y": 0.3,
+      "l": 0.24,
+      "h": 0.24
+     },
+     "famille": "ravitaillement"
+    },
+    {
+     "id": "nacelle",
+     "nom": "Nacelle de désignation",
+     "x": 0.5,
+     "y": 0.62,
+     "court": "Voir et éclairer une cible au sol.",
+     "explication": "Une [[nacelle-designation|nacelle de désignation]] accrochée sous l'entrée d'air : elle observe une cible au sol de jour comme de nuit et l'éclaire au laser pour guider une bombe.",
+     "termes": [
+      "nacelle-designation"
+     ],
+     "sources": [
+      "hg-dassault-rafale-detecter"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.4,
+      "y": 0.5,
+      "l": 0.2,
+      "h": 0.2
+     },
+     "famille": "emports"
+    },
+    {
+     "id": "entree-air",
+     "nom": "Entrée d'air",
+     "x": 0.555,
+     "y": 0.54,
+     "court": "Alimente un réacteur M88.",
+     "explication": "Une [[entree-d-air|entrée d'air]] de chaque côté du fuselage, sous le canard. Aucun cône central n'y est visible, contrairement aux [[souris]] des Mirage.",
+     "termes": [
+      "entree-d-air"
+     ],
+     "sources": [
+      "hg-dassault-rafale-concevoir",
+      "hg-aae-rafale-f4"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.46,
+      "y": 0.44,
+      "l": 0.2,
+      "h": 0.2
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "reservoir",
+     "nom": "Réservoir externe",
+     "x": 0.74,
+     "y": 0.6,
+     "court": "Du carburant en plus.",
+     "explication": "Un réservoir externe sous la voilure ajoute du carburant pour aller plus loin.",
+     "termes": [
+      "point-d-emport"
+     ],
+     "sources": [
+      "hg-dassault-rafale-carac"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.62,
+      "y": 0.5,
+      "l": 0.26,
+      "h": 0.2
+     },
+     "famille": "emports"
+    }
+   ],
+   "repere": "perche"
+  },
+  {
+   "id": "vol",
+   "type": "vol",
+   "titre": "En patrouille",
+   "image": {
+    "fichier": "assets/vues/rafale-c/vol.webp",
+    "alt": "Trois Rafale C en patrouille au-dessus d'une mer de nuages, le plus proche de profil.",
+    "legende": "Trois Rafale C de l'escadron 2/30 Normandie-Niémen au-dessus de la Finlande, exercice Atlantic Trident 25, 26 juin 2025.",
+    "auteur": "Senior Airman Christopher Campbell, US Air Force",
+    "licence": "Domaine public (US Air Force)",
+    "url": "https://commons.wikimedia.org/wiki/File:Atlantic_Trident_25-_100th_ARW_refuels_NATO_Allies_over_Finland_(9137566).jpg",
+    "largeur": 2400,
+    "hauteur": 1600
+   },
+   "detoure": false,
+   "reperes": []
+  }
+ ]
 }
