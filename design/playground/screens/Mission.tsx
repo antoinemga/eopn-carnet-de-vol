@@ -75,7 +75,7 @@ export function Mission() {
   const nav = useMemo(() => {
     if (!A || !B) return null;
     const nm = distanceNm(A, B);
-    // Retour = route vraie initiale de B vers A, pas route + 180 : en orthodromie l'écart atteint 2 à 3° sur les longues routes.
+    // Retour = route vraie initiale de B vers A, pas route + 180 : en orthodromie l'écart atteint 7° (Solenzara-Cazaux).
     return { nm, km: nm * KM_PAR_NM, route: routeVraie(A, B), retour: routeVraie(B, A) };
   }, [A, B]);
 
