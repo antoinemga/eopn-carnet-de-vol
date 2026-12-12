@@ -1,0 +1,42 @@
+/* Patrons de cube */
+.pat { display: flex; flex-direction: column; gap: 14px; }
+.pat-scene { display: flex; justify-content: center; align-items: center; gap: 22px; flex-wrap: wrap; }
+.pat-fig { margin: 0; display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 14px 18px 10px; border: 1px solid var(--rule2); background: var(--panel); }
+.pat-fig figcaption { font-size: 10px; letter-spacing: .16em; text-align: center; }
+.pat-net, .pat-3d, .pat-signe { display: block; overflow: visible; }
+.pat-cell { fill: color-mix(in srgb, var(--accent) 8%, transparent); stroke: var(--text); stroke-width: 1.4; vector-effect: non-scaling-stroke; }
+.pat-cell.marque { fill: color-mix(in srgb, var(--accent) 34%, transparent); stroke: var(--accent); }
+.pat-cell.ok { fill: var(--ok-bg); stroke: var(--ok); }
+.pat-cell.bad { fill: var(--bad-bg); stroke: var(--bad); }
+.pat-g { fill: none; stroke: var(--text); stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+.pat-gp { fill: var(--text); stroke: none; }
+.pat-face-fond { fill: var(--panel); stroke: none; }
+.pat-face-fond.dedans { fill: var(--bg); }
+.pat-face { fill: var(--accent); stroke: var(--text); stroke-width: 1.2; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+.pat-face.w0 { fill-opacity: .3; }
+.pat-face.w1 { fill-opacity: .18; }
+.pat-face.w2 { fill-opacity: .08; }
+.pat-face.dedans { stroke-dasharray: 3 3; stroke: var(--muted); }
+.pat-face.bad { fill: var(--bad); fill-opacity: .35 !important; }
+.pat-pliage { display: flex; flex-direction: column; align-items: center; gap: 6px; }
+.pat-ctrl { display: flex; align-items: center; gap: 10px; width: 100%; }
+.pat-ctrl input { flex: 1; accent-color: var(--accent); }
+.pat-ctrl .ep-link { font-size: 10px; letter-spacing: .12em; }
+.pat-choix { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+.pat-c { position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; min-height: 96px; padding: 14px 6px 10px; border: 1px solid var(--rule2); background: var(--panel); color: var(--text); cursor: pointer; transition: border-color .15s; }
+.pat-c:hover:not(:disabled) { border-color: var(--accent); }
+.pat-c:disabled { cursor: default; }
+.pat-c.ok { border-color: var(--ok); background: var(--ok-bg); }
+.pat-c.bad { border-color: var(--bad); background: var(--bad-bg); }
+.pat-l { position: absolute; left: 8px; top: 6px; font-size: 11px; color: var(--muted); }
+.pat-eti { font-size: 9px; letter-spacing: .14em; color: var(--muted); text-align: center; }
+.pat-c.ok .pat-eti { color: var(--ok); }
+.pat-c.bad .pat-eti { color: var(--bad); }
+.pat-duo .cmp-btn.ok { border-color: var(--ok); background: var(--ok-bg); }
+.pat-duo .cmp-btn.bad { border-color: var(--bad); background: var(--bad-bg); }
+@media (max-width: 640px) {
+  .pat-choix { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .pat-scene { gap: 10px; }
+  .pat-fig { padding: 10px 8px 8px; }
+  .pat-choix.nets .pat-net { max-width: 100%; height: auto; }
+}

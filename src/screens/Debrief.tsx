@@ -24,6 +24,8 @@ import { ROTATION_SKILL, ROTATION_SKILLS, makeRotItem } from '../gen/rotation';
 import { RotationQuestion } from './Rotation';
 import { MATRICES_SKILL, MATRICES_SKILLS, makeMatItem } from '../gen/matrices';
 import { MatricesQuestion } from './Matrices';
+import { PATRONS_SKILL, PATRONS_SKILLS, makePatItem } from '../gen/patrons';
+import { PatronsQuestion } from './Patrons';
 import { go } from '../lib/router';
 import { Shell, SectionHead } from '../shell/Shell';
 import { Icon, ICON_PATHS } from '../shell/icons';
@@ -62,6 +64,11 @@ function regen(t: Tentative): Regen {
   if (t.module === 'banque' && t.itemKey.startsWith('rotation:')) {
     const it = makeRotItem(t.echelon, t.seed);
     return { prompt: it.propose ? 'Même figure ou figure retournée ?' : `Rotation mentale · ${it.echelon >= 4 ? 'cubes en 3D' : 'forme plane'}`, answer: it.choix.find((c) => c.juste)?.libelle ?? 'la figure tournée', why: it.explication, skillName: ROTATION_SKILLS[ROTATION_SKILL].name, carte: null };
+  }
+  if (t.module === 'banque' && t.itemKey.startsWith('patrons:')) {
+    const it = makePatItem(t.echelon, t.seed);
+    const j = it.choix.findIndex((c) => c.juste);
+    return { prompt: `Patrons de cube · ${it.question}`, answer: it.choix[j].libelle ?? `choix ${j + 1}`, why: it.explication, skillName: PATRONS_SKILLS[PATRONS_SKILL].name, carte: null };
   }
   if (t.module === 'banque' && t.itemKey.startsWith('matrices:')) {
     const it = makeMatItem(t.echelon, t.seed);
@@ -344,6 +351,32 @@ function Revanche({ errors, onEnd }: { errors: Tentative[]; onEnd: () => void })
             key={t.id}
             it={it}
             head={`MATRICES · ÉCHELON ${it.echelon}`}
+            onAnswer={(ok, reponse, ms, piege) => record({ ...t, reponse, resultat: ok ? 'juste' : 'faux', tempsMs: ms, revision: true, ...(piege ? { piege } : {}) })}
+            onNext={next}
+            nextLabel={i + 1 >= errors.length ? 'Terminer la revanche' : 'Suivant'}
+          />
+        </div>
+      </Shell>
+    );
+  }
+  if (t.module === 'banque' && t.itemKey.startsWith('patrons:')) {
+    const it = makePatItem(t.echelon, t.seed);
+    return (
+      <Shell route="accueil" focus>
+        <div className="debrief revanche">
+          <div className="run-head revanche-head">
+            <span className="mono muted">
+              REVANCHE · {i + 1}/{errors.length}
+            </span>
+            <button type="button" className="route-abort" aria-label="Arrêter" onClick={onEnd}>
+              <Icon d={ICON_PATHS.fermer} size={14} />
+              <span>Arrêter</span>
+            </button>
+          </div>
+          <PatronsQuestion
+            key={t.id}
+            it={it}
+            head={`PATRONS DE CUBE · ÉCHELON ${it.echelon}`}
             onAnswer={(ok, reponse, ms, piege) => record({ ...t, reponse, resultat: ok ? 'juste' : 'faux', tempsMs: ms, revision: true, ...(piege ? { piege } : {}) })}
             onNext={next}
             nextLabel={i + 1 >= errors.length ? 'Terminer la revanche' : 'Suivant'}

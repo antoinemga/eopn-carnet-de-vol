@@ -20,6 +20,8 @@ import { BarrageRun } from './Barrage';
 import { ComparaisonRun } from './Comparaison';
 import { RotationRun } from './Rotation';
 import { MatricesRun } from './Matrices';
+import { PatronsRun } from './Patrons';
+import { PATRONS_SKILL } from '../gen/patrons';
 import { MATRICES_SKILL } from '../gen/matrices';
 import { ROTATION_SKILL, ROTATION_SKILLS } from '../gen/rotation';
 import { COMPARAISON_SKILL, COMPARAISON_SKILLS } from '../gen/comparaison';
@@ -84,7 +86,7 @@ const nbItems = (c: string) => [...REGISTRE.items.values()].filter((i) => i.comp
 const competencesDe = (d: Dom) => [...REGISTRE.competences.values()].filter((c) => c.domaine === d && nbItems(c.id) > 0);
 const leconsDe = (d: Dom) => [...REGISTRE.lecons.values()].filter((l) => l.domaine === d).sort((a, b) => a.niveau - b.niveau);
 
-type Run = { kind: 'banque'; c: string[]; n?: number } | { kind: 'suites'; s: SuiteSkill[] } | { kind: 'codage'; s: CodageSkill } | { kind: 'barrage' } | { kind: 'comparaison' } | { kind: 'rotation' } | { kind: 'matrices' } | { kind: 'lecon'; id: string };
+type Run = { kind: 'banque'; c: string[]; n?: number } | { kind: 'suites'; s: SuiteSkill[] } | { kind: 'codage'; s: CodageSkill } | { kind: 'barrage' } | { kind: 'comparaison' } | { kind: 'rotation' } | { kind: 'matrices' } | { kind: 'patrons' } | { kind: 'lecon'; id: string };
 
 export function Epreuves() {
   const { mode } = useCarnet();
@@ -99,6 +101,7 @@ export function Epreuves() {
     if (t === COMPARAISON_SKILL) return { kind: 'comparaison' };
     if (t === ROTATION_SKILL) return { kind: 'rotation' };
     if (t === MATRICES_SKILL) return { kind: 'matrices' };
+    if (t === PATRONS_SKILL) return { kind: 'patrons' };
     if (t && nbItems(t) > 0) return { kind: 'banque', c: [t], n: Math.min(10, nbItems(t)) };
     return null;
   });
@@ -110,6 +113,7 @@ export function Epreuves() {
   if (run?.kind === 'comparaison') return <ComparaisonRun route="epreuves" onExit={exit} />;
   if (run?.kind === 'rotation') return <RotationRun route="epreuves" onExit={exit} />;
   if (run?.kind === 'matrices') return <MatricesRun route="epreuves" onExit={exit} />;
+  if (run?.kind === 'patrons') return <PatronsRun route="epreuves" onExit={exit} />;
   if (run?.kind === 'lecon') return <LeconRun id={run.id} route="epreuves" onExit={exit} />;
   const presentes = EPREUVES.filter((e) => leconsDe(e.dom).length > 0 || competencesDe(e.dom).length > 0 || GENERATEURS[e.dom] || (e.dom === 'culture-aae' && REGISTRE.unites.size > 0));
   return (
@@ -269,6 +273,7 @@ function Lanceur({ e, k, onRun }: { e: (typeof EPREUVES)[number]; k: number; onR
       )}
       {e.dom === 'raisonnement' && <MatricesBloc onRun={onRun} />}
       {e.dom === 'raisonnement' && <RotationBloc onRun={onRun} />}
+      {e.dom === 'raisonnement' && <PatronsBloc onRun={onRun} />}
       {e.dom === 'psychotechnique' && <CodageBloc onRun={onRun} />}
       <ol className="howto ep-howto">
         {e.methode.map((m) => (
@@ -326,6 +331,23 @@ function MatricesBloc({ onRun }: { onRun: (r: Run) => void }) {
       <div className="launch-row">
         <button type="button" className="btn ghost" onClick={() => onRun({ kind: 'matrices' })}>
           Lancer 10 grilles
+          <Icon d={ICON_PATHS.fleche} size={20} width={2} />
+        </button>
+      </div>
+    </div>
+  );
+}
+
+function PatronsBloc({ onRun }: { onRun: (r: Run) => void }) {
+  const { etats } = useCarnet();
+  const e = Math.floor(etats.banque.skills[PATRONS_SKILL]?.echelon ?? 1);
+  return (
+    <div className="ep-block ep-gen">
+      <span className="mono muted ep-block-h">GÉNÉRATEUR · PATRONS DE CUBE · ÉCH. {e}</span>
+      <p className="ep-gen-p">Faces opposées, patron qui se plie ou non, cube obtenu, puis patron d’un cube donné. Chaque réponse est calculée par pliage, et la correction replie le patron en 3D sous tes yeux.</p>
+      <div className="launch-row">
+        <button type="button" className="btn ghost" onClick={() => onRun({ kind: 'patrons' })}>
+          Lancer 10 patrons
           <Icon d={ICON_PATHS.fleche} size={20} width={2} />
         </button>
       </div>
