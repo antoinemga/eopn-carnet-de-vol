@@ -87,9 +87,13 @@ export function motsDuNom(u: TUnite): string[] {
   const src = `${u.designation} ${u.nomTradition ?? ''}`;
   return [...new Set(plat(src).split(/[^a-z]+/).filter((w) => w.length >= 4 && !VIDES.has(w)))];
 }
+/** Vrai si le texte contient un mot du nom, racine comprise (« Cigogne » trahit « Cigognes »). */
 export const trahit = (texte: string, mots: string[]) => {
-  const t = ` ${plat(texte).replace(/[^a-z]+/g, ' ')} `;
-  return mots.some((w) => t.includes(` ${w} `));
+  const t = plat(texte).split(/[^a-z]+/).filter(Boolean);
+  return mots.some((w) => {
+    const racine = w.slice(0, Math.max(4, w.length - 2));
+    return t.some((x) => x.startsWith(racine));
+  });
 };
 
 // ---------- Qui suis-je ? ----------
@@ -124,7 +128,8 @@ export function indicesDe(u: TUnite, nomAv: (id: string) => string, rng = makeRn
   const out: Indice[] = [];
   const esc = rng.shuffle((u.escadrilles ?? []).filter((e) => e.statut !== 'incertain' && e.heritage && ok(`${e.nom} ${e.heritage}`)));
   if (esc[0]) out.push({ rubrique: 'escadrille', texte: `Je porte l’escadrille ${esc[0].nom} : ${esc[0].heritage}` });
-  const jal = (u.jalons ?? []).filter((j) => j.statut !== 'incertain' && ok(j.texte));
+  // un jalon trop court (« Création. ») n'aide personne : il ne sert pas d'indice
+  const jal = (u.jalons ?? []).filter((j) => j.statut !== 'incertain' && j.texte.length >= 28 && ok(j.texte));
   const vieux = rng.shuffle(jal.filter((j) => annee(j.date) < 2000));
   if (vieux[0]) out.push({ rubrique: 'histoire', texte: `${dateLisible(vieux[0].date)} : ${vieux[0].texte}` });
   const recents = rng.shuffle(jal.filter((j) => annee(j.date) >= 2000));
@@ -313,11 +318,11 @@ export function evenementsDepuis(unites: TUnite[], depuis: string): Evenement[] 
     }
   return out.sort((a, b) => a.date.localeCompare(b.date));
 }
-/** Mois écoulés depuis janvier de l'an 0 : la frise travaille en mois. Une date à l'année est placée au milieu de l'année. */
+/** Mois écoulés depuis janvier de l'an 0 : la frise travaille en mois. Une date au mois ou à l'année est placée en son milieu. */
 export const enMois = (d: string) => {
   const a = Number(d.slice(0, 4));
   const m = d.length >= 7 ? Number(d.slice(5, 7)) - 1 : 5.5;
-  const j = d.length === 10 ? (Number(d.slice(8, 10)) - 1) / 30 : 0;
+  const j = d.length === 10 ? (Number(d.slice(8, 10)) - 1) / 30 : 0.5;
   return a * 12 + m + j;
 };
 export function tirerEvenements(evs: Evenement[], n: number, seed: number): Evenement[] {

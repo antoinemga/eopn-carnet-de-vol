@@ -15,6 +15,7 @@ describe('escadrons', () => {
 
   it('aucun indice ne trahit le nom, et l’exemple du fil 09 tient', () => {
     for (const u of U.filter((x) => x.rang === 'escadron')) for (const i of indicesDe(u, nomAv)) expect(trahit(i.texte, motsDuNom(u)), `${u.id} : ${i.texte}`).toBe(false);
+    expect(trahit('Les cigogne de Luxeuil', motsDuNom(U.find((u) => u.id === 'ec-1-2-cigognes')!))).toBe(true);
     const lf = U.find((u) => u.id === 'ec-2-4-la-fayette')!;
     const ind = indicesDe(lf, nomAv);
     expect(ind.at(-1)!.texte).toContain('2/4');

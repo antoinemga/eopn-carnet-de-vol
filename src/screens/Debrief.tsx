@@ -14,6 +14,8 @@ import { MapView } from '../components/MapView';
 import { CARTE_SKILLS, makeCarteItem, type CarteItem, type CarteSkill } from '../gen/carte';
 import { ItemView } from '../components/ItemView';
 import { plain } from '../components/RichText';
+import { makeDesig, makeQsj } from '../gen/escadrons';
+import { nomAppareil } from '../components/Unites';
 import { REGISTRE } from '../content/registry';
 import { bonneReponse } from '../engine/banque';
 import { SUITE_SKILLS, lettre, makeSuiteItem, type SuiteSkill } from '../gen/suites';
@@ -89,6 +91,19 @@ function regen(t: Tentative): Regen {
     const rep = it.choix.findIndex((c) => c.juste) + 1;
     return { prompt: `Matrices · échelon ${it.echelon}${it.echelon === 5 ? ' · superposition' : ''}`, answer: `choix ${rep}`, why: it.explication, skillName: MATRICES_SKILLS[MATRICES_SKILL].name, carte: null };
   }
+  if (t.module === 'banque' && t.itemKey.startsWith('esc-')) {
+    const skillName = REGISTRE.competences.get(t.skill)?.nom ?? t.skill;
+    const unites = [...REGISTRE.unites.values()];
+    if (t.itemKey.startsWith('esc-qui-suis-je:')) {
+      const it = makeQsj(unites, t.echelon, t.seed, nomAppareil);
+      return { prompt: `Qui suis-je ? ${it.indices[0]?.texte ?? ''}`, answer: it.u.designation, why: it.indices.map((i) => i.texte).join(' '), skillName, carte: null };
+    }
+    if (t.itemKey.startsWith('esc-designation:')) {
+      const it = makeDesig(unites, t.echelon, t.seed);
+      return { prompt: it.enonce, answer: it.choix?.find((c) => c.juste)?.texte ?? it.admin ?? it.u.designation, why: it.explication, skillName, carte: null };
+    }
+    return { prompt: t.itemKey.startsWith('esc-frise:') ? 'Replacer six événements sur la frise' : 'Reconstituer l’ordre de bataille', answer: t.reponse.length > 120 ? `${t.ecart !== undefined ? `écart ${t.ecart}` : ''}` : t.reponse, why: 'Le détail de la correction était affiché à la fin de l’exercice.', skillName, carte: null };
+  }
   if (t.module === 'banque' && t.itemKey.startsWith('suites:')) {
     const it = makeSuiteItem(t.skill as SuiteSkill, t.echelon, t.seed);
     const vis = it.termes.map((v) => (v === null ? '?' : it.lettres ? lettre(v) : v.toLocaleString('fr-FR'))).join('  ');
@@ -158,7 +173,8 @@ export function Debrief() {
 
   const all = seance.tentatives;
   const ok = all.filter((t) => t.resultat === 'juste').length;
-  const errors = all.filter((t) => t.resultat === 'faux' && !t.sprint);
+  // Les exercices d'escadrons générés (Qui suis-je, désignation, frise, organigramme) se rejouent depuis leur planche, pas en revanche.
+  const errors = all.filter((t) => t.resultat === 'faux' && !t.sprint && !t.itemKey.startsWith('esc-'));
   const minutes = Math.max(1, Math.round(((seance.fin ?? Date.now()) - seance.debut) / 60000));
 
   if (revanche) return <Revanche errors={errors} onEnd={() => setRevanche(false)} />;

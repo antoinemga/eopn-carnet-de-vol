@@ -8,6 +8,7 @@ import { Carte } from './screens/Carte';
 import { Cockpit } from './screens/Cockpit';
 import { Debrief } from './screens/Debrief';
 import { Epreuves } from './screens/Epreuves';
+import { Escadrons } from './screens/Escadrons';
 import { Hangar } from './screens/Hangar';
 import { Labo } from './screens/Labo';
 import { Vol } from './screens/Vol';
@@ -39,6 +40,8 @@ function ecran(route: Route) {
       return <Carte />;
     case 'hangar':
       return <Hangar />;
+    case 'escadrons':
+      return <Escadrons />;
     case 'epreuves':
       return <Epreuves />;
     case 'labo':

@@ -13,6 +13,44 @@ import { MapView } from './MapView';
 import { BarrageEssai, CodageEssai } from './widgets/Essais';
 import { EntreeAir } from './widgets/EntreeAir';
 import { Helico } from './widgets/Helico';
+import { OrgaDecouvrir, OrgaReconstituer } from './escadrons/Organigramme';
+import { FrisePlacer } from './escadrons/Frise';
+import { Insignes } from './escadrons/Insignes';
+import { newSeed } from '../lib/rng';
+import type { TUnite } from '../content/schema';
+import './escadrons/escadrons.css';
+
+function OrgaWidget({ params }: { params: { mode?: string; escadre?: string; filtre?: { type?: string } } }) {
+  const { record } = useCarnet();
+  const [seed] = useState(newSeed);
+  if (params.mode === 'reconstituer') {
+    const t = params.filtre?.type as TUnite['type'] | undefined;
+    return (
+      <OrgaReconstituer
+        types={t ? [t] : ['chasse']}
+        seed={seed}
+        onFini={(r) =>
+          record({ module: 'banque', skill: 'esc-ordre-de-bataille', itemKey: `esc-organigramme:${t ?? 'chasse'}:${seed}`, eopn: ['EOPN-020'], format: 'association', echelon: r.aide ? 1 : 3, seed, reponse: `${r.justes}/${r.total}${r.aide ? ' avec numéros' : ''}`, resultat: r.justes === r.total ? 'juste' : 'faux', tempsMs: r.ms, revision: false, confiance: r.confiance, ecart: r.total - r.justes })
+        }
+      />
+    );
+  }
+  return <OrgaDecouvrir seule={params.escadre} />;
+}
+
+function FriseWidget({ depuis }: { depuis: string }) {
+  const { record } = useCarnet();
+  const [seed] = useState(newSeed);
+  return (
+    <FrisePlacer
+      depuis={depuis}
+      seed={seed}
+      onFini={(r) =>
+        record({ module: 'banque', skill: 'esc-actualite', itemKey: `esc-frise:${depuis.slice(0, 4)}:${seed}`, eopn: ['EOPN-020', 'EOPN-017'], format: 'ordre', echelon: 3, seed, reponse: `${r.justes}/${r.total} · écart moyen ${r.ecartMoyen.toFixed(1)} mois`, resultat: r.justes === r.total ? 'juste' : 'faux', tempsMs: r.ms, revision: false, confiance: r.confiance, ecart: Math.round(r.ecartMoyen * 10) / 10 })
+      }
+    />
+  );
+}
 import { RichText } from './RichText';
 import './lecon.css';
 
@@ -92,7 +130,7 @@ export function LeconView({ lecon, onExit }: { lecon: TLecon; onExit: () => void
 }
 
 /** Widgets du contenu déjà disponibles dans l'appli ; un widget inconnu n'est montré qu'en développement. */
-const WIDGETS = new Set(['planche', 'carte', 'codage-sprint', 'barrage-planche', 'entree-air-mach', 'commandes-helicoptere']);
+const WIDGETS = new Set(['planche', 'carte', 'codage-sprint', 'barrage-planche', 'entree-air-mach', 'commandes-helicoptere', 'esc-organigramme', 'esc-frise', 'esc-insignes']);
 
 function Etape({ e, onDone }: { e: TEtape; onDone: () => void }) {
   switch (e.type) {
@@ -295,6 +333,12 @@ function Widget({ e }: { e: Extract<TEtape, { type: 'widget' }> }) {
           effetDeSol={(e.params as { effetDeSol?: boolean }).effetDeSol !== false}
           hauteurEffetDeSolRotor={Number((e.params as { hauteurEffetDeSolRotor?: number }).hauteurEffetDeSolRotor ?? 1)}
         />
+      ) : e.widget === 'esc-organigramme' ? (
+        <OrgaWidget params={e.params as { mode?: string; escadre?: string; filtre?: { type?: string } }} />
+      ) : e.widget === 'esc-frise' ? (
+        <FriseWidget depuis={String((e.params as { depuis?: string }).depuis ?? '2022-01-01')} />
+      ) : e.widget === 'esc-insignes' ? (
+        <Insignes unites={((e.params as { unites?: string[] }).unites ?? []) as string[]} />
       ) : (
         <p className="item-noimg mono faint">WIDGET « {e.widget.toUpperCase()} » À CODER · VISIBLE EN DÉVELOPPEMENT SEULEMENT</p>
       )}

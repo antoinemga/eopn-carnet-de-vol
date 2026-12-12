@@ -21,6 +21,8 @@ export interface Planche {
   label: string;
   title: string;
   icon: string;
+  /** Libellé court de la barre d'onglets du téléphone (8 onglets sur 390 px) */
+  court?: string;
 }
 
 export const PLANCHES: Planche[] = [
@@ -29,8 +31,9 @@ export const PLANCHES: Planche[] = [
   { route: 'cockpit', num: '03', label: 'Cockpit', title: 'Planche de bord', icon: ICON_PATHS.cockpit },
   { route: 'carte', num: '04', label: 'Carte', title: 'Carte et navigation', icon: ICON_PATHS.carte },
   { route: 'hangar', num: '05', label: 'Hangar', title: 'Le Hangar', icon: ICON_PATHS.hangar },
-  { route: 'epreuves', num: '06', label: 'Épreuves', title: 'Épreuves de sélection', icon: ICON_PATHS.epreuves },
-  { route: 'carnet', num: '07', label: 'Carnet', title: 'Progression et sauvegarde', icon: ICON_PATHS.carnet },
+  { route: 'escadrons', num: '06', label: 'Escadrons', title: 'Escadres et escadrons', icon: ICON_PATHS.escadrons, court: 'Escadres' },
+  { route: 'epreuves', num: '07', label: 'Épreuves', title: 'Épreuves de sélection', icon: ICON_PATHS.epreuves },
+  { route: 'carnet', num: '08', label: 'Carnet', title: 'Progression et sauvegarde', icon: ICON_PATHS.carnet },
 ];
 
 const ORDRE: Route[] = PLANCHES.map((p) => p.route);
@@ -118,7 +121,7 @@ export function Shell({ route, children, focus = false, hint, showBand = true }:
               <span>{hint}</span>
             </p>
           )}
-          {(route === 'calcul' || route === 'cockpit' || route === 'carte' || route === 'hangar' || route === 'epreuves') && (
+          {(route === 'calcul' || route === 'cockpit' || route === 'carte' || route === 'hangar' || route === 'escadrons' || route === 'epreuves') && (
             <div className="band-mode">
               <ModeSwitch compact />
             </div>
@@ -143,7 +146,7 @@ export function Shell({ route, children, focus = false, hint, showBand = true }:
           {PLANCHES.map((p) => (
             <a key={p.route} href={`#${p.route}`} aria-current={p.route === route ? 'page' : undefined}>
               <Icon d={p.icon} size={20} />
-              <span>{p.label}</span>
+              <span>{p.court ?? p.label}</span>
             </a>
           ))}
         </nav>
