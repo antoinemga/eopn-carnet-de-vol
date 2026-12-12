@@ -1,0 +1,362 @@
+{
+ "contenu": "eopn-contenu/1",
+ "id": "sa330-puma",
+ "nom": "Aérospatiale SA 330 Puma",
+ "nomCourt": "Puma",
+ "famille": "helicoptere",
+ "constructeur": "Sud-Aviation puis Aérospatiale",
+ "pays": "France",
+ "enService": true,
+ "service": {
+  "depuis": {
+   "valeur": null,
+   "precision": "exacte",
+   "statut": "incertain",
+   "sources": [],
+   "note": "Premières livraisons à l'armée de Terre en 1969 (source secondaire) ; âge moyen de 43 ans en 2020 dans l'armée de l'Air (Assemblée nationale) ; en Guyane depuis 1979."
+  },
+  "retrait": {
+   "valeur": null,
+   "precision": "exacte",
+   "statut": "incertain",
+   "sources": [],
+   "note": "Remplacement progressif par le Caracal : derniers vols en Guyane le 31 juillet 2026 ; Djibouti et Nouvelle-Calédonie en cours (2025-2026). Pas de date officielle de retrait complet trouvée."
+  },
+  "effectif": {
+   "valeur": null,
+   "precision": "exacte",
+   "statut": "incertain",
+   "sources": [],
+   "note": "Au 31/12/2025, Puma et Super Puma sont comptés ensemble : 15 (Chiffres clés de la Défense 2026). En 2020 : 20 Puma. Cinq Puma ont quitté la Guyane en juillet 2026."
+  },
+  "unites": [
+   "eh-1-44-solenzara"
+  ],
+  "remarques": "En 2020 : recherche et sauvetage depuis Solenzara (Corse), 2 Puma à Djibouti, Puma en Guyane (opération Harpie) et Puma du groupe interarmées d'hélicoptères (GIH) de Villacoublay (Assemblée nationale)."
+ },
+ "resume": "Le doyen des hélicoptères de l'armée de l'Air et de l'Espace : un biturbine de transport et de sauvetage conçu dans les années 1960. Il a quitté la Guyane en juillet 2026 après 47 ans de service ; le Caracal le remplace outre-mer.",
+ "roles": [
+  "Recherche et sauvetage (SAR)",
+  "Évacuation sanitaire",
+  "Appui-feu",
+  "Contre-terrorisme maritime",
+  "Transport"
+ ],
+ "specs": {
+  "longueur": {
+   "valeur": 18.15,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-wiki-sa330-en"
+   ],
+   "unite": "m",
+   "libelle": "Longueur"
+  },
+  "diametreRotor": {
+   "valeur": 15.0,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-wiki-sa330-en"
+   ],
+   "unite": "m",
+   "libelle": "Diamètre du rotor principal"
+  },
+  "hauteur": {
+   "valeur": 5.14,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-wiki-sa330-en"
+   ],
+   "unite": "m",
+   "libelle": "Hauteur"
+  },
+  "masseVide": {
+   "valeur": 3536,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-wiki-sa330-en"
+   ],
+   "unite": "kg",
+   "libelle": "Masse à vide"
+  },
+  "masseMax": {
+   "valeur": 7000,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-wiki-sa330-en"
+   ],
+   "unite": "kg",
+   "libelle": "Masse maximale au décollage"
+  },
+  "moteurs": {
+   "valeur": 2,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-wiki-sa330-en"
+   ],
+   "unite": "unités",
+   "note": "Turbomoteurs Turbomeca Turmo IVC.",
+   "libelle": "Nombre de moteurs"
+  },
+  "puissanceUnitaire": {
+   "valeur": 1175,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-wiki-sa330-en"
+   ],
+   "unite": "kW",
+   "libelle": "Puissance par moteur"
+  },
+  "vitesseMax": {
+   "valeur": 257,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-wiki-sa330-en"
+   ],
+   "unite": "km/h",
+   "libelle": "Vitesse maximale"
+  },
+  "vitesseCroisiere": {
+   "valeur": 248,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-wiki-sa330-en"
+   ],
+   "unite": "km/h",
+   "libelle": "Vitesse de croisière économique"
+  },
+  "distanceFranchissable": {
+   "valeur": 580,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-wiki-sa330-en"
+   ],
+   "unite": "km",
+   "libelle": "Distance franchissable"
+  },
+  "plafond": {
+   "valeur": 4800,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-wiki-sa330-en"
+   ],
+   "unite": "m",
+   "libelle": "Plafond pratique"
+  },
+  "passagers": {
+   "valeur": 12,
+   "precision": "jusqua",
+   "statut": "officiel",
+   "sources": [
+    "hg-an-helicopteres-2020"
+   ],
+   "unite": "personnes",
+   "note": "Wikipédia indique 16 passagers pour le modèle de base.",
+   "libelle": "Passagers"
+  },
+  "equipage": {
+   "valeur": 3,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-wiki-sa330-en"
+   ],
+   "unite": "personnes",
+   "libelle": "Équipage"
+  }
+ },
+ "sections": [
+  {
+   "titre": "Le doyen",
+   "blocs": [
+    {
+     "texte": "Conçu dans les années 1960, livré à l'armée de Terre à partir de 1969 ; la version de l'armée de l'Air s'appelle SA 330 Ba (source secondaire). En 2020, ses 20 appareils avaient 43 ans d'âge moyen et les incidents techniques « ne cessent de croître » ; les députés jugeaient son remplacement « urgent et inévitable ».",
+     "termes": [],
+     "sources": [
+      "hg-wiki-sa330-en",
+      "hg-an-helicopteres-2020"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Missions",
+   "blocs": [
+    {
+     "texte": "Recherche et [[sar|sauvetage]], [[evasan|évacuation sanitaire]], appui-feu, contre-terrorisme maritime, jusqu'à 12 passagers. Depuis l'opération Serval (2013), les Puma ont aussi fait de l'évacuation sanitaire, de la logistique et de l'appui-feu au Sahel.",
+     "termes": [
+      "sar",
+      "evasan"
+     ],
+     "sources": [
+      "hg-an-helicopteres-2020"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "47 ans en Guyane",
+   "blocs": [
+    {
+     "texte": "Arrivés en Guyane en 1979, les Puma y ont soutenu l'opération Harpie contre l'orpaillage illégal et l'opération Titan de protection du Centre spatial guyanais, avec des évacuations sanitaires et du sauvetage. Les cinq derniers ont fait leur vol d'adieu le 31 juillet 2026, depuis la base aérienne 367 de Cayenne ; le Caracal a repris leurs missions (source secondaire).",
+     "termes": [
+      "evasan",
+      "sar"
+     ],
+     "sources": [
+      "hg-aviationnews-puma-guyane-2026"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "La relève",
+   "blocs": [
+    {
+     "texte": "Les huit Caracal neufs livrés en 2025-2026 remplacent les Puma en Guyane, à Djibouti et en Nouvelle-Calédonie.",
+     "termes": [],
+     "sources": [
+      "hg-airbus-h225m-2025",
+      "hg-horizon-caracal-2026"
+     ]
+    }
+   ]
+  }
+ ],
+ "differences": [
+  {
+   "avec": "as332-super-puma",
+   "sujet": "Puma ou Super Puma",
+   "ici": "Turmo IVC, 7 t, conçu dans les années 1960.",
+   "laBas": "Makila, environ 9 t, version agrandie et remotorisée.",
+   "pourquoi": "Le Super Puma est le descendant du Puma : même silhouette générale, moteurs plus puissants (sources secondaires).",
+   "sources": [
+    "hg-wiki-sa330-en",
+    "hg-wiki-as332-en"
+   ]
+  },
+  {
+   "avec": "h225m-caracal",
+   "sujet": "Remplacé par",
+   "ici": "Pas de perche de ravitaillement, 12 passagers.",
+   "laBas": "Ravitaillable en vol, 28 combattants, blindé.",
+   "pourquoi": "Le Caracal reprend ses missions outre-mer depuis 2025-2026.",
+   "sources": [
+    "hg-an-helicopteres-2020",
+    "hg-sirpa-caracal-2019",
+    "hg-airbus-h225m-2025"
+   ]
+  }
+ ],
+ "reperes": [
+  {
+   "id": "rotor",
+   "nom": "Rotor principal à 4 pales",
+   "x": 0.57,
+   "y": 0.26,
+   "court": "Diamètre 15 m.",
+   "explication": "Rotor principal de 15 m de diamètre (source secondaire), à quatre pales.",
+   "termes": [
+    "collectif-cyclique"
+   ],
+   "sources": [
+    "hg-wiki-sa330-en",
+    "hg-faa-hfh-ch2"
+   ]
+  },
+  {
+   "id": "anticouple",
+   "nom": "Rotor anticouple",
+   "x": 0.05,
+   "y": 0.42,
+   "court": "Au bout de la poutre.",
+   "explication": "Le [[rotor-anticouple|rotor de queue]] compense le couple du rotor principal.",
+   "termes": [
+    "rotor-anticouple"
+   ],
+   "sources": [
+    "hg-faa-hfh-ch2"
+   ]
+  },
+  {
+   "id": "moteurs",
+   "nom": "Capot des moteurs",
+   "x": 0.68,
+   "y": 0.42,
+   "court": "2 × Turmo IVC.",
+   "explication": "Deux [[turbomoteur|turbomoteurs]] Turbomeca Turmo IVC, au-dessus de la cabine (source secondaire).",
+   "termes": [
+    "turbomoteur"
+   ],
+   "sources": [
+    "hg-wiki-sa330-en"
+   ]
+  },
+  {
+   "id": "porte",
+   "nom": "Porte latérale",
+   "x": 0.61,
+   "y": 0.75,
+   "court": "Ici, un nageur sauveteur saute.",
+   "explication": "Entraînement au sauvetage en mer au large de Djibouti, août 2018 : un nageur sauveteur français saute de la porte latérale.",
+   "termes": [
+    "sar"
+   ],
+   "sources": [
+    "hg-an-helicopteres-2020"
+   ]
+  },
+  {
+   "id": "cockpit",
+   "nom": "Poste de pilotage",
+   "x": 0.79,
+   "y": 0.62,
+   "court": "Équipage de 3.",
+   "explication": "Deux pilotes et un mécanicien navigant (source secondaire).",
+   "termes": [],
+   "sources": [
+    "hg-wiki-sa330-en"
+   ]
+  }
+ ],
+ "anecdotes": [
+  {
+   "texte": "Pendant la crise du Covid, 2 Puma et 3 Caracal ont évacué 22 patients.",
+   "sources": [
+    "hg-an-helicopteres-2020"
+   ]
+  }
+ ],
+ "photo": {
+  "fichier": "assets/appareils/sa330-puma.webp",
+  "alt": "Puma gris de l'armée de l'Air en vol stationnaire, vu de profil, nez à droite, un nageur sauveteur sautant de la porte latérale, détouré.",
+  "legende": "Puma de l'armée de l'Air (code AM) à l'entraînement au sauvetage en mer au large de Djibouti, 13 août 2018. Détourage pour l'appli.",
+  "auteur": "Senior Airman Haley D. Phillips, US Air Force",
+  "licence": "Domaine public (armée américaine)",
+  "url": "https://commons.wikimedia.org/wiki/File:82nd_ERQS,_French_Armed_Forces_perform_rescue_dive_training_(180813-F-MQ811-0684).jpg",
+  "largeur": 1155,
+  "hauteur": 405
+ },
+ "photos": [],
+ "verifie": {
+  "date": "2026-12-11",
+  "par": "fil Hangar",
+  "pointsOuverts": [
+   "Aucune fiche officielle trouvée : caractéristiques tirées de Wikipédia (secondaire), sans version précisée.",
+   "Effectif actuel inconnu : les chiffres officiels comptent Puma et Super Puma ensemble (15 au 31/12/2025).",
+   "Date de retrait complet et unités restantes (Solenzara, Djibouti, Nouvelle-Calédonie, GIH) : à vérifier.",
+   "Repères placés à la main : à contrôler visuellement."
+  ]
+ }
+}

@@ -1,0 +1,911 @@
+{
+ "contenu": "eopn-contenu/1",
+ "competences": [],
+ "items": [
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [
+    {
+     "image": {
+      "fichier": "assets/appareils/pc-21.webp",
+      "alt": "PC-21 bleu et blanc de l'armée de l'Air au sol, vu de profil, nez à droite, deux pilotes dans le cockpit, détouré.",
+      "legende": "PC-21 n° 02 (code 709-FD), Fairford (Royaume-Uni), 14 juillet 2022. Détourage pour l'appli.",
+      "auteur": "Colin Cooke",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:02_709-FD_Pilatus_PC-21_French_Air_Force_RAF_Fairford_14.7.22_(52476233286).jpg",
+      "largeur": 1249,
+      "hauteur": 400
+     },
+     "silhouette": true
+    }
+   ],
+   "pieges": [],
+   "sources": [
+    "hg-pilatus-pc21-brochure"
+   ],
+   "termes": [
+    "places-en-tandem"
+   ],
+   "id": "hg-id-silhouette-pc21",
+   "format": "qcm",
+   "competence": "hangar-identification",
+   "niveau": 1,
+   "tempsCible": 8,
+   "enonce": "Quel avion d'entraînement a cette silhouette ?",
+   "choix": [
+    {
+     "texte": "PC-21",
+     "juste": true,
+     "pourquoi": "Une seule hélice devant, deux places en tandem sous une longue verrière, train rentrant."
+    },
+    {
+     "texte": "Alphajet",
+     "juste": false,
+     "pourquoi": "L'Alphajet n'a pas d'hélice : deux réacteurs."
+    },
+    {
+     "texte": "Extra 330",
+     "juste": false,
+     "pourquoi": "L'Extra est monoplace, avec une roulette de queue."
+    },
+    {
+     "texte": "Xingu",
+     "juste": false,
+     "pourquoi": "Le Xingu a deux moteurs sur les ailes et un empennage en T."
+    }
+   ],
+   "explication": "Hélice + tandem + train tricycle rentrant : PC-21.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "constructeur"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [
+    {
+     "image": {
+      "fichier": "assets/appareils/emb-121-xingu.webp",
+      "alt": "Xingu gris clair de l'armée de l'Air au sol, vu de trois quarts avant, nez à droite, empennage en T, détouré.",
+      "legende": "Xingu n° 078 (code YE), Kleine-Brogel (Belgique), 8 septembre 2018. Détourage pour l'appli.",
+      "auteur": "Alf van Beem",
+      "licence": "Domaine public (versé par l’auteur)",
+      "url": "https://commons.wikimedia.org/wiki/File:Embraer_EMB121_Xingu_YE078_pic1.jpg",
+      "largeur": 990,
+      "hauteur": 432
+     },
+     "silhouette": true
+    }
+   ],
+   "pieges": [],
+   "sources": [
+    "hg-wiki-xingu-en"
+   ],
+   "termes": [
+    "empennage-en-t"
+   ],
+   "id": "hg-id-silhouette-xingu",
+   "format": "qcm",
+   "competence": "hangar-identification",
+   "niveau": 2,
+   "tempsCible": 8,
+   "enonce": "Quel avion a cette silhouette ?",
+   "choix": [
+    {
+     "texte": "Xingu",
+     "juste": true,
+     "pourquoi": "Bimoteur à turbopropulseurs, empennage en T."
+    },
+    {
+     "texte": "TBM 700",
+     "juste": false,
+     "pourquoi": "Le TBM a un seul moteur, dans le nez."
+    },
+    {
+     "texte": "Twin Otter",
+     "juste": false,
+     "pourquoi": "Le Twin Otter a une aile haute et un train fixe."
+    },
+    {
+     "texte": "PC-21",
+     "juste": false,
+     "pourquoi": "Le PC-21 est monomoteur, avec places en tandem."
+    }
+   ],
+   "explication": "Repère d'abord l'empennage en T, puis compte les moteurs.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "secondaire"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-pilatus-pc21-brochure",
+    "hg-aae-eac-alphajet",
+    "hg-wiki-xingu-en",
+    "hg-extra-330sc"
+   ],
+   "termes": [
+    "places-en-tandem",
+    "empennage-en-t",
+    "train-classique"
+   ],
+   "id": "hg-id-signes-v5",
+   "format": "association",
+   "competence": "hangar-identification",
+   "niveau": 2,
+   "tempsCible": 30,
+   "enonce": "Associe chaque avion à son signe distinctif.",
+   "paires": [
+    [
+     "PC-21",
+     "Hélice à 5 pales, places en tandem"
+    ],
+    [
+     "Alphajet",
+     "Deux réacteurs, places en tandem"
+    ],
+    [
+     "Xingu",
+     "Bimoteur à empennage en T"
+    ],
+    [
+     "Extra 330",
+     "Monoplace à roulette de queue"
+    ]
+   ],
+   "explication": "Tandem : l'un derrière l'autre. Train classique : roulette sous la queue.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [
+    {
+     "image": {
+      "fichier": "assets/appareils/pc-21.webp",
+      "alt": "PC-21 bleu et blanc de l'armée de l'Air au sol, vu de profil, nez à droite, deux pilotes dans le cockpit, détouré.",
+      "legende": "PC-21 n° 02 (code 709-FD), Fairford (Royaume-Uni), 14 juillet 2022. Détourage pour l'appli.",
+      "auteur": "Colin Cooke",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:02_709-FD_Pilatus_PC-21_French_Air_Force_RAF_Fairford_14.7.22_(52476233286).jpg",
+      "largeur": 1249,
+      "hauteur": 400
+     },
+     "appareil": "pc-21"
+    }
+   ],
+   "pieges": [],
+   "sources": [
+    "hg-pilatus-pc21-brochure"
+   ],
+   "termes": [
+    "turbopropulseur"
+   ],
+   "id": "hg-rep-pc-21-helice",
+   "format": "reperer",
+   "competence": "hangar-reperes",
+   "niveau": 1,
+   "tempsCible": 8,
+   "enonce": "Touche l'hélice à cinq pales.",
+   "cible": {
+    "x": 0.97,
+    "y": 0.53,
+    "rayon": 0.06
+   },
+   "repere": "helice",
+   "explication": "Hélice à cinq pales de 2,39 m, entraînée par un [[turbopropulseur]] PT6A-68B de 1 600 shp.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "constructeur"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [
+    {
+     "image": {
+      "fichier": "assets/appareils/alphajet.webp",
+      "alt": "Alphajet de la Patrouille de France en livrée bleu, blanc, rouge étoilée, au sol, vu de profil, nez à gauche, détouré.",
+      "legende": "Alphajet E F-TENA de la Patrouille de France en décoration spéciale, 24 juin 2017. Détourage pour l'appli.",
+      "auteur": "Anna Zvereva",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:French_Air_Force,_F-TENA,_Dassault-Dornier_Alpha_Jet_E_(34870333953).jpg",
+      "largeur": 1164,
+      "hauteur": 422
+     },
+     "appareil": "alphajet"
+    }
+   ],
+   "pieges": [],
+   "sources": [
+    "hg-aae-eac-alphajet"
+   ],
+   "termes": [
+    "entree-d-air"
+   ],
+   "id": "hg-rep-alphajet-entree-air",
+   "format": "reperer",
+   "competence": "hangar-reperes",
+   "niveau": 2,
+   "tempsCible": 8,
+   "enonce": "Touche l'entrée d'air d'un des réacteurs Larzac.",
+   "cible": {
+    "x": 0.34,
+    "y": 0.66,
+    "rayon": 0.06
+   },
+   "repere": "entree-air",
+   "explication": "Chaque réacteur Larzac a son entrée d'air, sur le flanc, sous l'aile.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [
+    {
+     "image": {
+      "fichier": "assets/appareils/emb-121-xingu.webp",
+      "alt": "Xingu gris clair de l'armée de l'Air au sol, vu de trois quarts avant, nez à droite, empennage en T, détouré.",
+      "legende": "Xingu n° 078 (code YE), Kleine-Brogel (Belgique), 8 septembre 2018. Détourage pour l'appli.",
+      "auteur": "Alf van Beem",
+      "licence": "Domaine public (versé par l’auteur)",
+      "url": "https://commons.wikimedia.org/wiki/File:Embraer_EMB121_Xingu_YE078_pic1.jpg",
+      "largeur": 990,
+      "hauteur": 432
+     },
+     "appareil": "emb-121-xingu"
+    }
+   ],
+   "pieges": [],
+   "sources": [
+    "hg-wiki-xingu-en"
+   ],
+   "termes": [
+    "empennage-en-t"
+   ],
+   "id": "hg-rep-emb-121-xingu-empennage",
+   "format": "reperer",
+   "competence": "hangar-reperes",
+   "niveau": 1,
+   "tempsCible": 8,
+   "enonce": "Touche le plan horizontal de l'empennage en T.",
+   "cible": {
+    "x": 0.1,
+    "y": 0.06,
+    "rayon": 0.06
+   },
+   "repere": "empennage",
+   "explication": "Le plan horizontal est perché en haut de la dérive : c'est un [[empennage-en-t|empennage en T]].",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "secondaire"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [
+    {
+     "image": {
+      "fichier": "assets/appareils/extra-330.webp",
+      "alt": "Extra 330SC bleu, blanc et rouge de l'équipe de voltige au sol, vu de profil, nez à droite, détouré.",
+      "legende": "Extra 330SC F-TGCJ (n° 05) de l'équipe de voltige, La Ferté-Alais, 17 mai 2013. Détourage pour l'appli.",
+      "auteur": "Aldo Bidini",
+      "licence": "GFDL 1.2",
+      "url": "https://commons.wikimedia.org/wiki/File:Extra_330SC,_France_-_Air_Force_JP7619835.jpg",
+      "largeur": 1223,
+      "hauteur": 464
+     },
+     "appareil": "extra-330"
+    }
+   ],
+   "pieges": [],
+   "sources": [
+    "hg-extra-330sc"
+   ],
+   "termes": [
+    "train-classique"
+   ],
+   "id": "hg-rep-extra-330-roulette",
+   "format": "reperer",
+   "competence": "hangar-reperes",
+   "niveau": 2,
+   "tempsCible": 8,
+   "enonce": "Touche ce qui fait de l'Extra un avion à train classique.",
+   "cible": {
+    "x": 0.06,
+    "y": 0.94,
+    "rayon": 0.06
+   },
+   "repere": "roulette",
+   "explication": "Petite roue sous la queue : c'est un [[train-classique|train classique]].",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "constructeur"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-chiffres-cles-2026",
+    "hg-pilatus-pc21-2021"
+   ],
+   "termes": [],
+   "id": "hg-ch-pc21-effectif",
+   "format": "nombre",
+   "competence": "hangar-chiffres",
+   "niveau": 2,
+   "tempsCible": 12,
+   "enonce": "Combien de PC-21 l'armée de l'Air et de l'Espace comptait-elle au 31 décembre 2025 ?",
+   "reponse": 26,
+   "unite": "unités",
+   "tolerance": 0,
+   "explication": "26 : 17 achetés en 2017, puis 9 commandés en juillet 2021.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-pilatus-pc21-brochure",
+    "hg-airbus-a400m-brochure"
+   ],
+   "termes": [
+    "puissance-shp",
+    "turbopropulseur"
+   ],
+   "id": "hg-ch-pc21-puissance",
+   "format": "nombre",
+   "competence": "hangar-chiffres",
+   "niveau": 3,
+   "tempsCible": 12,
+   "enonce": "Quelle est la puissance du turbopropulseur PT6A-68B du PC-21, en shp ?",
+   "reponse": 1600,
+   "unite": "shp",
+   "tolerance": 0,
+   "explication": "1 600 shp (constructeur) : pour comparer, un turbopropulseur de l'A400M en fait environ 11 000.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "constructeur"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-pilatus-pc21-brochure"
+   ],
+   "termes": [
+    "facteur-de-charge"
+   ],
+   "id": "hg-ch-pc21-g",
+   "format": "vrai-faux",
+   "competence": "hangar-chiffres",
+   "niveau": 2,
+   "tempsCible": 10,
+   "enonce": "Le PC-21 est limité à +8 g et −4 g.",
+   "reponse": true,
+   "justification": "Vrai, selon Pilatus.",
+   "explication": "Assez pour habituer l’élève aux facteurs de charge du vol de combat.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "constructeur"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-aae-eac-alphajet"
+   ],
+   "termes": [
+    "mach"
+   ],
+   "id": "hg-ch-alphajet-mach",
+   "format": "qcm",
+   "competence": "hangar-chiffres",
+   "niveau": 2,
+   "tempsCible": 10,
+   "enonce": "Quelle est la vitesse maximale de l'Alphajet selon l'école de chasse ?",
+   "choix": [
+    {
+     "texte": "Mach 0,85",
+     "juste": true,
+     "pourquoi": "À 11 000 m."
+    },
+    {
+     "texte": "Mach 1,2",
+     "juste": false,
+     "pourquoi": "L'Alphajet est subsonique."
+    },
+    {
+     "texte": "Mach 0,6",
+     "juste": false,
+     "pourquoi": "Trop faible pour un biréacteur d’entraînement."
+    },
+    {
+     "texte": "Mach 2",
+     "juste": false,
+     "pourquoi": "C'est l'ordre de grandeur d'un Rafale ou d'un Mirage 2000."
+    }
+   ],
+   "explication": "Subsonique : l'Alphajet ne passe pas le mur du son en palier.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-extra-330sc"
+   ],
+   "termes": [
+    "facteur-de-charge"
+   ],
+   "id": "hg-ch-extra-g",
+   "format": "nombre",
+   "competence": "hangar-chiffres",
+   "niveau": 2,
+   "tempsCible": 10,
+   "enonce": "À combien de g (en valeur absolue) l'Extra 330SC est-il certifié en voltige ?",
+   "reponse": 10,
+   "unite": "g",
+   "tolerance": 0,
+   "explication": "± 10 g (constructeur), à 780 kg au maximum.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "constructeur"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-chiffres-cles-2026"
+   ],
+   "termes": [],
+   "id": "hg-ch-effectifs-v5",
+   "format": "association",
+   "competence": "hangar-chiffres",
+   "niveau": 3,
+   "tempsCible": 30,
+   "enonce": "Associe chaque avion à son effectif au 31/12/2025.",
+   "paires": [
+    [
+     "PC-21",
+     "26"
+    ],
+    [
+     "Alphajet",
+     "42"
+    ],
+    [
+     "Xingu",
+     "22"
+    ],
+    [
+     "Extra 300/330",
+     "3"
+    ]
+   ],
+   "explication": "Source : Chiffres clés de la Défense 2026 (parc au 31/12/2025).",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-aae-chiffres-2025"
+   ],
+   "termes": [],
+   "id": "hg-carte-v5-ba701",
+   "format": "carte",
+   "mode": "placer",
+   "base": "ba701",
+   "toleranceKm": 60,
+   "competence": "hangar-chiffres",
+   "niveau": 2,
+   "tempsCible": 12,
+   "enonce": "Place sur la carte la base de la Patrouille de France et de l'équipe de voltige.",
+   "explication": "Salon-de-Provence (BA 701), dans les Bouches-du-Rhône.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-pilatus-pc21-2021"
+   ],
+   "termes": [],
+   "id": "hg-carte-v5-ba709",
+   "format": "carte",
+   "mode": "placer",
+   "base": "ba709",
+   "toleranceKm": 60,
+   "competence": "hangar-chiffres",
+   "niveau": 2,
+   "tempsCible": 12,
+   "enonce": "Place sur la carte la base des PC-21.",
+   "explication": "Cognac (BA 709), en Charente : les PC-21 y volent depuis 2018.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "constructeur"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-aae-chiffres-2025"
+   ],
+   "termes": [],
+   "id": "hg-carte-v5-ba702",
+   "format": "carte",
+   "mode": "retrouver",
+   "base": "ba702",
+   "toleranceKm": 60,
+   "competence": "hangar-chiffres",
+   "niveau": 3,
+   "tempsCible": 12,
+   "enonce": "Les Xingu de l'école de l'aviation de transport sont basés ici. Quelle base est-ce ?",
+   "explication": "Avord (BA 702), dans le Cher, comme les E-3F.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-minarm-eac-cognac-2020",
+    "hg-pilatus-pc21-2021",
+    "hg-aae-eac-alphajet"
+   ],
+   "termes": [],
+   "id": "hg-diff-ecole-chasse",
+   "format": "qcm",
+   "competence": "hangar-differences",
+   "niveau": 2,
+   "tempsCible": 12,
+   "enonce": "Sur quel avion l'École de l'aviation de chasse forme-t-elle ses pilotes depuis son installation à Cognac ?",
+   "choix": [
+    {
+     "texte": "PC-21",
+     "juste": true,
+     "pourquoi": "À Cognac, depuis le départ de Tours en 2020."
+    },
+    {
+     "texte": "Alphajet",
+     "juste": false,
+     "pourquoi": "C'était l'avion de l'école à Tours ; il reste celui de la Patrouille de France.",
+     "piege": "alphajet-ecole"
+    },
+    {
+     "texte": "Rafale B",
+     "juste": false,
+     "pourquoi": "Le Rafale B sert à la transformation sur Rafale, après l'école."
+    },
+    {
+     "texte": "Extra 330",
+     "juste": false,
+     "pourquoi": "C'est l'avion de l'équipe de voltige."
+    }
+   ],
+   "explication": "Retiens le couple Tours-Alphajet (avant 2020) et Cognac-PC-21 (depuis).",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [
+    "pc7-pc21"
+   ],
+   "sources": [
+    "hg-ain-pc7mkx-2026",
+    "hg-pilatus-pc21-2021"
+   ],
+   "termes": [],
+   "id": "hg-diff-pc7mkx",
+   "format": "vrai-faux",
+   "competence": "hangar-differences",
+   "niveau": 3,
+   "tempsCible": 12,
+   "enonce": "Le PC-7 MKX va remplacer le PC-21.",
+   "reponse": false,
+   "justification": "Faux : les 22 PC-7 MKX, livrables en 2027, remplacent les Cirrus SR20 et Grob 120A de la formation initiale (AIN, octobre 2026).",
+   "explication": "Deux Pilatus, deux étages : PC-7 MKX pour débuter, PC-21 avant le Rafale.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "constructeur"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-ain-pc7mkx-2026",
+    "hg-pilatus-pc21-2021"
+   ],
+   "termes": [],
+   "id": "hg-ordre-formation",
+   "format": "ordre",
+   "competence": "hangar-differences",
+   "niveau": 3,
+   "tempsCible": 20,
+   "enonce": "Range ces avions dans l’ordre où un futur pilote de chasse les rencontre.",
+   "ordre": [
+    "Cirrus SR20 ou Grob 120A (formation initiale), puis PC-7 MKX dès 2027",
+    "PC-21 (Cognac)",
+    "Rafale"
+   ],
+   "explication": "Initiale sur avion léger, puis PC-21, dont le cockpit prépare à l'avion de combat.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "constructeur"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-extra-330sc"
+   ],
+   "termes": [
+    "train-classique"
+   ],
+   "id": "hg-tech-train-classique",
+   "format": "qcm",
+   "competence": "hangar-technique",
+   "niveau": 2,
+   "tempsCible": 12,
+   "enonce": "Qu'est-ce qu'un train classique ?",
+   "choix": [
+    {
+     "texte": "Deux roues principales et une roulette sous la queue",
+     "juste": true,
+     "pourquoi": "L'avion est cabré au sol."
+    },
+    {
+     "texte": "Un train qui ne rentre pas",
+     "juste": false,
+     "pourquoi": "Ça, c’est un train fixe. Un train classique peut être fixe ou non.",
+     "piege": "fixe-classique"
+    },
+    {
+     "texte": "Une roue sous le nez et deux sous les ailes",
+     "juste": false,
+     "pourquoi": "C'est le train tricycle, celui du PC-21 ou du Xingu."
+    },
+    {
+     "texte": "Des patins à la place des roues",
+     "juste": false,
+     "pourquoi": "Ce sont les hélicoptères comme le Fennec qui ont des patins."
+    }
+   ],
+   "explication": "« Classique » parce que c'était le train des premiers avions.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "constructeur"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-pilatus-pc21-brochure"
+   ],
+   "termes": [
+    "viseur-tete-haute",
+    "hotas",
+    "siege-zero-zero"
+   ],
+   "id": "hg-tech-cockpit-pc21",
+   "format": "multi",
+   "competence": "hangar-technique",
+   "niveau": 2,
+   "tempsCible": 20,
+   "enonce": "Coche ce que le PC-21 a en commun avec le cockpit d'un avion de combat (selon Pilatus).",
+   "choix": [
+    {
+     "texte": "Viseur tête haute",
+     "juste": true,
+     "pourquoi": "Les informations sont affichées devant le pare-brise."
+    },
+    {
+     "texte": "Commandes HOTAS",
+     "juste": true,
+     "pourquoi": "Les mains restent sur la manette et le manche."
+    },
+    {
+     "texte": "Sièges éjectables zéro-zéro",
+     "juste": true,
+     "pourquoi": "Utilisables même à l’arrêt sur la piste."
+    },
+    {
+     "texte": "Postcombustion",
+     "juste": false,
+     "pourquoi": "Le PC-21 a un turbopropulseur, sans postcombustion."
+    },
+    {
+     "texte": "Ravitaillement en vol",
+     "juste": false,
+     "pourquoi": "Aucune perche de ravitaillement."
+    }
+   ],
+   "explication": "Apprendre sur un cockpit proche du Rafale permet d'arriver à la transformation avec les bons réflexes.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "constructeur"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-aae-eac-alphajet"
+   ],
+   "termes": [],
+   "id": "hg-tech-erreur-alphajet",
+   "format": "erreur",
+   "competence": "hangar-technique",
+   "niveau": 3,
+   "tempsCible": 20,
+   "enonce": "Trouve l'erreur dans cette présentation.",
+   "segments": [
+    "L'Alphajet est un biréacteur franco-allemand,",
+    "entré en service en 1979,",
+    "qui se ravitaille en vol",
+    "et vole à Mach 0,85."
+   ],
+   "fautif": 2,
+   "correction": "L'Alphajet ne se ravitaille pas en vol : il emporte 1 960 L en interne, 2 580 L au maximum.",
+   "explication": "Un petit détail faux suffit à faire douter un jury : vérifie chaque affirmation.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-017",
+    "EOPN-019"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-ain-pc7mkx-2026",
+    "hg-pilatus-pc21-2021",
+    "hg-aae-chiffres-2025"
+   ],
+   "termes": [],
+   "id": "hg-oral-formation",
+   "format": "oral",
+   "competence": "hangar-oral",
+   "niveau": 3,
+   "tempsCible": 120,
+   "preparationS": 45,
+   "paroleS": 60,
+   "enonce": "Le jury : « Sur quels avions allez-vous être formé si vous êtes pris ? »",
+   "criteres": [
+    "Les étapes dans le bon ordre",
+    "Au moins deux avions avec leur base",
+    "Une actualité (PC-7 MKX)",
+    "Pas de chiffre ni de date inventés"
+   ],
+   "attendus": [
+    "Formation initiale sur avion léger, puis spécialisation (chasse ou transport)",
+    "PC-21 à Cognac pour la chasse, Xingu à Avord pour le transport",
+    "PC-7 MKX livrés en 2027, à la place des Cirrus et Grob 120A",
+    "Dire « je ne sais pas » plutôt qu’inventer"
+   ],
+   "explication": "Le jury vérifie que tu t'es renseigné sur ta future formation : montre que tu connais les avions et les écoles.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  }
+ ]
+}

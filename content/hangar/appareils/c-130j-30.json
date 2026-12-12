@@ -1,0 +1,402 @@
+{
+ "contenu": "eopn-contenu/1",
+ "id": "c-130j-30",
+ "nom": "Lockheed Martin C-130J-30 Super Hercules",
+ "nomCourt": "C-130J-30",
+ "famille": "transport",
+ "constructeur": "Lockheed Martin",
+ "pays": "États-Unis",
+ "enService": true,
+ "service": {
+  "depuis": {
+   "valeur": 2017,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-c130j-2021"
+   ],
+   "note": "Premier vol aux couleurs françaises le 22 novembre 2017 ; réception fin décembre 2017."
+  },
+  "effectif": {
+   "valeur": 2,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-chiffres-cles-2026"
+   ],
+   "unite": "unités",
+   "date": "2025-12-31"
+  },
+  "unites": [
+   "etb-rhin-rhein"
+  ],
+  "remarques": "Escadron de transport binational franco-allemand Rhin-Rhein, base aérienne 105 d'Évreux, activé le 9 mars 2022 : 2 C-130J-30 et 2 KC-130J français, 3 C-130J-30 et 3 KC-130J allemands, avec des équipages et des mécaniciens mixtes."
+ },
+ "resume": "La version modernisée et allongée de l'Hercules : nouveaux moteurs, hélices à six pales, équipage réduit. Les deux C-130J-30 français volent à Évreux dans un **escadron franco-allemand**, une première, avec leurs cousins ravitailleurs KC-130J.",
+ "roles": [
+  "Transport tactique",
+  "Largage",
+  "Opérations spéciales",
+  "Évacuation sanitaire",
+  "Extraction en zone de menace"
+ ],
+ "specs": {
+  "envergure": {
+   "valeur": 40.4,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-c130j-2021"
+   ],
+   "unite": "m",
+   "libelle": "Envergure"
+  },
+  "hauteur": {
+   "valeur": 11.8,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-c130j-2021"
+   ],
+   "unite": "m",
+   "libelle": "Hauteur"
+  },
+  "masseMax": {
+   "valeur": 74400,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-c130j-2021"
+   ],
+   "unite": "kg",
+   "libelle": "Masse maximale au décollage"
+  },
+  "charge": {
+   "valeur": 18700,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-c130j-2021"
+   ],
+   "unite": "kg",
+   "note": "Environ 15 t pour 6 h de vol.",
+   "libelle": "Charge offerte maximale"
+  },
+  "moteurs": {
+   "valeur": 4,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-c130j-2021"
+   ],
+   "unite": "unités",
+   "note": "Turbopropulseurs Rolls-Royce AE 2100D3",
+   "libelle": "Nombre de moteurs"
+  },
+  "puissanceUnitaire": {
+   "valeur": "4 760 ch",
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-c130j-2021"
+   ],
+   "libelle": "Puissance par moteur"
+  },
+  "plafond": {
+   "valeur": 36000,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-c130j-2021"
+   ],
+   "unite": "ft",
+   "note": "FL360",
+   "libelle": "Plafond de croisière"
+  },
+  "consommation": {
+   "valeur": 2,
+   "precision": "environ",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-c130j-2021"
+   ],
+   "unite": "t",
+   "note": "Environ 2 t par heure de vol.",
+   "libelle": "Consommation moyenne"
+  },
+  "longueur": {
+   "valeur": 34.4,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-c130j-2021"
+   ],
+   "unite": "m",
+   "libelle": "Longueur"
+  },
+  "masseVide": {
+   "valeur": 39800,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-c130j-2021"
+   ],
+   "unite": "kg",
+   "libelle": "Masse à vide en ordre d'exploitation"
+  },
+  "vitesseMaxKt": {
+   "valeur": 355,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-c130j-2021"
+   ],
+   "unite": "kt",
+   "libelle": "Vitesse de croisière maximale"
+  },
+  "passagers": {
+   "valeur": 128,
+   "precision": "jusqua",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-c130j-2021"
+   ],
+   "unite": "personnes",
+   "libelle": "Passagers"
+  },
+  "parachutistes": {
+   "valeur": 92,
+   "precision": "jusqua",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-c130j-2021"
+   ],
+   "unite": "personnes",
+   "libelle": "Parachutistes"
+  },
+  "brancards": {
+   "valeur": 97,
+   "precision": "jusqua",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-c130j-2021"
+   ],
+   "unite": "unités",
+   "libelle": "Brancards"
+  },
+  "palettes": {
+   "valeur": "7 en soute + 1 sur la rampe",
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-c130j-2021"
+   ],
+   "libelle": "Palettes"
+  },
+  "equipage": {
+   "valeur": "2 ou 3 en cabine + 1 chef de soute",
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-c130j-2021"
+   ],
+   "libelle": "Équipage"
+  }
+ },
+ "sections": [
+  {
+   "titre": "Un Hercules réinventé",
+   "blocs": [
+    {
+     "texte": "Même silhouette que le C-130H, mais quatre Rolls-Royce AE 2100D3 de 4 760 ch et des hélices à six pales (visibles sur les photos). En cabine, 2 ou 3 personnes selon la mission, plus le [[chef-de-soute|chef de soute]].",
+     "termes": [
+      "turbopropulseur",
+      "puissance-shp",
+      "chef-de-soute"
+     ],
+     "sources": [
+      "hg-sirpa-c130j-2021"
+     ]
+    },
+    {
+     "texte": "Le « -30 » désigne la version allongée : 34,4 m de long contre 29,8 m pour le KC-130J. Elle emporte jusqu'à 128 passagers, 92 parachutistes, 97 brancards ou 7 [[palette|palettes]] plus une sur la [[rampe-cargo|rampe]].",
+     "termes": [
+      "palette",
+      "rampe-cargo"
+     ],
+     "sources": [
+      "hg-sirpa-c130j-2021"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Pourquoi la France l'a acheté",
+   "blocs": [
+    {
+     "texte": "Deux C-130J-30 et deux KC-130J ont été commandés en 2015 aux États-Unis : il fallait compenser le retrait des Transall, la disponibilité irrégulière des C-130H et les retards de l'A400M, et disposer de sa propre capacité de ravitaillement des hélicoptères (source secondaire).",
+     "termes": [],
+     "sources": [
+      "hg-janes-kc130j-2020"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Un escadron franco-allemand",
+   "blocs": [
+    {
+     "texte": "Depuis le 9 mars 2022, l'escadron Rhin-Rhein réunit à Évreux 10 Super Hercules (5 C-130J-30 et 5 KC-130J), dont 4 français, et environ 300 aviateurs des deux pays. Les équipages et les mécaniciens sont mixtes.",
+     "termes": [],
+     "sources": [
+      "hg-bundeswehr-rhin-rhein"
+     ]
+    },
+    {
+     "texte": "Missions : transport tactique jusque sur des terrains sommaires, appui aux forces spéciales, soutien mutuel en crise, missions nationales comme l'évacuation de ressortissants, et ravitaillement en vol avec le KC-130J.",
+     "termes": [
+      "piste-sommaire"
+     ],
+     "sources": [
+      "hg-bundeswehr-rhin-rhein",
+      "hg-sirpa-c130j-2021"
+     ]
+    }
+   ]
+  }
+ ],
+ "differences": [
+  {
+   "avec": "kc-130j",
+   "sujet": "Transport ou ravitaillement",
+   "ici": "Fuselage allongé (34,4 m) : 128 passagers ou 7 palettes + 1.",
+   "laBas": "Fuselage court (29,8 m) et nacelles de ravitaillement sous les ailes : 92 passagers ou 5 palettes + 1.",
+   "pourquoi": "Deux versions complémentaires du même avion : l’une maximise la soute, l’autre ajoute le ravitaillement en vol.",
+   "sources": [
+    "hg-sirpa-c130j-2021"
+   ]
+  },
+  {
+   "avec": "c-130h",
+   "sujet": "Génération",
+   "ici": "Moteurs AE 2100D3, hélices à 6 pales, cockpit numérique.",
+   "laBas": "Moteurs T56, hélices à 4 pales.",
+   "pourquoi": "Le J est une version modernisée de l'Hercules, sous la même silhouette.",
+   "sources": [
+    "hg-sirpa-c130j-2021",
+    "hg-usaf-c130h"
+   ]
+  }
+ ],
+ "reperes": [
+  {
+   "id": "radome",
+   "nom": "Nez (radôme)",
+   "x": 0.96,
+   "y": 0.72,
+   "court": "Radôme noir.",
+   "explication": "Le nez abrite le radar ; il est transparent aux ondes.",
+   "termes": [],
+   "sources": [
+    "hg-sirpa-c130j-2021"
+   ]
+  },
+  {
+   "id": "cockpit",
+   "nom": "Poste de pilotage",
+   "x": 0.86,
+   "y": 0.53,
+   "court": "2 ou 3 personnes en cabine.",
+   "explication": "2 ou 3 membres d'équipage en cabine selon la mission, plus le chef de soute.",
+   "termes": [
+    "chef-de-soute"
+   ],
+   "sources": [
+    "hg-sirpa-c130j-2021"
+   ]
+  },
+  {
+   "id": "helices",
+   "nom": "Hélices à six pales",
+   "x": 0.33,
+   "y": 0.33,
+   "court": "Signe distinctif du J.",
+   "explication": "Six pales au lieu de quatre sur le C-130H (comparez les photos) : le moyen le plus rapide de reconnaître un C-130J.",
+   "termes": [],
+   "sources": [
+    "hg-sirpa-c130j-2021",
+    "hg-usaf-c130h"
+   ]
+  },
+  {
+   "id": "moteurs",
+   "nom": "Turbopropulseurs AE 2100D3",
+   "x": 0.2,
+   "y": 0.55,
+   "court": "4 × 4 760 ch.",
+   "explication": "Quatre Rolls-Royce AE 2100D3 de 4 760 ch.",
+   "termes": [
+    "turbopropulseur",
+    "puissance-shp"
+   ],
+   "sources": [
+    "hg-sirpa-c130j-2021"
+   ]
+  },
+  {
+   "id": "fuselage",
+   "nom": "Fuselage allongé",
+   "x": 0.6,
+   "y": 0.65,
+   "court": "34,4 m de long.",
+   "explication": "Version « -30 », allongée : jusqu'à 7 palettes en soute plus une sur la rampe.",
+   "termes": [
+    "palette"
+   ],
+   "sources": [
+    "hg-sirpa-c130j-2021"
+   ]
+  },
+  {
+   "id": "train",
+   "nom": "Train avant",
+   "x": 0.82,
+   "y": 0.95,
+   "court": "Robuste, pour terrains sommaires.",
+   "explication": "Le Super Hercules opère jusque sur des terrains peu aménagés et non revêtus (Bundeswehr).",
+   "termes": [
+    "piste-sommaire"
+   ],
+   "sources": [
+    "hg-bundeswehr-rhin-rhein"
+   ]
+  }
+ ],
+ "anecdotes": [
+  {
+   "texte": "Distance Orléans – N'Djamena donnée par la fiche officielle pour illustrer l'allonge du C-130J : 4 161 km.",
+   "sources": [
+    "hg-sirpa-c130j-2021"
+   ]
+  }
+ ],
+ "photo": {
+  "fichier": "assets/appareils/c-130j-30.webp",
+  "alt": "C-130J-30 de l'armée de l'Air exposé au sol, vu de trois quarts avant, nez à droite, détouré.",
+  "legende": "C-130J-30 n° 5836 (code 61-PO) au salon ILA de Berlin, avril 2018. Détourage pour l'appli.",
+  "auteur": "André Gerwing",
+  "licence": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Lockheed_C-130J-30_(cn_382-5836,_61-PO)_2018-04-28_Andre_Gerwing_Collection_ID_010313.jpg",
+  "largeur": 1240,
+  "hauteur": 492
+ },
+ "photos": [],
+ "verifie": {
+  "date": "2026-12-11",
+  "par": "fil Hangar",
+  "pointsOuverts": [
+   "Photo de trois quarts, nez à droite : aucune photo libre de profil d'un C-130J-30 français trouvée sur Commons.",
+   "Repères placés à la main : à contrôler visuellement."
+  ]
+ }
+}

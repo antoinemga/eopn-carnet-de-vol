@@ -26,8 +26,8 @@ const rot = (a: number) => `rotate(${Math.round(a * 10) / 10}deg)`;
 function Labels({ labels }: { labels: Label[] }) {
   return (
     <g fontFamily="Jost, sans-serif" fontWeight={700} fill="#FFFFFF" textAnchor="middle">
-      {labels.map((l) => (
-        <text key={`${l.t}-${l.x}`} x={l.x} y={l.y} fontSize={l.s} transform={l.tr}>
+      {labels.map((l, i) => (
+        <text key={`${i}-${l.t}`} x={l.x} y={l.y} fontSize={l.s} transform={l.tr}>
           {l.t}
         </text>
       ))}

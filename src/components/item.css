@@ -19,7 +19,7 @@
 .source-line { display: flex; flex-wrap: wrap; gap: 6px 12px; align-items: baseline; margin: 2px 0 0; font-size: 11px; letter-spacing: .04em; color: var(--muted); }
 .source-line a { color: var(--muted); text-decoration: underline; text-decoration-color: var(--rule2); text-underline-offset: 3px; }
 .source-line a:hover { color: var(--accent); }
-.statut { padding: 1px 6px; border: 1px solid currentColor; font-size: 10px; letter-spacing: .12em; }
+.statut { white-space: nowrap; display: inline-block; padding: 1px 6px; border: 1px solid currentColor; font-size: 10px; letter-spacing: .12em; }
 .s-officiel { color: var(--ok); }
 .s-constructeur { color: var(--accent); }
 .s-secondaire { color: var(--steel); }

@@ -4,6 +4,10 @@ import { getPrefs, setPrefs } from '../../design/stark/feedback';
 import { REGISTRE } from '../content/registry';
 import { SUITE_SKILLS } from '../gen/suites';
 import { CODAGE_SKILLS } from '../gen/codage';
+import { COMPARAISON_SKILL } from '../gen/comparaison';
+import { ROTATION_SKILL } from '../gen/rotation';
+import { MATRICES_SKILL } from '../gen/matrices';
+import { PATRONS_SKILL } from '../gen/patrons';
 import { useCarnet } from '../engine/carnet';
 import { stockageEnMemoire } from '../engine/db';
 import { go, type Route } from '../lib/router';
@@ -216,6 +220,15 @@ function Recherche() {
     for (const [id, k] of Object.entries(CODAGE_SKILLS))
       c.push({ id: `g:${id}`, label: `Sprint · ${k.name}`, groupe: 'S’entraîner', hint: '90 S', mots: 'codage psychotechnique vitesse', run: () => (setMode('entrainer'), go('epreuves', { train: id })) });
     c.push({ id: 'g:barrage', label: 'Planche de barrage', groupe: 'S’entraîner', hint: 'GÉNÉRATEUR', mots: 'barrage attention psychotechnique', run: () => (setMode('entrainer'), go('epreuves', { train: 'barrage' })) });
+    c.push({ id: 'g:matrices', label: 'Matrices', groupe: 'S’entraîner', hint: 'GÉNÉRATEUR', mots: 'matrices grille raisonnement logique figures superposition', run: () => (setMode('entrainer'), go('epreuves', { train: MATRICES_SKILL })) });
+    c.push({ id: 'g:patrons', label: 'Patrons de cube', groupe: 'S’entraîner', hint: 'GÉNÉRATEUR', mots: 'patrons cube pliage dé faces opposées spatial raisonnement', run: () => (setMode('entrainer'), go('epreuves', { train: PATRONS_SKILL })) });
+    c.push({ id: 'g:attitude', label: 'Attitude inverse', groupe: 'S’entraîner', hint: 'GÉNÉRATEUR', mots: 'attitude inverse horizon artificiel inclinaison assiette cap rafale vue extérieure instruments', run: () => (setMode('entrainer'), go('cockpit', { train: 'attitude-inverse' })) });
+    c.push({ id: 'g:salleops', label: 'Salle d’opérations', groupe: 'S’entraîner', hint: 'GÉNÉRATEUR', mots: 'salle operations radar contacts priorites structuration classement drones navires', run: () => (setMode('entrainer'), go('epreuves', { train: 'salle-operations' })) });
+    c.push({ id: 'g:palonnier', label: 'Palonnier', groupe: 'S’entraîner', hint: 'GÉNÉRATEUR', mots: 'palonnier pieds bille reflexe psychotechnique coordination', run: () => (setMode('entrainer'), go('epreuves', { train: 'palonnier' })) });
+    c.push({ id: 'g:multitache', label: 'Poste multitâche', groupe: 'S’entraîner', hint: 'GÉNÉRATEUR', mots: 'multitache multitâche poursuite jauges calcul priorite attention t3a psychotechnique', run: () => (setMode('entrainer'), go('epreuves', { train: 'multitache' })) });
+    c.push({ id: 'g:poursuite', label: 'Poursuite en double tâche', groupe: 'S’entraîner', hint: 'GÉNÉRATEUR', mots: 'poursuite secpil manche palonnier double tache coordination', run: () => (setMode('entrainer'), go('epreuves', { train: 'poursuite' })) });
+    c.push({ id: 'g:rotation', label: 'Rotation mentale', groupe: 'S’entraîner', hint: 'GÉNÉRATEUR', mots: 'rotation mentale spatial cubes miroir raisonnement', run: () => (setMode('entrainer'), go('epreuves', { train: ROTATION_SKILL })) });
+    c.push({ id: 'g:comparaison', label: 'Sprint · Comparaison de chaînes', groupe: 'S’entraîner', hint: '60 S', mots: 'comparaison chaines identiques differentes attention psychotechnique', run: () => (setMode('entrainer'), go('epreuves', { train: COMPARAISON_SKILL })) });
     for (const a of REGISTRE.appareils.values())
       c.push({
         id: `a:${a.id}`,

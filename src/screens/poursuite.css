@@ -1,0 +1,30 @@
+/* Poursuite en double tâche (reprend le poste multitâche) */
+.pr-phase { font-size: 15px; }
+.pr-zone { aspect-ratio: 16 / 11; }
+.pr-reticule { transition: none; }
+.pr-calc { position: absolute; top: 8px; left: 50%; transform: translateX(-50%); display: flex; align-items: center; gap: 8px; padding: 6px 10px; border: 1px solid var(--rule2); background: color-mix(in srgb, var(--panel) 88%, transparent); }
+.pr-calc .serif { font-size: 22px; margin-right: 6px; white-space: nowrap; }
+.pr-calc .mt-c { min-width: 58px; padding: 6px 4px; font-size: 17px; }
+.pr-alarme { position: absolute; right: 10px; top: 10px; height: 74px; }
+.pr-droite { align-items: stretch; }
+.pr-manche { position: relative; align-self: center; width: 190px; height: 190px; border-radius: 50%; border: 1px solid var(--rule2); background: radial-gradient(circle, color-mix(in srgb, var(--accent) 8%, transparent), transparent 70%), var(--panel); touch-action: none; cursor: grab; }
+.pr-manche-croix::before, .pr-manche-croix::after { content: ''; position: absolute; background: var(--rule2); }
+.pr-manche-croix::before { left: 50%; top: 10%; bottom: 10%; width: 1px; }
+.pr-manche-croix::after { top: 50%; left: 10%; right: 10%; height: 1px; }
+.pr-manche-bouton { position: absolute; width: 58px; height: 58px; margin: -29px 0 0 -29px; border-radius: 50%; background: var(--text); box-shadow: 0 4px 14px rgba(0, 0, 0, .4); pointer-events: none; }
+.pr-manche-l { position: absolute; bottom: -20px; left: 0; right: 0; text-align: center; font-size: 9px; letter-spacing: .14em; }
+.pr-pal { display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 10px; border: 1px solid var(--rule2); background: var(--panel); margin-top: 14px; }
+.pr-pal .palo { width: 100%; }
+.pr-courbe { max-width: 520px; }
+@media (max-width: 860px) {
+  .pr-zone { height: 230px; }
+  .pr-droite { display: grid; grid-template-columns: auto 1fr; gap: 10px; align-items: center; }
+  .pr-manche { width: 140px; height: 140px; }
+  .pr-manche-bouton { width: 46px; height: 46px; margin: -23px 0 0 -23px; }
+  .pr-pal { margin-top: 0; padding: 6px; }
+  .pr-pal .pal-bille { width: 100%; }
+  .pr-pal .palo-ped { min-height: 50px; font-size: 11px; }
+  .pr-calc { top: 4px; padding: 4px 6px; gap: 4px; }
+  .pr-calc .serif { font-size: 17px; }
+  .pr-calc .mt-c { min-width: 46px; font-size: 15px; }
+}

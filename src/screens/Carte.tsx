@@ -13,6 +13,8 @@ import { FreeRun } from './FreeRun';
 import './calcul.css';
 import './carte.css';
 
+import { TableMission } from './TableMission';
+
 export function Carte() {
   const { mode } = useCarnet();
   const quiz = mode === 'entrainer';
@@ -27,12 +29,37 @@ export function Carte() {
           : 'Touche une base pour ouvrir sa fiche, puis une deuxième pour mesurer la route entre les deux.'
       }
     >
-      {quiz ? <Entrainer onRun={setRun} /> : <Explorer />}
+      {quiz ? <Entrainer onRun={setRun} /> : <Decouvrir />}
     </Shell>
   );
 }
 
 // ---------- Découvrir ----------
+
+function Decouvrir() {
+  const [vue, setVue] = useState<'carte' | 'table'>('carte');
+  return (
+    <>
+      <div className="vue-switch-wrap">
+        <div className="hudv-seg vue-switch" role="tablist" aria-label="Vue">
+          <button type="button" role="tab" aria-selected={vue === 'carte'} className={vue === 'carte' ? 'on' : ''} onClick={() => setVue('carte')}>
+            Carte et fiches
+          </button>
+          <button type="button" role="tab" aria-selected={vue === 'table'} className={vue === 'table' ? 'on' : ''} onClick={() => setVue('table')}>
+            Table de mission 3D
+          </button>
+        </div>
+      </div>
+      {vue === 'carte' ? (
+        <Explorer />
+      ) : (
+        <div className="tm-wrap">
+          <TableMission />
+        </div>
+      )}
+    </>
+  );
+}
 
 const SORTED = [...BASES].sort((a, b) => +a.num - +b.num);
 const km = (a: BaseAerienne, b: BaseAerienne) => distanceNm(a, b) * KM_PAR_NM;

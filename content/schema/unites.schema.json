@@ -94,7 +94,10 @@
                   "°",
                   "personnes",
                   "unités",
-                  "ans"
+                  "ans",
+                  "kW",
+                  "shp",
+                  "m³"
                 ]
               },
               "precision": {

@@ -2,10 +2,21 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Choices } from '../components/Choices';
 import { NumberEntry } from '../components/NumberEntry';
 import { useCarnet } from '../engine/carnet';
-import { CARTE_MISSION, INST_ALL, Picker, planMission, type Duree, type LegPlan } from '../engine/mission';
+import { APTITUDES, CARTE_MISSION, INST_ALL, Picker, planMission, type AptitudeSkill, type Duree, type LegPlan } from '../engine/mission';
+import { makeMatItem } from '../gen/matrices';
+import { makePatItem } from '../gen/patrons';
+import { makeRotItem } from '../gen/rotation';
+import { makeAttItem } from '../gen/attitude';
+import { makeSoItem } from '../gen/salleops';
+import { MatricesQuestion } from './Matrices';
+import { PatronsQuestion } from './Patrons';
+import { RotationQuestion } from './Rotation';
+import { AttitudeQuestion } from './Attitude';
+import { SalleOpsQuestion } from './SalleOps';
 import { MENTAL, PROBLEMS, SKILLS, isCorrect, makeMathItem, type MathItem, type MathSkill } from '../gen/maths';
 import { INST_SKILLS, makeInstItem, type InstItem, type InstSkill } from '../gen/instruments';
 import { Panel } from '../instruments/Panel';
+import { FlashPanel } from '../instruments/FlashPanel';
 import { CarteQuestion, type CarteAnswer } from '../components/CarteQuestion';
 import { CARTE_SKILLS, makeCarteItem, type CarteItem, type CarteSkill } from '../gen/carte';
 import { localDay } from '../lib/day';
@@ -103,6 +114,7 @@ export function Vol() {
 
         {phase === 'run' && leg?.kind === 'calcul' && <CalcSprint key={legIdx} leg={leg} onDone={finishLeg} />}
         {phase === 'run' && leg?.kind === 'cadrans' && <Cadrans key={legIdx} leg={leg} onDone={finishLeg} />}
+        {phase === 'run' && leg?.kind === 'aptitude' && <AptitudeLeg key={legIdx} leg={leg} onDone={finishLeg} />}
         {phase === 'run' && leg?.kind === 'carte' && <CarteLeg key={legIdx} leg={leg} onDone={finishLeg} />}
         {phase === 'run' && leg?.kind === 'problemes' && <Problemes key={legIdx} leg={leg} onDone={finishLeg} />}
 
@@ -219,12 +231,14 @@ export function Cadrans({ leg, onDone, skills = INST_ALL }: { leg: LegPlan; onDo
   const [count, setCount] = useState(0);
   const [now, setNow] = useState(Date.now());
   const [ms, setMs] = useState(0);
+  const [eteint, setEteint] = useState(false);
   const t0 = useRef(Date.now());
 
   const nextItem = useCallback(() => {
     const p = picker.next();
     setItem({ it: makeInstItem(p.skill, p.echelon, p.seed), review: p.review });
     setChosen(null);
+    setEteint(false);
     t0.current = Date.now();
   }, [picker]);
 
@@ -236,7 +250,7 @@ export function Cadrans({ leg, onDone, skills = INST_ALL }: { leg: LegPlan; onDo
   }, []);
 
   const pick = (c: string) => {
-    if (!item || chosen !== null) return;
+    if (!item || chosen !== null || (item.it.flashS !== undefined && !eteint)) return;
     const ok = c === item.it.answerText;
     const t = Date.now() - t0.current;
     setMs(t);
@@ -277,27 +291,47 @@ export function Cadrans({ leg, onDone, skills = INST_ALL }: { leg: LegPlan; onDo
   });
 
   if (!item) return null;
-  const elapsed = chosen === null ? (now - t0.current) / 1000 : ms / 1000;
+  const flash = item.it.flashS !== undefined;
+  const attente = flash && !eteint; // cadran fantôme : la question n'existe pas encore
+  const elapsed = attente ? 0 : chosen === null ? (now - t0.current) / 1000 : ms / 1000;
   const ok = chosen === item.it.answerText;
   const late = elapsed > item.it.limitS;
   return (
     <div className="run run-cadrans">
       <div className="cadrans-panel">
-        <Panel st={item.it.st} focus={item.it.focus} animate soloOnPhone />
+        {flash && chosen === null ? (
+          <FlashPanel
+            key={item.it.key}
+            st={item.it.st}
+            flashS={item.it.flashS!}
+            onEteint={() => {
+              t0.current = Date.now();
+              setEteint(true);
+            }}
+          />
+        ) : (
+          <Panel st={item.it.st} focus={item.it.focus ?? (item.it.sous === 'alt' ? 'alt' : item.it.sous === 'spd' ? 'asi' : item.it.sous === 'hdg' ? 'hdg' : item.it.sous === 'vs' ? 'vsi' : item.it.sous === 'turn' ? 'tc' : item.it.sous === 'att' ? 'ai' : null)} animate={!flash} soloOnPhone={!flash} />
+        )}
       </div>
       <aside className="cadrans-side panel">
         <div className="run-head">
           <span className="mono muted">
-            LECTURE RAPIDE · {Math.min(count + 1, leg.budget)}/{leg.budget}
+            {flash ? 'CADRAN FANTÔME' : 'LECTURE RAPIDE'} · {Math.min(count + 1, leg.budget)}/{leg.budget}
             {item.review ? ' · REVANCHE' : ''}
           </span>
-          <span className="mono muted">{item.it.limitS.toLocaleString('fr-FR')} S CONSEILLÉES</span>
+          <span className="mono muted">{flash ? `AFFICHÉ ${item.it.flashS!.toLocaleString('fr-FR')} S` : `${item.it.limitS.toLocaleString('fr-FR')} S CONSEILLÉES`}</span>
         </div>
         <div className={`timebar${late ? ' late' : ''}`}>
           <div style={{ width: `${Math.max(0, 100 - (elapsed / item.it.limitS) * 100)}%` }} />
         </div>
-        <h2 className="serif run-q">{item.it.prompt}</h2>
-        <Choices choices={item.it.choices} answer={item.it.answerText} chosen={chosen} onPick={pick} mono={item.it.skill !== 'att' && item.it.skill !== 'turn'} />
+        {attente ? (
+          <h2 className="serif run-q muted">Lis tout le tableau : la question arrive quand il s’éteint.</h2>
+        ) : (
+          <>
+            <h2 className="serif run-q">{item.it.prompt}</h2>
+            <Choices choices={item.it.choices} answer={item.it.answerText} chosen={chosen} onPick={pick} mono={!['att', 'turn'].includes(item.it.sous ?? item.it.skill)} />
+          </>
+        )}
         {chosen !== null && (
           <div className="feedback pop">
             <span className={`feedback-title ${ok ? 'ok' : 'bad'}`}>
@@ -466,4 +500,81 @@ export function CarteLeg({ leg, onDone, skills = CARTE_MISSION }: { leg: LegPlan
       nextLabel={count + 1 >= leg.budget ? 'Terminer l’étape' : 'Suivant'}
     />
   );
+}
+
+// ---------- Étape « aptitudes » : un générateur à questions courtes, choisi pour la journée ----------
+
+type AptCur =
+  | { k: 'matrices'; it: ReturnType<typeof makeMatItem> }
+  | { k: 'patrons-cube'; it: ReturnType<typeof makePatItem> }
+  | { k: 'rotation-mentale'; it: ReturnType<typeof makeRotItem> }
+  | { k: 'attitude-inverse'; it: ReturnType<typeof makeAttItem> }
+  | { k: 'structuration'; it: ReturnType<typeof makeSoItem> };
+
+function tirerApt(k: AptitudeSkill, e: number, seed: number): AptCur {
+  switch (k) {
+    case 'matrices':
+      return { k, it: makeMatItem(e, seed) };
+    case 'patrons-cube':
+      return { k, it: makePatItem(e, seed) };
+    case 'rotation-mentale':
+      return { k, it: makeRotItem(e, seed) };
+    case 'attitude-inverse':
+      return { k, it: makeAttItem(e, seed) };
+    case 'structuration':
+      return { k, it: makeSoItem(e, seed) };
+  }
+}
+
+export function AptitudeLeg({ leg, onDone }: { leg: LegPlan; onDone: () => void }) {
+  const { etats, record } = useCarnet();
+  const k = leg.skill!;
+  const A = APTITUDES[k];
+  const picker = useMemo(() => new Picker<AptitudeSkill>(etats.banque, [k], leg.reviews), [leg.reviews, k]);
+  const tirer = () => {
+    const p = picker.next();
+    return { cur: tirerApt(k, p.echelon, p.seed), review: p.review };
+  };
+  const [item, setItem] = useState(tirer);
+  const [count, setCount] = useState(0);
+
+  const onAnswer = (ok: boolean, reponse: string, ms: number, piege?: string) => {
+    const it = item.cur.it;
+    record({
+      module: 'banque',
+      skill: k,
+      itemKey: it.key,
+      eopn: [...A.eopn],
+      format: item.cur.k === 'structuration' && item.cur.it.tache !== 'prioritaire' ? 'ordre' : 'qcm',
+      echelon: it.echelon,
+      seed: it.seed,
+      reponse,
+      resultat: ok ? 'juste' : 'faux',
+      tempsMs: ms,
+      revision: item.review,
+      ...(piege ? { piege } : {}),
+    });
+    picker.update(k, ok, item.review);
+  };
+  const next = () => {
+    const n = count + 1;
+    setCount(n);
+    if (n >= leg.budget) onDone();
+    else setItem(tirer());
+  };
+  const head = `${A.name.toUpperCase()} · ÉCHELON ${item.cur.it.echelon} · ${Math.min(count + 1, leg.budget)}/${leg.budget}${item.review ? ' · REVANCHE' : ''}`;
+  const kk = item.cur.it.key + count;
+  const p = { head, onAnswer, onNext: next, nextLabel: count + 1 >= leg.budget ? 'Terminer l’étape' : 'Suivant' };
+  switch (item.cur.k) {
+    case 'matrices':
+      return <MatricesQuestion key={kk} {...p} it={item.cur.it} />;
+    case 'patrons-cube':
+      return <PatronsQuestion key={kk} {...p} it={item.cur.it} />;
+    case 'rotation-mentale':
+      return <RotationQuestion key={kk} {...p} it={item.cur.it} />;
+    case 'attitude-inverse':
+      return <AttitudeQuestion key={kk} {...p} it={item.cur.it} />;
+    case 'structuration':
+      return <SalleOpsQuestion key={kk} {...p} it={item.cur.it} />;
+  }
 }

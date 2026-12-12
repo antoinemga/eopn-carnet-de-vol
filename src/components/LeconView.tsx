@@ -10,6 +10,9 @@ import { Icon, ICON_PATHS } from '../shell/icons';
 import { Stepper } from '../../design/stark/components';
 import { ItemView, SourceLine } from './ItemView';
 import { MapView } from './MapView';
+import { BarrageEssai, CodageEssai } from './widgets/Essais';
+import { EntreeAir } from './widgets/EntreeAir';
+import { Helico } from './widgets/Helico';
 import { RichText } from './RichText';
 import './lecon.css';
 
@@ -43,7 +46,7 @@ export function LeconView({ lecon, onExit }: { lecon: TLecon; onExit: () => void
           {Math.min(k + 1, etapes.length)}/{etapes.length}
         </span>
       </div>
-      <div className={etapes.length > 6 ? 'stepper-dense' : ''}>
+      <div className={etapes.length > 9 ? 'stepper-dense stepper-tres-dense' : etapes.length > 6 ? 'stepper-dense' : ''}>
       <Stepper steps={libelles(etapes)} current={Math.min(k, etapes.length - 1)} done={maxK} onPick={(i) => setK(i)} />
       </div>
 
@@ -89,7 +92,7 @@ export function LeconView({ lecon, onExit }: { lecon: TLecon; onExit: () => void
 }
 
 /** Widgets du contenu déjà disponibles dans l'appli ; un widget inconnu n'est montré qu'en développement. */
-const WIDGETS = new Set(['planche', 'carte']);
+const WIDGETS = new Set(['planche', 'carte', 'codage-sprint', 'barrage-planche', 'entree-air-mach', 'commandes-helicoptere']);
 
 function Etape({ e, onDone }: { e: TEtape; onDone: () => void }) {
   switch (e.type) {
@@ -127,7 +130,7 @@ function Etape({ e, onDone }: { e: TEtape; onDone: () => void }) {
                 <tr key={l.libelle}>
                   <th>{l.libelle}</th>
                   {l.cellules.map((c, i) => (
-                    <td key={i}>
+                    <td key={i} data-col={e.colonnes[i]}>
                       <RichText text={c} />
                     </td>
                   ))}
@@ -280,6 +283,18 @@ function Widget({ e }: { e: Extract<TEtape, { type: 'widget' }> }) {
         <Panel st={{ alt: p.alt ?? 3500, spd: p.spd ?? 140, hdg: p.hdg ?? 0, vs: p.vs ?? 0, bank: p.bank ?? 0, pitch: p.pitch ?? 0 }} />
       ) : e.widget === 'carte' ? (
         <MapView dots />
+      ) : e.widget === 'codage-sprint' ? (
+        <CodageEssai echelon={p.echelon} dureeS={p.dureeS} retourImmediat={(e.params as { retourImmediat?: boolean }).retourImmediat !== false} />
+      ) : e.widget === 'barrage-planche' ? (
+        <BarrageEssai echelon={p.echelon} dureeS={p.dureeS} />
+      ) : e.widget === 'entree-air-mach' ? (
+        <EntreeAir machMin={p.machMin} machMax={p.machMax} seuilReglage={p.seuilReglage} />
+      ) : e.widget === 'commandes-helicoptere' ? (
+        <Helico
+          couplageCollectifCouple={(e.params as { couplageCollectifCouple?: boolean }).couplageCollectifCouple !== false}
+          effetDeSol={(e.params as { effetDeSol?: boolean }).effetDeSol !== false}
+          hauteurEffetDeSolRotor={Number((e.params as { hauteurEffetDeSolRotor?: number }).hauteurEffetDeSolRotor ?? 1)}
+        />
       ) : (
         <p className="item-noimg mono faint">WIDGET « {e.widget.toUpperCase()} » À CODER · VISIBLE EN DÉVELOPPEMENT SEULEMENT</p>
       )}

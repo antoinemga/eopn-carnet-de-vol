@@ -1,7 +1,7 @@
 // Hangar : les appareils de l'armée de l'Air et de l'Espace, fiches sourcées livrées par le fil Hangar.
 // Découvrir = la fiche (photo à repères, chiffres sourcés, comparateur, leçons) ; S'entraîner = les compétences hangar-*.
 
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { SourceLine } from '../components/ItemView';
 import { RichText } from '../components/RichText';
 import { SkillChips, SkillTable } from '../components/Skills';
@@ -27,10 +27,18 @@ const FAMILLES: Record<TAppareil['famille'], string> = {
   liaison: 'Liaison',
 };
 
-const appareils = () => [...REGISTRE.appareils.values()].filter((a) => a.enService);
+const appareils = () => {
+  const ordre = Object.keys(FAMILLES);
+  return [...REGISTRE.appareils.values()].filter((a) => a.enService).sort((x, y) => ordre.indexOf(x.famille) - ordre.indexOf(y.famille));
+};
 
 export function Hangar() {
-  const { mode } = useCarnet();
+  const { mode, setMode } = useCarnet();
+  // Lien profond vers une fiche : la fiche se lit en Découvrir.
+  useEffect(() => {
+    if (/[?&]appareil=/.test(window.location.hash) && mode !== 'decouvrir') setMode('decouvrir');
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
   const quiz = mode === 'entrainer';
   const [run, setRun] = useState<string[] | null>(null);
   const [lecon, setLecon] = useState<string | null>(() => {
@@ -83,7 +91,7 @@ function Explorer({ onLecon }: { onLecon: (id: string) => void }) {
                 <button
                   key={x.id}
                   type="button"
-                  className={`hangar-tab${x.id === a.id ? ' on' : ''}`}
+                  className={`hangar-tab lock-hover${x.id === a.id ? ' on' : ''}`}
                   aria-pressed={x.id === a.id}
                   onClick={() => {
                     setId(x.id);
@@ -105,7 +113,7 @@ function Explorer({ onLecon }: { onLecon: (id: string) => void }) {
           <SectionHead title="Leçons du Hangar" caption="Pas à pas, avec questions" />
           <div className="labo-grid">
             {lecons.map((l) => (
-              <button key={l.id} type="button" className="labo-card panel" onClick={() => onLecon(l.id)}>
+              <button key={l.id} type="button" className="labo-card panel lock-hover" onClick={() => onLecon(l.id)}>
                 <span className="mono accent">
                   {l.eopn.join(' · ')} · {l.dureeMin} MIN
                 </span>
@@ -148,7 +156,7 @@ function Fiche({ a, b, cmp, setCmp, others, onOpen }: { a: TAppareil; b?: TAppar
       </header>
 
       <figure className="fiche-photo rise d1">
-        <div className="fiche-stage" style={{ aspectRatio: `${a.photo.largeur} / ${a.photo.hauteur}` }}>
+        <div className="fiche-stage" style={{ aspectRatio: `${a.photo.largeur} / ${a.photo.hauteur}`, width: `min(100%, ${Math.round((420 * a.photo.largeur) / a.photo.hauteur)}px)` }}>
           <img src={imageUrl(fil, a.photo.fichier)} alt={a.photo.alt} />
           {a.reperes.map((x, i) => (
             <button
@@ -186,6 +194,8 @@ function Fiche({ a, b, cmp, setCmp, others, onOpen }: { a: TAppareil; b?: TAppar
               </p>
               <SourceLine ids={r.sources} />
             </div>
+          ) : a.reperes.length === 0 ? (
+            <p className="sim-note">Pas de repères sur cette photo : la seule image libre disponible ne permet pas de les placer avec certitude.</p>
           ) : (
             <div className="fiche-legend">
               {a.reperes.map((x, i) => (

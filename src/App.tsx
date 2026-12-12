@@ -11,12 +11,18 @@ import { Epreuves } from './screens/Epreuves';
 import { Hangar } from './screens/Hangar';
 import { Labo } from './screens/Labo';
 import { Vol } from './screens/Vol';
+import { PreVolEtat } from './shell/PreVolEtat';
 
 function Router() {
   const { ready } = useCarnet();
   const { route, n } = useNav();
   if (!ready) return <div className="boot serif">EOPN</div>;
-  return <Fragment key={n}>{ecran(route)}</Fragment>;
+  return (
+    <>
+      <Fragment key={n}>{ecran(route)}</Fragment>
+      <PreVolEtat />
+    </>
+  );
 }
 
 function ecran(route: Route) {

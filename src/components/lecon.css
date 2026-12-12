@@ -67,3 +67,13 @@
   .lecon-q { font-size: 22px; }
   .lecon-text { font-size: 16.5px; }
 }
+/* Tableau comparatif sur téléphone : une fiche par ligne, chaque valeur précédée du nom de sa colonne. */
+@media (max-width: 640px) {
+  .lecon table.cmp thead { display: none; }
+  .lecon table.cmp, .lecon table.cmp tbody, .lecon table.cmp tr, .lecon table.cmp th, .lecon table.cmp td { display: block; }
+  .lecon table.cmp tr { padding: 10px 0; border-bottom: 1px solid var(--rule2); }
+  .lecon table.cmp th, .lecon table.cmp td { border: 0; padding: 3px 0; }
+  .lecon table.cmp tbody th { font-size: 15px; margin-bottom: 4px; }
+  .lecon table.cmp td { display: grid; grid-template-columns: 92px minmax(0, 1fr); gap: 10px; font-size: 14px; }
+  .lecon table.cmp td::before { content: attr(data-col); font: 500 10px/1.9 var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+}

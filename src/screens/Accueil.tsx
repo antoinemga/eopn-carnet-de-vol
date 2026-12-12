@@ -160,7 +160,7 @@ export function Accueil() {
           <>
             <SectionHead title="Quartier libre" caption="Pas de chrono, pas de note" right="2 PLANCHES À EXPLORER" />
             <div className="mods">
-              <a className="mod card" href="#cockpit">
+              <a className="mod card lock-hover" href="#cockpit">
                 <span className="serif mod-num">03</span>
                 <span className="mod-ill" aria-hidden="true">
                   <MiniGauges />
@@ -170,7 +170,7 @@ export function Accueil() {
                   <span className="mod-what">Prends le manche, regarde les six cadrans réagir, touche-les pour les comprendre.</span>
                 </span>
               </a>
-              <a className="mod card" href="#calcul">
+              <a className="mod card lock-hover" href="#calcul">
                 <span className="serif mod-num">02</span>
                 <span className="mod-ill mono" aria-hidden="true">
                   <span className="mod-calc">

@@ -15,3 +15,6 @@
 /* Fil de leçon dense : au-delà de 6 étapes, seul le libellé de l'étape en cours s'affiche. */
 .stepper-dense .stepper li:not(.on) .step-l { display: none; }
 .stepper-dense .stepper li.on .step-l { white-space: nowrap; }
+/* Plus de 9 étapes : aucun libellé dans la barre (il débordait sur l'étape suivante), libellé courant affiché dessous */
+.stepper-tres-dense .stepper .step-l { display: none; }
+.stepper-tres-dense .stepper-mob { display: block; }

@@ -1,0 +1,283 @@
+{
+ "contenu": "eopn-contenu/1",
+ "id": "falcon-7x",
+ "nom": "Dassault Falcon 7X",
+ "nomCourt": "Falcon 7X",
+ "famille": "liaison",
+ "constructeur": "Dassault Aviation",
+ "pays": "France",
+ "enService": true,
+ "service": {
+  "depuis": {
+   "valeur": null,
+   "precision": "exacte",
+   "statut": "incertain",
+   "sources": [],
+   "note": "Date d'entrée en service dans l'armée de l'Air non trouvée dans les sources consultées (photo de 2010)."
+  },
+  "effectif": {
+   "valeur": null,
+   "precision": "exacte",
+   "statut": "incertain",
+   "sources": [],
+   "note": "Avions gouvernementaux (A330, Falcon 7X, 900B, 900EX) : 7 au total au 31/12/2025 (Chiffres clés de la Défense 2026). La synthèse 2025 compte 3 Falcon 900 et 1 Falcon 2000 ; le nombre de 7X y est illisible."
+  },
+  "unites": [
+   "et-60"
+  ],
+  "remarques": "Escadron de transport 60, base aérienne 107 de Villacoublay, qui met aussi en œuvre A330, Falcon 2000, Falcon 900 et Super Puma (synthèse 2025)."
+ },
+ "resume": "Le triréacteur d'affaires de Dassault, utilisé par l'escadron de transport 60 pour transporter les hautes autorités de l'État. Il peut relier Paris à des villes à plus de 11 000 km sans escale.",
+ "roles": [
+  "Transport des hautes autorités",
+  "Liaison à long rayon d’action"
+ ],
+ "specs": {
+  "envergure": {
+   "valeur": 26.21,
+   "precision": "exacte",
+   "statut": "constructeur",
+   "sources": [
+    "hg-dassault-falcon-famille"
+   ],
+   "unite": "m",
+   "libelle": "Envergure"
+  },
+  "longueur": {
+   "valeur": 23.19,
+   "precision": "exacte",
+   "statut": "constructeur",
+   "sources": [
+    "hg-dassault-falcon-famille"
+   ],
+   "unite": "m",
+   "libelle": "Longueur"
+  },
+  "hauteur": {
+   "valeur": 7.83,
+   "precision": "exacte",
+   "statut": "constructeur",
+   "sources": [
+    "hg-dassault-falcon-famille"
+   ],
+   "unite": "m",
+   "libelle": "Hauteur"
+  },
+  "masseMax": {
+   "valeur": 31300,
+   "precision": "exacte",
+   "statut": "constructeur",
+   "sources": [
+    "hg-dassault-falcon-famille"
+   ],
+   "unite": "kg",
+   "libelle": "Masse maximale au décollage"
+  },
+  "moteurs": {
+   "valeur": 3,
+   "precision": "exacte",
+   "statut": "constructeur",
+   "sources": [
+    "hg-dassault-falcon-famille"
+   ],
+   "unite": "unités",
+   "note": "Pratt & Whitney Canada PW307A.",
+   "libelle": "Nombre de moteurs"
+  },
+  "pousseeUnitaire": {
+   "valeur": 28.49,
+   "precision": "exacte",
+   "statut": "constructeur",
+   "sources": [
+    "hg-dassault-falcon-famille"
+   ],
+   "unite": "kN",
+   "libelle": "Poussée par moteur"
+  },
+  "distanceFranchissable": {
+   "valeur": 11020,
+   "precision": "exacte",
+   "statut": "constructeur",
+   "sources": [
+    "hg-dassault-falcon-famille"
+   ],
+   "unite": "km",
+   "note": "À Mach 0,80 avec 8 passagers.",
+   "libelle": "Distance franchissable"
+  },
+  "machMax": {
+   "valeur": 0.9,
+   "precision": "exacte",
+   "statut": "constructeur",
+   "sources": [
+    "hg-dassault-falcon-famille"
+   ],
+   "unite": "Mach",
+   "libelle": "Vitesse maximale d’utilisation"
+  },
+  "plafond": {
+   "valeur": 51000,
+   "precision": "exacte",
+   "statut": "constructeur",
+   "sources": [
+    "hg-dassault-falcon-famille"
+   ],
+   "unite": "ft",
+   "libelle": "Plafond"
+  },
+  "passagers": {
+   "valeur": 19,
+   "precision": "jusqua",
+   "statut": "constructeur",
+   "sources": [
+    "hg-dassault-falcon-famille"
+   ],
+   "unite": "personnes",
+   "note": "8 à 19 selon l’aménagement, pour 2 ou 3 membres d’équipage.",
+   "libelle": "Passagers"
+  },
+  "longueurCabine": {
+   "valeur": 11.91,
+   "precision": "exacte",
+   "statut": "constructeur",
+   "sources": [
+    "hg-dassault-falcon-famille"
+   ],
+   "unite": "m",
+   "libelle": "Longueur de cabine"
+  }
+ },
+ "sections": [
+  {
+   "titre": "Transporter l'État",
+   "blocs": [
+    {
+     "texte": "L'escadron de transport 60, à Villacoublay, transporte les hautes autorités avec des A330, Falcon 7X, Falcon 900, Falcon 2000 et Super Puma (synthèse 2025).",
+     "termes": [],
+     "sources": [
+      "hg-aae-chiffres-2025"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Trois réacteurs",
+   "blocs": [
+    {
+     "texte": "Trois réacteurs Pratt & Whitney Canada PW307A de 28,49 kN, deux sur les flancs et un à la base de la dérive. Selon Dassault : 11 020 km à Mach 0,80 avec 8 passagers, Mach 0,90 au maximum, plafond de 51 000 ft.",
+     "termes": [
+      "poussee",
+      "mach"
+     ],
+     "sources": [
+      "hg-dassault-falcon-famille"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Les autres Falcon",
+   "blocs": [
+    {
+     "texte": "Au 1er janvier 2025, l'armée de l'Air et de l'Espace avait aussi 3 Falcon 900 et 1 Falcon 2000 ; la livraison d'un Falcon 900 « Easy » était prévue en 2025 (synthèse 2025).",
+     "termes": [],
+     "sources": [
+      "hg-aae-chiffres-2025"
+     ]
+    },
+    {
+     "texte": "Le Falcon 900 est lui aussi un triréacteur (Honeywell TFE731), le Falcon 2000 un biréacteur (PW308C). Chiffres Dassault des versions récentes : 900LX, 8 800 km ; 2000LX, 7 410 km. Les versions françaises (900B, 900EX) sont plus anciennes et peuvent différer.",
+     "termes": [],
+     "sources": [
+      "hg-dassault-falcon-famille"
+     ]
+    }
+   ]
+  }
+ ],
+ "differences": [
+  {
+   "avec": "a330-200",
+   "sujet": "Petit ou gros porteur",
+   "ici": "8 à 19 passagers, 11 020 km.",
+   "laBas": "220 à 260 sièges en version standard, 15 094 km (version actuelle).",
+   "pourquoi": "Le Falcon emmène une petite délégation, l'A330 un voyage officiel complet, presse comprise.",
+   "sources": [
+    "hg-dassault-falcon-famille",
+    "hg-airbus-a330-200"
+   ]
+  }
+ ],
+ "reperes": [
+  {
+   "id": "reacteur-central",
+   "nom": "Réacteur central",
+   "x": 0.32,
+   "y": 0.38,
+   "court": "Entrée d’air à la base de la dérive.",
+   "explication": "Le troisième réacteur PW307A est logé à l'arrière ; son entrée d'air s'ouvre à la base de la dérive.",
+   "termes": [],
+   "sources": [
+    "hg-dassault-falcon-famille"
+   ]
+  },
+  {
+   "id": "reacteurs-lateraux",
+   "nom": "Réacteurs latéraux",
+   "x": 0.27,
+   "y": 0.6,
+   "court": "2 réacteurs sur les flancs.",
+   "explication": "Deux réacteurs PW307A de 28,49 kN fixés de part et d'autre du fuselage arrière.",
+   "termes": [
+    "poussee"
+   ],
+   "sources": [
+    "hg-dassault-falcon-famille"
+   ]
+  },
+  {
+   "id": "cockpit",
+   "nom": "Poste de pilotage",
+   "x": 0.88,
+   "y": 0.58,
+   "court": "2 ou 3 navigants.",
+   "explication": "2 ou 3 membres d'équipage selon Dassault.",
+   "termes": [],
+   "sources": [
+    "hg-dassault-falcon-famille"
+   ]
+  },
+  {
+   "id": "cabine",
+   "nom": "Cabine",
+   "x": 0.58,
+   "y": 0.62,
+   "court": "11,91 m de long.",
+   "explication": "Cabine de 11,91 m, pour 8 à 19 passagers.",
+   "termes": [],
+   "sources": [
+    "hg-dassault-falcon-famille"
+   ]
+  }
+ ],
+ "anecdotes": [],
+ "photo": {
+  "fichier": "assets/appareils/falcon-7x.webp",
+  "alt": "Falcon 7X blanc aux couleurs de la République française au sol, vu de profil, nez à droite, détouré.",
+  "legende": "Falcon 7X n° 68 de l'armée de l'Air à Lisbonne, novembre 2010. Détourage pour l'appli.",
+  "auteur": "Pedro Aragão",
+  "licence": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Dassault_Falcon_7X,_France_-_Air_Force_JP7004045.jpg",
+  "largeur": 1215,
+  "hauteur": 398
+ },
+ "photos": [],
+ "verifie": {
+  "date": "2026-12-11",
+  "par": "fil Hangar",
+  "pointsOuverts": [
+   "Nombre de Falcon 7X et date d'entrée en service : à trouver dans une source officielle.",
+   "Repères placés à la main : à contrôler visuellement."
+  ]
+ }
+}

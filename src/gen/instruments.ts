@@ -5,7 +5,7 @@
 import { makeRng } from '../lib/rng';
 import { fmtNum } from '../lib/day';
 
-export type InstSkill = 'alt' | 'spd' | 'hdg' | 'vs' | 'turn' | 'att';
+export type InstSkill = 'alt' | 'spd' | 'hdg' | 'vs' | 'turn' | 'att' | 'cadran-flash';
 
 export const INST_SKILLS: Record<InstSkill, { name: string; eopn: string[] }> = {
   alt: { name: 'Altimètre', eopn: ['EOPN-011'] },
@@ -14,7 +14,12 @@ export const INST_SKILLS: Record<InstSkill, { name: string; eopn: string[] }> = 
   vs: { name: 'Variomètre', eopn: ['EOPN-011'] },
   turn: { name: 'Sens du virage', eopn: ['EOPN-010', 'EOPN-011'] },
   att: { name: 'Attitude', eopn: ['EOPN-010'] },
+  'cadran-flash': { name: 'Cadran fantôme', eopn: ['EOPN-011'] },
 };
+
+/** Durée d'affichage du tableau complet pour le cadran fantôme, par échelon (spec du fil Épreuves). */
+export const FLASH_S = [3, 2, 1.5, 1.1, 0.8];
+const SOUS: Exclude<InstSkill, 'cadran-flash'>[] = ['alt', 'spd', 'hdg', 'vs', 'turn', 'att'];
 
 export interface FlightState {
   alt: number; // ft
@@ -37,6 +42,8 @@ export interface InstItem {
   choices: string[];
   why: string;
   limitS: number; // temps conseillé
+  flashS?: number; // cadran fantôme : le tableau s'affiche ce temps puis s'éteint avant la question
+  sous?: InstSkill; // cadran fantôme : cadran réellement interrogé
 }
 
 export const fmtAlt = (a: number) => `${fmtNum(Math.round(a))} ft`;
@@ -55,6 +62,22 @@ export function turnRate(bank: number, spd: number): number {
 
 export function makeInstItem(skill: InstSkill, echelon: number, seed: number): InstItem {
   const e = Math.max(1, Math.min(5, Math.round(echelon)));
+  if (skill === 'cadran-flash') {
+    // Cadran fantôme : tout le tableau, aucun cadran mis en évidence, question tirée après l'extinction.
+    const sous = SOUS[makeRng(seed ^ 0x2c1b3c6d).int(0, SOUS.length - 1)];
+    const it = makeInstItem(sous, e, seed);
+    return {
+      ...it,
+      key: `inst:cadran-flash:${e}:${seed}`,
+      skill: 'cadran-flash',
+      focus: null,
+      sous,
+      flashS: FLASH_S[e - 1],
+      limitS: it.limitS,
+      prompt: it.prompt.replace('Quelle altitude ?', 'Quelle était l’altitude ?').replace('Quelle vitesse indiquée ?', 'Quelle était la vitesse indiquée ?').replace('Quel cap ?', 'Quel était le cap ?').replace('Que fait l’avion verticalement ?', 'Que faisait l’avion verticalement ?').replace('Dans quel sens vire-t-il ?', 'Dans quel sens virait-il ?').replace('Quelle est l’attitude de l’avion ?', 'Quelle était l’attitude de l’avion ?'),
+      why: `Le tableau est resté ${String(FLASH_S[e - 1]).replace('.', ',')} s. ${it.why} Méthode : un balayage en T (horizon au centre, puis anémomètre, altimètre, cap), sans s'arrêter sur un cadran.`,
+    };
+  }
   const rng = makeRng(seed ^ (e * 40503) ^ 0x5bd1e995);
   const altMax = [9_990, 9_990, 19_990, 29_990, 39_990][e - 1];
   const st: FlightState = {

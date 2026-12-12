@@ -127,7 +127,8 @@
    "type": "chasse",
    "base": "ba118",
    "appareils": [
-    "rafale-b"
+    "rafale-b",
+    "tbm-700"
    ],
    "missions": [
     "Escadron de chasse et d'expérimentation : essais et mise au point en unité (Rafale B, Mirage 2000D, Alphajet et TBM 700 d'après la synthèse 2025)."
@@ -285,7 +286,8 @@
    "base": "ba123",
    "appareils": [
     "a400m-atlas",
-    "c-130h"
+    "c-130h",
+    "dhc-6-twin-otter"
    ],
    "missions": [
     "Transport sur A400M, C-130H et Twin Otter d'après la synthèse 2025."
@@ -439,7 +441,10 @@
    "designation": "ET 60",
    "type": "transport",
    "base": "ba107",
-   "appareils": [],
+   "appareils": [
+    "falcon-7x",
+    "a330-200"
+   ],
    "missions": [
     "Transport gouvernemental et de hautes autorités (A330, Falcon 7X, 900 et 2000, Super Puma d'après la synthèse 2025)."
    ],
@@ -455,7 +460,9 @@
    "designation": "ET 41 Verdun",
    "type": "transport",
    "base": "ba107",
-   "appareils": [],
+   "appareils": [
+    "tbm-700"
+   ],
    "missions": [
     "Liaison sur TBM 700 à Villacoublay."
    ],
@@ -471,7 +478,9 @@
    "designation": "ET 43 Médoc",
    "type": "transport",
    "base": "ba106",
-   "appareils": [],
+   "appareils": [
+    "tbm-700"
+   ],
    "missions": [
     "Liaison sur TBM 700 à Bordeaux-Mérignac."
    ],
@@ -487,7 +496,9 @@
    "designation": "EH 1/44 Solenzara",
    "type": "helicoptere",
    "base": "ba126",
-   "appareils": [],
+   "appareils": [
+    "sa330-puma"
+   ],
    "missions": [
     "Hélicoptères Puma en Corse."
    ],
@@ -503,7 +514,9 @@
    "designation": "EH 1/67 Pyrénées",
    "type": "helicoptere",
    "base": "ba120",
-   "appareils": [],
+   "appareils": [
+    "h225m-caracal"
+   ],
    "missions": [
     "Hélicoptères Caracal à Cazaux."
    ],
@@ -519,7 +532,9 @@
    "designation": "EH 3/67 Parisis",
    "type": "helicoptere",
    "base": "ba107",
-   "appareils": [],
+   "appareils": [
+    "as555-fennec"
+   ],
    "missions": [
     "Hélicoptères Fennec à Villacoublay."
    ],
@@ -535,7 +550,9 @@
    "designation": "ED 1/33 Belfort",
    "type": "drone",
    "base": "ba709",
-   "appareils": [],
+   "appareils": [
+    "mq-9-reaper"
+   ],
    "missions": [
     "Escadron de drones de la 33e escadre (Reaper d'après la synthèse 2025) ; base de Cognac selon Wikipédia."
    ],
@@ -547,11 +564,30 @@
    "verifie": "2026-12-11"
   },
   {
+   "id": "er-4-33-perigord",
+   "designation": "ER 4/33 Périgord",
+   "type": "renseignement",
+   "base": "ba709",
+   "appareils": [
+    "alsr-vador"
+   ],
+   "missions": [
+    "Escadron de reconnaissance réactivé à Cognac le 21 août 2023, sur avion léger de surveillance et de reconnaissance (ALSR) Vador."
+   ],
+   "statut": "secondaire",
+   "sources": [
+    "ep-scramble-perigord-2023"
+   ],
+   "verifie": "2026-12-11"
+  },
+  {
    "id": "edca-36-berry",
    "designation": "EDCA 36 Berry",
    "type": "renseignement",
    "base": "ba702",
-   "appareils": [],
+   "appareils": [
+    "e-3f-sdca"
+   ],
    "missions": [
     "Détection et commandement aéroportés sur E-3F, à Avord."
    ],
@@ -566,7 +602,9 @@
    "designation": "EAT 319 Capitaine Jean Dartigues",
    "type": "formation",
    "base": "ba702",
-   "appareils": [],
+   "appareils": [
+    "emb-121-xingu"
+   ],
    "missions": [
     "École de formation des équipages de transport, sur Xingu, à Avord."
    ],
@@ -598,7 +636,9 @@
    "designation": "Patrouille de France",
    "type": "autre",
    "base": "ba701",
-   "appareils": [],
+   "appareils": [
+    "alphajet"
+   ],
    "missions": [
     "Patrouille acrobatique sur Alphajet, basée à Salon-de-Provence."
    ],
@@ -613,7 +653,9 @@
    "designation": "Équipe de voltige de l'armée de l'Air et de l'Espace",
    "type": "autre",
    "base": "ba701",
-   "appareils": [],
+   "appareils": [
+    "extra-330"
+   ],
    "missions": [
     "Voltige aérienne sur Extra 330, à Salon-de-Provence."
    ],

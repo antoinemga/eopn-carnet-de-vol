@@ -1,0 +1,29 @@
+/* Rotation mentale */
+.rot { display: flex; flex-direction: column; gap: 14px; }
+.rot-scene { display: flex; justify-content: center; gap: 24px; }
+.rot-modele { margin: 0; display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 14px 22px 10px; border: 1px solid var(--rule2); background: var(--panel); }
+.rot-modele figcaption { font-size: 10px; letter-spacing: .16em; }
+.rot-rejouer { font-size: 10px; letter-spacing: .12em; }
+.rot-fig { display: block; overflow: visible; }
+.rot-case { fill: var(--accent); fill-opacity: .3; stroke: var(--text); stroke-width: .06; }
+.rot-face-fond { fill: var(--panel); stroke: none; }
+.rot-face { fill: var(--accent); stroke: var(--text); stroke-width: .045; stroke-linejoin: round; }
+:root[data-theme='jour'] .rot-face { fill: var(--accent); }
+.rot-choix { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+.rot-c { position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 14px 6px 10px; border: 1px solid var(--rule2); background: var(--panel); color: var(--text); cursor: pointer; transition: border-color .15s; }
+.rot-c:hover:not(:disabled) { border-color: var(--accent); }
+.rot-c:disabled { cursor: default; }
+.rot-c.ok { border-color: var(--ok); background: var(--ok-bg); }
+.rot-c.bad { border-color: var(--bad); background: var(--bad-bg); }
+.rot-l { position: absolute; left: 8px; top: 6px; font-size: 11px; color: var(--muted); }
+.rot-eti { font-size: 9.5px; letter-spacing: .14em; color: var(--muted); }
+.rot-c.ok .rot-eti { color: var(--ok); }
+.rot-duo-btn { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.rot-duo-btn .cmp-btn.ok { border-color: var(--ok); background: var(--ok-bg); }
+.rot-duo-btn .cmp-btn.bad { border-color: var(--bad); background: var(--bad-bg); }
+@media (max-width: 640px) {
+  .rot-choix { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .rot-scene.duo { gap: 8px; }
+  .rot-scene.duo .rot-modele { padding: 10px 8px 6px; }
+  .rot-scene.duo .rot-fig { width: 140px; height: 140px; }
+}

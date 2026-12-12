@@ -386,6 +386,327 @@
     "hg-dassault-rafale-concevoir",
     "hg-dassault-frise"
    ]
+  },
+  {
+   "id": "turbopropulseur",
+   "terme": "Turbopropulseur",
+   "definition": "Moteur à turbine dont l'énergie sert surtout à faire tourner une **hélice**, au lieu de produire un jet comme un réacteur. Sa puissance se mesure en [[puissance-shp|shp]], pas en poussée.",
+   "sources": [
+    "hg-mtu-tp400",
+    "hg-sirpa-a400m-2019"
+   ],
+   "utile": "A400M, C-130 et CN-235 sont des turbopropulsés ; le Phénix, lui, a deux réacteurs."
+  },
+  {
+   "id": "puissance-shp",
+   "terme": "Puissance sur l’arbre (shp, ch, kW)",
+   "definition": "Puissance qu'un turbopropulseur fournit à l'hélice. Les fiches l'expriment en **shp** (shaft horsepower), en chevaux (ch) ou en kilowatts : 1 shp ≈ 0,746 kW. Pour un réacteur, on parle plutôt de [[poussee|poussée]].",
+   "sources": [
+    "hg-mtu-tp400",
+    "hg-usaf-c130h"
+   ],
+   "utile": "Ordres de grandeur : TP400 de l'A400M environ 11 000 shp, T56 du C-130H 4 591 shp, AE 2100D3 du C-130J 4 760 ch."
+  },
+  {
+   "id": "aile-haute",
+   "terme": "Aile haute",
+   "definition": "Aile fixée sur le dessus du fuselage, et non dessous comme sur un avion de ligne.",
+   "sources": [
+    "hg-airbus-a400m-brochure",
+    "hg-blm-cn235"
+   ],
+   "utile": "A400M, C-130 et CN-235 ont une aile haute ; l'A330 Phénix, avion de ligne modifié, a une aile basse."
+  },
+  {
+   "id": "empennage-en-t",
+   "terme": "Empennage en T",
+   "definition": "Plan horizontal placé au sommet de la dérive, ce qui dessine un T. L'A400M en a un ; le C-130 et le CN-235 ont leur plan horizontal en bas de la dérive.",
+   "sources": [
+    "hg-airbus-a400m-brochure"
+   ]
+  },
+  {
+   "id": "rampe-cargo",
+   "terme": "Rampe cargo",
+   "definition": "Grande porte arrière qui s'abaisse jusqu'au sol pour charger véhicules et palettes, et qui peut s'ouvrir en vol pour larguer du matériel ou des parachutistes.",
+   "sources": [
+    "hg-sirpa-c130j-2021",
+    "hg-blm-cn235"
+   ],
+   "utile": "Une palette peut même voyager sur la rampe fermée : « 7 palettes + 1 sur la rampe » pour le C-130J-30."
+  },
+  {
+   "id": "palette",
+   "terme": "Palette (fret)",
+   "definition": "Plateau standard sur lequel on arrime le fret pour le charger vite. Le nombre de palettes qu'accepte la soute est une mesure courante de la capacité d'un avion de transport.",
+   "sources": [
+    "hg-sirpa-a400m-2019",
+    "hg-sirpa-c130j-2021"
+   ]
+  },
+  {
+   "id": "charge-utile",
+   "terme": "Charge utile (charge offerte)",
+   "definition": "Masse de ce que l'avion transporte pour la mission : passagers, fret, matériel. Plus on emporte de charge, moins on peut emporter de carburant, donc moins on va loin : c'est le compromis charge / distance.",
+   "sources": [
+    "hg-airbus-a400m-brochure",
+    "hg-sirpa-c130j-2021"
+   ],
+   "utile": "A400M : 37 t sur 3 300 km, 20 t sur 6 300 km (Airbus)."
+  },
+  {
+   "id": "allonge",
+   "terme": "Allonge (distance franchissable)",
+   "definition": "Distance que l'avion peut parcourir. Elle dépend de la charge : l'allonge « maximale » est obtenue avec peu ou pas de charge, en emportant le plus de carburant possible (vol de convoyage).",
+   "sources": [
+    "hg-airbus-a400m-brochure",
+    "hg-sirpa-a400m-2019"
+   ]
+  },
+  {
+   "id": "transport-tactique",
+   "terme": "Transport tactique et stratégique",
+   "definition": "Le transport **stratégique** relie de grands aéroports sur de longues distances (de la France à un théâtre d'opérations). Le transport **tactique** va au plus près des troupes : pistes courtes ou sommaires, largages, vols à basse altitude, menace.",
+   "sources": [
+    "hg-sirpa-a400m-2019",
+    "hg-sirpa-phenix-2018"
+   ],
+   "utile": "L'A400M est présenté comme un avion tactique « à allonge stratégique » : il fait les deux."
+  },
+  {
+   "id": "piste-sommaire",
+   "terme": "Piste sommaire",
+   "definition": "Piste non revêtue (terre, herbe, sable) ou très courte, avec peu d'installations.",
+   "sources": [
+    "hg-airbus-a400m-brochure",
+    "hg-bundeswehr-rhin-rhein"
+   ]
+  },
+  {
+   "id": "largage",
+   "terme": "Largage (gravité, extraction)",
+   "definition": "Livraison par les airs de parachutistes ou de matériel. En **largage par gravité**, la charge sort de la soute par son propre poids ; en **largage par extraction**, un parachute la tire hors de la soute.",
+   "sources": [
+    "hg-airbus-a400m-brochure",
+    "hg-minarm-a400m-24e-2024"
+   ]
+  },
+  {
+   "id": "chef-de-soute",
+   "terme": "Chef de soute (loadmaster)",
+   "definition": "Membre d'équipage chargé de la soute : chargement, centrage de l'avion, arrimage, largages et sécurité des passagers.",
+   "sources": [
+    "hg-sirpa-a400m-2019",
+    "hg-sirpa-c130j-2021"
+   ]
+  },
+  {
+   "id": "mrtt",
+   "terme": "MRTT (avion multirôle de ravitaillement et de transport)",
+   "definition": "« Multi Role Tanker Transport » : avion capable de ravitailler en vol **et** de transporter passagers, fret ou blessés, parfois dans la même mission. En France, l'A330 MRTT s'appelle **Phénix**.",
+   "sources": [
+    "hg-sirpa-phenix-2018",
+    "hg-airbus-mrtt-dataposter"
+   ]
+  },
+  {
+   "id": "tuyau-panier",
+   "terme": "Ravitaillement par tuyau et panier",
+   "definition": "Le ravitailleur déroule un tuyau terminé par un **panier** en forme d'entonnoir ; l'avion receveur vient y planter sa **perche**. Système utilisé par les chasseurs et hélicoptères français.",
+   "sources": [
+    "hg-airbus-mrtt-2025",
+    "hg-janes-kc130j-2020"
+   ],
+   "utile": "C'est le receveur qui fait l'effort de pilotage pour « attraper » le panier."
+  },
+  {
+   "id": "perche-rigide",
+   "terme": "Perche rigide (boom)",
+   "definition": "Tube télescopique piloté depuis le ravitailleur, qui vient se brancher dans un réceptacle sur le dos de l'avion receveur. Débit beaucoup plus élevé que le tuyau-panier : Airbus annonce 4 500 litres par minute contre 1 500.",
+   "sources": [
+    "hg-airbus-mrtt-2025"
+   ],
+   "utile": "Ici, c'est l'opérateur du ravitailleur qui « vise » le receveur, et non l'inverse."
+  },
+  {
+   "id": "nacelle-ravitaillement",
+   "terme": "Nacelle de ravitaillement",
+   "definition": "Conteneur accroché sous l'aile d'un ravitailleur, qui contient un tuyau enroulé et son panier. Avec deux nacelles, on ravitaille deux avions à la fois.",
+   "sources": [
+    "hg-sirpa-phenix-2018",
+    "hg-airbus-mrtt-2025"
+   ]
+  },
+  {
+   "id": "evasan",
+   "terme": "Évacuation sanitaire (EVASAN) et module Morphée",
+   "definition": "Transport médicalisé de blessés ou de malades. Le **module Morphée** est un ensemble de réanimation embarqué qui permet de soigner des blessés graves pendant le vol.",
+   "sources": [
+    "hg-sirpa-phenix-2018",
+    "hg-airbus-mrtt-2024"
+   ]
+  },
+  {
+   "id": "turbomoteur",
+   "terme": "Turbomoteur",
+   "definition": "Moteur à turbine qui fait tourner un **arbre** ; sur un hélicoptère, cet arbre entraîne les rotors par une boîte de transmission. Sa puissance se donne en kW, en ch ou en shp.",
+   "sources": [
+    "hg-airbus-h225m",
+    "hg-wiki-sa330-en"
+   ],
+   "utile": "Les Caracal ont deux turbomoteurs Safran Makila 2A1 de 1 567 kW chacun (Airbus)."
+  },
+  {
+   "id": "rotor-anticouple",
+   "terme": "Couple et rotor anticouple",
+   "definition": "Quand le moteur fait tourner le rotor principal dans un sens, le fuselage tend à tourner dans l'autre : c'est le **couple**. Le petit rotor de queue pousse latéralement pour l'empêcher ; le pilote règle sa poussée avec les **palonniers**. Plus de puissance moteur demande plus de poussée anticouple.",
+   "sources": [
+    "hg-faa-hfh-ch2"
+   ]
+  },
+  {
+   "id": "collectif-cyclique",
+   "terme": "Pas collectif et pas cyclique",
+   "definition": "Le **collectif** change l'angle de toutes les pales en même temps : plus de portance, l'hélicoptère monte. Le **cyclique** fait varier l'angle des pales au cours du tour : le disque du rotor s'incline et l'hélicoptère part dans cette direction.",
+   "sources": [
+    "hg-faa-hfh-ch2"
+   ],
+   "utile": "Moyen mnémotechnique : collectif = monter ou descendre, cyclique = diriger."
+  },
+  {
+   "id": "vol-stationnaire",
+   "terme": "Vol stationnaire",
+   "definition": "Vol immobile au-dessus d'un point : la portance du rotor égale le poids. Le cyclique corrige la dérive, le collectif tient la hauteur, les palonniers tiennent le cap. Le manuel de la FAA le décrit comme la partie la plus difficile du pilotage d'un hélicoptère.",
+   "sources": [
+    "hg-faa-hfh-ch2"
+   ]
+  },
+  {
+   "id": "effet-de-sol",
+   "terme": "Effet de sol",
+   "definition": "Près du sol, le rotor est plus efficace : il faut moins de puissance pour tenir le stationnaire. L'effet se fait sentir jusqu'à une hauteur d'environ un diamètre de rotor ; il est plus fort sur une surface dure et lisse, plus faible sur l'herbe haute, les arbres ou l'eau.",
+   "sources": [
+    "hg-faa-hfh-ch2"
+   ]
+  },
+  {
+   "id": "portance-translation",
+   "terme": "Portance de translation",
+   "definition": "Quand l'hélicoptère prend de la vitesse, son rotor travaille dans un air moins perturbé et devient plus efficace. Ce gain devient net vers 16 à 24 nœuds (« portance de translation effective »).",
+   "sources": [
+    "hg-faa-hfh-ch2"
+   ]
+  },
+  {
+   "id": "autorotation",
+   "terme": "Autorotation",
+   "definition": "Vol où le rotor principal n'est plus entraîné par le moteur mais par l'air qui le traverse de bas en haut, comme une éolienne. Une roue libre sépare le moteur du rotor : en cas de panne, l'hélicoptère peut descendre et se poser rotor tournant.",
+   "sources": [
+    "hg-faa-hfh-ch2"
+   ]
+  },
+  {
+   "id": "sar",
+   "terme": "SAR (recherche et sauvetage)",
+   "definition": "« Search and rescue » : rechercher et secourir des personnes en détresse (équipage éjecté, naufragés, randonneurs), en temps de paix. L'armée de l'Air et de l'Espace en assure notamment depuis Cazaux et Solenzara.",
+   "sources": [
+    "hg-an-helicopteres-2020"
+   ]
+  },
+  {
+   "id": "resco",
+   "terme": "RESCo (recherche et sauvetage au combat)",
+   "definition": "Aller chercher, en zone hostile, un équipage abattu ou des personnes isolées ; en anglais, CSAR. C'est la mission phare du Caracal, d'où ses blindages, ses armes et sa perche de ravitaillement en vol.",
+   "sources": [
+    "hg-sirpa-caracal-2019",
+    "hg-an-helicopteres-2020"
+   ]
+  },
+  {
+   "id": "masa",
+   "terme": "MASA (mesures actives de sûreté aérienne)",
+   "definition": "Actions menées en vol pour la [[police-du-ciel|police du ciel]] : aller au contact d'un aéronef suspect, l'identifier, le dérouter. En 2020, les Fennec les mettaient en œuvre « en complément des avions de combat » (Assemblée nationale).",
+   "sources": [
+    "hg-an-helicopteres-2020"
+   ],
+   "utile": "Le futur Guépard est prévu pour intercepter les aéronefs lents volant à basse altitude, avec une capacité de tireur d'élite."
+  },
+  {
+   "id": "sdca",
+   "terme": "SDCA (système de détection et de commandement aéroporté)",
+   "definition": "Avion radar qui surveille le ciel très loin autour de lui et dirige les avions amis : c'est un poste de commandement volant. En anglais, AWACS. En France, c'est l'E-3F.",
+   "sources": [
+    "hg-sirpa-e3f-2019"
+   ],
+   "utile": "Son radar principal porte à plus de 400 km selon le ministère."
+  },
+  {
+   "id": "rotodome",
+   "terme": "Rotodome",
+   "definition": "Grand disque fixé au-dessus du fuselage d'un avion radar, qui abrite l'antenne et tourne sur lui-même. Celui de l'E-3F mesure 9,10 m de diamètre et fait 6 tours par minute.",
+   "sources": [
+    "hg-sirpa-e3f-2019"
+   ]
+  },
+  {
+   "id": "drone-male",
+   "terme": "Drone MALE",
+   "definition": "Drone « moyenne altitude, longue endurance » : il vole des heures, voire plus d'une journée, à plusieurs milliers de mètres, piloté à distance par un équipage au sol. Le Reaper en est un.",
+   "sources": [
+    "hg-minarm-reaper-lpm",
+    "hg-sirpa-reaper-2019"
+   ],
+   "utile": "Un drone n'est pas sans équipage : celui du Reaper compte 4 personnes, dans un poste de pilotage au sol."
+  },
+  {
+   "id": "boule-optronique",
+   "terme": "Boule optronique",
+   "definition": "Tourelle sphérique placée sous un avion ou un drone, qui contient des caméras de jour et infrarouges (et parfois un désignateur laser). Elle tourne pour garder une cible dans l'image.",
+   "sources": [
+    "hg-sirpa-reaper-2019",
+    "hg-minarm-reaper-lpm"
+   ]
+  },
+  {
+   "id": "radar-sar-gmti",
+   "terme": "Radar SAR et GMTI",
+   "definition": "Deux modes d'un radar qui regarde le sol. **SAR** (radar à synthèse d'ouverture) : une image du terrain, de jour comme de nuit et à travers les nuages. **GMTI** : détection des véhicules qui roulent.",
+   "sources": [
+    "hg-minarm-reaper-lpm"
+   ]
+  },
+  {
+   "id": "viseur-tete-haute",
+   "terme": "Viseur tête haute (HUD)",
+   "definition": "Écran transparent placé devant le pare-brise, sur lequel s'affichent vitesse, altitude, cap ou visée : le pilote lit ses informations sans baisser les yeux. Le PC-21 en est équipé, comme les avions de combat.",
+   "sources": [
+    "hg-pilatus-pc21-brochure"
+   ]
+  },
+  {
+   "id": "train-classique",
+   "terme": "Train classique (roulette de queue)",
+   "definition": "Train d'atterrissage avec deux roues principales à l'avant et une petite roue sous la queue, au lieu d'une roue de nez. Au sol, l'avion est cabré. L'Extra 330 en est équipé.",
+   "sources": [
+    "hg-extra-330sc"
+   ]
+  },
+  {
+   "id": "siege-zero-zero",
+   "terme": "Siège éjectable « zéro-zéro »",
+   "definition": "Siège éjectable capable de sauver l'équipage même à vitesse nulle et à hauteur nulle, par exemple avion arrêté sur la piste. Le PC-21 en a deux.",
+   "sources": [
+    "hg-pilatus-pc21-brochure"
+   ]
+  },
+  {
+   "id": "places-en-tandem",
+   "terme": "Places en tandem",
+   "definition": "Deux sièges l'un derrière l'autre, comme sur un vélo tandem : l'élève devant, l'instructeur derrière (ou l'inverse). C'est la disposition du PC-21 et de l'Alphajet, comme d'un biplace de combat.",
+   "sources": [
+    "hg-pilatus-pc21-brochure",
+    "hg-aae-eac-alphajet"
+   ]
   }
  ]
 }

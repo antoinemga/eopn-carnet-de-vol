@@ -318,6 +318,543 @@
    "type": "secondaire",
    "publie": "2026-08-13",
    "consulte": "2026-12-11"
+  },
+  {
+   "id": "hg-sirpa-a400m-2019",
+   "titre": "Fiche technique A400M Atlas",
+   "editeur": "Ministère des Armées, Sirpa Air",
+   "url": "https://archives.defense.gouv.fr/content/download/559577/9683683/Fiche%20technique%20A400M_BD.pdf",
+   "type": "primaire",
+   "publie": null,
+   "consulte": "2026-12-11",
+   "note": "Édition de 2019 (15e avion livré le 26 avril 2019) ; effectifs et calendrier dépassés"
+  },
+  {
+   "id": "hg-sirpa-c130j-2021",
+   "titre": "Fiche technique C-130J-30 et KC-130J",
+   "editeur": "Ministère des Armées, Sirpa Air & Espace",
+   "url": "https://archives.defense.gouv.fr/content/download/559581/9683713/c130j.pdf",
+   "type": "primaire",
+   "publie": null,
+   "consulte": "2026-12-11",
+   "note": "Édition 2021 ; le transfert à Évreux annoncé pour l'été 2021 a eu lieu (escadron Rhin-Rhein, mars 2022)"
+  },
+  {
+   "id": "hg-sirpa-phenix-2018",
+   "titre": "Fiche technique A330 MRTT Phénix",
+   "editeur": "Ministère des Armées, Sirpa Air",
+   "url": "https://omnirole-rafale.com/wp-content/uploads/2019/01/fiche_technique_Phenix.pdf",
+   "type": "primaire",
+   "publie": "2018-10-01",
+   "consulte": "2026-12-11",
+   "note": "Document du Sirpa Air d'octobre 2018, copie hébergée par omnirole-rafale.com ; projections de flotte dépassées"
+  },
+  {
+   "id": "hg-minarm-a400m-24e-2024",
+   "titre": "Livraison du 24e A400M Atlas (communiqué de presse)",
+   "editeur": "Ministère des Armées (DGA, DICoD)",
+   "url": "https://traditions-air.fr/texte/documents_pdf/20240625_%20livraison_24e_A400M.pdf",
+   "type": "primaire",
+   "publie": "2024-07-09",
+   "consulte": "2026-12-11",
+   "note": "Copie du communiqué hébergée par traditions-air.fr ; « allonge maximale : 470 Nm » y est une coquille (4 700 NM dans la fiche de 2019)"
+  },
+  {
+   "id": "hg-minarm-phenix-3e-2020",
+   "titre": "Réception du 3e A330 MRTT Phénix (communiqué de presse)",
+   "editeur": "Ministère des Armées (DGA, DICoD)",
+   "url": "https://archives.defense.gouv.fr/content/download/588505/9992458/Reception_3e_A330_Phe%cc%81nix.pdf",
+   "type": "primaire",
+   "publie": "2020-07-15",
+   "consulte": "2026-12-11"
+  },
+  {
+   "id": "hg-an-cemaae-2026",
+   "titre": "Audition du général Jérôme Bellanger, chef d'état-major de l'armée de l'Air et de l'Espace, sur l'actualisation de la LPM",
+   "editeur": "Assemblée nationale, commission de la défense",
+   "url": "https://questions.assemblee-nationale.fr/dyn/17/comptes-rendus/cion_def/l17cion_def2526055_compte-rendu.pdf",
+   "type": "primaire",
+   "publie": "2026-04-14",
+   "consulte": "2026-12-11",
+   "note": "Compte rendu de la séance du 14 avril 2026"
+  },
+  {
+   "id": "hg-aae-chiffres-2025",
+   "titre": "L'armée de l'Air et de l'Espace en chiffres (données au 1er janvier 2025)",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace",
+   "url": "https://traditions-air.fr/texte/documents_pdf/20250508_Synthese_AAE_2025.pdf",
+   "type": "primaire",
+   "publie": null,
+   "consulte": "2026-12-11",
+   "note": "Copie hébergée par traditions-air.fr ; données au 01/01/2025"
+  },
+  {
+   "id": "hg-usaf-c130h",
+   "titre": "C-130H Hercules (fact sheet)",
+   "editeur": "US Air Force, 120th Airlift Wing",
+   "url": "https://www.120thairliftwing.ang.af.mil/About-Us/Fact-Sheets/Display/Article/864782/c-130h-hercules/",
+   "type": "primaire",
+   "publie": null,
+   "consulte": "2026-12-11",
+   "note": "Données de l'US Air Force pour le C-130H standard, à jour de mai 2014 ; pas propres à l'armée de l'Air"
+  },
+  {
+   "id": "hg-bundeswehr-rhin-rhein",
+   "titre": "Binational Air Transport Squadron Rhin/Rhein in Évreux",
+   "editeur": "Bundeswehr (armée allemande)",
+   "url": "https://www.bundeswehr.de/en/organization/german-air-force/organization/air-force-forces-command/binational-air-transport-squadron-rhin-rhein-in-%C3%A9vreux-en",
+   "type": "primaire",
+   "publie": null,
+   "consulte": "2026-12-11"
+  },
+  {
+   "id": "hg-airbus-a400m-brochure",
+   "titre": "A400M, the 21st Century Airlifter",
+   "editeur": "Airbus Defence and Space",
+   "url": "https://image.contactad.airbus.com/lib/fe2d1171756404747c1678/m/1/7f52cf78-0b6e-49b2-8028-4cc0b85158bd.pdf",
+   "type": "primaire",
+   "publie": "2025-01-01",
+   "consulte": "2026-12-11",
+   "note": "Brochure réf. TMMA0026/01/2025"
+  },
+  {
+   "id": "hg-airbus-a400m-pms-2026",
+   "titre": "France launches the development of new capabilities for the A400M",
+   "editeur": "Airbus",
+   "url": "https://airbus.com/en/newsroom/press-releases/2026-06-france-launches-the-development-of-new-capabilities-for-the-a400m",
+   "type": "primaire",
+   "publie": "2026-06-16",
+   "consulte": "2026-12-11"
+  },
+  {
+   "id": "hg-mtu-tp400",
+   "titre": "TP400-D6 (brochure)",
+   "editeur": "MTU Aero Engines",
+   "url": "https://www.mtu.de/fileadmin/EN/7_News_Media/2_Media/Brochures/Engines/TP400-D6.pdf",
+   "type": "primaire",
+   "publie": "2022-05-01",
+   "consulte": "2026-12-11",
+   "note": "Date déduite de la référence du document (05/2022)"
+  },
+  {
+   "id": "hg-airbus-mrtt-dataposter",
+   "titre": "A330 MRTT (dataposter)",
+   "editeur": "Airbus Defence and Space",
+   "url": "https://www.airbus.com/sites/g/files/jlcbta136/files/2023-08/TMMP0015_01_2023_A330%20MRTT%20Dataposter_ENG_Low.pdf",
+   "type": "primaire",
+   "publie": "2023-01-01",
+   "consulte": "2026-12-11",
+   "note": "Réf. TMMP0015/01/2023"
+  },
+  {
+   "id": "hg-airbus-mrtt-2025",
+   "titre": "Comment l'Airbus A330 MRTT contribue à la sécurité",
+   "editeur": "Airbus",
+   "url": "https://www.airbus.com/fr/newsroom/stories/2025-04-comment-lairbus-a330-mrtt-contribue-a-la-securite-et-a-lacheminement-de",
+   "type": "primaire",
+   "publie": "2025-04-28",
+   "consulte": "2026-12-11"
+  },
+  {
+   "id": "hg-airbus-mrtt-2024",
+   "titre": "A330 MRTT : l'évolution du premier avion ravitailleur en vol au monde",
+   "editeur": "Airbus",
+   "url": "https://www.airbus.com/fr/newsroom/stories/2024-09-a330-mrtt-levolution-du-premier-avion-ravitailleur-en-vol-au-monde",
+   "type": "primaire",
+   "publie": "2024-09-01",
+   "consulte": "2026-12-11"
+  },
+  {
+   "id": "hg-ain-a400m-2013",
+   "titre": "French Accept First A400M; Spain Wants Fewer",
+   "editeur": "AIN Online",
+   "url": "https://oldain.ainonline.com/aviation-news/defense/2013-08-09/french-accept-first-a400m-spain-wants-fewer",
+   "type": "secondaire",
+   "publie": "2013-08-09",
+   "consulte": "2026-12-11"
+  },
+  {
+   "id": "hg-esut-a400m-foc-2025",
+   "titre": "Französische A400M-Flotte voll einsatzfähig",
+   "editeur": "ESUT (Europäische Sicherheit & Technik)",
+   "url": "https://esut.de/en/2025/06/meldungen/60783/franzoesische-a400m-flotte-voll-einsatzfaehig/",
+   "type": "secondaire",
+   "publie": "2025-06-19",
+   "consulte": "2026-12-11"
+  },
+  {
+   "id": "hg-scramble-bearn-2021",
+   "titre": "Second A400M unit at Orléans-Bricy",
+   "editeur": "Scramble (Dutch Aviation Society)",
+   "url": "https://scramble.nl/military-news/second-a400m-unit-at-orleans-bricy",
+   "type": "secondaire",
+   "publie": "2021-09-09",
+   "consulte": "2026-12-11"
+  },
+  {
+   "id": "hg-flightglobal-phenix-2023",
+   "titre": "France takes 12th A330 Phenix tanker as extra trio await MRTT conversion",
+   "editeur": "FlightGlobal",
+   "url": "https://flightglobal.com/defence/france-takes-12th-a330-phenix-tanker-as-extra-trio-await-mrtt-conversion/155354.article",
+   "type": "secondaire",
+   "publie": "2023-10-12",
+   "consulte": "2026-12-11"
+  },
+  {
+   "id": "hg-flightglobal-cn235-2023",
+   "titre": "Avionics upgrade to keep French air force CN235s flying until 2040",
+   "editeur": "FlightGlobal",
+   "url": "https://www.flightglobal.com/defence/avionics-upgrade-to-keep-french-air-force-cn235s-flying-until-2040/151647.article",
+   "type": "secondaire",
+   "publie": "2023-01-16",
+   "consulte": "2026-12-11"
+  },
+  {
+   "id": "hg-janes-kc130j-2020",
+   "titre": "French Air Force adds mid-air helicopter refuelling capability with new KC-130Js",
+   "editeur": "Janes",
+   "url": "https://www.janes.com/defence-news/french-air-force-adds-mid-air-helicopter-refuelling-capability-with-new-kc-130js",
+   "type": "secondaire",
+   "publie": "2020-07-09",
+   "consulte": "2026-12-11"
+  },
+  {
+   "id": "hg-shephard-c130h-2017",
+   "titre": "First Flight2 upgrade for French C-130H completed",
+   "editeur": "Shephard Media",
+   "url": "https://www.shephardmedia.com/news/digital-battlespace/first-flight2-upgrade-french-c-130h-completed/",
+   "type": "secondaire",
+   "publie": "2017-09-14",
+   "consulte": "2026-12-11"
+  },
+  {
+   "id": "hg-blm-cn235",
+   "titre": "CN-235-300, Preliminary Aircraft Evaluation (SASEB)",
+   "editeur": "Bureau of Land Management, National Interagency Fire Center",
+   "url": "https://www.NIFC.gov/sites/default/files/blm/aviation/BLMsmkj/CN235Report.pdf",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-11",
+   "note": "Évaluation américaine reprenant les données techniques EADS CASA du CN-235-300"
+  },
+  {
+   "id": "hg-wiki-c130-fr",
+   "titre": "Lockheed C-130 Hercules",
+   "editeur": "Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Lockheed_C-130_Hercules",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-11"
+  },
+  {
+   "id": "hg-wiki-cn235-fr",
+   "titre": "CASA CN-235",
+   "editeur": "Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/CASA_CN-235",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-11"
+  },
+  {
+   "id": "hg-sirpa-caracal-2019",
+   "titre": "Fiche technique Caracal",
+   "editeur": "Ministère des Armées, Sirpa Air",
+   "url": "https://archives.defense.gouv.fr/content/download/602783/10147688/fiche_technique_caracal.pdf",
+   "type": "primaire",
+   "publie": "2019-06-01",
+   "consulte": "2026-12-11",
+   "note": "Édition de juin 2019 : effectif (10) dépassé ; « envergure » y désigne le diamètre du rotor ; la puissance des moteurs y est écrite « 1 800 kN », une erreur d'unité"
+  },
+  {
+   "id": "hg-aae-cieh341-fennec",
+   "titre": "AS 555 AN Fennec : caractéristiques et performances",
+   "editeur": "Armée de l'air, CIEH 341 « Maurienne » (Toulouse-Francazal)",
+   "url": "https://www.traditions-air.fr/texte/documents_pdf/CP_AS555Fennec.pdf",
+   "type": "primaire",
+   "publie": null,
+   "consulte": "2026-12-11",
+   "note": "Document ancien non daté, copie hébergée par traditions-air.fr ; sa liste d'unités est dépassée ; ses libellés « envergure » (12,94 m) et « longueur » (10,69 m) correspondent à la longueur rotor tournant et au diamètre du rotor"
+  },
+  {
+   "id": "hg-minarm-hil-lpm",
+   "titre": "Fiche LPM : hélicoptère interarmées léger (HIL) Guépard",
+   "editeur": "Ministère des Armées",
+   "url": "https://archives.defense.gouv.fr/content/download/637471/10528085/S%20-%20Fiche%20LPM%20-%20HIL.pdf",
+   "type": "primaire",
+   "publie": null,
+   "consulte": "2026-12-11"
+  },
+  {
+   "id": "hg-an-helicopteres-2020",
+   "titre": "Mission flash sur les hélicoptères des armées (J.-P. Cubertafon et J.-F. Ferrara)",
+   "editeur": "Assemblée nationale, commission de la défense",
+   "url": "https://www2.assemblee-nationale.fr/content/download/312248/3032575/version/2/file/200715_MI_h%C3%A9licopt%C3%A8res_JPC_JFF.pdf",
+   "type": "primaire",
+   "publie": "2020-07-15",
+   "consulte": "2026-12-11",
+   "note": "Données de flotte au 1er juin 2020"
+  },
+  {
+   "id": "hg-airbus-h225m",
+   "titre": "H225M, the multi-role standard",
+   "editeur": "Airbus Helicopters",
+   "url": "https://www.airbus.com/en/products-services/helicopters/military-helicopters/h225m",
+   "type": "primaire",
+   "publie": null,
+   "consulte": "2026-12-11"
+  },
+  {
+   "id": "hg-airbus-h225m-2025",
+   "titre": "Airbus delivers two new H225M helicopters to France (communiqué)",
+   "editeur": "Airbus Helicopters",
+   "url": "https://www.airbus.com/sites/g/files/jlcbta136/files/2025-01/Airbus%20delivers%20two%20new%20H225Ms%20helicopters%20to%20France.docx.pdf",
+   "type": "primaire",
+   "publie": null,
+   "consulte": "2026-12-11",
+   "note": "Communiqué de janvier 2025 (livraison du 17 janvier 2025 à Marignane)"
+  },
+  {
+   "id": "hg-faa-hfh-ch2",
+   "titre": "Helicopter Flying Handbook, chapitre 2 : Aerodynamics of Flight",
+   "editeur": "Federal Aviation Administration (États-Unis)",
+   "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/helicopter_flying_handbook/hfh_ch02.pdf",
+   "type": "primaire",
+   "publie": null,
+   "consulte": "2026-12-11",
+   "note": "Manuel de pilotage de l'aviation civile américaine ; principes généraux, valables pour tous les hélicoptères"
+  },
+  {
+   "id": "hg-horizon-caracal-2026",
+   "titre": "DGA delivers the last of eight Caracal helicopters",
+   "editeur": "Horizon (Malte)",
+   "url": "https://www.horizon.mt/2026/06/14/dga-delivers-the-last-of-eight-caracal-helicopters/",
+   "type": "secondaire",
+   "publie": "2026-06-14",
+   "consulte": "2026-12-11",
+   "note": "Reprend une communication du ministère des Armées"
+  },
+  {
+   "id": "hg-helis-3-67",
+   "titre": "Escadron d’hélicoptères 3/67 Parisis",
+   "editeur": "Helis.com",
+   "url": "https://www.helis.com/database/sqd/3-67-Parisis/",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-11",
+   "note": "Base de données d’amateurs"
+  },
+  {
+   "id": "hg-wiki-sa330-en",
+   "titre": "Aérospatiale SA 330 Puma",
+   "editeur": "Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Aérospatiale_SA_330_Puma",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-11",
+   "note": "Caractéristiques sans version précisée"
+  },
+  {
+   "id": "hg-wiki-as332-en",
+   "titre": "Eurocopter AS332 Super Puma",
+   "editeur": "Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Eurocopter_AS332_Super_Puma",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-11",
+   "note": "Caractéristiques génériques de l'AS332, tirées de Jane's 1993-94"
+  },
+  {
+   "id": "hg-flugzeuginfo-as555",
+   "titre": "Eurocopter / Aérospatiale AS 355 Ecureuil 2 / AS 555 Fennec",
+   "editeur": "flugzeuginfo.net",
+   "url": "https://www.flugzeuginfo.net/acdata_php/acdata_as355_en.php",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-11",
+   "note": "Données de la version AS 555N"
+  },
+  {
+   "id": "hg-sirpa-e3f-2019",
+   "titre": "Fiche technique E-3F SDCA",
+   "editeur": "Ministère des Armées, Sirpa Air",
+   "url": "https://archives.defense.gouv.fr/content/download/601064/10128922/fiche_technique_E3F_BD.pdf",
+   "type": "primaire",
+   "publie": null,
+   "consulte": "2026-12-11",
+   "note": "Édition 2019 ; mentionne encore le C-135 comme ravitailleur"
+  },
+  {
+   "id": "hg-sirpa-reaper-2019",
+   "titre": "Fiche technique Reaper et mini-drones",
+   "editeur": "Ministère des Armées, Sirpa Air",
+   "url": "https://archives.defense.gouv.fr/content/download/559584/9683737/fiche_technique_Reaper_mini_drones_BD.pdf",
+   "type": "primaire",
+   "publie": "2019-06-01",
+   "consulte": "2026-12-11",
+   "note": "Édition de juin 2019 (Block 1, flotte et déploiements dépassés)"
+  },
+  {
+   "id": "hg-minarm-reaper-lpm",
+   "titre": "Fiche LPM : drone MALE Reaper",
+   "editeur": "Ministère des Armées",
+   "url": "https://archives.defense.gouv.fr/content/download/561999/9709871/S%20-%20Fiche%20LPM%20-%20REAPER.pdf",
+   "type": "primaire",
+   "publie": null,
+   "consulte": "2026-12-11",
+   "note": "Fiche de la LPM 2019-2025"
+  },
+  {
+   "id": "hg-minarm-alsr-lpm",
+   "titre": "Fiche LPM : avion léger de surveillance et de reconnaissance (ALSR)",
+   "editeur": "Ministère des Armées",
+   "url": "https://archives.defense.gouv.fr/content/download/600535/10123231/S%20-%20Fiche%20LPM%20-%20ALSR.pdf",
+   "type": "primaire",
+   "publie": null,
+   "consulte": "2026-12-11",
+   "note": "Fiche rédigée en 2020 (arrivée du premier avion à Évreux)"
+  },
+  {
+   "id": "hg-dassault-falcon-famille",
+   "titre": "Falcon Family of Business Jets at a glance",
+   "editeur": "Dassault Aviation",
+   "url": "https://www.dassault-aviation.com/wp-content/blogs.dir/2/files/2013/05/Falcon_Family_of_Business_Jets_-_at_a_glance.pdf",
+   "type": "primaire",
+   "publie": null,
+   "consulte": "2026-12-11",
+   "note": "Document non daté (mis en ligne en 2013) : Falcon 7X, 900LX, 2000LX et 2000S"
+  },
+  {
+   "id": "hg-airbus-a330-200",
+   "titre": "A330-200",
+   "editeur": "Airbus",
+   "url": "https://aircraft.airbus.com/en/aircraft/a330/a330-200",
+   "type": "primaire",
+   "publie": null,
+   "consulte": "2026-12-11",
+   "note": "Chiffres de la version actuelle de l'A330-200"
+  },
+  {
+   "id": "hg-ifri-aew-2026",
+   "titre": "L'avenir de la fonction de détection aéroportée (AEW)",
+   "editeur": "Ifri, Centre des études de sécurité (A. Gorremans, avec V. Coquel)",
+   "url": "https://www.ifri.org/sites/default/files/2026-10/ifri_gorremans_coquel_avenir_fonction_aew_2026.pdf",
+   "type": "secondaire",
+   "publie": "2026-10-28",
+   "consulte": "2026-12-11"
+  },
+  {
+   "id": "hg-scramble-reaper-b5-2025",
+   "titre": "France completes transition to MQ-9A Reaper Block 5",
+   "editeur": "Scramble (Dutch Aviation Society)",
+   "url": "https://www.scramble.nl/military-news/france-completes-transition-to-mq-9a-reaper-block-5",
+   "type": "secondaire",
+   "publie": "2025-01-01",
+   "consulte": "2026-12-11",
+   "note": "Article de janvier 2025"
+  },
+  {
+   "id": "hg-scramble-vador-2020",
+   "titre": "Second VADOR for Armée de l'Air",
+   "editeur": "Scramble (Dutch Aviation Society)",
+   "url": "https://scramble.nl/military-news/second-vador-for-armee-de-l-air",
+   "type": "secondaire",
+   "publie": "2020-12-02",
+   "consulte": "2026-12-11"
+  },
+  {
+   "id": "hg-scramble-perigord-2023",
+   "titre": "New French unit activated at Cognac",
+   "editeur": "Scramble (Dutch Aviation Society)",
+   "url": "https://www.scramble.nl/military-news/new-french-unit-activated-at-cognac",
+   "type": "secondaire",
+   "publie": "2023-08-21",
+   "consulte": "2026-12-11"
+  },
+  {
+   "id": "hg-flugzeuginfo-tbm700",
+   "titre": "SOCATA TBM 700 / TBM 850 / TBM 900",
+   "editeur": "flugzeuginfo.net",
+   "url": "https://www.flugzeuginfo.net/acdata_php/acdata_tbm700_en.php",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-11",
+   "note": "Données de la version EADS SOCATA TBM 700"
+  },
+  {
+   "id": "hg-wiki-dhc6-en",
+   "titre": "De Havilland Canada DHC-6 Twin Otter",
+   "editeur": "Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/De_Havilland_Canada_DHC-6_Twin_Otter",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-11",
+   "note": "Colonne « Series 300 » du tableau de caractéristiques"
+  },
+  {
+   "id": "hg-aae-eac-alphajet",
+   "titre": "Alphajet : caractéristiques et performances",
+   "editeur": "Armée de l'air, école de chasse, Groupement école 314 (Tours)",
+   "url": "https://www.traditions-air.fr/texte/documents_pdf/CP_Alphajet_EAC.pdf",
+   "type": "primaire",
+   "publie": null,
+   "consulte": "2026-12-11",
+   "note": "Document ancien non daté, copie hébergée par traditions-air.fr ; liste d'unités dépassée"
+  },
+  {
+   "id": "hg-minarm-eac-cognac-2020",
+   "titre": "Dernier macaronnage de l'École de l'aviation de chasse à Tours (communiqué)",
+   "editeur": "Ministère des Armées",
+   "url": "https://archives.defense.gouv.fr/content/download/589174/9999650/Dernier_macaronnage_ecole_aviation_chasse_ba705_Tours.pdf",
+   "type": "primaire",
+   "publie": "2020-07-02",
+   "consulte": "2026-12-11"
+  },
+  {
+   "id": "hg-aae-zcard-2021",
+   "titre": "L'armée de l'Air et de l'Espace en chiffres (édition 2020-2021)",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace",
+   "url": "https://archives.defense.gouv.fr/content/download/606090/10184494/Z-card-2021_AAE.pdf",
+   "type": "primaire",
+   "publie": null,
+   "consulte": "2026-12-11",
+   "note": "Tableau de flotte illisible à la lecture automatique : seules les unités sont reprises"
+  },
+  {
+   "id": "hg-pilatus-pc21-brochure",
+   "titre": "PC-21 (brochure, réf. STA1216E)",
+   "editeur": "Pilatus Aircraft",
+   "url": "https://www.pilatus-aircraft.com/data/document/Pilatus-Aircraft-Ltd-PC-21-Brochure.pdf",
+   "type": "primaire",
+   "publie": null,
+   "consulte": "2026-12-11"
+  },
+  {
+   "id": "hg-pilatus-pc21-2021",
+   "titre": "The French Air Force buys another nine PC-21",
+   "editeur": "Pilatus Aircraft",
+   "url": "https://pilatus-aircraft.com/en/news/the-french-air-force-buys-another-nine-pc-21",
+   "type": "primaire",
+   "publie": "2021-07-16",
+   "consulte": "2026-12-11"
+  },
+  {
+   "id": "hg-extra-330sc",
+   "titre": "EXTRA 330SC",
+   "editeur": "Extra Aircraft",
+   "url": "https://extraaircraft.com/330sc",
+   "type": "primaire",
+   "publie": null,
+   "consulte": "2026-12-11"
+  },
+  {
+   "id": "hg-wiki-xingu-en",
+   "titre": "Embraer EMB 121 Xingu",
+   "editeur": "Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Embraer_EMB_121_Xingu",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-11",
+   "note": "Caractéristiques de la version à moteurs PT6A-135"
   }
  ]
 }

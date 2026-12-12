@@ -33,3 +33,21 @@ describe('physique simplifiée', () => {
     expect(pitchFor(-1000, 140)).toBeLessThan(0);
   });
 });
+
+describe('cadran fantôme', () => {
+  it('interroge les six cadrans, sans mise en évidence, avec un affichage qui raccourcit', () => {
+    const vus = new Set<string>();
+    for (let seed = 1; seed <= 200; seed++) {
+      const it = makeInstItem('cadran-flash', 3, seed);
+      expect(it.focus).toBeNull();
+      expect(it.flashS).toBe(1.5);
+      vus.add(it.sous!);
+      expect(it.answerText).toBe(makeInstItem(it.sous!, 3, seed).answerText);
+    }
+    expect(vus.size).toBe(6);
+    const d = [1, 2, 3, 4, 5].map((e) => makeInstItem('cadran-flash', e, 9).flashS!);
+    expect(d).toEqual([...d].sort((a, b) => b - a));
+    expect(d[0]).toBe(3);
+    expect(d[4]).toBe(0.8);
+  });
+});

@@ -102,3 +102,4 @@
   .specs th, .specs td { padding: 7px 10px; }
   .specs td { white-space: normal; }
 }
+.hangar-tab.lock-hover::after { inset: 1px; }

@@ -8,6 +8,7 @@ import type { Seance, Tentative } from '../engine/types';
 import { SKILLS, isCorrect, makeMathItem, type MathSkill } from '../gen/maths';
 import { INST_SKILLS, makeInstItem, type InstSkill } from '../gen/instruments';
 import { Panel } from '../instruments/Panel';
+import { FlashPanel } from '../instruments/FlashPanel';
 import { CarteQuestion } from '../components/CarteQuestion';
 import { MapView } from '../components/MapView';
 import { CARTE_SKILLS, makeCarteItem, type CarteItem, type CarteSkill } from '../gen/carte';
@@ -18,6 +19,17 @@ import { bonneReponse } from '../engine/banque';
 import { SUITE_SKILLS, lettre, makeSuiteItem, type SuiteSkill } from '../gen/suites';
 import { SuiteQuestion } from './Suites';
 import { CODAGE_SKILLS, type CodageSkill } from '../gen/codage';
+import { COMPARAISON_SKILLS } from '../gen/comparaison';
+import { ROTATION_SKILL, ROTATION_SKILLS, makeRotItem } from '../gen/rotation';
+import { RotationQuestion } from './Rotation';
+import { MATRICES_SKILL, MATRICES_SKILLS, makeMatItem } from '../gen/matrices';
+import { MatricesQuestion } from './Matrices';
+import { PATRONS_SKILL, PATRONS_SKILLS, makePatItem } from '../gen/patrons';
+import { ATTITUDE_SKILL, ATTITUDE_SKILLS, makeAttItem, sens, nez } from '../gen/attitude';
+import { AttitudeQuestion } from './Attitude';
+import { PatronsQuestion } from './Patrons';
+import { makeSoItem } from '../gen/salleops';
+import { SalleOpsQuestion } from './SalleOps';
 import { go } from '../lib/router';
 import { Shell, SectionHead } from '../shell/Shell';
 import { Icon, ICON_PATHS } from '../shell/icons';
@@ -47,11 +59,35 @@ function regen(t: Tentative): Regen {
   if (t.sprint) {
     return {
       prompt: `Sprint · échelon ${t.echelon}`,
-      answer: `${t.sprint.justes}/${t.sprint.tentes} justes · ${Math.round(t.sprint.debit)} par min`,
+      answer: ['palonnier', 'multitache', 'poursuite'].includes(t.skill) ? t.reponse : `${t.sprint.justes}/${t.sprint.tentes} justes · ${Math.round(t.sprint.debit)} par min`,
       why: 'Débit et précision du sprint : le détail des confusions est affiché à la fin du sprint.',
-      skillName: CODAGE_SKILLS[t.skill as CodageSkill]?.name ?? REGISTRE.competences.get(t.skill)?.nom ?? t.skill,
+      skillName: CODAGE_SKILLS[t.skill as CodageSkill]?.name ?? COMPARAISON_SKILLS[t.skill]?.name ?? REGISTRE.competences.get(t.skill)?.nom ?? t.skill,
       carte: null,
     };
+  }
+  if (t.module === 'banque' && t.itemKey.startsWith('rotation:')) {
+    const it = makeRotItem(t.echelon, t.seed);
+    return { prompt: it.propose ? 'Même figure ou figure retournée ?' : `Rotation mentale · ${it.echelon >= 4 ? 'cubes en 3D' : 'forme plane'}`, answer: it.choix.find((c) => c.juste)?.libelle ?? 'la figure tournée', why: it.explication, skillName: ROTATION_SKILLS[ROTATION_SKILL].name, carte: null };
+  }
+  if (t.module === 'banque' && t.itemKey.startsWith('salleops:')) {
+    const it = makeSoItem(t.echelon, t.seed);
+    return { prompt: `Salle d’opérations · ${it.tache === 'prioritaire' ? 'contact prioritaire' : `classement de ${it.contacts.length} contacts`}`, answer: it.maj ? `${it.attendu.join('')} puis ${it.maj.attendu.join('')}` : it.tache === 'prioritaire' ? it.attendu[0] : it.attendu.join(', '), why: it.explication, skillName: REGISTRE.competences.get(it.skill)?.nom ?? 'Structuration', carte: null };
+  }
+  if (t.module === 'banque' && t.itemKey.startsWith('patrons:')) {
+    const it = makePatItem(t.echelon, t.seed);
+    const j = it.choix.findIndex((c) => c.juste);
+    return { prompt: `Patrons de cube · ${it.question}`, answer: it.choix[j].libelle ?? `choix ${j + 1}`, why: it.explication, skillName: PATRONS_SKILLS[PATRONS_SKILL].name, carte: null };
+  }
+  if (t.module === 'banque' && t.itemKey.startsWith('attitude:')) {
+    const it = makeAttItem(t.echelon, t.seed);
+    const v = it.st;
+    const etat = [`${sens(v.bank)} ${Math.abs(v.bank)}°`, it.echelon >= 2 ? `${nez(v.pitch)} ${Math.abs(v.pitch)}°` : '', it.echelon >= 3 ? `cap ${String(v.hdg).padStart(3, '0')}°` : ''].filter(Boolean).join(', ');
+    return { prompt: `Attitude inverse · échelon ${it.echelon}`, answer: `tableau ${'ABCD'[it.choix.findIndex((c) => c.juste)]} (${etat})`, why: it.explication, skillName: ATTITUDE_SKILLS[ATTITUDE_SKILL].name, carte: null };
+  }
+  if (t.module === 'banque' && t.itemKey.startsWith('matrices:')) {
+    const it = makeMatItem(t.echelon, t.seed);
+    const rep = it.choix.findIndex((c) => c.juste) + 1;
+    return { prompt: `Matrices · échelon ${it.echelon}${it.echelon === 5 ? ' · superposition' : ''}`, answer: `choix ${rep}`, why: it.explication, skillName: MATRICES_SKILLS[MATRICES_SKILL].name, carte: null };
   }
   if (t.module === 'banque' && t.itemKey.startsWith('suites:')) {
     const it = makeSuiteItem(t.skill as SuiteSkill, t.echelon, t.seed);
@@ -103,7 +139,7 @@ export function Debrief() {
       { id: 'cadrans', name: 'Lecture rapide', eopn: 'EOPN-010 · 011', ts: cadrans },
       { id: 'carte', name: 'Navigation', eopn: 'EOPN-012 · 019', ts: carte },
       { id: 'problemes', name: 'Problèmes de vol', eopn: 'EOPN-012', ts: probs },
-      { id: 'banque', name: 'Leçons et banques', eopn: [...new Set(banque.flatMap((t) => t.eopn))].map((e) => e.slice(5)).join(' · ') || 'EOPN', ts: banque },
+      { id: 'banque', name: banque.every((t) => /^[a-z]+:/.test(t.itemKey) && !REGISTRE.items.has(t.itemKey)) ? 'Aptitudes' : 'Leçons, banques et aptitudes', eopn: [...new Set(banque.flatMap((t) => t.eopn))].map((e) => e.slice(5)).join(' · ') || 'EOPN', ts: banque },
     ].filter((b) => b.ts.length);
   }, [seance]);
 
@@ -241,6 +277,7 @@ function Revanche({ errors, onEnd }: { errors: Tentative[]; onEnd: () => void })
   const { startSeance, record, closeSeance } = useCarnet();
   const [i, setI] = useState(0);
   const [value, setValue] = useState('');
+  const [eteint, setEteint] = useState(-1); // cadran fantôme : index de la question dont le tableau s'est éteint
   const [chosen, setChosen] = useState<string | null>(null);
   const [res, setRes] = useState<'' | 'ok' | 'bad'>('');
   const [t0, setT0] = useState(Date.now());
@@ -284,6 +321,136 @@ function Revanche({ errors, onEnd }: { errors: Tentative[]; onEnd: () => void })
     setT0(Date.now());
   };
 
+  if (t.module === 'banque' && t.itemKey.startsWith('rotation:')) {
+    const it = makeRotItem(t.echelon, t.seed);
+    return (
+      <Shell route="accueil" focus>
+        <div className="debrief revanche">
+          <div className="run-head revanche-head">
+            <span className="mono muted">
+              REVANCHE · {i + 1}/{errors.length}
+            </span>
+            <button type="button" className="route-abort" aria-label="Arrêter" onClick={onEnd}>
+              <Icon d={ICON_PATHS.fermer} size={14} />
+              <span>Arrêter</span>
+            </button>
+          </div>
+          <RotationQuestion
+            key={t.id}
+            it={it}
+            head="ROTATION MENTALE"
+            onAnswer={(ok, reponse, ms, piege) => record({ ...t, reponse, resultat: ok ? 'juste' : 'faux', tempsMs: ms, revision: true, ...(piege ? { piege } : {}) })}
+            onNext={next}
+            nextLabel={i + 1 >= errors.length ? 'Terminer la revanche' : 'Suivant'}
+          />
+        </div>
+      </Shell>
+    );
+  }
+  if (t.module === 'banque' && t.itemKey.startsWith('matrices:')) {
+    const it = makeMatItem(t.echelon, t.seed);
+    return (
+      <Shell route="accueil" focus>
+        <div className="debrief revanche">
+          <div className="run-head revanche-head">
+            <span className="mono muted">
+              REVANCHE · {i + 1}/{errors.length}
+            </span>
+            <button type="button" className="route-abort" aria-label="Arrêter" onClick={onEnd}>
+              <Icon d={ICON_PATHS.fermer} size={14} />
+              <span>Arrêter</span>
+            </button>
+          </div>
+          <MatricesQuestion
+            key={t.id}
+            it={it}
+            head={`MATRICES · ÉCHELON ${it.echelon}`}
+            onAnswer={(ok, reponse, ms, piege) => record({ ...t, reponse, resultat: ok ? 'juste' : 'faux', tempsMs: ms, revision: true, ...(piege ? { piege } : {}) })}
+            onNext={next}
+            nextLabel={i + 1 >= errors.length ? 'Terminer la revanche' : 'Suivant'}
+          />
+        </div>
+      </Shell>
+    );
+  }
+  if (t.module === 'banque' && t.itemKey.startsWith('attitude:')) {
+    const it = makeAttItem(t.echelon, t.seed);
+    return (
+      <Shell route="accueil" focus>
+        <div className="debrief revanche">
+          <div className="run-head revanche-head">
+            <span className="mono muted">
+              REVANCHE · {i + 1}/{errors.length}
+            </span>
+            <button type="button" className="route-abort" aria-label="Arrêter" onClick={onEnd}>
+              <Icon d={ICON_PATHS.fermer} size={14} />
+              <span>Arrêter</span>
+            </button>
+          </div>
+          <AttitudeQuestion
+            key={t.id}
+            it={it}
+            head={`ATTITUDE INVERSE · ÉCHELON ${it.echelon}`}
+            onAnswer={(ok, reponse, ms, piege) => record({ ...t, reponse, resultat: ok ? 'juste' : 'faux', tempsMs: ms, revision: true, ...(piege ? { piege } : {}) })}
+            onNext={next}
+            nextLabel={i + 1 >= errors.length ? 'Terminer la revanche' : 'Suivant'}
+          />
+        </div>
+      </Shell>
+    );
+  }
+  if (t.module === 'banque' && t.itemKey.startsWith('patrons:')) {
+    const it = makePatItem(t.echelon, t.seed);
+    return (
+      <Shell route="accueil" focus>
+        <div className="debrief revanche">
+          <div className="run-head revanche-head">
+            <span className="mono muted">
+              REVANCHE · {i + 1}/{errors.length}
+            </span>
+            <button type="button" className="route-abort" aria-label="Arrêter" onClick={onEnd}>
+              <Icon d={ICON_PATHS.fermer} size={14} />
+              <span>Arrêter</span>
+            </button>
+          </div>
+          <PatronsQuestion
+            key={t.id}
+            it={it}
+            head={`PATRONS DE CUBE · ÉCHELON ${it.echelon}`}
+            onAnswer={(ok, reponse, ms, piege) => record({ ...t, reponse, resultat: ok ? 'juste' : 'faux', tempsMs: ms, revision: true, ...(piege ? { piege } : {}) })}
+            onNext={next}
+            nextLabel={i + 1 >= errors.length ? 'Terminer la revanche' : 'Suivant'}
+          />
+        </div>
+      </Shell>
+    );
+  }
+  if (t.module === 'banque' && t.itemKey.startsWith('salleops:')) {
+    const it = makeSoItem(t.echelon, t.seed);
+    return (
+      <Shell route="accueil" focus>
+        <div className="debrief revanche">
+          <div className="run-head revanche-head">
+            <span className="mono muted">
+              REVANCHE · {i + 1}/{errors.length}
+            </span>
+            <button type="button" className="route-abort" aria-label="Arrêter" onClick={onEnd}>
+              <Icon d={ICON_PATHS.fermer} size={14} />
+              <span>Arrêter</span>
+            </button>
+          </div>
+          <SalleOpsQuestion
+            key={t.id}
+            it={it}
+            head={`SALLE D’OPÉRATIONS · ÉCHELON ${it.echelon}`}
+            onAnswer={(ok, reponse, ms, piege) => record({ ...t, reponse, resultat: ok ? 'juste' : 'faux', tempsMs: ms, revision: true, ...(piege ? { piege } : {}) })}
+            onNext={next}
+            nextLabel={i + 1 >= errors.length ? 'Terminer la revanche' : 'Suivant'}
+          />
+        </div>
+      </Shell>
+    );
+  }
   if (t.module === 'banque' && t.itemKey.startsWith('suites:')) {
     const it = makeSuiteItem(t.skill as SuiteSkill, t.echelon, t.seed);
     return (
@@ -386,12 +553,22 @@ function Revanche({ errors, onEnd }: { errors: Tentative[]; onEnd: () => void })
             <span>Arrêter</span>
           </button>
         </div>
-        {inst && <Panel st={inst.st} focus={inst.focus} soloOnPhone />}
+        {inst && inst.flashS !== undefined && chosen === null ? (
+          <FlashPanel key={`${i}`} st={inst.st} flashS={inst.flashS} onEteint={() => (setEteint(i), setT0(Date.now()))} />
+        ) : (
+          inst && <Panel st={inst.st} focus={inst.focus} soloOnPhone={inst.flashS === undefined} animate={inst.flashS === undefined} />
+        )}
+        {inst?.flashS !== undefined && eteint !== i ? (
+          <h2 className="serif revanche-q muted">Lis tout le tableau : la question arrive quand il s’éteint.</h2>
+        ) : (
+        <>
         <h2 className="serif revanche-q">{math ? math.prompt : inst?.prompt}</h2>
         {math && !math.choices ? (
           <NumberEntry value={value} onChange={setValue} onSubmit={() => submit(value)} disabled={chosen !== null} state={res} />
         ) : (
-          <Choices choices={math?.choices ?? inst?.choices ?? []} answer={answer} chosen={chosen} onPick={submit} mono={!inst || (inst.skill !== 'att' && inst.skill !== 'turn')} />
+          <Choices choices={math?.choices ?? inst?.choices ?? []} answer={answer} chosen={chosen} onPick={submit} mono={!inst || !['att', 'turn'].includes(inst.sous ?? inst.skill)} />
+        )}
+        </>
         )}
         {chosen !== null && (
           <div className="feedback pop">

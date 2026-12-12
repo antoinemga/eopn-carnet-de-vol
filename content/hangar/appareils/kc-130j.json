@@ -1,0 +1,341 @@
+{
+ "contenu": "eopn-contenu/1",
+ "id": "kc-130j",
+ "nom": "Lockheed Martin KC-130J Super Hercules",
+ "nomCourt": "KC-130J",
+ "famille": "ravitaillement",
+ "constructeur": "Lockheed Martin",
+ "pays": "États-Unis",
+ "enService": true,
+ "service": {
+  "depuis": {
+   "valeur": 2019,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-janes-kc130j-2020"
+   ],
+   "note": "Premier KC-130J livré fin 2019, le second début 2020."
+  },
+  "effectif": {
+   "valeur": 2,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-chiffres-cles-2026"
+   ],
+   "unite": "unités",
+   "date": "2025-12-31"
+  },
+  "unites": [
+   "etb-rhin-rhein"
+  ],
+  "remarques": "Escadron binational franco-allemand Rhin-Rhein, base aérienne 105 d'Évreux, avec les C-130J-30."
+ },
+ "resume": "La version ravitailleuse du Super Hercules. Avec deux [[nacelle-ravitaillement|nacelles]] sous les ailes, elle a donné à la France sa propre capacité de **ravitailler des hélicoptères en vol**, comme le Caracal ; elle ravitaille aussi des avions. Elle reste un avion de transport.",
+ "roles": [
+  "Ravitaillement en vol d’hélicoptères et d’avions",
+  "Transport tactique",
+  "Avitaillement au sol",
+  "Recherche et sauvetage"
+ ],
+ "specs": {
+  "envergure": {
+   "valeur": 40.4,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-c130j-2021"
+   ],
+   "unite": "m",
+   "libelle": "Envergure"
+  },
+  "hauteur": {
+   "valeur": 11.8,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-c130j-2021"
+   ],
+   "unite": "m",
+   "libelle": "Hauteur"
+  },
+  "masseMax": {
+   "valeur": 74400,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-c130j-2021"
+   ],
+   "unite": "kg",
+   "libelle": "Masse maximale au décollage"
+  },
+  "charge": {
+   "valeur": 18700,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-c130j-2021"
+   ],
+   "unite": "kg",
+   "note": "Environ 15 t pour 6 h de vol.",
+   "libelle": "Charge offerte maximale"
+  },
+  "moteurs": {
+   "valeur": 4,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-c130j-2021"
+   ],
+   "unite": "unités",
+   "note": "Turbopropulseurs Rolls-Royce AE 2100D3",
+   "libelle": "Nombre de moteurs"
+  },
+  "puissanceUnitaire": {
+   "valeur": "4 760 ch",
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-c130j-2021"
+   ],
+   "libelle": "Puissance par moteur"
+  },
+  "plafond": {
+   "valeur": 36000,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-c130j-2021"
+   ],
+   "unite": "ft",
+   "note": "FL360",
+   "libelle": "Plafond de croisière"
+  },
+  "consommation": {
+   "valeur": 2,
+   "precision": "environ",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-c130j-2021"
+   ],
+   "unite": "t",
+   "note": "Environ 2 t par heure de vol.",
+   "libelle": "Consommation moyenne"
+  },
+  "longueur": {
+   "valeur": 29.8,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-c130j-2021"
+   ],
+   "unite": "m",
+   "libelle": "Longueur"
+  },
+  "masseVide": {
+   "valeur": 39600,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-c130j-2021"
+   ],
+   "unite": "kg",
+   "libelle": "Masse à vide"
+  },
+  "vitesseMaxKt": {
+   "valeur": 325,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-c130j-2021"
+   ],
+   "unite": "kt",
+   "libelle": "Vitesse de croisière maximale"
+  },
+  "passagers": {
+   "valeur": 92,
+   "precision": "jusqua",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-c130j-2021"
+   ],
+   "unite": "personnes",
+   "libelle": "Passagers"
+  },
+  "parachutistes": {
+   "valeur": 64,
+   "precision": "jusqua",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-c130j-2021"
+   ],
+   "unite": "personnes",
+   "libelle": "Parachutistes"
+  },
+  "brancards": {
+   "valeur": 74,
+   "precision": "jusqua",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-c130j-2021"
+   ],
+   "unite": "unités",
+   "libelle": "Brancards"
+  },
+  "palettes": {
+   "valeur": "5 en soute + 1 sur la rampe",
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-c130j-2021"
+   ],
+   "libelle": "Palettes"
+  }
+ },
+ "sections": [
+  {
+   "titre": "Ravitailler un hélicoptère",
+   "blocs": [
+    {
+     "texte": "Un hélicoptère vole trop lentement pour suivre un ravitailleur à réaction comme le Phénix. Il faut un ravitailleur lent : le KC-130J, à turbopropulseurs, déroule un [[tuyau-panier|tuyau terminé par un panier]] depuis chacune de ses deux [[nacelle-ravitaillement|nacelles]], et l'hélicoptère y plante sa perche.",
+     "termes": [
+      "tuyau-panier",
+      "nacelle-ravitaillement",
+      "ravitaillement-en-vol"
+     ],
+     "sources": [
+      "hg-sirpa-c130j-2021",
+      "hg-janes-kc130j-2020"
+     ]
+    },
+    {
+     "texte": "La fiche officielle indique qu'il ravitaille des hélicoptères **et** des avions de chasse. Il peut aussi faire de l'**avitaillement au sol** : livrer son carburant à d'autres appareils sur un terrain isolé.",
+     "termes": [],
+     "sources": [
+      "hg-sirpa-c130j-2021"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Toujours un avion de transport",
+   "blocs": [
+    {
+     "texte": "Fuselage court (29,8 m) : jusqu'à 92 passagers, 64 parachutistes, 74 brancards ou 5 [[palette|palettes]] plus une sur la rampe. Mêmes moteurs, même envergure et même masse maximale que le C-130J-30.",
+     "termes": [
+      "palette"
+     ],
+     "sources": [
+      "hg-sirpa-c130j-2021"
+     ]
+    }
+   ]
+  }
+ ],
+ "differences": [
+  {
+   "avec": "a330-mrtt-phenix",
+   "sujet": "Qui il peut ravitailler",
+   "ici": "Ravitailleur lent : hélicoptères (Caracal) et avions.",
+   "laBas": "Ravitailleur rapide à réaction : chasseurs, gros porteurs, dissuasion.",
+   "pourquoi": "Les deux appareils doivent voler à la même vitesse pendant le transfert : un hélicoptère ne peut pas suivre un avion à réaction.",
+   "sources": [
+    "hg-sirpa-c130j-2021",
+    "hg-janes-kc130j-2020",
+    "hg-sirpa-phenix-2018"
+   ]
+  },
+  {
+   "avec": "c-130j-30",
+   "sujet": "Longueur",
+   "ici": "29,8 m, nacelles de ravitaillement.",
+   "laBas": "34,4 m, soute maximale.",
+   "pourquoi": "Deux versions du même avion, aux rôles complémentaires dans le même escadron.",
+   "sources": [
+    "hg-sirpa-c130j-2021"
+   ]
+  }
+ ],
+ "reperes": [
+  {
+   "id": "nacelle",
+   "nom": "Nacelle de ravitaillement",
+   "x": 0.66,
+   "y": 0.29,
+   "court": "Sous l’aile, contient le tuyau.",
+   "explication": "Une [[nacelle-ravitaillement|nacelle]] sous chaque aile, avec un tuyau enroulé et son panier.",
+   "termes": [
+    "nacelle-ravitaillement",
+    "tuyau-panier"
+   ],
+   "sources": [
+    "hg-sirpa-c130j-2021",
+    "hg-janes-kc130j-2020"
+   ]
+  },
+  {
+   "id": "tuyau",
+   "nom": "Tuyau de ravitaillement",
+   "x": 0.8,
+   "y": 0.66,
+   "court": "Ici déroulé au sol pour l’entretien.",
+   "explication": "Le tuyau sort de la nacelle ; en vol, son panier stabilise l'extrémité pour que le receveur y plante sa perche. Ici, des aviateurs français et américains entretiennent l'équipement (mars 2021).",
+   "termes": [
+    "tuyau-panier"
+   ],
+   "sources": [
+    "hg-sirpa-c130j-2021"
+   ]
+  },
+  {
+   "id": "helice",
+   "nom": "Hélice à six pales",
+   "x": 0.86,
+   "y": 0.22,
+   "court": "Turbopropulseur AE 2100D3.",
+   "explication": "Mêmes moteurs que le C-130J-30 : Rolls-Royce AE 2100D3 de 4 760 ch, hélices à six pales.",
+   "termes": [
+    "turbopropulseur"
+   ],
+   "sources": [
+    "hg-sirpa-c130j-2021"
+   ]
+  },
+  {
+   "id": "aile",
+   "nom": "Aile haute",
+   "x": 0.6,
+   "y": 0.15,
+   "court": "Porte moteurs et nacelles.",
+   "explication": "L'[[aile-haute|aile haute]] porte les quatre moteurs et les deux nacelles de ravitaillement.",
+   "termes": [
+    "aile-haute"
+   ],
+   "sources": [
+    "hg-sirpa-c130j-2021"
+   ]
+  }
+ ],
+ "anecdotes": [],
+ "photo": {
+  "fichier": "assets/appareils/kc-130j.webp",
+  "alt": "Sous l'aile d'un KC-130J français, le tuyau de ravitaillement est déroulé sur le tarmac pendant une intervention de maintenance.",
+  "legende": "KC-130J de l'armée de l'Air et de l'Espace : entretien de l'équipement de ravitaillement avec des aviateurs américains, Royaume-Uni, mars 2021.",
+  "auteur": "Staff Sgt. Brandon Nelson, US Air Force",
+  "licence": "Domaine public (armée américaine)",
+  "url": "https://commons.wikimedia.org/wiki/File:352d_Special_Operations_Wing_assist_in_repairing_air-to-air_refueling_equipment_on_an_Arm%C3%A9e_de_l'Air_et_de_l%E2%80%99Espace_(French_Air_and_Space_Force)_KC-130J_(6555589).jpg",
+  "largeur": 1280,
+  "hauteur": 852
+ },
+ "photos": [],
+ "verifie": {
+  "date": "2026-12-11",
+  "par": "fil Hangar",
+  "pointsOuverts": [
+   "Aucune photo libre de profil d'un KC-130J français trouvée : la photo principale montre l'équipement de ravitaillement au sol, pas l'avion entier.",
+   "Liste des receveurs qualifiés (Caracal, chasseurs) : à confirmer par une source officielle récente.",
+   "Repères placés à la main : à contrôler visuellement."
+  ]
+ }
+}

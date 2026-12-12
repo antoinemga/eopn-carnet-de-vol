@@ -1,0 +1,447 @@
+{
+ "contenu": "eopn-contenu/1",
+ "id": "a330-mrtt-phenix",
+ "nom": "Airbus A330 MRTT Phénix",
+ "nomCourt": "A330 Phénix",
+ "famille": "ravitaillement",
+ "constructeur": "Airbus Defence and Space",
+ "pays": "Europe (Airbus), conversion à Getafe, Espagne",
+ "enService": true,
+ "service": {
+  "depuis": {
+   "valeur": 2018,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-flightglobal-phenix-2023"
+   ],
+   "note": "Premier Phénix livré en octobre 2018."
+  },
+  "effectif": {
+   "valeur": 13,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-chiffres-cles-2026"
+   ],
+   "unite": "unités",
+   "date": "2025-12-31",
+   "note": "13 au 31/12/2025. Cible : 15 avions, dont 3 A330 acquis en 2023 et convertis en MRTT avec des livraisons prévues de 2025 à 2028."
+  },
+  "unites": [
+   "31e-earts",
+   "ervts-1-31-bretagne",
+   "ervts-2-31-esterel"
+  ],
+  "remarques": "31e escadre aérienne de ravitaillement et de transport stratégiques, base aérienne 125 d'Istres : escadrons 1/31 Bretagne et 2/31 Estérel (données au 1er janvier 2025)."
+ },
+ "resume": "Un Airbus A330 transformé en **ravitailleur et transporteur** ([[mrtt|MRTT]]). Il ravitaille les chasseurs en vol, en particulier ceux de la dissuasion nucléaire, transporte jusqu'à 272 passagers et peut devenir un hôpital volant avec les modules Morphée. Il a remplacé à lui seul deux flottes : les ravitailleurs C-135 et les A310/A340 de transport.",
+ "roles": [
+  "Ravitaillement en vol (dont dissuasion nucléaire)",
+  "Transport stratégique de passagers et de fret",
+  "Évacuation sanitaire (module Morphée)",
+  "Projection de chasseurs à longue distance"
+ ],
+ "specs": {
+  "envergure": {
+   "valeur": 60.3,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-phenix-2018",
+    "hg-airbus-mrtt-dataposter"
+   ],
+   "unite": "m",
+   "libelle": "Envergure"
+  },
+  "longueur": {
+   "valeur": 58.8,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-phenix-2018",
+    "hg-airbus-mrtt-dataposter"
+   ],
+   "unite": "m",
+   "libelle": "Longueur"
+  },
+  "hauteur": {
+   "valeur": 17.4,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-phenix-2018",
+    "hg-airbus-mrtt-dataposter"
+   ],
+   "unite": "m",
+   "libelle": "Hauteur"
+  },
+  "masseMax": {
+   "valeur": 233000,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-phenix-2018",
+    "hg-airbus-mrtt-dataposter"
+   ],
+   "unite": "kg",
+   "libelle": "Masse maximale au décollage"
+  },
+  "carburant": {
+   "valeur": 110,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-phenix-2018"
+   ],
+   "unite": "t",
+   "note": "Airbus indique 111 t. Ce carburant sert à la fois au Phénix et aux avions ravitaillés.",
+   "libelle": "Carburant emporté"
+  },
+  "charge": {
+   "valeur": 40000,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-phenix-2018"
+   ],
+   "unite": "kg",
+   "note": "Fiche du ministère (2018). Airbus donne 45 t de charge maximale pour l'A330 MRTT.",
+   "libelle": "Charge utile"
+  },
+  "passagers": {
+   "valeur": 272,
+   "precision": "jusqua",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-phenix-2018"
+   ],
+   "unite": "personnes",
+   "libelle": "Passagers"
+  },
+  "moteurs": {
+   "valeur": 2,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-phenix-2018"
+   ],
+   "unite": "unités",
+   "note": "Réacteurs Rolls-Royce Trent 772B",
+   "libelle": "Nombre de moteurs"
+  },
+  "pousseeUnitaire": {
+   "valeur": 316,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-phenix-2018"
+   ],
+   "unite": "kN",
+   "note": "La fiche du ministère écrit « puissance de 316 kN » : c'est une poussée.",
+   "libelle": "Poussée par moteur"
+  },
+  "machMax": {
+   "valeur": 0.86,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-phenix-2018"
+   ],
+   "unite": "Mach",
+   "libelle": "Vitesse maximale"
+  },
+  "machCroisiere": {
+   "valeur": 0.82,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-phenix-2018"
+   ],
+   "unite": "Mach",
+   "libelle": "Vitesse de croisière"
+  },
+  "delestage": {
+   "valeur": 50,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-phenix-2018"
+   ],
+   "unite": "t",
+   "note": "Contre 17 t pour le C-135 FR dans les mêmes conditions.",
+   "libelle": "Carburant délivré, 4 h 30 sur zone à 2 000 km"
+  },
+  "equipage": {
+   "valeur": 3,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-phenix-2018"
+   ],
+   "unite": "personnes",
+   "note": "2 pilotes et 1 opérateur de ravitaillement, contre 4 sur C-135.",
+   "libelle": "Équipage en mission de ravitaillement"
+  },
+  "evasan": {
+   "valeur": 10,
+   "precision": "jusqua",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-phenix-2018"
+   ],
+   "unite": "unités",
+   "note": "Jusqu’à 10 modules à 12 000 km selon la fiche de 2018.",
+   "libelle": "Modules Morphée"
+  }
+ },
+ "sections": [
+  {
+   "titre": "Pourquoi « multirôle »",
+   "blocs": [
+    {
+     "texte": "[[mrtt|MRTT]] veut dire avion **multirôle** de ravitaillement et de transport. Le même avion ravitaille, transporte des passagers et du fret, ou évacue des blessés, parfois dans une même mission, comme pendant les missions Pégase vers le Pacifique.",
+     "termes": [
+      "mrtt"
+     ],
+     "sources": [
+      "hg-sirpa-phenix-2018",
+      "hg-minarm-phenix-3e-2020",
+      "hg-airbus-mrtt-2024"
+     ]
+    },
+    {
+     "texte": "Il a remplacé deux flottes : les ravitailleurs C-135 FR et KC-135 R, et les A310 et A340 de transport stratégique. Comparaison du ministère : à 2 000 km de sa base, pendant 4 h 30 sur zone, le Phénix délivre **50 t** de carburant contre **17 t** pour un C-135.",
+     "termes": [],
+     "sources": [
+      "hg-minarm-phenix-3e-2020",
+      "hg-sirpa-phenix-2018"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Comment il ravitaille",
+   "blocs": [
+    {
+     "texte": "Deux [[nacelle-ravitaillement|nacelles]] sous les ailes déroulent chacune un [[tuyau-panier|tuyau et son panier]] : le Phénix ravitaille ainsi **deux chasseurs à la fois**. La fiche du ministère indique aussi qu'il peut ravitailler un E-3F.",
+     "termes": [
+      "nacelle-ravitaillement",
+      "tuyau-panier"
+     ],
+     "sources": [
+      "hg-sirpa-phenix-2018",
+      "hg-airbus-mrtt-2025"
+     ]
+    },
+    {
+     "texte": "Sous la queue, l'A330 MRTT porte une [[perche-rigide|perche rigide]] pilotée depuis une console derrière les pilotes, avec vision 3D. Airbus annonce 4 500 L/min à la perche contre 1 500 L/min au tuyau. Le ravitaillement automatique à la perche est certifié depuis 2022.",
+     "termes": [
+      "perche-rigide"
+     ],
+     "sources": [
+      "hg-airbus-mrtt-2025"
+     ]
+    },
+    {
+     "texte": "Sa mission prioritaire est de ravitailler la composante aéroportée de la **dissuasion nucléaire** : le Phénix fait partie du triptyque Rafale / Phénix / ASMP-A.",
+     "termes": [
+      "fas"
+     ],
+     "sources": [
+      "hg-sirpa-phenix-2018",
+      "hg-aae-dissuasion"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Transport et hôpital volant",
+   "blocs": [
+    {
+     "texte": "Jusqu'à 272 passagers et 40 t de charge selon la fiche de 2018. En [[evasan|évacuation sanitaire]], le module Morphée transforme la cabine en service de réanimation : jusqu'à 10 modules à 12 000 km selon le ministère.",
+     "termes": [
+      "evasan",
+      "charge-utile"
+     ],
+     "sources": [
+      "hg-sirpa-phenix-2018",
+      "hg-airbus-mrtt-2024"
+     ]
+    },
+    {
+     "texte": "Le Phénix a servi pendant la crise du Covid-19 (opération Résilience), après le séisme de février 2023 en Turquie et en Syrie, et pour évacuer des ressortissants du Soudan en 2023.",
+     "termes": [],
+     "sources": [
+      "hg-minarm-phenix-3e-2020",
+      "hg-airbus-mrtt-2024"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Une base civile",
+   "blocs": [
+    {
+     "texte": "La cellule est celle d'un A330-200 assemblé à Toulouse, transformé en MRTT à Getafe (Espagne). Deux réacteurs Rolls-Royce Trent 772B de 316 kN. Mach 0,86 au maximum, 0,82 en croisière.",
+     "termes": [
+      "poussee"
+     ],
+     "sources": [
+      "hg-sirpa-phenix-2018",
+      "hg-airbus-mrtt-2024"
+     ]
+    }
+   ]
+  }
+ ],
+ "differences": [
+  {
+   "avec": "kc-130j",
+   "sujet": "Ravitailleur stratégique ou tactique",
+   "ici": "Réacteurs, Mach 0,82 en croisière, 110 t de carburant : ravitaille surtout des avions rapides, loin et longtemps.",
+   "laBas": "Turbopropulseurs, plus lent : peut ravitailler des **hélicoptères** comme le Caracal.",
+   "pourquoi": "Un hélicoptère ne vole pas assez vite pour suivre un ravitailleur à réaction : il faut un ravitailleur lent.",
+   "sources": [
+    "hg-sirpa-phenix-2018",
+    "hg-janes-kc130j-2020"
+   ]
+  },
+  {
+   "avec": "a400m-atlas",
+   "sujet": "Où il se pose",
+   "ici": "Grands aéroports seulement.",
+   "laBas": "Pistes sommaires de 750 m.",
+   "pourquoi": "Le Phénix est un avion de ligne modifié, optimisé pour la vitesse et la distance ; l'A400M est conçu pour aller au plus près des troupes.",
+   "sources": [
+    "hg-sirpa-phenix-2018",
+    "hg-airbus-a400m-brochure"
+   ]
+  }
+ ],
+ "reperes": [
+  {
+   "id": "cockpit",
+   "nom": "Poste de pilotage",
+   "x": 0.04,
+   "y": 0.63,
+   "court": "2 pilotes, plus un opérateur.",
+   "explication": "Deux pilotes. En mission de ravitaillement, un opérateur de ravitaillement les accompagne : 3 personnes contre 4 sur C-135.",
+   "termes": [],
+   "sources": [
+    "hg-sirpa-phenix-2018"
+   ]
+  },
+  {
+   "id": "cabine",
+   "nom": "Cabine passagers",
+   "x": 0.3,
+   "y": 0.62,
+   "court": "Jusqu'à 272 passagers.",
+   "explication": "Cabine d'avion de ligne : passagers, ou modules Morphée d'[[evasan|évacuation sanitaire]].",
+   "termes": [
+    "evasan"
+   ],
+   "sources": [
+    "hg-sirpa-phenix-2018"
+   ]
+  },
+  {
+   "id": "reacteur",
+   "nom": "Réacteur Trent 772B",
+   "x": 0.36,
+   "y": 0.83,
+   "court": "2 × 316 kN.",
+   "explication": "Deux réacteurs Rolls-Royce Trent 772B : contrairement aux avions tactiques, le Phénix n'a pas d'hélices.",
+   "termes": [
+    "poussee"
+   ],
+   "sources": [
+    "hg-sirpa-phenix-2018"
+   ]
+  },
+  {
+   "id": "nacelle",
+   "nom": "Nacelle de ravitaillement",
+   "x": 0.53,
+   "y": 0.67,
+   "court": "Tuyau et panier sous l’aile.",
+   "explication": "Une [[nacelle-ravitaillement|nacelle]] sous chaque aile : deux chasseurs peuvent être ravitaillés en même temps.",
+   "termes": [
+    "nacelle-ravitaillement",
+    "tuyau-panier"
+   ],
+   "sources": [
+    "hg-sirpa-phenix-2018",
+    "hg-airbus-mrtt-2025"
+   ]
+  },
+  {
+   "id": "train",
+   "nom": "Train principal",
+   "x": 0.48,
+   "y": 0.92,
+   "court": "Train d’avion de ligne.",
+   "explication": "Train d'A330 : le Phénix a besoin de pistes d'aéroport.",
+   "termes": [],
+   "sources": [
+    "hg-sirpa-phenix-2018"
+   ]
+  },
+  {
+   "id": "perche",
+   "nom": "Perche rigide",
+   "x": 0.9,
+   "y": 0.6,
+   "court": "Sous la queue, repliée.",
+   "explication": "La [[perche-rigide|perche rigide]] de l'A330 MRTT, pilotée depuis le cockpit : 4 500 L/min selon Airbus.",
+   "termes": [
+    "perche-rigide"
+   ],
+   "sources": [
+    "hg-airbus-mrtt-2025"
+   ]
+  },
+  {
+   "id": "derive",
+   "nom": "Dérive",
+   "x": 0.93,
+   "y": 0.22,
+   "court": "Numéro et insigne d’unité.",
+   "explication": "Dérive d'A330 ; elle porte le numéro de l'avion (ici 049).",
+   "termes": [],
+   "sources": [
+    "hg-sirpa-phenix-2018"
+   ]
+  }
+ ],
+ "anecdotes": [
+  {
+   "texte": "Pendant la mission Pégase de 2021, des chasseurs accompagnés par le MRTT ont rallié la Polynésie : 17 000 km en 48 heures selon Airbus.",
+   "sources": [
+    "hg-airbus-mrtt-2024"
+   ]
+  }
+ ],
+ "photo": {
+  "fichier": "assets/appareils/a330-mrtt-phenix.webp",
+  "alt": "A330 MRTT Phénix de l'armée de l'Air au roulage, vu de profil, nez à gauche, détouré.",
+  "legende": "A330 MRTT Phénix F-UJCO (numéro 049), juin 2024. Détourage pour l'appli.",
+  "auteur": "Anna Zvereva",
+  "licence": "CC BY-SA 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:French_Air_Force,_F-UJCO,_Airbus_A330-243MRTT_(53777156972).jpg",
+  "largeur": 1237,
+  "hauteur": 358
+ },
+ "photos": [],
+ "verifie": {
+  "date": "2026-12-11",
+  "par": "fil Hangar",
+  "pointsOuverts": [
+   "Nombre de Phénix fin 2026 (13 au 31/12/2025) et calendrier des 3 conversions : à mettre à jour avec une source officielle.",
+   "Perche rigide : décrite par Airbus pour l'A330 MRTT ; confirmer par une source du ministère son emploi sur les Phénix et la liste des receveurs.",
+   "Repère « perche rigide » placé sur une photo où elle est repliée : à vérifier sur une photo plus grande.",
+   "Repères placés à la main : à contrôler visuellement."
+  ]
+ }
+}

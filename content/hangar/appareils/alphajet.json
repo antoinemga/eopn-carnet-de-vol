@@ -1,0 +1,354 @@
+{
+ "contenu": "eopn-contenu/1",
+ "id": "alphajet",
+ "nom": "Dassault-Breguet/Dornier Alphajet E",
+ "nomCourt": "Alphajet",
+ "famille": "formation",
+ "constructeur": "Dassault-Breguet et Dornier",
+ "pays": "France et Allemagne",
+ "enService": true,
+ "service": {
+  "depuis": {
+   "valeur": 1979,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-eac-alphajet"
+   ],
+   "note": "Mise en service le 30 janvier 1979 ; premier vol le 26 octobre 1973."
+  },
+  "effectif": {
+   "valeur": 42,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-chiffres-cles-2026"
+   ],
+   "unite": "unités",
+   "date": "2025-12-31"
+  },
+  "unites": [
+   "patrouille-de-france"
+  ],
+  "remarques": "Avion de la Patrouille de France, à Salon-de-Provence. En 2021, la plaquette de l'armée de l'Air et de l'Espace le plaçait aussi à l'école de chasse de Cognac et dans deux escadrons de Cazaux (ETO 2/8 et EE 3/8) ; situation actuelle de ces unités non vérifiée."
+ },
+ "resume": "Le biréacteur d'entraînement franco-allemand qui a formé des générations de pilotes de chasse, et l'avion de la Patrouille de France. Biplace en tandem, il vole à Mach 0,85. 42 exemplaires fin 2025.",
+ "roles": [
+  "Présentation en vol (Patrouille de France)",
+  "Formation des pilotes de chasse (historiquement à Tours)",
+  "Entraînement"
+ ],
+ "specs": {
+  "envergure": {
+   "valeur": 9.16,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-eac-alphajet"
+   ],
+   "unite": "m",
+   "libelle": "Envergure"
+  },
+  "longueur": {
+   "valeur": 11.85,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-eac-alphajet"
+   ],
+   "unite": "m",
+   "libelle": "Longueur"
+  },
+  "hauteur": {
+   "valeur": 4.19,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-eac-alphajet"
+   ],
+   "unite": "m",
+   "libelle": "Hauteur"
+  },
+  "masseVide": {
+   "valeur": 3800,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-eac-alphajet"
+   ],
+   "unite": "kg",
+   "libelle": "Masse à vide équipé"
+  },
+  "masseMax": {
+   "valeur": 7250,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-eac-alphajet"
+   ],
+   "unite": "kg",
+   "libelle": "Masse maximale au décollage"
+  },
+  "carburant": {
+   "valeur": 1960,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-eac-alphajet"
+   ],
+   "unite": "L",
+   "note": "2 580 L au maximum avec réservoirs supplémentaires ; pas de ravitaillement en vol.",
+   "libelle": "Carburant interne"
+  },
+  "moteurs": {
+   "valeur": 2,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-eac-alphajet"
+   ],
+   "unite": "unités",
+   "note": "Réacteurs Larzac 04.",
+   "libelle": "Nombre de moteurs"
+  },
+  "pousseeUnitaire": {
+   "valeur": 13.2,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-eac-alphajet"
+   ],
+   "unite": "kN",
+   "note": "1 320 daN.",
+   "libelle": "Poussée par moteur"
+  },
+  "machMax": {
+   "valeur": 0.85,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-eac-alphajet"
+   ],
+   "unite": "Mach",
+   "note": "À 11 000 m.",
+   "libelle": "Vitesse maximale"
+  },
+  "plafond": {
+   "valeur": 45000,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-eac-alphajet"
+   ],
+   "unite": "ft",
+   "libelle": "Plafond"
+  },
+  "distanceFranchissable": {
+   "valeur": 420,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-eac-alphajet"
+   ],
+   "unite": "NM",
+   "libelle": "Distance franchissable"
+  },
+  "roulageDecollage": {
+   "valeur": 490,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-eac-alphajet"
+   ],
+   "unite": "m",
+   "libelle": "Roulage au décollage"
+  },
+  "roulageAtterrissage": {
+   "valeur": 610,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-eac-alphajet"
+   ],
+   "unite": "m",
+   "libelle": "Roulage à l'atterrissage"
+  },
+  "equipage": {
+   "valeur": 2,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-eac-alphajet"
+   ],
+   "unite": "personnes",
+   "libelle": "Équipage"
+  }
+ },
+ "sections": [
+  {
+   "titre": "Un avion franco-allemand",
+   "blocs": [
+    {
+     "texte": "Construit par Dassault-Breguet et Dornier, l'Alphajet a fait son premier vol le 26 octobre 1973 et il est entré en service le 30 janvier 1979 (document de l'école de chasse).",
+     "termes": [],
+     "sources": [
+      "hg-aae-eac-alphajet"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Deux réacteurs pour apprendre la chasse",
+   "blocs": [
+    {
+     "texte": "Deux réacteurs Larzac 04 de 1 320 daN chacun, Mach 0,85 à 11 000 m et un plafond de 45 000 ft. Biplace [[places-en-tandem|en tandem]], il ne se ravitaille pas en vol : 1 960 L de carburant interne, 2 580 L au maximum.",
+     "termes": [
+      "places-en-tandem",
+      "poussee",
+      "mach",
+      "plafond"
+     ],
+     "sources": [
+      "hg-aae-eac-alphajet"
+     ]
+    },
+    {
+     "texte": "Il a longtemps été l'avion de l'École de l'aviation de chasse à Tours. Depuis le départ de l'école pour Cognac en 2020, cette formation se fait sur PC-21.",
+     "termes": [],
+     "sources": [
+      "hg-aae-eac-alphajet",
+      "hg-minarm-eac-cognac-2020",
+      "hg-pilatus-pc21-2021"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "La Patrouille de France",
+   "blocs": [
+    {
+     "texte": "La Patrouille de France, basée à Salon-de-Provence, vole sur Alphajet (synthèse 2025). L'avion de la photo, F-TENA, porte une décoration spéciale (photo de juin 2017).",
+     "termes": [],
+     "sources": [
+      "hg-aae-chiffres-2025"
+     ]
+    }
+   ]
+  }
+ ],
+ "differences": [
+  {
+   "avec": "pc-21",
+   "sujet": "L’avion de l’école de chasse",
+   "ici": "2 réacteurs, cadrans classiques.",
+   "laBas": "1 turbopropulseur, cockpit à écrans comme un Rafale.",
+   "pourquoi": "Avec son cockpit à écrans et son viseur tête haute, le PC-21 reproduit l'environnement d'un avion de combat moderne ; il a pris la place de l'Alphajet à l'école de chasse.",
+   "sources": [
+    "hg-aae-eac-alphajet",
+    "hg-pilatus-pc21-brochure",
+    "hg-minarm-eac-cognac-2020"
+   ]
+  }
+ ],
+ "reperes": [
+  {
+   "id": "cockpit",
+   "nom": "Cockpit en tandem",
+   "x": 0.24,
+   "y": 0.55,
+   "court": "2 places.",
+   "explication": "Deux places [[places-en-tandem|en tandem]], l'une derrière l'autre.",
+   "termes": [
+    "places-en-tandem"
+   ],
+   "sources": [
+    "hg-aae-eac-alphajet"
+   ]
+  },
+  {
+   "id": "entree-air",
+   "nom": "Entrée d'air",
+   "x": 0.34,
+   "y": 0.66,
+   "court": "Une de chaque côté.",
+   "explication": "Chaque réacteur Larzac a son entrée d'air, sur le flanc, sous l'aile.",
+   "termes": [
+    "entree-d-air"
+   ],
+   "sources": [
+    "hg-aae-eac-alphajet"
+   ]
+  },
+  {
+   "id": "aile",
+   "nom": "Aile en flèche",
+   "x": 0.5,
+   "y": 0.56,
+   "court": "9,16 m d’envergure.",
+   "explication": "Aile haute en flèche de 9,16 m d'envergure.",
+   "termes": [],
+   "sources": [
+    "hg-aae-eac-alphajet"
+   ]
+  },
+  {
+   "id": "tuyere",
+   "nom": "Tuyère",
+   "x": 0.72,
+   "y": 0.72,
+   "court": "Larzac 04, 1 320 daN.",
+   "explication": "Sortie d'un des deux réacteurs Larzac 04 : 1 320 daN de [[poussee|poussée]] chacun.",
+   "termes": [
+    "poussee"
+   ],
+   "sources": [
+    "hg-aae-eac-alphajet"
+   ]
+  },
+  {
+   "id": "train",
+   "nom": "Train principal",
+   "x": 0.5,
+   "y": 0.9,
+   "court": "Roulage 490 m au décollage.",
+   "explication": "490 m de roulage au décollage, 610 m à l'atterrissage.",
+   "termes": [],
+   "sources": [
+    "hg-aae-eac-alphajet"
+   ]
+  },
+  {
+   "id": "derive",
+   "nom": "Dérive",
+   "x": 0.9,
+   "y": 0.25,
+   "court": "Ici en livrée spéciale.",
+   "explication": "Dérive en décoration spéciale (photo de juin 2017).",
+   "termes": [],
+   "sources": [
+    "hg-aae-eac-alphajet"
+   ]
+  }
+ ],
+ "anecdotes": [],
+ "photo": {
+  "fichier": "assets/appareils/alphajet.webp",
+  "alt": "Alphajet de la Patrouille de France en livrée bleu, blanc, rouge étoilée, au sol, vu de profil, nez à gauche, détouré.",
+  "legende": "Alphajet E F-TENA de la Patrouille de France en décoration spéciale, 24 juin 2017. Détourage pour l'appli.",
+  "auteur": "Anna Zvereva",
+  "licence": "CC BY-SA 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:French_Air_Force,_F-TENA,_Dassault-Dornier_Alpha_Jet_E_(34870333953).jpg",
+  "largeur": 1164,
+  "hauteur": 422
+ },
+ "photos": [],
+ "verifie": {
+  "date": "2026-12-11",
+  "par": "fil Hangar",
+  "pointsOuverts": [
+   "Document de l'école de chasse non daté : unités dépassées, caractéristiques reprises.",
+   "Répartition actuelle des 42 Alphajet entre unités non publiée dans les sources consultées.",
+   "Repères placés à la main : à contrôler visuellement."
+  ]
+ }
+}

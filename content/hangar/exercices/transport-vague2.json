@@ -1,0 +1,1080 @@
+{
+ "contenu": "eopn-contenu/1",
+ "competences": [],
+ "items": [
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [
+    {
+     "image": {
+      "fichier": "assets/appareils/a400m-atlas.webp",
+      "alt": "A400M Atlas de l'armée de l'Air au roulage, vu de profil, nez à gauche, détouré.",
+      "legende": "A400M Atlas F-RBAF à Prestwick, mai 2017. Détourage pour l'appli.",
+      "auteur": "Jonathan Payne",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:F-RBAF_ATLAS_French_Air_Force_(34314279852).jpg",
+      "largeur": 1230,
+      "hauteur": 378
+     },
+     "silhouette": true
+    }
+   ],
+   "pieges": [],
+   "sources": [
+    "hg-airbus-a400m-brochure",
+    "hg-usaf-c130h"
+   ],
+   "termes": [
+    "empennage-en-t",
+    "aile-haute",
+    "turbopropulseur"
+   ],
+   "id": "hg-id-silhouette-a400m",
+   "format": "qcm",
+   "competence": "hangar-identification",
+   "niveau": 1,
+   "tempsCible": 8,
+   "enonce": "Quel avion de transport a cette silhouette ?",
+   "choix": [
+    {
+     "texte": "A400M Atlas",
+     "juste": true,
+     "pourquoi": "Quatre hélices, aile haute et **empennage en T** : le plan horizontal est en haut de la dérive."
+    },
+    {
+     "texte": "C-130H Hercules",
+     "juste": false,
+     "pourquoi": "Le C-130 a aussi quatre hélices et une aile haute, mais son plan horizontal est **en bas** de la dérive.",
+     "piege": "confusion-a400m-c130"
+    },
+    {
+     "texte": "CN-235",
+     "juste": false,
+     "pourquoi": "Le CN-235 n’a que deux moteurs."
+    },
+    {
+     "texte": "A330 Phénix",
+     "juste": false,
+     "pourquoi": "Le Phénix a deux réacteurs et une aile basse."
+    }
+   ],
+   "explication": "Méthode : 1) combien de moteurs ? 2) hélices ou réacteurs ? 3) où est le plan horizontal ? Quatre hélices + empennage en T = A400M.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "constructeur"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [
+    {
+     "image": {
+      "fichier": "assets/appareils/c-130j-30.webp",
+      "alt": "C-130J-30 de l'armée de l'Air exposé au sol, vu de trois quarts avant, nez à droite, détouré.",
+      "legende": "C-130J-30 n° 5836 (code 61-PO) au salon ILA de Berlin, avril 2018. Détourage pour l'appli.",
+      "auteur": "André Gerwing",
+      "licence": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Lockheed_C-130J-30_(cn_382-5836,_61-PO)_2018-04-28_Andre_Gerwing_Collection_ID_010313.jpg",
+      "largeur": 1240,
+      "hauteur": 492
+     }
+    },
+    {
+     "image": {
+      "fichier": "assets/appareils/c-130h.webp",
+      "alt": "C-130H-30 Hercules de l'armée de l'Air au roulage, vu de profil, nez à gauche, détouré.",
+      "legende": "C-130H-30 (n° 5142, code 61-PE) à Joukovski, août 2009. Détourage pour l'appli.",
+      "auteur": "Aktug Ates",
+      "licence": "GFDL 1.2",
+      "url": "https://commons.wikimedia.org/wiki/File:Lockheed_C-130H-30_Hercules,_France_-_Air_Force_JP6652900.jpg",
+      "largeur": 1207,
+      "hauteur": 408
+     }
+    }
+   ],
+   "pieges": [],
+   "sources": [
+    "hg-sirpa-c130j-2021",
+    "hg-usaf-c130h"
+   ],
+   "termes": [
+    "turbopropulseur"
+   ],
+   "id": "hg-id-helices-c130",
+   "format": "qcm",
+   "competence": "hangar-identification",
+   "niveau": 2,
+   "tempsCible": 10,
+   "enonce": "Deux Hercules au parking. Quel détail permet de savoir lequel est un C-130J ?",
+   "choix": [
+    {
+     "texte": "Ses hélices ont six pales",
+     "juste": true,
+     "pourquoi": "Six pales sur le C-130J, quatre sur le C-130H."
+    },
+    {
+     "texte": "Son empennage en T",
+     "juste": false,
+     "pourquoi": "Aucun C-130 n'a d'empennage en T : c'est l'A400M.",
+     "piege": "confusion-a400m-c130"
+    },
+    {
+     "texte": "Son aile haute",
+     "juste": false,
+     "pourquoi": "Tous les C-130 ont une aile haute."
+    },
+    {
+     "texte": "Sa rampe arrière",
+     "juste": false,
+     "pourquoi": "Tous les C-130 ont une rampe arrière."
+    }
+   ],
+   "explication": "Un bon indice d'identification est un détail qui **diffère** entre les deux modèles, pas un point commun.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-sirpa-phenix-2018",
+    "hg-sirpa-a400m-2019",
+    "hg-blm-cn235",
+    "hg-sirpa-c130j-2021"
+   ],
+   "termes": [
+    "turbopropulseur"
+   ],
+   "id": "hg-id-reacteurs-ou-helices",
+   "format": "association",
+   "competence": "hangar-identification",
+   "niveau": 1,
+   "tempsCible": 25,
+   "enonce": "Associe chaque appareil à sa motorisation.",
+   "paires": [
+    [
+     "A330 Phénix",
+     "2 réacteurs"
+    ],
+    [
+     "A400M Atlas",
+     "4 turbopropulseurs"
+    ],
+    [
+     "CN-235",
+     "2 turbopropulseurs"
+    ],
+    [
+     "C-130J-30",
+     "4 turbopropulseurs à hélices à six pales"
+    ]
+   ],
+   "explication": "Le Phénix est le seul de la famille transport-ravitaillement à voler avec des réacteurs : c'est un avion de ligne modifié.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [
+    {
+     "image": {
+      "fichier": "assets/appareils/a400m-atlas.webp",
+      "alt": "A400M Atlas de l'armée de l'Air au roulage, vu de profil, nez à gauche, détouré.",
+      "legende": "A400M Atlas F-RBAF à Prestwick, mai 2017. Détourage pour l'appli.",
+      "auteur": "Jonathan Payne",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:F-RBAF_ATLAS_French_Air_Force_(34314279852).jpg",
+      "largeur": 1230,
+      "hauteur": 378
+     },
+     "appareil": "a400m-atlas"
+    }
+   ],
+   "pieges": [],
+   "sources": [
+    "hg-airbus-mrtt-2025"
+   ],
+   "termes": [
+    "ravitaillement-en-vol",
+    "tuyau-panier"
+   ],
+   "id": "hg-rep-a400m-atlas-perche",
+   "format": "reperer",
+   "competence": "hangar-reperes",
+   "niveau": 2,
+   "tempsCible": 8,
+   "enonce": "Touche la perche qui permet à l'A400M d'être ravitaillé en vol.",
+   "cible": {
+    "x": 0.05,
+    "y": 0.56,
+    "rayon": 0.06
+   },
+   "repere": "perche",
+   "explication": "Perche fixe au-dessus du cockpit : l'A400M est un receveur à perche, ravitaillé au panier d'un ravitailleur comme le Phénix.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "constructeur"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [
+    {
+     "image": {
+      "fichier": "assets/appareils/a400m-atlas.webp",
+      "alt": "A400M Atlas de l'armée de l'Air au roulage, vu de profil, nez à gauche, détouré.",
+      "legende": "A400M Atlas F-RBAF à Prestwick, mai 2017. Détourage pour l'appli.",
+      "auteur": "Jonathan Payne",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:F-RBAF_ATLAS_French_Air_Force_(34314279852).jpg",
+      "largeur": 1230,
+      "hauteur": 378
+     },
+     "appareil": "a400m-atlas"
+    }
+   ],
+   "pieges": [],
+   "sources": [
+    "hg-airbus-a400m-brochure"
+   ],
+   "termes": [
+    "empennage-en-t"
+   ],
+   "id": "hg-rep-a400m-atlas-empennage",
+   "format": "reperer",
+   "competence": "hangar-reperes",
+   "niveau": 1,
+   "tempsCible": 8,
+   "enonce": "Touche l'empennage en T.",
+   "cible": {
+    "x": 0.84,
+    "y": 0.06,
+    "rayon": 0.06
+   },
+   "repere": "empennage",
+   "explication": "Le plan horizontal est fixé en haut de la dérive : c'est un [[empennage-en-t|empennage en T]], contrairement au C-130.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "constructeur"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [
+    {
+     "image": {
+      "fichier": "assets/appareils/a330-mrtt-phenix.webp",
+      "alt": "A330 MRTT Phénix de l'armée de l'Air au roulage, vu de profil, nez à gauche, détouré.",
+      "legende": "A330 MRTT Phénix F-UJCO (numéro 049), juin 2024. Détourage pour l'appli.",
+      "auteur": "Anna Zvereva",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:French_Air_Force,_F-UJCO,_Airbus_A330-243MRTT_(53777156972).jpg",
+      "largeur": 1237,
+      "hauteur": 358
+     },
+     "appareil": "a330-mrtt-phenix"
+    }
+   ],
+   "pieges": [],
+   "sources": [
+    "hg-sirpa-phenix-2018",
+    "hg-airbus-mrtt-2025"
+   ],
+   "termes": [
+    "nacelle-ravitaillement",
+    "tuyau-panier"
+   ],
+   "id": "hg-rep-a330-mrtt-phenix-nacelle",
+   "format": "reperer",
+   "competence": "hangar-reperes",
+   "niveau": 2,
+   "tempsCible": 8,
+   "enonce": "Touche la nacelle qui sert à ravitailler un chasseur.",
+   "cible": {
+    "x": 0.53,
+    "y": 0.67,
+    "rayon": 0.06
+   },
+   "repere": "nacelle",
+   "explication": "Une [[nacelle-ravitaillement|nacelle]] sous chaque aile : deux chasseurs peuvent être ravitaillés en même temps.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [
+    {
+     "image": {
+      "fichier": "assets/appareils/a330-mrtt-phenix.webp",
+      "alt": "A330 MRTT Phénix de l'armée de l'Air au roulage, vu de profil, nez à gauche, détouré.",
+      "legende": "A330 MRTT Phénix F-UJCO (numéro 049), juin 2024. Détourage pour l'appli.",
+      "auteur": "Anna Zvereva",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:French_Air_Force,_F-UJCO,_Airbus_A330-243MRTT_(53777156972).jpg",
+      "largeur": 1237,
+      "hauteur": 358
+     },
+     "appareil": "a330-mrtt-phenix"
+    }
+   ],
+   "pieges": [],
+   "sources": [
+    "hg-airbus-mrtt-2025"
+   ],
+   "termes": [
+    "perche-rigide"
+   ],
+   "id": "hg-rep-a330-mrtt-phenix-perche",
+   "format": "reperer",
+   "competence": "hangar-reperes",
+   "niveau": 4,
+   "tempsCible": 8,
+   "enonce": "Touche l’endroit où est repliée la perche rigide.",
+   "cible": {
+    "x": 0.9,
+    "y": 0.6,
+    "rayon": 0.06
+   },
+   "repere": "perche",
+   "explication": "La [[perche-rigide|perche rigide]] de l'A330 MRTT, pilotée depuis le cockpit : 4 500 L/min selon Airbus.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "constructeur"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [
+    {
+     "image": {
+      "fichier": "assets/appareils/cn-235.webp",
+      "alt": "CN-235-200 de l'armée de l'Air en approche, train sorti, vu de profil, nez à gauche, détouré.",
+      "legende": "CN-235-200 n° 158 (code 62-IR) à Fairford, juillet 2009. Détourage pour l'appli.",
+      "auteur": "Aldo Bidini",
+      "licence": "GFDL 1.2",
+      "url": "https://commons.wikimedia.org/wiki/File:CASA_CN-235-200,_France_-_Air_Force_JP6627718.jpg",
+      "largeur": 1255,
+      "hauteur": 463
+     },
+     "appareil": "cn-235"
+    }
+   ],
+   "pieges": [],
+   "sources": [
+    "hg-blm-cn235"
+   ],
+   "termes": [
+    "largage"
+   ],
+   "id": "hg-rep-cn-235-porte-para",
+   "format": "reperer",
+   "competence": "hangar-reperes",
+   "niveau": 2,
+   "tempsCible": 8,
+   "enonce": "Touche la porte latérale par laquelle sautent les parachutistes.",
+   "cible": {
+    "x": 0.55,
+    "y": 0.69,
+    "rayon": 0.06
+   },
+   "repere": "porte-para",
+   "explication": "Deux portes latérales arrière (1,75 m × 0,90 m) pour les parachutistes, en plus de la rampe.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "secondaire"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [
+    {
+     "image": {
+      "fichier": "assets/appareils/c-130h.webp",
+      "alt": "C-130H-30 Hercules de l'armée de l'Air au roulage, vu de profil, nez à gauche, détouré.",
+      "legende": "C-130H-30 (n° 5142, code 61-PE) à Joukovski, août 2009. Détourage pour l'appli.",
+      "auteur": "Aktug Ates",
+      "licence": "GFDL 1.2",
+      "url": "https://commons.wikimedia.org/wiki/File:Lockheed_C-130H-30_Hercules,_France_-_Air_Force_JP6652900.jpg",
+      "largeur": 1207,
+      "hauteur": 408
+     },
+     "appareil": "c-130h"
+    }
+   ],
+   "pieges": [],
+   "sources": [
+    "hg-wiki-c130-fr"
+   ],
+   "termes": [],
+   "id": "hg-rep-c-130h-fuselage",
+   "format": "reperer",
+   "competence": "hangar-reperes",
+   "niveau": 3,
+   "tempsCible": 8,
+   "enonce": "Touche la partie du fuselage qui distingue un C-130H-30 d'un C-130H.",
+   "cible": {
+    "x": 0.22,
+    "y": 0.79,
+    "rayon": 0.06
+   },
+   "repere": "fuselage",
+   "explication": "Cet avion est un C-130H-30 : son fuselage est allongé de 4,57 m, pour plus de volume de soute (source secondaire).",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "secondaire"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [
+    {
+     "image": {
+      "fichier": "assets/appareils/kc-130j.webp",
+      "alt": "Sous l'aile d'un KC-130J français, le tuyau de ravitaillement est déroulé sur le tarmac pendant une intervention de maintenance.",
+      "legende": "KC-130J de l'armée de l'Air et de l'Espace : entretien de l'équipement de ravitaillement avec des aviateurs américains, Royaume-Uni, mars 2021.",
+      "auteur": "Staff Sgt. Brandon Nelson, US Air Force",
+      "licence": "Domaine public (armée américaine)",
+      "url": "https://commons.wikimedia.org/wiki/File:352d_Special_Operations_Wing_assist_in_repairing_air-to-air_refueling_equipment_on_an_Arm%C3%A9e_de_l'Air_et_de_l%E2%80%99Espace_(French_Air_and_Space_Force)_KC-130J_(6555589).jpg",
+      "largeur": 1280,
+      "hauteur": 852
+     },
+     "appareil": "kc-130j"
+    }
+   ],
+   "pieges": [],
+   "sources": [
+    "hg-sirpa-c130j-2021",
+    "hg-janes-kc130j-2020"
+   ],
+   "termes": [
+    "nacelle-ravitaillement",
+    "tuyau-panier"
+   ],
+   "id": "hg-rep-kc-130j-nacelle",
+   "format": "reperer",
+   "competence": "hangar-reperes",
+   "niveau": 1,
+   "tempsCible": 8,
+   "enonce": "Touche la nacelle de ravitaillement du KC-130J.",
+   "cible": {
+    "x": 0.66,
+    "y": 0.29,
+    "rayon": 0.06
+   },
+   "repere": "nacelle",
+   "explication": "Une [[nacelle-ravitaillement|nacelle]] sous chaque aile, avec un tuyau enroulé et son panier.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-sirpa-a400m-2019"
+   ],
+   "termes": [
+    "charge-utile"
+   ],
+   "id": "hg-ch-a400m-equivalence",
+   "format": "qcm",
+   "competence": "hangar-chiffres",
+   "niveau": 2,
+   "tempsCible": 10,
+   "enonce": "Selon la fiche du ministère, un A400M transporte autant que…",
+   "choix": [
+    {
+     "texte": "2 C-130 ou 4 C-160 Transall",
+     "juste": true,
+     "pourquoi": "Fiche technique de l’A400M (Sirpa Air, 2019)."
+    },
+    {
+     "texte": "4 C-130 ou 8 C-160",
+     "juste": false,
+     "pourquoi": "Deux fois trop : l’A400M emporte environ deux fois la charge d’un C-130."
+    },
+    {
+     "texte": "1 C-130 ou 2 C-160",
+     "juste": false,
+     "pourquoi": "Pas assez : 37 t contre environ 19 t pour un C-130H."
+    },
+    {
+     "texte": "1 A330 Phénix",
+     "juste": false,
+     "pourquoi": "Pas la même mission : le Phénix fait du transport stratégique d'aéroport à aéroport et du ravitaillement."
+    }
+   ],
+   "explication": "Retiens le rapport 1 A400M ≈ 2 C-130 ≈ 4 Transall.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-airbus-a400m-brochure"
+   ],
+   "termes": [
+    "charge-utile",
+    "allonge"
+   ],
+   "id": "hg-ch-charge-distance",
+   "format": "ordre",
+   "competence": "hangar-chiffres",
+   "niveau": 3,
+   "tempsCible": 25,
+   "enonce": "A400M : classe ces missions de la plus courte à la plus longue distance possible.",
+   "ordre": [
+    "37 t de charge : 3 300 km",
+    "20 t de charge : 6 300 km",
+    "Sans charge (convoyage) : 8 900 km"
+   ],
+   "explication": "Plus on emporte de charge, moins on peut emporter de carburant : c'est le compromis charge / distance (données Airbus).",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "constructeur"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-chiffres-cles-2026"
+   ],
+   "termes": [],
+   "id": "hg-ch-effectifs-transport",
+   "format": "association",
+   "competence": "hangar-chiffres",
+   "niveau": 3,
+   "tempsCible": 30,
+   "enonce": "Associe chaque appareil à son effectif au 31 décembre 2025.",
+   "paires": [
+    [
+     "A400M Atlas",
+     "24"
+    ],
+    [
+     "CN-235",
+     "27"
+    ],
+    [
+     "A330 MRTT Phénix",
+     "13"
+    ],
+    [
+     "C-130H (dont 3 rénovés)",
+     "12"
+    ]
+   ],
+   "explication": "Piège classique : le CN-235 est plus nombreux que l'A400M. Cite toujours la date : « au 31/12/2025 ».",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-sirpa-phenix-2018"
+   ],
+   "termes": [
+    "mrtt"
+   ],
+   "id": "hg-ch-phenix-delestage",
+   "format": "nombre",
+   "competence": "hangar-chiffres",
+   "niveau": 3,
+   "tempsCible": 12,
+   "enonce": "À 2 000 km de sa base, pendant 4 h 30 sur zone, combien de tonnes de carburant le Phénix peut-il délivrer selon le ministère ?",
+   "reponse": 50,
+   "unite": "t",
+   "tolerance": 0,
+   "explication": "50 t, contre 17 t pour le C-135 FR qu'il remplace dans les mêmes conditions : presque trois fois plus.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-sirpa-a400m-2019",
+    "hg-sirpa-c130j-2021",
+    "hg-blm-cn235"
+   ],
+   "termes": [
+    "largage"
+   ],
+   "id": "hg-ch-parachutistes",
+   "format": "association",
+   "competence": "hangar-chiffres",
+   "niveau": 3,
+   "tempsCible": 30,
+   "enonce": "Associe chaque avion au nombre maximal de parachutistes.",
+   "paires": [
+    [
+     "A400M Atlas",
+     "116"
+    ],
+    [
+     "C-130J-30",
+     "92"
+    ],
+    [
+     "KC-130J",
+     "64"
+    ],
+    [
+     "CN-235-300",
+     "36"
+    ]
+   ],
+   "explication": "Ordres de grandeur : A400M plus de 100, C-130J-30 environ 90, CN-235 environ 35. Le KC-130J, plus court, en prend moins que le C-130J-30.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-aae-chiffres-2025"
+   ],
+   "termes": [],
+   "id": "hg-carte-ba123",
+   "format": "carte",
+   "mode": "placer",
+   "base": "ba123",
+   "toleranceKm": 60,
+   "competence": "hangar-chiffres",
+   "niveau": 2,
+   "tempsCible": 12,
+   "enonce": "Place sur la carte la base des A400M Atlas.",
+   "explication": "Orléans-Bricy (BA 123) : escadrons 1/61 Touraine, 4/61 Béarn, 3/61 Poitou et CIET 340.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-aae-chiffres-2025"
+   ],
+   "termes": [],
+   "id": "hg-carte-ba125",
+   "format": "carte",
+   "mode": "placer",
+   "base": "ba125",
+   "toleranceKm": 60,
+   "competence": "hangar-chiffres",
+   "niveau": 2,
+   "tempsCible": 12,
+   "enonce": "Place sur la carte la base des A330 MRTT Phénix.",
+   "explication": "Istres (BA 125) : 31e escadre aérienne de ravitaillement et de transport stratégiques.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-aae-chiffres-2025",
+    "hg-bundeswehr-rhin-rhein"
+   ],
+   "termes": [],
+   "id": "hg-carte-ba105",
+   "format": "carte",
+   "mode": "placer",
+   "base": "ba105",
+   "toleranceKm": 60,
+   "competence": "hangar-chiffres",
+   "niveau": 2,
+   "tempsCible": 12,
+   "enonce": "Place sur la carte la base de l'escadron franco-allemand de C-130J.",
+   "explication": "Évreux (BA 105) : escadron binational Rhin-Rhein, et aussi les CN-235 des escadrons 1/62 Vercors et 3/62 Ventoux.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-sirpa-c130j-2021",
+    "hg-janes-kc130j-2020",
+    "hg-sirpa-phenix-2018"
+   ],
+   "termes": [
+    "tuyau-panier",
+    "nacelle-ravitaillement"
+   ],
+   "id": "hg-diff-kc-helico",
+   "format": "qcm",
+   "competence": "hangar-differences",
+   "niveau": 2,
+   "tempsCible": 15,
+   "enonce": "Pourquoi est-ce le KC-130J, et non le Phénix, qui ravitaille les hélicoptères Caracal en vol ?",
+   "choix": [
+    {
+     "texte": "Il vole assez lentement pour rester avec un hélicoptère",
+     "juste": true,
+     "pourquoi": "Pendant le transfert, les deux appareils volent à la même vitesse : un ravitailleur à turbopropulseurs peut ralentir au niveau d'un hélicoptère."
+    },
+    {
+     "texte": "Le Phénix n’a pas de nacelles à tuyau et panier",
+     "juste": false,
+     "pourquoi": "Faux : le Phénix a deux nacelles à tuyau et panier sous les ailes, pour les chasseurs.",
+     "piege": "nacelles-phenix"
+    },
+    {
+     "texte": "Le KC-130J emporte plus de carburant",
+     "juste": false,
+     "pourquoi": "Non : le Phénix emporte 110 t de carburant, bien plus."
+    },
+    {
+     "texte": "Les hélicoptères ont une perche rigide",
+     "juste": false,
+     "pourquoi": "Non : un hélicoptère ravitaillable a une perche qu'il plante dans un panier.",
+     "piege": "perche-ou-boom"
+    }
+   ],
+   "explication": "Au ravitaillement, c'est la **vitesse commune** qui décide du ravitailleur, pas la quantité de carburant.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-sirpa-c130j-2021"
+   ],
+   "termes": [],
+   "id": "hg-diff-j30-kc",
+   "format": "vrai-faux",
+   "competence": "hangar-differences",
+   "niveau": 2,
+   "tempsCible": 12,
+   "enonce": "Le KC-130J est plus long que le C-130J-30.",
+   "reponse": false,
+   "justification": "Faux : 29,8 m pour le KC-130J contre 34,4 m pour le C-130J-30, la version allongée (« -30 »).",
+   "explication": "« -30 » = fuselage allongé. Le KC-130J a le fuselage court mais ajoute les nacelles de ravitaillement.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-airbus-mrtt-2025"
+   ],
+   "termes": [
+    "perche-rigide",
+    "tuyau-panier"
+   ],
+   "id": "hg-diff-boom-panier",
+   "format": "qcm",
+   "competence": "hangar-differences",
+   "niveau": 3,
+   "tempsCible": 15,
+   "enonce": "Ravitaillement par perche rigide ou par tuyau et panier : qui « vise » qui ?",
+   "choix": [
+    {
+     "texte": "Perche rigide : l'opérateur du ravitailleur vise le receveur. Panier : le receveur vise le panier.",
+     "juste": true,
+     "pourquoi": "La perche est pilotée depuis le ravitailleur ; avec le panier, c'est le pilote du receveur qui vient planter sa perche."
+    },
+    {
+     "texte": "Dans les deux cas, le receveur vise.",
+     "juste": false,
+     "pourquoi": "Vrai pour le panier seulement : la perche rigide est pilotée depuis le ravitailleur.",
+     "piege": "perche-ou-boom"
+    },
+    {
+     "texte": "Dans les deux cas, le ravitailleur vise.",
+     "juste": false,
+     "pourquoi": "Avec le panier, le tuyau est souple : c'est le receveur qui fait l'effort de pilotage.",
+     "piege": "perche-ou-boom"
+    },
+    {
+     "texte": "Perche rigide : le receveur vise. Panier : le ravitailleur vise.",
+     "juste": false,
+     "pourquoi": "C'est l'inverse.",
+     "piege": "perche-ou-boom"
+    }
+   ],
+   "explication": "Mot « perche » piégeux : la **perche du receveur** (chasseur, A400M) n'est pas la **perche rigide** du ravitailleur.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "constructeur"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-sirpa-phenix-2018",
+    "hg-airbus-a400m-brochure",
+    "hg-mtu-tp400"
+   ],
+   "termes": [
+    "turbopropulseur",
+    "puissance-shp",
+    "poussee"
+   ],
+   "id": "hg-tech-shp-poussee",
+   "format": "erreur",
+   "competence": "hangar-technique",
+   "niveau": 3,
+   "tempsCible": 20,
+   "enonce": "Une phrase contient une erreur. Laquelle ?",
+   "segments": [
+    "Le Phénix a deux réacteurs Trent 772B",
+    "dont la poussée est donnée en kilonewtons,",
+    "et l'A400M a quatre réacteurs TP400",
+    "dont la puissance est donnée en shp."
+   ],
+   "fautif": 2,
+   "correction": "L'A400M a quatre **turbopropulseurs** TP400 : ils entraînent des hélices, d'où une puissance en shp.",
+   "explication": "Réacteur → poussée (kN ou t). Turbopropulseur → puissance sur l'arbre (shp, ch, kW).",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-airbus-a400m-brochure",
+    "hg-sirpa-phenix-2018",
+    "hg-bundeswehr-rhin-rhein",
+    "hg-sirpa-a400m-2019"
+   ],
+   "termes": [
+    "transport-tactique",
+    "piste-sommaire",
+    "largage"
+   ],
+   "id": "hg-tech-tactique-strategique",
+   "format": "multi",
+   "competence": "hangar-technique",
+   "niveau": 2,
+   "tempsCible": 20,
+   "enonce": "Coche les capacités de **transport tactique**.",
+   "choix": [
+    {
+     "texte": "Se poser sur une piste en herbe de 750 m",
+     "juste": true,
+     "pourquoi": "C'est le cœur du transport tactique : aller au plus près des troupes."
+    },
+    {
+     "texte": "Larguer des parachutistes",
+     "juste": true,
+     "pourquoi": "Le largage est une mission tactique."
+    },
+    {
+     "texte": "Relier Paris à Nouméa avec 272 passagers",
+     "juste": false,
+     "pourquoi": "C'est du transport **stratégique**, d'aéroport à aéroport, comme le fait le Phénix."
+    },
+    {
+     "texte": "Se poser sur un terrain peu aménagé pour évacuer des ressortissants",
+     "juste": true,
+     "pourquoi": "Mission tactique citée pour l'escadron Rhin-Rhein."
+    }
+   ],
+   "explication": "L'A400M fait les deux ; le Phénix est stratégique ; C-130 et CN-235 sont tactiques.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-017",
+    "EOPN-019"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-sirpa-a400m-2019",
+    "hg-airbus-a400m-brochure",
+    "hg-chiffres-cles-2026"
+   ],
+   "termes": [
+    "transport-tactique"
+   ],
+   "id": "hg-oral-a400m",
+   "format": "oral",
+   "competence": "hangar-oral",
+   "niveau": 3,
+   "tempsCible": 120,
+   "preparationS": 45,
+   "paroleS": 60,
+   "enonce": "Le jury : « L'A400M, c'est un avion tactique ou stratégique ? Justifiez. »",
+   "criteres": [
+    "Réponse nette : les deux, avec la définition de chaque terme",
+    "Un chiffre stratégique et un chiffre tactique, exacts",
+    "Un exemple concret (largage, piste sommaire, ravitaillement)",
+    "Pas de chiffre inventé"
+   ],
+   "attendus": [
+    "« Tactique à allonge stratégique » (fiche du ministère)",
+    "Stratégique : 20 t sur 6 300 km, Mach 0,68-0,72",
+    "Tactique : 25 t posées sur 750 m de piste sommaire, 116 parachutistes",
+    "Bonus : peut ravitailler en vol, 24 avions fin 2025 à Orléans"
+   ],
+   "explication": "Une question « A ou B ? » au jury attend souvent une réponse nuancée **et argumentée**, pas un choix au hasard.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-017",
+    "EOPN-019"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-sirpa-phenix-2018",
+    "hg-aae-dissuasion"
+   ],
+   "termes": [
+    "mrtt",
+    "evasan",
+    "fas"
+   ],
+   "id": "hg-oral-phenix",
+   "format": "oral",
+   "competence": "hangar-oral",
+   "niveau": 3,
+   "tempsCible": 120,
+   "preparationS": 45,
+   "paroleS": 60,
+   "enonce": "Le jury : « À quoi sert le Phénix ? »",
+   "criteres": [
+    "Le sigle MRTT expliqué",
+    "La mission dissuasion citée en premier",
+    "Au moins deux autres missions",
+    "Une comparaison chiffrée avec le C-135 qu’il remplace"
+   ],
+   "attendus": [
+    "Avion multirôle de ravitaillement et de transport",
+    "Ravitaillement de la composante aéroportée de la dissuasion (Rafale, ASMP-A)",
+    "Transport stratégique (272 passagers), évacuation sanitaire avec Morphée",
+    "50 t délivrées contre 17 t pour le C-135 à 2 000 km"
+   ],
+   "explication": "Commence par la mission la plus importante pour l'armée de l'Air et de l'Espace : la dissuasion.",
+   "verifie": {
+    "date": "2026-12-11",
+    "statut": "officiel"
+   }
+  }
+ ]
+}

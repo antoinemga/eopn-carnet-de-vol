@@ -1,0 +1,19 @@
+/* Vue extérieure du Rafale B (attitude inverse, cockpit) */
+.ext-svg { display: block; width: 100%; height: auto; --ext-clair: var(--panel); --ext-sombre: color-mix(in srgb, var(--text) 55%, var(--panel)); }
+.ext-ciel { fill: color-mix(in srgb, #4F8CC9 18%, var(--panel)); }
+.ext-sol { fill: color-mix(in srgb, #8C6A3F 26%, var(--panel)); }
+.ext-horizon { stroke: var(--text); stroke-width: 2; vector-effect: non-scaling-stroke; opacity: .55; }
+.ext-repere { stroke: var(--accent); stroke-width: 2.5; vector-effect: non-scaling-stroke; }
+.ext-avion { fill: var(--text); }
+.ext-avion.clair { fill: var(--panel); stroke: var(--text); stroke-width: 1.6; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+.ext-traits { fill: var(--text); }
+.ext-fantome { fill: none; stroke: var(--bad); stroke-width: 2; stroke-dasharray: 6 4; vector-effect: non-scaling-stroke; }
+.ext-avion3d { stroke: var(--text); stroke-width: 1.4; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+.ext-rose circle { fill: none; stroke: var(--rule2); stroke-width: 1.5; vector-effect: non-scaling-stroke; }
+.ext-rose line, .ext-rose3d line { stroke: var(--muted); stroke-width: 1.2; vector-effect: non-scaling-stroke; }
+.ext-rose text, .ext-rose3d text { fill: var(--muted); font-family: var(--mono); font-size: 58px; text-anchor: middle; }
+.ext-rose text.card, .ext-rose3d text.card { fill: var(--accent); font-weight: 700; font-size: 66px; }
+.ext-sol3d { fill: color-mix(in srgb, #8C6A3F 15%, var(--panel)); stroke: var(--rule2); stroke-width: 1.5; vector-effect: non-scaling-stroke; }
+.ext-ombre { fill: color-mix(in srgb, var(--text) 22%, transparent); }
+.ext-ombre.fantome { fill: none; stroke: var(--bad); stroke-width: 1.5; stroke-dasharray: 5 4; vector-effect: non-scaling-stroke; }
+.ext-3d { background: color-mix(in srgb, #4F8CC9 18%, var(--panel)); }

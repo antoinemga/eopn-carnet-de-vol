@@ -46,3 +46,12 @@ button.inst:hover .inst-face { transform: scale(1.02); }
   .panel-metal.solo .inst.is-other { display: none; }
   .panel-metal.solo .inst-face { max-width: 300px; }
 }
+
+/* Cadran fantôme */
+.flash-panel { position: relative; }
+.flash-panel .six { transition: opacity .06s linear; }
+.flash-panel.pret .six, .flash-panel.off .six { opacity: 0; }
+.flash-voile { position: absolute; inset: 0; display: grid; place-items: center; font-size: 12px; letter-spacing: .2em; color: var(--muted); pointer-events: none; }
+.flash-panel.pret .flash-voile { color: var(--accent); }
+.flash-jauge { position: absolute; left: 0; right: 0; bottom: -6px; height: 2px; background: var(--accent); transform-origin: left; animation: flash-vide linear forwards; }
+@keyframes flash-vide { from { transform: scaleX(1); } to { transform: scaleX(0); } }
