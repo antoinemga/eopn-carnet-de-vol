@@ -315,7 +315,7 @@ function QuiVoleOu() {
   return (
     <div className="qvo">
       <div className="qvo-head">
-        <span className="mono accent ep-block-h">QUI VOLE OÙ · {REGISTRE.unites.size} UNITÉS SOURCÉES</span>
+        <span className="mono accent ep-block-h">QUI VOLE OÙ · {[...REGISTRE.unites.values()].filter((u) => (u.etat ?? 'actif') === 'actif').length} UNITÉS ACTIVES SOURCÉES</span>
         <span className="mono muted ep-block-h">LES BASES SONT AUSSI SUR LA PLANCHE 04 CARTE</span>
       </div>
       <div className="qvo-grid">

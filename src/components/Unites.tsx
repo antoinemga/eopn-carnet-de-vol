@@ -18,7 +18,7 @@ export const TYPE_UNITE: Record<TUnite['type'], string> = {
 };
 
 export const unitesDe = (base: string): TUnite[] =>
-  [...REGISTRE.unites.values()].filter((u) => u.base === base).sort((a, b) => a.designation.localeCompare(b.designation, 'fr'));
+  [...REGISTRE.unites.values()].filter((u) => u.base === base && (u.etat ?? 'actif') === 'actif').sort((a, b) => a.designation.localeCompare(b.designation, 'fr'));
 
 /** Appareils cités par les unités mais pas encore décrits dans le Hangar : désignation d'usage. */
 const NOMS: Record<string, string> = {

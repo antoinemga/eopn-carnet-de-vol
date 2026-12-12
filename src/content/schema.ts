@@ -109,6 +109,8 @@ export const Unite_ = z.object({
   depuis: Valeur.optional(),
   traditions: Texte.optional(),
   // Ajouts du 12/12 pour le menu Escadres et escadrons (facultatifs, compatibles avec eopn-contenu/1)
+  etat: z.enum(['actif', 'en-sommeil', 'dissous']).optional(), // absent = actif ; seules les unités actives vont sur la carte
+  fin: Jour.optional(), // date de mise en sommeil ou de dissolution
   rang: z.enum(['escadre', 'escadron', 'groupement', 'autre']).optional(), // place dans l'organisation
   parent: Id.optional(), // id de l'escadre ou du commandement de rattachement (présent dans unites.json)
   numero: z.string().regex(/^\d+\/\d+$/).optional(), // ex. « 1/4 » : escadron 1 de la 4e escadre
