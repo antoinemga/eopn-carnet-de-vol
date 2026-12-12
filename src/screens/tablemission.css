@@ -1,0 +1,119 @@
+/* Table de mission 3D (repris du terrain d'essai du fil Design) */
+.tm { display: grid; grid-template-columns: minmax(0, 1fr) minmax(320px, 420px); min-height: min(760px, calc(100svh - 220px)); border: 1px solid var(--rule2); background: var(--panel); }
+.mtable-stage { --sky: radial-gradient(120% 90% at 50% 40%, #12284A 0%, #0B1A30 55%, #081322 100%); }
+:root[data-theme='jour'] .mtable-stage { --sky: radial-gradient(120% 90% at 50% 40%, #F6F1E6 0%, #EEE8D9 60%, #E6DFCD 100%); }
+.mtable-stage {
+  position: relative;
+  overflow: hidden;
+  background: var(--sky);
+  border-right: 1px solid var(--rule);
+  touch-action: none;
+  cursor: grab;
+  display: grid;
+  place-items: center;
+  padding: 40px 16px 64px;
+  user-select: none;
+}
+.mtable-stage:active { cursor: grabbing; }
+.mtable-hud {
+  position: absolute;
+  inset: 14px 18px auto;
+  display: flex;
+  justify-content: space-between;
+  font-size: 11px;
+  letter-spacing: .12em;
+  color: var(--faint);
+  pointer-events: none;
+}
+.mtable-persp { perspective: 1600px; perspective-origin: 50% 20%; width: min(100%, 760px); }
+.mtable {
+  position: relative;
+  aspect-ratio: 1200 / 1060;
+  transform-style: preserve-3d;
+  transform-origin: 50% 60%;
+  transition: transform var(--t-slow) var(--ease);
+}
+.mtable-stage:active .mtable { transition-duration: 0ms; }
+.mtable-svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.mgrid-l { fill: none; stroke: var(--holo-faint); stroke-width: 1; }
+.m-voisins { fill: var(--holo-fill); stroke: var(--holo-faint); stroke-width: 1; opacity: .5; }
+.m-france { fill: var(--holo-fill-strong); stroke: var(--holo); stroke-width: 1.6; stroke-linejoin: round; }
+.m-cadre { fill: none; stroke: var(--holo-dim); stroke-width: 2; }
+.m-echelle path { fill: none; stroke: var(--holo); stroke-width: 2.5; }
+.m-echelle text { font: 500 22px var(--mono); fill: var(--holo); }
+.m-route line.tracer { stroke: var(--accent); stroke-width: 4; stroke-linecap: round; }
+.m-tick { stroke: var(--accent); stroke-width: 3; }
+.m-plot path { fill: var(--bg); stroke: var(--accent); stroke-width: 3; }
+.m-plot line { stroke: var(--accent); stroke-width: 2.4; }
+.m-base text { font: 500 19px var(--mono); fill: var(--muted); pointer-events: none; }
+.m-hit { fill: transparent; }
+.m-dot { fill: var(--bg); stroke: var(--holo); stroke-width: 2.4; transition: r var(--t-quick) var(--ease); }
+.m-base.pick { cursor: pointer; }
+.m-base.pick:hover .m-dot { r: 8; stroke: var(--accent); }
+.m-base.dep .m-dot, .m-base.arr .m-dot { fill: var(--accent); stroke: var(--accent); r: 8; }
+.m-base.dep text, .m-base.arr text { fill: var(--accent); }
+
+/* Colonnes de lumière : dressées à 90° de la table, toujours tournées vers l'œil */
+.pillar { position: absolute; width: 0; height: 0; transform-style: preserve-3d; pointer-events: none; }
+.pillar-up {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  transform-origin: 0 100%;
+  transform: rotateX(-90deg) rotateY(var(--yaw, 0deg));
+  transform-style: preserve-3d;
+  display: grid;
+  justify-items: start;
+}
+.pillar-beam {
+  display: block;
+  width: 2px;
+  height: 26px;
+  margin-left: -1px;
+  background: linear-gradient(to top, var(--holo-dim), transparent);
+  transition: height var(--t-base) var(--ease);
+}
+.pillar.hov .pillar-beam { height: 54px; background: linear-gradient(to top, var(--holo), transparent); }
+.pillar.dep .pillar-beam, .pillar.arr .pillar-beam { height: 92px; width: 3px; background: linear-gradient(to top, var(--accent), transparent); }
+.pillar-tag {
+  position: absolute;
+  bottom: 100%;
+  left: -1px;
+  margin-bottom: 4px;
+  display: grid;
+  gap: 2px;
+  padding: 4px 8px;
+  white-space: nowrap;
+  font-size: 10.5px;
+  letter-spacing: .1em;
+  color: var(--holo);
+  background: color-mix(in srgb, var(--bg) 80%, transparent);
+  border-left: 2px solid var(--holo);
+}
+.pillar.dep .pillar-tag, .pillar.arr .pillar-tag { color: var(--accent); border-color: var(--accent); }
+.pillar-tag b { font: 400 italic 15px var(--serif); letter-spacing: 0; color: var(--text); }
+.mtable-stage.flat .pillar { display: none; }
+.mtable-tools { position: absolute; left: 18px; right: 18px; bottom: 14px; display: flex; gap: 14px; align-items: center; }
+.mtable-tip { font-size: 11.5px; letter-spacing: .04em; }
+.mtable-tools .theme-toggle { white-space: nowrap; }
+/* Au doigt : glisser horizontalement tourne la table, glisser verticalement fait défiler la page. */
+.tm-side { padding: clamp(16px, 2vw, 26px); display: grid; gap: 16px; align-content: start; }
+.mdata { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-bottom: 18px; }
+.mdata > div { display: grid; gap: 3px; min-width: 0; }
+.mdata-v { font-size: 26px; color: var(--text); font-variant-numeric: tabular-nums; }
+.tm-cap { font-size: 10px; letter-spacing: .14em; }
+.tm-small { font-size: 13px; line-height: 1.45; }
+.mrule { margin: 14px 0 10px; padding: 10px 12px; border-left: 2px solid var(--accent); background: var(--accent-soft); line-height: 1.5; }
+.tm-wrap { max-width: 1400px; margin: 0 auto; padding: 18px 30px 40px; }
+@media (max-width: 1080px) {
+  .tm { grid-template-columns: minmax(0, 1fr); }
+  .mtable-stage { border-right: 0; border-bottom: 1px solid var(--rule); }
+}
+@media (max-width: 640px) {
+  .mdata { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .mtable-stage { padding: 34px 4px 56px; }
+  .mtable-hud span:last-child { display: none; }
+  .pillar-tag b { font-size: 12px; }
+  .tm-wrap { padding: 12px 14px 30px; }
+}
+.tm-side .hrange { padding: 0 16px; }
