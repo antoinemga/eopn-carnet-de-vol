@@ -45,7 +45,7 @@ export function Labo() {
             <SectionHead title="Leçons" caption="Mode Découvrir" />
             <div className="labo-grid">
               {[...REGISTRE.lecons.values()].map((x) => (
-                <button key={x.id} type="button" className="labo-card panel" onClick={() => setLecon(x.id)}>
+                <button key={x.id} type="button" className="labo-card panel lock-hover" onClick={() => setLecon(x.id)}>
                   <span className="mono accent">
                     {x.domaine.toUpperCase()} · {x.eopn.join(' · ')}
                   </span>
@@ -63,13 +63,13 @@ export function Labo() {
           <>
             <SectionHead title="Compétences" caption="Mode S’entraîner" right={[...formats].map(([f, n]) => `${f} ${n}`).join(' · ')} />
             <div className="labo-grid">
-              <button type="button" className="labo-card panel" onClick={() => setRun([...new Set([...REGISTRE.items.values()].map((i) => i.competence))])}>
+              <button type="button" className="labo-card panel lock-hover" onClick={() => setRun([...new Set([...REGISTRE.items.values()].map((i) => i.competence))])}>
                 <span className="mono accent">TOUT</span>
                 <span className="serif labo-t">Au plus faible</span>
                 <span className="mono muted">{REGISTRE.items.size} ITEMS</span>
               </button>
               {comps.map((c) => (
-                <button key={c.id} type="button" className="labo-card panel" onClick={() => setRun([c.id])} disabled={!count(c.id)}>
+                <button key={c.id} type="button" className="labo-card panel lock-hover" onClick={() => setRun([c.id])} disabled={!count(c.id)}>
                   <span className="mono accent">
                     {c.domaine.toUpperCase()} · {c.eopn.join(' · ')}
                   </span>

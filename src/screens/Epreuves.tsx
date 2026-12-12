@@ -192,7 +192,7 @@ function LeconCard({ l, onOpen, onTrain }: { l: TLecon; onOpen: () => void; onTr
       <span className="mono accent">
         NIVEAU {l.niveau} · {l.dureeMin} MIN · {l.etapes.length} ÉTAPES
       </span>
-      <button type="button" className="ep-lecon-open" onClick={onOpen}>
+      <button type="button" className="ep-lecon-open lock-hover" onClick={onOpen}>
         <span className="serif labo-t">{l.titre}</span>
       </button>
       <ul className="ep-obj">

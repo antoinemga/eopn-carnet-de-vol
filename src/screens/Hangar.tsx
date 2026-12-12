@@ -91,7 +91,7 @@ function Explorer({ onLecon }: { onLecon: (id: string) => void }) {
                 <button
                   key={x.id}
                   type="button"
-                  className={`hangar-tab${x.id === a.id ? ' on' : ''}`}
+                  className={`hangar-tab lock-hover${x.id === a.id ? ' on' : ''}`}
                   aria-pressed={x.id === a.id}
                   onClick={() => {
                     setId(x.id);
@@ -113,7 +113,7 @@ function Explorer({ onLecon }: { onLecon: (id: string) => void }) {
           <SectionHead title="Leçons du Hangar" caption="Pas à pas, avec questions" />
           <div className="labo-grid">
             {lecons.map((l) => (
-              <button key={l.id} type="button" className="labo-card panel" onClick={() => onLecon(l.id)}>
+              <button key={l.id} type="button" className="labo-card panel lock-hover" onClick={() => onLecon(l.id)}>
                 <span className="mono accent">
                   {l.eopn.join(' · ')} · {l.dureeMin} MIN
                 </span>

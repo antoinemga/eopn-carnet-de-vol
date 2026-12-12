@@ -123,3 +123,4 @@
   .levels { grid-template-columns: 1fr; gap: 16px; }
   .mods { grid-template-columns: 1fr; }
 }
+.mod.lock-hover::after { inset: 4px; }
