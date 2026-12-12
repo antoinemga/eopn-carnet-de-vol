@@ -46,7 +46,7 @@ export function LeconView({ lecon, onExit }: { lecon: TLecon; onExit: () => void
           {Math.min(k + 1, etapes.length)}/{etapes.length}
         </span>
       </div>
-      <div className={etapes.length > 6 ? 'stepper-dense' : ''}>
+      <div className={etapes.length > 9 ? 'stepper-dense stepper-tres-dense' : etapes.length > 6 ? 'stepper-dense' : ''}>
       <Stepper steps={libelles(etapes)} current={Math.min(k, etapes.length - 1)} done={maxK} onPick={(i) => setK(i)} />
       </div>
 
