@@ -602,7 +602,9 @@
    "designation": "EAT 319 Capitaine Jean Dartigues",
    "type": "formation",
    "base": "ba702",
-   "appareils": [],
+   "appareils": [
+    "emb-121-xingu"
+   ],
    "missions": [
     "École de formation des équipages de transport, sur Xingu, à Avord."
    ],
@@ -634,7 +636,9 @@
    "designation": "Patrouille de France",
    "type": "autre",
    "base": "ba701",
-   "appareils": [],
+   "appareils": [
+    "alphajet"
+   ],
    "missions": [
     "Patrouille acrobatique sur Alphajet, basée à Salon-de-Provence."
    ],
@@ -649,7 +653,9 @@
    "designation": "Équipe de voltige de l'armée de l'Air et de l'Espace",
    "type": "autre",
    "base": "ba701",
-   "appareils": [],
+   "appareils": [
+    "extra-330"
+   ],
    "missions": [
     "Voltige aérienne sur Extra 330, à Salon-de-Provence."
    ],
