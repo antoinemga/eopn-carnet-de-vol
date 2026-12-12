@@ -13,6 +13,8 @@ describe('attitude inverse', () => {
         const cles = new Set(it.choix.map((c) => `${c.st.bank}|${c.st.pitch}|${c.st.hdg}|${c.st.vs}`));
         expect(cles.size).toBe(4);
         for (const c of it.choix) if (!c.juste) expect(c.piege).toBeTruthy();
+        // spec du fil Épreuves : un leurre de valeur s'écarte d'au moins 15° de la bonne inclinaison
+        for (const c of it.choix) if (c.piege === 'attitude-inclinaison-valeur') expect(Math.abs(Math.abs(c.st.bank) - Math.abs(it.st.bank))).toBeGreaterThanOrEqual(15);
         expect(it.st.bank).not.toBe(0);
         if (e >= 2) expect(it.st.pitch).not.toBe(0);
       }
