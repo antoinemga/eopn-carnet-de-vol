@@ -134,14 +134,14 @@
    "media": [
     {
      "image": {
-      "fichier": "assets/appareils/mirage-2000d.webp",
-      "alt": "Mirage 2000D de la 3e escadre au décollage, vu de profil, nez à droite, détouré.",
-      "legende": "Mirage 2000D 133-XZ au décollage, Salon-de-Provence, mai 2013. Détourage et étalonnage pour l'appli.",
-      "auteur": "Laurent Errera",
+      "fichier": "assets/vues/mirage-2000d/profil.webp",
+      "alt": "Mirage 2000D vert et gris au roulage, vu exactement de profil, nez à droite : deux membres d'équipage sous la verrière, perche de ravitaillement, réservoir et charges sous le fuselage.",
+      "legende": "Mirage 2000D n° 683 (code 3-IV) au roulage, 20 mai 2016. Recadré.",
+      "auteur": "Alan Wilson",
       "licence": "CC BY-SA 2.0",
-      "url": "https://commons.wikimedia.org/wiki/File:Dassault_Mirage_2000D_Arm%C3%A9e_de_lAir_(FAF)_685_133-XZ_-_MSN_559_(9686851929).jpg",
-      "largeur": 1179,
-      "hauteur": 354
+      "url": "https://commons.wikimedia.org/wiki/File:Dassault_Mirage_2000D_%E2%80%98683_-_3-IV%E2%80%99_(31657111401).jpg",
+      "largeur": 2400,
+      "hauteur": 912
      }
     }
    ],
@@ -197,20 +197,20 @@
    "media": [
     {
      "image": {
-      "fichier": "assets/appareils/mirage-2000b.webp",
-      "alt": "Mirage 2000B biplace au roulage, vu de profil, nez à gauche, détouré.",
-      "legende": "Mirage 2000B 115-KS, juillet 2010. Détourage et étalonnage pour l'appli.",
-      "auteur": "Aldo Bidini",
-      "licence": "GFDL 1.2",
-      "url": "https://commons.wikimedia.org/wiki/File:Dassault_Mirage_2000B,_France_-_Air_Force_JP6906690.jpg",
-      "largeur": 949,
-      "hauteur": 296
+      "fichier": "assets/vues/mirage-2000b/nez.webp",
+      "alt": "Gros plan sur l'avant d'un Mirage 2000B au roulage, nez à droite : élève et instructeur sous la verrière, perche de ravitaillement, radôme pointu et demi-cône de la souris dans l'entrée d'air.",
+      "legende": "Mirage 2000B code 5-OK (escadron 2/5 Île-de-France) au roulage, Royal International Air Tattoo, 17 juillet 2006. Recadré.",
+      "auteur": "Adrian Pingstone",
+      "licence": "Domaine public",
+      "url": "https://commons.wikimedia.org/wiki/File:Mirage.2000b.5-ok.nose.arp.jpg",
+      "largeur": 1920,
+      "hauteur": 1065
      },
      "recadrage": {
-      "x": 0.28,
-      "y": 0.25,
+      "x": 0.1,
+      "y": 0.24,
       "l": 0.2,
-      "h": 0.35
+      "h": 0.34
      }
     }
    ],
@@ -264,14 +264,14 @@
    "media": [
     {
      "image": {
-      "fichier": "assets/appareils/mirage-2000d.webp",
-      "alt": "Mirage 2000D de la 3e escadre au décollage, vu de profil, nez à droite, détouré.",
-      "legende": "Mirage 2000D 133-XZ au décollage, Salon-de-Provence, mai 2013. Détourage et étalonnage pour l'appli.",
-      "auteur": "Laurent Errera",
+      "fichier": "assets/vues/mirage-2000d/profil.webp",
+      "alt": "Mirage 2000D vert et gris au roulage, vu exactement de profil, nez à droite : deux membres d'équipage sous la verrière, perche de ravitaillement, réservoir et charges sous le fuselage.",
+      "legende": "Mirage 2000D n° 683 (code 3-IV) au roulage, 20 mai 2016. Recadré.",
+      "auteur": "Alan Wilson",
       "licence": "CC BY-SA 2.0",
-      "url": "https://commons.wikimedia.org/wiki/File:Dassault_Mirage_2000D_Arm%C3%A9e_de_lAir_(FAF)_685_133-XZ_-_MSN_559_(9686851929).jpg",
-      "largeur": 1179,
-      "hauteur": 354
+      "url": "https://commons.wikimedia.org/wiki/File:Dassault_Mirage_2000D_%E2%80%98683_-_3-IV%E2%80%99_(31657111401).jpg",
+      "largeur": 2400,
+      "hauteur": 912
      },
      "appareil": "mirage-2000d"
     }
@@ -294,8 +294,8 @@
    "tempsCible": 8,
    "enonce": "Touche l'entrée d'air, là où se trouve la souris fixe du 2000D.",
    "cible": {
-    "x": 0.645,
-    "y": 0.38,
+    "x": 0.705,
+    "y": 0.63,
     "rayon": 0.06
    },
    "repere": "souris",
@@ -313,14 +313,14 @@
    "media": [
     {
      "image": {
-      "fichier": "assets/appareils/mirage-2000b.webp",
-      "alt": "Mirage 2000B biplace au roulage, vu de profil, nez à gauche, détouré.",
-      "legende": "Mirage 2000B 115-KS, juillet 2010. Détourage et étalonnage pour l'appli.",
-      "auteur": "Aldo Bidini",
-      "licence": "GFDL 1.2",
-      "url": "https://commons.wikimedia.org/wiki/File:Dassault_Mirage_2000B,_France_-_Air_Force_JP6906690.jpg",
-      "largeur": 949,
-      "hauteur": 296
+      "fichier": "assets/vues/mirage-2000b/profil.webp",
+      "alt": "Mirage 2000B biplace gris-bleu au parking, vu de profil, nez à gauche : perche, double verrière, demi-cône dans l'entrée d'air, réservoir ventral.",
+      "legende": "Mirage 2000B n° 529 (code 12-KJ) à Volkel (Pays-Bas), juin 2007. Recadré.",
+      "auteur": "Gerard van der Schaaf",
+      "licence": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:KLu_Open_Dagen_2007_529_12-KJ_(51684971508).jpg",
+      "largeur": 1824,
+      "hauteur": 664
      },
      "appareil": "mirage-2000b"
     }
@@ -341,8 +341,8 @@
    "tempsCible": 8,
    "enonce": "Touche la souris.",
    "cible": {
-    "x": 0.355,
-    "y": 0.39,
+    "x": 0.39,
+    "y": 0.56,
     "rayon": 0.06
    },
    "repere": "souris",
@@ -495,14 +495,14 @@
    "media": [
     {
      "image": {
-      "fichier": "assets/appareils/mirage-2000d.webp",
-      "alt": "Mirage 2000D de la 3e escadre au décollage, vu de profil, nez à droite, détouré.",
-      "legende": "Mirage 2000D 133-XZ au décollage, Salon-de-Provence, mai 2013. Détourage et étalonnage pour l'appli.",
-      "auteur": "Laurent Errera",
+      "fichier": "assets/vues/mirage-2000d/profil.webp",
+      "alt": "Mirage 2000D vert et gris au roulage, vu exactement de profil, nez à droite : deux membres d'équipage sous la verrière, perche de ravitaillement, réservoir et charges sous le fuselage.",
+      "legende": "Mirage 2000D n° 683 (code 3-IV) au roulage, 20 mai 2016. Recadré.",
+      "auteur": "Alan Wilson",
       "licence": "CC BY-SA 2.0",
-      "url": "https://commons.wikimedia.org/wiki/File:Dassault_Mirage_2000D_Arm%C3%A9e_de_lAir_(FAF)_685_133-XZ_-_MSN_559_(9686851929).jpg",
-      "largeur": 1179,
-      "hauteur": 354
+      "url": "https://commons.wikimedia.org/wiki/File:Dassault_Mirage_2000D_%E2%80%98683_-_3-IV%E2%80%99_(31657111401).jpg",
+      "largeur": 2400,
+      "hauteur": 912
      },
      "appareil": "mirage-2000d"
     }
@@ -521,8 +521,8 @@
    "tempsCible": 8,
    "enonce": "Touche la tuyère de l'unique réacteur.",
    "cible": {
-    "x": 0.05,
-    "y": 0.75,
+    "x": 0.07,
+    "y": 0.6,
     "rayon": 0.06
    },
    "repere": "tuyere",
@@ -788,27 +788,27 @@
    "media": [
     {
      "image": {
-      "fichier": "assets/appareils/mirage-2000d.webp",
-      "alt": "Mirage 2000D de la 3e escadre au décollage, vu de profil, nez à droite, détouré.",
-      "legende": "Mirage 2000D 133-XZ au décollage, Salon-de-Provence, mai 2013. Détourage et étalonnage pour l'appli.",
-      "auteur": "Laurent Errera",
+      "fichier": "assets/vues/mirage-2000d/profil.webp",
+      "alt": "Mirage 2000D vert et gris au roulage, vu exactement de profil, nez à droite : deux membres d'équipage sous la verrière, perche de ravitaillement, réservoir et charges sous le fuselage.",
+      "legende": "Mirage 2000D n° 683 (code 3-IV) au roulage, 20 mai 2016. Recadré.",
+      "auteur": "Alan Wilson",
       "licence": "CC BY-SA 2.0",
-      "url": "https://commons.wikimedia.org/wiki/File:Dassault_Mirage_2000D_Arm%C3%A9e_de_lAir_(FAF)_685_133-XZ_-_MSN_559_(9686851929).jpg",
-      "largeur": 1179,
-      "hauteur": 354
+      "url": "https://commons.wikimedia.org/wiki/File:Dassault_Mirage_2000D_%E2%80%98683_-_3-IV%E2%80%99_(31657111401).jpg",
+      "largeur": 2400,
+      "hauteur": 912
      },
      "appareil": "mirage-2000d"
     },
     {
      "image": {
-      "fichier": "assets/appareils/mirage-2000-5f.webp",
-      "alt": "Mirage 2000-5F en virage, postcombustion allumée, vu de dessous, nez à droite, détouré.",
-      "legende": "Mirage 2000-5F 2-FM en virage, postcombustion allumée, mars 2004. Détourage et étalonnage pour l'appli.",
-      "auteur": "Konstantin von Wedelstaedt",
-      "licence": "GFDL 1.2",
-      "url": "https://commons.wikimedia.org/wiki/File:Dassault_Mirage_2000-5F,_France_-_Air_Force_AN0536300.jpg",
-      "largeur": 792,
-      "hauteur": 309
+      "fichier": "assets/vues/mirage-2000-5f/profil.webp",
+      "alt": "Mirage 2000-5F gris au parking, vu exactement de profil, nez à gauche : perche de ravitaillement, verrière, entrée d'air protégée par une housse rouge, grand réservoir sous le fuselage, cigogne sur la dérive.",
+      "legende": "Mirage 2000-5F n° 77 (code 2-AX) au parking, 25 mai 2019. Recadré.",
+      "auteur": "Alan Wilson",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Dassault_Mirage_2000-5F_%E2%80%9877_2-AX%E2%80%99_(49518655467).jpg",
+      "largeur": 2400,
+      "hauteur": 960
      },
      "appareil": "mirage-2000-5f"
     }

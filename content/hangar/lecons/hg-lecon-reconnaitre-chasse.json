@@ -95,21 +95,21 @@
   {
    "type": "image",
    "image": {
-    "fichier": "assets/appareils/mirage-2000d.webp",
-    "alt": "Mirage 2000D de la 3e escadre au décollage, vu de profil, nez à droite, détouré.",
-    "legende": "Mirage 2000D 133-XZ au décollage, Salon-de-Provence, mai 2013. Détourage et étalonnage pour l'appli.",
-    "auteur": "Laurent Errera",
+    "fichier": "assets/vues/mirage-2000d/profil.webp",
+    "alt": "Mirage 2000D vert et gris au roulage, vu exactement de profil, nez à droite : deux membres d'équipage sous la verrière, perche de ravitaillement, réservoir et charges sous le fuselage.",
+    "legende": "Mirage 2000D n° 683 (code 3-IV) au roulage, 20 mai 2016. Recadré.",
+    "auteur": "Alan Wilson",
     "licence": "CC BY-SA 2.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Dassault_Mirage_2000D_Arm%C3%A9e_de_lAir_(FAF)_685_133-XZ_-_MSN_559_(9686851929).jpg",
-    "largeur": 1179,
-    "hauteur": 354
+    "url": "https://commons.wikimedia.org/wiki/File:Dassault_Mirage_2000D_%E2%80%98683_-_3-IV%E2%80%99_(31657111401).jpg",
+    "largeur": 2400,
+    "hauteur": 912
    },
    "reperes": [
     {
      "id": "aile",
      "nom": "Aile delta",
      "x": 0.4,
-     "y": 0.52,
+     "y": 0.7,
      "court": "Delta pur, sans canard.",
      "explication": "Toute la famille Mirage 2000 a une [[aile-delta|aile delta]] sans plan canard : c'est ce qui la distingue du Rafale au premier coup d'œil.",
      "termes": [
@@ -117,13 +117,20 @@
      ],
      "sources": [
       "hg-aviatechno-m2000"
-     ]
+     ],
+     "cadre": {
+      "x": 0.16,
+      "y": 0.6,
+      "l": 0.54,
+      "h": 0.16
+     },
+     "famille": "voilure"
     },
     {
      "id": "tuyere",
      "nom": "Tuyère du M53-P2",
-     "x": 0.05,
-     "y": 0.75,
+     "x": 0.07,
+     "y": 0.6,
      "court": "Un seul réacteur, 9,7 t avec PC.",
      "explication": "Un seul réacteur M53-P2, 9,7 t de poussée avec [[postcombustion]].",
      "termes": [
@@ -131,13 +138,21 @@
      ],
      "sources": [
       "hg-aae-mirage-2000d"
-     ]
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.03,
+      "y": 0.46,
+      "l": 0.14,
+      "h": 0.26
+     },
+     "famille": "motorisation"
     },
     {
      "id": "verriere",
      "nom": "Verrière biplace",
-     "x": 0.66,
-     "y": 0.12,
+     "x": 0.69,
+     "y": 0.46,
      "court": "Pilote devant, NOSA derrière.",
      "explication": "Deux places en tandem : le [[nosa|navigateur officier systèmes d'armes]] gère nacelle, navigation et armement.",
      "termes": [
@@ -145,7 +160,15 @@
      ],
      "sources": [
       "hg-aae-mirage-2000d"
-     ]
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.56,
+      "y": 0.36,
+      "l": 0.26,
+      "h": 0.22
+     },
+     "famille": "cabine"
     }
    ],
    "sources": [
