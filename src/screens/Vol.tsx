@@ -2,7 +2,17 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Choices } from '../components/Choices';
 import { NumberEntry } from '../components/NumberEntry';
 import { useCarnet } from '../engine/carnet';
-import { CARTE_MISSION, INST_ALL, Picker, planMission, type Duree, type LegPlan } from '../engine/mission';
+import { APTITUDES, CARTE_MISSION, INST_ALL, Picker, planMission, type AptitudeSkill, type Duree, type LegPlan } from '../engine/mission';
+import { makeMatItem } from '../gen/matrices';
+import { makePatItem } from '../gen/patrons';
+import { makeRotItem } from '../gen/rotation';
+import { makeAttItem } from '../gen/attitude';
+import { makeSoItem } from '../gen/salleops';
+import { MatricesQuestion } from './Matrices';
+import { PatronsQuestion } from './Patrons';
+import { RotationQuestion } from './Rotation';
+import { AttitudeQuestion } from './Attitude';
+import { SalleOpsQuestion } from './SalleOps';
 import { MENTAL, PROBLEMS, SKILLS, isCorrect, makeMathItem, type MathItem, type MathSkill } from '../gen/maths';
 import { INST_SKILLS, makeInstItem, type InstItem, type InstSkill } from '../gen/instruments';
 import { Panel } from '../instruments/Panel';
@@ -104,6 +114,7 @@ export function Vol() {
 
         {phase === 'run' && leg?.kind === 'calcul' && <CalcSprint key={legIdx} leg={leg} onDone={finishLeg} />}
         {phase === 'run' && leg?.kind === 'cadrans' && <Cadrans key={legIdx} leg={leg} onDone={finishLeg} />}
+        {phase === 'run' && leg?.kind === 'aptitude' && <AptitudeLeg key={legIdx} leg={leg} onDone={finishLeg} />}
         {phase === 'run' && leg?.kind === 'carte' && <CarteLeg key={legIdx} leg={leg} onDone={finishLeg} />}
         {phase === 'run' && leg?.kind === 'problemes' && <Problemes key={legIdx} leg={leg} onDone={finishLeg} />}
 
@@ -489,4 +500,81 @@ export function CarteLeg({ leg, onDone, skills = CARTE_MISSION }: { leg: LegPlan
       nextLabel={count + 1 >= leg.budget ? 'Terminer l’étape' : 'Suivant'}
     />
   );
+}
+
+// ---------- Étape « aptitudes » : un générateur à questions courtes, choisi pour la journée ----------
+
+type AptCur =
+  | { k: 'matrices'; it: ReturnType<typeof makeMatItem> }
+  | { k: 'patrons-cube'; it: ReturnType<typeof makePatItem> }
+  | { k: 'rotation-mentale'; it: ReturnType<typeof makeRotItem> }
+  | { k: 'attitude-inverse'; it: ReturnType<typeof makeAttItem> }
+  | { k: 'structuration'; it: ReturnType<typeof makeSoItem> };
+
+function tirerApt(k: AptitudeSkill, e: number, seed: number): AptCur {
+  switch (k) {
+    case 'matrices':
+      return { k, it: makeMatItem(e, seed) };
+    case 'patrons-cube':
+      return { k, it: makePatItem(e, seed) };
+    case 'rotation-mentale':
+      return { k, it: makeRotItem(e, seed) };
+    case 'attitude-inverse':
+      return { k, it: makeAttItem(e, seed) };
+    case 'structuration':
+      return { k, it: makeSoItem(e, seed) };
+  }
+}
+
+export function AptitudeLeg({ leg, onDone }: { leg: LegPlan; onDone: () => void }) {
+  const { etats, record } = useCarnet();
+  const k = leg.skill!;
+  const A = APTITUDES[k];
+  const picker = useMemo(() => new Picker<AptitudeSkill>(etats.banque, [k], leg.reviews), [leg.reviews, k]);
+  const tirer = () => {
+    const p = picker.next();
+    return { cur: tirerApt(k, p.echelon, p.seed), review: p.review };
+  };
+  const [item, setItem] = useState(tirer);
+  const [count, setCount] = useState(0);
+
+  const onAnswer = (ok: boolean, reponse: string, ms: number, piege?: string) => {
+    const it = item.cur.it;
+    record({
+      module: 'banque',
+      skill: k,
+      itemKey: it.key,
+      eopn: [...A.eopn],
+      format: item.cur.k === 'structuration' && item.cur.it.tache !== 'prioritaire' ? 'ordre' : 'qcm',
+      echelon: it.echelon,
+      seed: it.seed,
+      reponse,
+      resultat: ok ? 'juste' : 'faux',
+      tempsMs: ms,
+      revision: item.review,
+      ...(piege ? { piege } : {}),
+    });
+    picker.update(k, ok, item.review);
+  };
+  const next = () => {
+    const n = count + 1;
+    setCount(n);
+    if (n >= leg.budget) onDone();
+    else setItem(tirer());
+  };
+  const head = `${A.name.toUpperCase()} · ÉCHELON ${item.cur.it.echelon} · ${Math.min(count + 1, leg.budget)}/${leg.budget}${item.review ? ' · REVANCHE' : ''}`;
+  const kk = item.cur.it.key + count;
+  const p = { head, onAnswer, onNext: next, nextLabel: count + 1 >= leg.budget ? 'Terminer l’étape' : 'Suivant' };
+  switch (item.cur.k) {
+    case 'matrices':
+      return <MatricesQuestion key={kk} {...p} it={item.cur.it} />;
+    case 'patrons-cube':
+      return <PatronsQuestion key={kk} {...p} it={item.cur.it} />;
+    case 'rotation-mentale':
+      return <RotationQuestion key={kk} {...p} it={item.cur.it} />;
+    case 'attitude-inverse':
+      return <AttitudeQuestion key={kk} {...p} it={item.cur.it} />;
+    case 'structuration':
+      return <SalleOpsQuestion key={kk} {...p} it={item.cur.it} />;
+  }
 }

@@ -139,7 +139,7 @@ export function Debrief() {
       { id: 'cadrans', name: 'Lecture rapide', eopn: 'EOPN-010 · 011', ts: cadrans },
       { id: 'carte', name: 'Navigation', eopn: 'EOPN-012 · 019', ts: carte },
       { id: 'problemes', name: 'Problèmes de vol', eopn: 'EOPN-012', ts: probs },
-      { id: 'banque', name: 'Leçons et banques', eopn: [...new Set(banque.flatMap((t) => t.eopn))].map((e) => e.slice(5)).join(' · ') || 'EOPN', ts: banque },
+      { id: 'banque', name: banque.every((t) => /^[a-z]+:/.test(t.itemKey) && !REGISTRE.items.has(t.itemKey)) ? 'Aptitudes' : 'Leçons, banques et aptitudes', eopn: [...new Set(banque.flatMap((t) => t.eopn))].map((e) => e.slice(5)).join(' · ') || 'EOPN', ts: banque },
     ].filter((b) => b.ts.length);
   }, [seance]);
 
