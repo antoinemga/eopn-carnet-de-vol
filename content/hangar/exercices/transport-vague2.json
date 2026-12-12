@@ -10,14 +10,14 @@
    "media": [
     {
      "image": {
-      "fichier": "assets/appareils/a400m-atlas.webp",
-      "alt": "A400M Atlas de l'armée de l'Air au roulage, vu de profil, nez à gauche, détouré.",
-      "legende": "A400M Atlas F-RBAF à Prestwick, mai 2017. Détourage pour l'appli.",
+      "fichier": "assets/vues/a400m-atlas/silhouette.png",
+      "alt": "Silhouette du A400M Atlas, de profil.",
+      "legende": "Silhouette tirée de la photo de profil.",
       "auteur": "Jonathan Payne",
       "licence": "CC BY-SA 2.0",
       "url": "https://commons.wikimedia.org/wiki/File:F-RBAF_ATLAS_French_Air_Force_(34314279852).jpg",
-      "largeur": 1230,
-      "hauteur": 378
+      "largeur": 1600,
+      "hauteur": 491
      },
      "silhouette": true
     }
@@ -75,26 +75,26 @@
    "media": [
     {
      "image": {
-      "fichier": "assets/appareils/c-130j-30.webp",
-      "alt": "C-130J-30 de l'armée de l'Air exposé au sol, vu de trois quarts avant, nez à droite, détouré.",
-      "legende": "C-130J-30 n° 5836 (code 61-PO) au salon ILA de Berlin, avril 2018. Détourage pour l'appli.",
+      "fichier": "assets/vues/c-130j-30/profil.webp",
+      "alt": "C-130J-30 gris au parking, vu de côté, nez à droite : fuselage long, deux hélices à six pales à gauche, radôme noir et cockpit, train avant.",
+      "legende": "C-130J-30 n° 5836 (code 61-PO) au salon ILA de Berlin-Schönefeld, 28 avril 2018. La photo est coupée à gauche : l'aile et les deux moteurs de droite ne sont pas dans le cadre.",
       "auteur": "André Gerwing",
       "licence": "CC BY-SA 4.0",
       "url": "https://commons.wikimedia.org/wiki/File:Lockheed_C-130J-30_(cn_382-5836,_61-PO)_2018-04-28_Andre_Gerwing_Collection_ID_010313.jpg",
-      "largeur": 1240,
-      "hauteur": 492
+      "largeur": 1920,
+      "hauteur": 1280
      }
     },
     {
      "image": {
-      "fichier": "assets/appareils/c-130h.webp",
-      "alt": "C-130H-30 Hercules de l'armée de l'Air au roulage, vu de profil, nez à gauche, détouré.",
-      "legende": "C-130H-30 (n° 5142, code 61-PE) à Joukovski, août 2009. Détourage pour l'appli.",
-      "auteur": "Aktug Ates",
-      "licence": "GFDL 1.2",
-      "url": "https://commons.wikimedia.org/wiki/File:Lockheed_C-130H-30_Hercules,_France_-_Air_Force_JP6652900.jpg",
-      "largeur": 1207,
-      "hauteur": 408
+      "fichier": "assets/vues/c-130h/profil.png",
+      "alt": "Plan technique en trait d'un C-130H Hercules vu de profil, nez à droite : radôme, cockpit, aile haute, carénage de train sur le flanc, rampe arrière relevée, grande dérive.",
+      "legende": "Plan « Lockheed C-130H Hercules Line Drawing » : vue de profil extraite et recadrée. Dessin schématique : les proportions entre vues diffèrent d'environ 2 %.",
+      "auteur": "Jetijones",
+      "licence": "CC BY 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Lockheed_C-130H_Hercules_Line_Drawing.svg",
+      "largeur": 1961,
+      "hauteur": 780
      }
     }
    ],
@@ -195,14 +195,14 @@
    "media": [
     {
      "image": {
-      "fichier": "assets/appareils/a400m-atlas.webp",
-      "alt": "A400M Atlas de l'armée de l'Air au roulage, vu de profil, nez à gauche, détouré.",
-      "legende": "A400M Atlas F-RBAF à Prestwick, mai 2017. Détourage pour l'appli.",
+      "fichier": "assets/vues/a400m-atlas/profil.webp",
+      "alt": "A400M Atlas gris de l'armée de l'Air au roulage, vu de profil, nez à gauche : aile haute, quatre turbopropulseurs, dérive en T portant le drapeau tricolore.",
+      "legende": "A400M Atlas F-RBAF au roulage à Prestwick (Écosse), 5 mai 2017. Recadré.",
       "auteur": "Jonathan Payne",
       "licence": "CC BY-SA 2.0",
       "url": "https://commons.wikimedia.org/wiki/File:F-RBAF_ATLAS_French_Air_Force_(34314279852).jpg",
-      "largeur": 1230,
-      "hauteur": 378
+      "largeur": 1843,
+      "hauteur": 678
      },
      "appareil": "a400m-atlas"
     }
@@ -222,8 +222,8 @@
    "tempsCible": 8,
    "enonce": "Touche la perche qui permet à l'A400M d'être ravitaillé en vol.",
    "cible": {
-    "x": 0.05,
-    "y": 0.56,
+    "x": 0.055,
+    "y": 0.565,
     "rayon": 0.06
    },
    "repere": "perche",
@@ -241,14 +241,14 @@
    "media": [
     {
      "image": {
-      "fichier": "assets/appareils/a400m-atlas.webp",
-      "alt": "A400M Atlas de l'armée de l'Air au roulage, vu de profil, nez à gauche, détouré.",
-      "legende": "A400M Atlas F-RBAF à Prestwick, mai 2017. Détourage pour l'appli.",
+      "fichier": "assets/vues/a400m-atlas/profil.webp",
+      "alt": "A400M Atlas gris de l'armée de l'Air au roulage, vu de profil, nez à gauche : aile haute, quatre turbopropulseurs, dérive en T portant le drapeau tricolore.",
+      "legende": "A400M Atlas F-RBAF au roulage à Prestwick (Écosse), 5 mai 2017. Recadré.",
       "auteur": "Jonathan Payne",
       "licence": "CC BY-SA 2.0",
       "url": "https://commons.wikimedia.org/wiki/File:F-RBAF_ATLAS_French_Air_Force_(34314279852).jpg",
-      "largeur": 1230,
-      "hauteur": 378
+      "largeur": 1843,
+      "hauteur": 678
      },
      "appareil": "a400m-atlas"
     }
@@ -267,8 +267,8 @@
    "tempsCible": 8,
    "enonce": "Touche l'empennage en T.",
    "cible": {
-    "x": 0.84,
-    "y": 0.06,
+    "x": 0.8,
+    "y": 0.19,
     "rayon": 0.06
    },
    "repere": "empennage",
@@ -286,14 +286,14 @@
    "media": [
     {
      "image": {
-      "fichier": "assets/appareils/a330-mrtt-phenix.webp",
-      "alt": "A330 MRTT Phénix de l'armée de l'Air au roulage, vu de profil, nez à gauche, détouré.",
-      "legende": "A330 MRTT Phénix F-UJCO (numéro 049), juin 2024. Détourage pour l'appli.",
-      "auteur": "Anna Zvereva",
+      "fichier": "assets/vues/a330-mrtt-phenix/dessous.webp",
+      "alt": "A330 MRTT vu de face et de dessous en vol, ailes en flèche : deux gros réacteurs, une nacelle sous chaque aile, trait jaune sous le fuselage.",
+      "legende": "A330 MRTT Phénix (MSN 1735) en vol, défilé du 14 juillet 2018 à Paris.",
+      "auteur": "Eric Salard",
       "licence": "CC BY-SA 2.0",
-      "url": "https://commons.wikimedia.org/wiki/File:French_Air_Force,_F-UJCO,_Airbus_A330-243MRTT_(53777156972).jpg",
-      "largeur": 1237,
-      "hauteur": 358
+      "url": "https://commons.wikimedia.org/wiki/File:A330_MRTT_FRENCH_AIR_FORCE_14_JUILLET_2018_(41593907690).jpg",
+      "largeur": 2400,
+      "hauteur": 1355
      },
      "appareil": "a330-mrtt-phenix"
     }
@@ -314,7 +314,7 @@
    "tempsCible": 8,
    "enonce": "Touche la nacelle qui sert à ravitailler un chasseur.",
    "cible": {
-    "x": 0.53,
+    "x": 0.21,
     "y": 0.67,
     "rayon": 0.06
    },
@@ -333,59 +333,14 @@
    "media": [
     {
      "image": {
-      "fichier": "assets/appareils/a330-mrtt-phenix.webp",
-      "alt": "A330 MRTT Phénix de l'armée de l'Air au roulage, vu de profil, nez à gauche, détouré.",
-      "legende": "A330 MRTT Phénix F-UJCO (numéro 049), juin 2024. Détourage pour l'appli.",
-      "auteur": "Anna Zvereva",
-      "licence": "CC BY-SA 2.0",
-      "url": "https://commons.wikimedia.org/wiki/File:French_Air_Force,_F-UJCO,_Airbus_A330-243MRTT_(53777156972).jpg",
-      "largeur": 1237,
-      "hauteur": 358
-     },
-     "appareil": "a330-mrtt-phenix"
-    }
-   ],
-   "pieges": [],
-   "sources": [
-    "hg-airbus-mrtt-2025"
-   ],
-   "termes": [
-    "perche-rigide"
-   ],
-   "id": "hg-rep-a330-mrtt-phenix-perche",
-   "format": "reperer",
-   "competence": "hangar-reperes",
-   "niveau": 4,
-   "tempsCible": 8,
-   "enonce": "Touche l’endroit où est repliée la perche rigide.",
-   "cible": {
-    "x": 0.9,
-    "y": 0.6,
-    "rayon": 0.06
-   },
-   "repere": "perche",
-   "explication": "La [[perche-rigide|perche rigide]] de l'A330 MRTT, pilotée depuis le cockpit : 4 500 L/min selon Airbus.",
-   "verifie": {
-    "date": "2026-12-11",
-    "statut": "constructeur"
-   }
-  },
-  {
-   "eopn": [
-    "EOPN-020",
-    "EOPN-017"
-   ],
-   "media": [
-    {
-     "image": {
-      "fichier": "assets/appareils/cn-235.webp",
-      "alt": "CN-235-200 de l'armée de l'Air en approche, train sorti, vu de profil, nez à gauche, détouré.",
-      "legende": "CN-235-200 n° 158 (code 62-IR) à Fairford, juillet 2009. Détourage pour l'appli.",
-      "auteur": "Aldo Bidini",
-      "licence": "GFDL 1.2",
-      "url": "https://commons.wikimedia.org/wiki/File:CASA_CN-235-200,_France_-_Air_Force_JP6627718.jpg",
-      "largeur": 1255,
-      "hauteur": 463
+      "fichier": "assets/vues/cn-235/profil.webp",
+      "alt": "CN-235 gris de l'armée de l'Air en approche, vu de profil, nez à droite, train sorti : aile haute, nacelle du turbopropulseur, empennage à dérive haute et plan horizontal bas.",
+      "legende": "CASA CN-235-300M n° 200 (code 64-HH) en approche à Berlin-Schönefeld, 3 octobre 2026. Recadré.",
+      "auteur": "André Gerwing",
+      "licence": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:CASA_CN-235-300M_(c-n_200,_64-HH)_2026-10-03_Andre_Gerwing_Collection_ID_031238.jpg",
+      "largeur": 2400,
+      "hauteur": 1078
      },
      "appareil": "cn-235"
     }
@@ -404,8 +359,8 @@
    "tempsCible": 8,
    "enonce": "Touche la porte latérale par laquelle sautent les parachutistes.",
    "cible": {
-    "x": 0.55,
-    "y": 0.69,
+    "x": 0.445,
+    "y": 0.6,
     "rayon": 0.06
    },
    "repere": "porte-para",
@@ -423,14 +378,14 @@
    "media": [
     {
      "image": {
-      "fichier": "assets/appareils/c-130h.webp",
-      "alt": "C-130H-30 Hercules de l'armée de l'Air au roulage, vu de profil, nez à gauche, détouré.",
-      "legende": "C-130H-30 (n° 5142, code 61-PE) à Joukovski, août 2009. Détourage pour l'appli.",
+      "fichier": "assets/vues/c-130h/photo.webp",
+      "alt": "C-130H-30 gris vert au roulage, vu exactement de profil, nez à gauche, hélices à quatre pales, code 61-PE sur le fuselage allongé, carénage de train sous le fuselage.",
+      "legende": "C-130H-30 n° 5142 (code 61-PE) au roulage à Joukovski (Russie), 23 août 2009. Recadré. « -30 » : fuselage allongé de 4,57 m par rapport au C-130H standard.",
       "auteur": "Aktug Ates",
       "licence": "GFDL 1.2",
       "url": "https://commons.wikimedia.org/wiki/File:Lockheed_C-130H-30_Hercules,_France_-_Air_Force_JP6652900.jpg",
-      "largeur": 1207,
-      "hauteur": 408
+      "largeur": 2400,
+      "hauteur": 933
      },
      "appareil": "c-130h"
     }
@@ -447,8 +402,8 @@
    "tempsCible": 8,
    "enonce": "Touche la partie du fuselage qui distingue un C-130H-30 d'un C-130H.",
    "cible": {
-    "x": 0.22,
-    "y": 0.79,
+    "x": 0.2,
+    "y": 0.72,
     "rayon": 0.06
    },
    "repere": "fuselage",
@@ -466,14 +421,14 @@
    "media": [
     {
      "image": {
-      "fichier": "assets/appareils/kc-130j.webp",
-      "alt": "Sous l'aile d'un KC-130J français, le tuyau de ravitaillement est déroulé sur le tarmac pendant une intervention de maintenance.",
-      "legende": "KC-130J de l'armée de l'Air et de l'Espace : entretien de l'équipement de ravitaillement avec des aviateurs américains, Royaume-Uni, mars 2021.",
-      "auteur": "Staff Sgt. Brandon Nelson, US Air Force",
-      "licence": "Domaine public (armée américaine)",
-      "url": "https://commons.wikimedia.org/wiki/File:352d_Special_Operations_Wing_assist_in_repairing_air-to-air_refueling_equipment_on_an_Arm%C3%A9e_de_l'Air_et_de_l%E2%80%99Espace_(French_Air_and_Space_Force)_KC-130J_(6555589).jpg",
-      "largeur": 1280,
-      "hauteur": 852
+      "fichier": "assets/vues/kc-130j/dessus.png",
+      "alt": "Plan technique en trait d'un KC-130J vu de dessus, nez en bas : aile à quatre moteurs, petits carénages aux extrémités de l'aile, empennage horizontal bas.",
+      "legende": "Plan « Lockheed Martin KC-130J Hercules 3-view line drawing » : vue de dessus extraite, nez en bas (le plan est dessiné ainsi).",
+      "auteur": "Jetijones",
+      "licence": "CC BY 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Lockheed_Martin_KC-130J_Hercules_3-view_line_drawing.svg",
+      "largeur": 2487,
+      "hauteur": 1717
      },
      "appareil": "kc-130j"
     }
@@ -494,8 +449,8 @@
    "tempsCible": 8,
    "enonce": "Touche la nacelle de ravitaillement du KC-130J.",
    "cible": {
-    "x": 0.66,
-    "y": 0.29,
+    "x": 0.123,
+    "y": 0.43,
     "rayon": 0.06
    },
    "repere": "nacelle",

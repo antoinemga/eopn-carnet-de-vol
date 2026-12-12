@@ -261,20 +261,27 @@
   {
    "id": "radome",
    "nom": "Nez (radôme)",
-   "x": 0.02,
-   "y": 0.81,
+   "x": 0.975,
+   "y": 0.8,
    "court": "Nez noir, transparent aux ondes.",
    "explication": "Le nez noir est un radôme : une coque transparente aux ondes radar.",
    "termes": [],
    "sources": [
     "hg-usaf-c130h"
-   ]
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.9,
+    "y": 0.68,
+    "l": 0.1,
+    "h": 0.22
+   }
   },
   {
    "id": "cockpit",
    "nom": "Poste de pilotage",
-   "x": 0.08,
-   "y": 0.68,
+   "x": 0.91,
+   "y": 0.66,
    "court": "Équipage nombreux.",
    "explication": "Dans l'US Air Force, le C-130H vole avec 2 pilotes, un navigateur et un mécanicien navigant, plus le chef de soute en soute.",
    "termes": [
@@ -282,13 +289,21 @@
    ],
    "sources": [
     "hg-usaf-c130h"
-   ]
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.84,
+    "y": 0.56,
+    "l": 0.12,
+    "h": 0.18
+   },
+   "famille": "cabine"
   },
   {
    "id": "moteurs",
    "nom": "Turbopropulseurs T56",
-   "x": 0.33,
-   "y": 0.65,
+   "x": 0.5,
+   "y": 0.66,
    "court": "4 × 4 591 shp.",
    "explication": "Quatre Allison T56-A-15 à hélices quadripales.",
    "termes": [
@@ -297,13 +312,21 @@
    ],
    "sources": [
     "hg-usaf-c130h"
-   ]
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.4,
+    "y": 0.55,
+    "l": 0.3,
+    "h": 0.2
+   },
+   "famille": "motorisation"
   },
   {
    "id": "aile",
    "nom": "Aile haute",
-   "x": 0.52,
-   "y": 0.6,
+   "x": 0.65,
+   "y": 0.62,
    "court": "Au-dessus du fuselage.",
    "explication": "Une [[aile-haute|aile haute]] qui porte les quatre moteurs.",
    "termes": [
@@ -311,25 +334,21 @@
    ],
    "sources": [
     "hg-usaf-c130h"
-   ]
-  },
-  {
-   "id": "fuselage",
-   "nom": "Fuselage allongé (H-30)",
-   "x": 0.22,
-   "y": 0.79,
-   "court": "+4,57 m par rapport au C-130H.",
-   "explication": "Cet avion est un C-130H-30 : son fuselage est allongé de 4,57 m, pour plus de volume de soute (source secondaire).",
-   "termes": [],
-   "sources": [
-    "hg-wiki-c130-fr"
-   ]
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.45,
+    "y": 0.55,
+    "l": 0.3,
+    "h": 0.14
+   },
+   "famille": "voilure"
   },
   {
    "id": "train",
    "nom": "Train dans des carénages",
-   "x": 0.45,
-   "y": 0.92,
+   "x": 0.57,
+   "y": 0.95,
    "court": "Sur les flancs du fuselage.",
    "explication": "Le train principal se rétracte dans des carénages sur les flancs du fuselage (visible sur la photo).",
    "termes": [
@@ -337,13 +356,20 @@
    ],
    "sources": [
     "hg-usaf-c130h"
-   ]
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.5,
+    "y": 0.82,
+    "l": 0.14,
+    "h": 0.18
+   }
   },
   {
    "id": "rampe",
    "nom": "Rampe arrière",
-   "x": 0.8,
-   "y": 0.72,
+   "x": 0.2,
+   "y": 0.76,
    "court": "Chargement et largages.",
    "explication": "La [[rampe-cargo|rampe]] s'abaisse pour charger et s'ouvre en vol pour larguer.",
    "termes": [
@@ -352,31 +378,44 @@
    ],
    "sources": [
     "hg-usaf-c130h"
-   ]
+   ],
+   "cadre": {
+    "x": 0.0,
+    "y": 0.55,
+    "l": 0.36,
+    "h": 0.4
+   }
   },
   {
    "id": "derive",
    "nom": "Dérive",
-   "x": 0.93,
+   "x": 0.08,
    "y": 0.3,
    "court": "Grande dérive unique.",
    "explication": "Grande dérive unique, empennage horizontal en bas (et non en T comme sur l'A400M).",
    "termes": [],
    "sources": [
     "hg-usaf-c130h"
-   ]
+   ],
+   "cadre": {
+    "x": 0.0,
+    "y": 0.0,
+    "l": 0.26,
+    "h": 0.56
+   },
+   "famille": "voilure"
   }
  ],
  "anecdotes": [],
  "photo": {
-  "fichier": "assets/appareils/c-130h.webp",
-  "alt": "C-130H-30 Hercules de l'armée de l'Air au roulage, vu de profil, nez à gauche, détouré.",
-  "legende": "C-130H-30 (n° 5142, code 61-PE) à Joukovski, août 2009. Détourage pour l'appli.",
-  "auteur": "Aktug Ates",
-  "licence": "GFDL 1.2",
-  "url": "https://commons.wikimedia.org/wiki/File:Lockheed_C-130H-30_Hercules,_France_-_Air_Force_JP6652900.jpg",
-  "largeur": 1207,
-  "hauteur": 408
+  "fichier": "assets/vues/c-130h/profil.png",
+  "alt": "Plan technique en trait d'un C-130H Hercules vu de profil, nez à droite : radôme, cockpit, aile haute, carénage de train sur le flanc, rampe arrière relevée, grande dérive.",
+  "legende": "Plan « Lockheed C-130H Hercules Line Drawing » : vue de profil extraite et recadrée. Dessin schématique : les proportions entre vues diffèrent d'environ 2 %.",
+  "auteur": "Jetijones",
+  "licence": "CC BY 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Lockheed_C-130H_Hercules_Line_Drawing.svg",
+  "largeur": 1961,
+  "hauteur": 780
  },
  "photos": [],
  "verifie": {
@@ -385,7 +424,401 @@
   "pointsOuverts": [
    "Aucune fiche officielle française du C-130H trouvée : les chiffres sont ceux de l'US Air Force pour le C-130H standard.",
    "Répartition H / H-30 de la flotte actuelle et date de retrait : non publiées dans les sources consultées.",
-   "Repères placés à la main : à contrôler visuellement."
+   "Plan libre schématique (Jetijones) : C-130H standard, alors que la photo montre un C-130H-30 à fuselage allongé. La photo est un appareil de 2009 (non français récent) : aucune photo libre plus récente d'un C-130H français trouvée."
   ]
- }
+ },
+ "vues": [
+  {
+   "id": "profil",
+   "type": "profil",
+   "titre": "Plan de profil",
+   "image": {
+    "fichier": "assets/vues/c-130h/profil.png",
+    "alt": "Plan technique en trait d'un C-130H Hercules vu de profil, nez à droite : radôme, cockpit, aile haute, carénage de train sur le flanc, rampe arrière relevée, grande dérive.",
+    "legende": "Plan « Lockheed C-130H Hercules Line Drawing » : vue de profil extraite et recadrée. Dessin schématique : les proportions entre vues diffèrent d'environ 2 %.",
+    "auteur": "Jetijones",
+    "licence": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Lockheed_C-130H_Hercules_Line_Drawing.svg",
+    "largeur": 1961,
+    "hauteur": 780
+   },
+   "detoure": true,
+   "reperes": [
+    {
+     "id": "radome",
+     "nom": "Nez (radôme)",
+     "x": 0.975,
+     "y": 0.8,
+     "court": "Nez noir, transparent aux ondes.",
+     "explication": "Le nez noir est un radôme : une coque transparente aux ondes radar.",
+     "termes": [],
+     "sources": [
+      "hg-usaf-c130h"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.9,
+      "y": 0.68,
+      "l": 0.1,
+      "h": 0.22
+     }
+    },
+    {
+     "id": "cockpit",
+     "nom": "Poste de pilotage",
+     "x": 0.91,
+     "y": 0.66,
+     "court": "Équipage nombreux.",
+     "explication": "Dans l'US Air Force, le C-130H vole avec 2 pilotes, un navigateur et un mécanicien navigant, plus le chef de soute en soute.",
+     "termes": [
+      "chef-de-soute"
+     ],
+     "sources": [
+      "hg-usaf-c130h"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.84,
+      "y": 0.56,
+      "l": 0.12,
+      "h": 0.18
+     },
+     "famille": "cabine"
+    },
+    {
+     "id": "moteurs",
+     "nom": "Turbopropulseurs T56",
+     "x": 0.5,
+     "y": 0.66,
+     "court": "4 × 4 591 shp.",
+     "explication": "Quatre Allison T56-A-15 à hélices quadripales.",
+     "termes": [
+      "turbopropulseur",
+      "puissance-shp"
+     ],
+     "sources": [
+      "hg-usaf-c130h"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.4,
+      "y": 0.55,
+      "l": 0.3,
+      "h": 0.2
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "aile",
+     "nom": "Aile haute",
+     "x": 0.65,
+     "y": 0.62,
+     "court": "Au-dessus du fuselage.",
+     "explication": "Une [[aile-haute|aile haute]] qui porte les quatre moteurs.",
+     "termes": [
+      "aile-haute"
+     ],
+     "sources": [
+      "hg-usaf-c130h"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.45,
+      "y": 0.55,
+      "l": 0.3,
+      "h": 0.14
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "train",
+     "nom": "Train dans des carénages",
+     "x": 0.57,
+     "y": 0.95,
+     "court": "Sur les flancs du fuselage.",
+     "explication": "Le train principal se rétracte dans des carénages sur les flancs du fuselage (visible sur la photo).",
+     "termes": [
+      "piste-sommaire"
+     ],
+     "sources": [
+      "hg-usaf-c130h"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.5,
+      "y": 0.82,
+      "l": 0.14,
+      "h": 0.18
+     }
+    },
+    {
+     "id": "rampe",
+     "nom": "Rampe arrière",
+     "x": 0.2,
+     "y": 0.76,
+     "court": "Chargement et largages.",
+     "explication": "La [[rampe-cargo|rampe]] s'abaisse pour charger et s'ouvre en vol pour larguer.",
+     "termes": [
+      "rampe-cargo",
+      "largage"
+     ],
+     "sources": [
+      "hg-usaf-c130h"
+     ],
+     "cadre": {
+      "x": 0.0,
+      "y": 0.55,
+      "l": 0.36,
+      "h": 0.4
+     }
+    },
+    {
+     "id": "derive",
+     "nom": "Dérive",
+     "x": 0.08,
+     "y": 0.3,
+     "court": "Grande dérive unique.",
+     "explication": "Grande dérive unique, empennage horizontal en bas (et non en T comme sur l'A400M).",
+     "termes": [],
+     "sources": [
+      "hg-usaf-c130h"
+     ],
+     "cadre": {
+      "x": 0.0,
+      "y": 0.0,
+      "l": 0.26,
+      "h": 0.56
+     },
+     "famille": "voilure"
+    }
+   ],
+   "echelle": 66.93
+  },
+  {
+   "id": "dessus",
+   "type": "dessus",
+   "titre": "Plan vu de dessus",
+   "image": {
+    "fichier": "assets/vues/c-130h/dessus.png",
+    "alt": "Plan technique en trait d'un C-130H vu de dessus, nez en bas : aile droite à quatre moteurs, empennage horizontal bas, fuselage étroit.",
+    "legende": "Plan « Lockheed C-130H Hercules Line Drawing » : vue de dessus extraite, nez en bas (le plan est dessiné ainsi).",
+    "auteur": "Jetijones",
+    "licence": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Lockheed_C-130H_Hercules_Line_Drawing.svg",
+    "largeur": 2717,
+    "hauteur": 1876
+   },
+   "detoure": true,
+   "reperes": [
+    {
+     "id": "aile",
+     "nom": "Aile haute",
+     "x": 0.2,
+     "y": 0.34,
+     "court": "Au-dessus du fuselage.",
+     "explication": "Une [[aile-haute|aile haute]] qui porte les quatre moteurs.",
+     "termes": [
+      "aile-haute"
+     ],
+     "sources": [
+      "hg-usaf-c130h"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.0,
+      "y": 0.2,
+      "l": 0.4,
+      "h": 0.4
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "moteurs",
+     "nom": "Turbopropulseurs T56",
+     "x": 0.3,
+     "y": 0.5,
+     "court": "4 × 4 591 shp.",
+     "explication": "Quatre Allison T56-A-15 à hélices quadripales.",
+     "termes": [
+      "turbopropulseur",
+      "puissance-shp"
+     ],
+     "sources": [
+      "hg-usaf-c130h"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.2,
+      "y": 0.4,
+      "l": 0.2,
+      "h": 0.2
+     },
+     "famille": "motorisation"
+    }
+   ],
+   "echelle": 68.44
+  },
+  {
+   "id": "photo",
+   "type": "detail",
+   "titre": "Photo : un C-130H-30 au roulage",
+   "image": {
+    "fichier": "assets/vues/c-130h/photo.webp",
+    "alt": "C-130H-30 gris vert au roulage, vu exactement de profil, nez à gauche, hélices à quatre pales, code 61-PE sur le fuselage allongé, carénage de train sous le fuselage.",
+    "legende": "C-130H-30 n° 5142 (code 61-PE) au roulage à Joukovski (Russie), 23 août 2009. Recadré. « -30 » : fuselage allongé de 4,57 m par rapport au C-130H standard.",
+    "auteur": "Aktug Ates",
+    "licence": "GFDL 1.2",
+    "url": "https://commons.wikimedia.org/wiki/File:Lockheed_C-130H-30_Hercules,_France_-_Air_Force_JP6652900.jpg",
+    "largeur": 2400,
+    "hauteur": 933
+   },
+   "detoure": false,
+   "reperes": [
+    {
+     "id": "radome",
+     "nom": "Nez (radôme)",
+     "x": 0.035,
+     "y": 0.76,
+     "court": "Nez noir, transparent aux ondes.",
+     "explication": "Le nez noir est un radôme : une coque transparente aux ondes radar.",
+     "termes": [],
+     "sources": [
+      "hg-usaf-c130h"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.0,
+      "y": 0.6,
+      "l": 0.12,
+      "h": 0.3
+     }
+    },
+    {
+     "id": "cockpit",
+     "nom": "Poste de pilotage",
+     "x": 0.06,
+     "y": 0.64,
+     "court": "Équipage nombreux.",
+     "explication": "Dans l'US Air Force, le C-130H vole avec 2 pilotes, un navigateur et un mécanicien navigant, plus le chef de soute en soute.",
+     "termes": [
+      "chef-de-soute"
+     ],
+     "sources": [
+      "hg-usaf-c130h"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.02,
+      "y": 0.5,
+      "l": 0.12,
+      "h": 0.2
+     },
+     "famille": "cabine"
+    },
+    {
+     "id": "moteurs",
+     "nom": "Turbopropulseurs T56",
+     "x": 0.33,
+     "y": 0.65,
+     "court": "4 × 4 591 shp.",
+     "explication": "Quatre Allison T56-A-15 à hélices quadripales.",
+     "termes": [
+      "turbopropulseur",
+      "puissance-shp"
+     ],
+     "sources": [
+      "hg-usaf-c130h"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.25,
+      "y": 0.5,
+      "l": 0.22,
+      "h": 0.3
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "aile",
+     "nom": "Aile haute",
+     "x": 0.5,
+     "y": 0.6,
+     "court": "Au-dessus du fuselage.",
+     "explication": "Une [[aile-haute|aile haute]] qui porte les quatre moteurs.",
+     "termes": [
+      "aile-haute"
+     ],
+     "sources": [
+      "hg-usaf-c130h"
+     ],
+     "cadre": {
+      "x": 0.3,
+      "y": 0.52,
+      "l": 0.3,
+      "h": 0.16
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "fuselage",
+     "nom": "Fuselage allongé (H-30)",
+     "x": 0.2,
+     "y": 0.72,
+     "court": "+4,57 m par rapport au C-130H.",
+     "explication": "Cet avion est un C-130H-30 : son fuselage est allongé de 4,57 m, pour plus de volume de soute (source secondaire).",
+     "termes": [],
+     "sources": [
+      "hg-wiki-c130-fr"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.06,
+      "y": 0.55,
+      "l": 0.4,
+      "h": 0.3
+     }
+    },
+    {
+     "id": "train",
+     "nom": "Train dans des carénages",
+     "x": 0.47,
+     "y": 0.9,
+     "court": "Sur les flancs du fuselage.",
+     "explication": "Le train principal se rétracte dans des carénages sur les flancs du fuselage (visible sur la photo).",
+     "termes": [
+      "piste-sommaire"
+     ],
+     "sources": [
+      "hg-usaf-c130h"
+     ],
+     "cadre": {
+      "x": 0.4,
+      "y": 0.8,
+      "l": 0.14,
+      "h": 0.18
+     }
+    },
+    {
+     "id": "derive",
+     "nom": "Dérive",
+     "x": 0.9,
+     "y": 0.3,
+     "court": "Grande dérive unique.",
+     "explication": "Grande dérive unique, empennage horizontal en bas (et non en T comme sur l'A400M).",
+     "termes": [],
+     "sources": [
+      "hg-usaf-c130h"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.8,
+      "y": 0.0,
+      "l": 0.2,
+      "h": 0.55
+     },
+     "famille": "voilure"
+    }
+   ]
+  }
+ ]
 }

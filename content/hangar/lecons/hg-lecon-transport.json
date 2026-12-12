@@ -145,21 +145,21 @@
   {
    "type": "image",
    "image": {
-    "fichier": "assets/appareils/cn-235.webp",
-    "alt": "CN-235-200 de l'armée de l'Air en approche, train sorti, vu de profil, nez à gauche, détouré.",
-    "legende": "CN-235-200 n° 158 (code 62-IR) à Fairford, juillet 2009. Détourage pour l'appli.",
-    "auteur": "Aldo Bidini",
-    "licence": "GFDL 1.2",
-    "url": "https://commons.wikimedia.org/wiki/File:CASA_CN-235-200,_France_-_Air_Force_JP6627718.jpg",
-    "largeur": 1255,
-    "hauteur": 463
+    "fichier": "assets/vues/cn-235/profil.webp",
+    "alt": "CN-235 gris de l'armée de l'Air en approche, vu de profil, nez à droite, train sorti : aile haute, nacelle du turbopropulseur, empennage à dérive haute et plan horizontal bas.",
+    "legende": "CASA CN-235-300M n° 200 (code 64-HH) en approche à Berlin-Schönefeld, 3 octobre 2026. Recadré.",
+    "auteur": "André Gerwing",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:CASA_CN-235-300M_(c-n_200,_64-HH)_2026-10-03_Andre_Gerwing_Collection_ID_031238.jpg",
+    "largeur": 2400,
+    "hauteur": 1078
    },
    "reperes": [
     {
      "id": "porte-para",
      "nom": "Porte latérale de largage",
-     "x": 0.55,
-     "y": 0.69,
+     "x": 0.445,
+     "y": 0.6,
      "court": "Sortie des parachutistes.",
      "explication": "Deux portes latérales arrière (1,75 m × 0,90 m) pour les parachutistes, en plus de la rampe.",
      "termes": [
@@ -167,13 +167,20 @@
      ],
      "sources": [
       "hg-blm-cn235"
-     ]
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.38,
+      "y": 0.5,
+      "l": 0.14,
+      "h": 0.2
+     }
     },
     {
      "id": "rampe",
      "nom": "Rampe arrière",
-     "x": 0.78,
-     "y": 0.6,
+     "x": 0.14,
+     "y": 0.62,
      "court": "Manœuvrable en vol.",
      "explication": "La [[rampe-cargo|rampe]] (3,04 m) s'ouvre en vol pour les largages.",
      "termes": [
@@ -182,13 +189,19 @@
      ],
      "sources": [
       "hg-blm-cn235"
-     ]
+     ],
+     "cadre": {
+      "x": 0.04,
+      "y": 0.52,
+      "l": 0.2,
+      "h": 0.22
+     }
     },
     {
      "id": "aile",
      "nom": "Aile haute",
-     "x": 0.47,
-     "y": 0.43,
+     "x": 0.48,
+     "y": 0.25,
      "court": "Au-dessus du fuselage.",
      "explication": "Une [[aile-haute|aile haute]] qui porte les deux moteurs.",
      "termes": [
@@ -196,7 +209,15 @@
      ],
      "sources": [
       "hg-blm-cn235"
-     ]
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.3,
+      "y": 0.05,
+      "l": 0.3,
+      "h": 0.3
+     },
+     "famille": "voilure"
     }
    ],
    "sources": [

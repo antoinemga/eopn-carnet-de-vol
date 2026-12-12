@@ -323,20 +323,28 @@
   {
    "id": "cockpit",
    "nom": "Poste de pilotage",
-   "x": 0.04,
-   "y": 0.63,
+   "x": 0.93,
+   "y": 0.68,
    "court": "2 pilotes, plus un opérateur.",
    "explication": "Deux pilotes. En mission de ravitaillement, un opérateur de ravitaillement les accompagne : 3 personnes contre 4 sur C-135.",
    "termes": [],
    "sources": [
     "hg-sirpa-phenix-2018"
-   ]
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.86,
+    "y": 0.56,
+    "l": 0.14,
+    "h": 0.24
+   },
+   "famille": "cabine"
   },
   {
    "id": "cabine",
    "nom": "Cabine passagers",
-   "x": 0.3,
-   "y": 0.62,
+   "x": 0.7,
+   "y": 0.66,
    "court": "Jusqu'à 272 passagers.",
    "explication": "Cabine d'avion de ligne : passagers, ou modules Morphée d'[[evasan|évacuation sanitaire]].",
    "termes": [
@@ -344,13 +352,21 @@
    ],
    "sources": [
     "hg-sirpa-phenix-2018"
-   ]
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.5,
+    "y": 0.56,
+    "l": 0.36,
+    "h": 0.18
+   },
+   "famille": "cabine"
   },
   {
    "id": "reacteur",
    "nom": "Réacteur Trent 772B",
-   "x": 0.36,
-   "y": 0.83,
+   "x": 0.6,
+   "y": 0.82,
    "court": "2 × 316 kN.",
    "explication": "Deux réacteurs Rolls-Royce Trent 772B : contrairement aux avions tactiques, le Phénix n'a pas d'hélices.",
    "termes": [
@@ -358,61 +374,35 @@
    ],
    "sources": [
     "hg-sirpa-phenix-2018"
-   ]
-  },
-  {
-   "id": "nacelle",
-   "nom": "Nacelle de ravitaillement",
-   "x": 0.53,
-   "y": 0.67,
-   "court": "Tuyau et panier sous l’aile.",
-   "explication": "Une [[nacelle-ravitaillement|nacelle]] sous chaque aile : deux chasseurs peuvent être ravitaillés en même temps.",
-   "termes": [
-    "nacelle-ravitaillement",
-    "tuyau-panier"
    ],
-   "sources": [
-    "hg-sirpa-phenix-2018",
-    "hg-airbus-mrtt-2025"
-   ]
-  },
-  {
-   "id": "train",
-   "nom": "Train principal",
-   "x": 0.48,
-   "y": 0.92,
-   "court": "Train d’avion de ligne.",
-   "explication": "Train d'A330 : le Phénix a besoin de pistes d'aéroport.",
-   "termes": [],
-   "sources": [
-    "hg-sirpa-phenix-2018"
-   ]
-  },
-  {
-   "id": "perche",
-   "nom": "Perche rigide",
-   "x": 0.9,
-   "y": 0.6,
-   "court": "Sous la queue, repliée.",
-   "explication": "La [[perche-rigide|perche rigide]] de l'A330 MRTT, pilotée depuis le cockpit : 4 500 L/min selon Airbus.",
-   "termes": [
-    "perche-rigide"
-   ],
-   "sources": [
-    "hg-airbus-mrtt-2025"
-   ]
+   "essentiel": true,
+   "cadre": {
+    "x": 0.5,
+    "y": 0.72,
+    "l": 0.18,
+    "h": 0.24
+   },
+   "famille": "motorisation"
   },
   {
    "id": "derive",
    "nom": "Dérive",
-   "x": 0.93,
+   "x": 0.14,
    "y": 0.22,
    "court": "Numéro et insigne d’unité.",
    "explication": "Dérive d'A330 ; elle porte le numéro de l'avion (ici 049).",
    "termes": [],
    "sources": [
     "hg-sirpa-phenix-2018"
-   ]
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.04,
+    "y": 0.0,
+    "l": 0.2,
+    "h": 0.5
+   },
+   "famille": "voilure"
   }
  ],
  "anecdotes": [
@@ -424,14 +414,14 @@
   }
  ],
  "photo": {
-  "fichier": "assets/appareils/a330-mrtt-phenix.webp",
-  "alt": "A330 MRTT Phénix de l'armée de l'Air au roulage, vu de profil, nez à gauche, détouré.",
-  "legende": "A330 MRTT Phénix F-UJCO (numéro 049), juin 2024. Détourage pour l'appli.",
-  "auteur": "Anna Zvereva",
-  "licence": "CC BY-SA 2.0",
-  "url": "https://commons.wikimedia.org/wiki/File:French_Air_Force,_F-UJCO,_Airbus_A330-243MRTT_(53777156972).jpg",
-  "largeur": 1237,
-  "hauteur": 358
+  "fichier": "assets/vues/a330-mrtt-phenix/profil.webp",
+  "alt": "A330 MRTT Phénix gris de l'armée de l'Air au parking, vu de profil, nez à droite : inscription ARMÉE DE L'AIR, réacteur sous l'aile, dérive à cocarde et motif tricolore.",
+  "legende": "A330 MRTT Phénix au parking, octobre 2024. Recadré ; une enceinte de sonorisation masque une partie du fuselage.",
+  "auteur": "Fécamp №0²",
+  "licence": "CC0",
+  "url": "https://commons.wikimedia.org/wiki/File:A330_MRTT_Phenix.jpg",
+  "largeur": 2400,
+  "hauteur": 720
  },
  "photos": [],
  "verifie": {
@@ -441,7 +431,255 @@
    "Nombre de Phénix fin 2026 (13 au 31/12/2025) et calendrier des 3 conversions : à mettre à jour avec une source officielle.",
    "Perche rigide : décrite par Airbus pour l'A330 MRTT ; confirmer par une source du ministère son emploi sur les Phénix et la liste des receveurs.",
    "Repère « perche rigide » placé sur une photo où elle est repliée : à vérifier sur une photo plus grande.",
-   "Repères placés à la main : à contrôler visuellement."
+   "Pas de plan libre de l'A330 MRTT (le plan A330-200 libre n'a ni nacelles ni perche rigide, donc non retenu). La perche rigide n'est visible sur aucune photo libre retenue. Photo « profil » : masquée en partie par une enceinte de sonorisation ; silhouette de quiz reconstituée à cet endroit."
   ]
- }
+ },
+ "vues": [
+  {
+   "id": "profil",
+   "type": "profil",
+   "titre": "Profil",
+   "image": {
+    "fichier": "assets/vues/a330-mrtt-phenix/profil.webp",
+    "alt": "A330 MRTT Phénix gris de l'armée de l'Air au parking, vu de profil, nez à droite : inscription ARMÉE DE L'AIR, réacteur sous l'aile, dérive à cocarde et motif tricolore.",
+    "legende": "A330 MRTT Phénix au parking, octobre 2024. Recadré ; une enceinte de sonorisation masque une partie du fuselage.",
+    "auteur": "Fécamp №0²",
+    "licence": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:A330_MRTT_Phenix.jpg",
+    "largeur": 2400,
+    "hauteur": 720
+   },
+   "detoure": false,
+   "reperes": [
+    {
+     "id": "cockpit",
+     "nom": "Poste de pilotage",
+     "x": 0.93,
+     "y": 0.68,
+     "court": "2 pilotes, plus un opérateur.",
+     "explication": "Deux pilotes. En mission de ravitaillement, un opérateur de ravitaillement les accompagne : 3 personnes contre 4 sur C-135.",
+     "termes": [],
+     "sources": [
+      "hg-sirpa-phenix-2018"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.86,
+      "y": 0.56,
+      "l": 0.14,
+      "h": 0.24
+     },
+     "famille": "cabine"
+    },
+    {
+     "id": "cabine",
+     "nom": "Cabine passagers",
+     "x": 0.7,
+     "y": 0.66,
+     "court": "Jusqu'à 272 passagers.",
+     "explication": "Cabine d'avion de ligne : passagers, ou modules Morphée d'[[evasan|évacuation sanitaire]].",
+     "termes": [
+      "evasan"
+     ],
+     "sources": [
+      "hg-sirpa-phenix-2018"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.5,
+      "y": 0.56,
+      "l": 0.36,
+      "h": 0.18
+     },
+     "famille": "cabine"
+    },
+    {
+     "id": "reacteur",
+     "nom": "Réacteur Trent 772B",
+     "x": 0.6,
+     "y": 0.82,
+     "court": "2 × 316 kN.",
+     "explication": "Deux réacteurs Rolls-Royce Trent 772B : contrairement aux avions tactiques, le Phénix n'a pas d'hélices.",
+     "termes": [
+      "poussee"
+     ],
+     "sources": [
+      "hg-sirpa-phenix-2018"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.5,
+      "y": 0.72,
+      "l": 0.18,
+      "h": 0.24
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "derive",
+     "nom": "Dérive",
+     "x": 0.14,
+     "y": 0.22,
+     "court": "Numéro et insigne d’unité.",
+     "explication": "Dérive d'A330 ; elle porte le numéro de l'avion (ici 049).",
+     "termes": [],
+     "sources": [
+      "hg-sirpa-phenix-2018"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.04,
+      "y": 0.0,
+      "l": 0.2,
+      "h": 0.5
+     },
+     "famille": "voilure"
+    }
+   ]
+  },
+  {
+   "id": "dessous",
+   "type": "vol",
+   "titre": "Vu de face et de dessous",
+   "image": {
+    "fichier": "assets/vues/a330-mrtt-phenix/dessous.webp",
+    "alt": "A330 MRTT vu de face et de dessous en vol, ailes en flèche : deux gros réacteurs, une nacelle sous chaque aile, trait jaune sous le fuselage.",
+    "legende": "A330 MRTT Phénix (MSN 1735) en vol, défilé du 14 juillet 2018 à Paris.",
+    "auteur": "Eric Salard",
+    "licence": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:A330_MRTT_FRENCH_AIR_FORCE_14_JUILLET_2018_(41593907690).jpg",
+    "largeur": 2400,
+    "hauteur": 1355
+   },
+   "detoure": false,
+   "reperes": [
+    {
+     "id": "reacteur",
+     "nom": "Réacteur Trent 772B",
+     "x": 0.37,
+     "y": 0.65,
+     "court": "2 × 316 kN.",
+     "explication": "Deux réacteurs Rolls-Royce Trent 772B : contrairement aux avions tactiques, le Phénix n'a pas d'hélices.",
+     "termes": [
+      "poussee"
+     ],
+     "sources": [
+      "hg-sirpa-phenix-2018"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.3,
+      "y": 0.54,
+      "l": 0.14,
+      "h": 0.22
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "nacelle",
+     "nom": "Nacelle de ravitaillement",
+     "x": 0.21,
+     "y": 0.67,
+     "court": "Tuyau et panier sous l’aile.",
+     "explication": "Une [[nacelle-ravitaillement|nacelle]] sous chaque aile : deux chasseurs peuvent être ravitaillés en même temps.",
+     "termes": [
+      "nacelle-ravitaillement",
+      "tuyau-panier"
+     ],
+     "sources": [
+      "hg-sirpa-phenix-2018",
+      "hg-airbus-mrtt-2025"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.16,
+      "y": 0.58,
+      "l": 0.12,
+      "h": 0.18
+     },
+     "famille": "ravitaillement"
+    },
+    {
+     "id": "cockpit",
+     "nom": "Poste de pilotage",
+     "x": 0.53,
+     "y": 0.4,
+     "court": "2 pilotes, plus un opérateur.",
+     "explication": "Deux pilotes. En mission de ravitaillement, un opérateur de ravitaillement les accompagne : 3 personnes contre 4 sur C-135.",
+     "termes": [],
+     "sources": [
+      "hg-sirpa-phenix-2018"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.46,
+      "y": 0.3,
+      "l": 0.14,
+      "h": 0.2
+     },
+     "famille": "cabine"
+    }
+   ]
+  },
+  {
+   "id": "ravitaillement",
+   "type": "vol",
+   "titre": "Phénix et trois Mirage 2000D",
+   "image": {
+    "fichier": "assets/vues/a330-mrtt-phenix/ravitaillement.webp",
+    "alt": "A330 MRTT vu de l'arrière en vol, ailes en flèche, deux réacteurs ; trois Mirage 2000D en formation autour de l'avion, deux sous les ailes et un derrière l'empennage.",
+    "legende": "A330 MRTT et trois Mirage 2000D en vol, défilé du 14 juillet 2018 à Paris.",
+    "auteur": "Eric Salard",
+    "licence": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:A330_MRTT_et_3_Mirage_2000D,_Arm%C3%A9e_de_l'air_fran%C3%A7aise,_14_juillet_2018.jpg",
+    "largeur": 2400,
+    "hauteur": 1434
+   },
+   "detoure": false,
+   "reperes": [
+    {
+     "id": "reacteur",
+     "nom": "Réacteur Trent 772B",
+     "x": 0.36,
+     "y": 0.68,
+     "court": "2 × 316 kN.",
+     "explication": "Deux réacteurs Rolls-Royce Trent 772B : contrairement aux avions tactiques, le Phénix n'a pas d'hélices.",
+     "termes": [
+      "poussee"
+     ],
+     "sources": [
+      "hg-sirpa-phenix-2018"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.3,
+      "y": 0.58,
+      "l": 0.12,
+      "h": 0.2
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "derive",
+     "nom": "Dérive",
+     "x": 0.51,
+     "y": 0.27,
+     "court": "Numéro et insigne d’unité.",
+     "explication": "Dérive d'A330 ; elle porte le numéro de l'avion (ici 049).",
+     "termes": [],
+     "sources": [
+      "hg-sirpa-phenix-2018"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.46,
+      "y": 0.08,
+      "l": 0.1,
+      "h": 0.38
+     },
+     "famille": "voilure"
+    }
+   ]
+  }
+ ]
 }

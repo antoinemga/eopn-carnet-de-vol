@@ -259,54 +259,10 @@
  ],
  "reperes": [
   {
-   "id": "nacelle",
-   "nom": "Nacelle de ravitaillement",
-   "x": 0.66,
-   "y": 0.29,
-   "court": "Sous l’aile, contient le tuyau.",
-   "explication": "Une [[nacelle-ravitaillement|nacelle]] sous chaque aile, avec un tuyau enroulé et son panier.",
-   "termes": [
-    "nacelle-ravitaillement",
-    "tuyau-panier"
-   ],
-   "sources": [
-    "hg-sirpa-c130j-2021",
-    "hg-janes-kc130j-2020"
-   ]
-  },
-  {
-   "id": "tuyau",
-   "nom": "Tuyau de ravitaillement",
-   "x": 0.8,
-   "y": 0.66,
-   "court": "Ici déroulé au sol pour l’entretien.",
-   "explication": "Le tuyau sort de la nacelle ; en vol, son panier stabilise l'extrémité pour que le receveur y plante sa perche. Ici, des aviateurs français et américains entretiennent l'équipement (mars 2021).",
-   "termes": [
-    "tuyau-panier"
-   ],
-   "sources": [
-    "hg-sirpa-c130j-2021"
-   ]
-  },
-  {
-   "id": "helice",
-   "nom": "Hélice à six pales",
-   "x": 0.86,
-   "y": 0.22,
-   "court": "Turbopropulseur AE 2100D3.",
-   "explication": "Mêmes moteurs que le C-130J-30 : Rolls-Royce AE 2100D3 de 4 760 ch, hélices à six pales.",
-   "termes": [
-    "turbopropulseur"
-   ],
-   "sources": [
-    "hg-sirpa-c130j-2021"
-   ]
-  },
-  {
    "id": "aile",
    "nom": "Aile haute",
-   "x": 0.6,
-   "y": 0.15,
+   "x": 0.5,
+   "y": 0.55,
    "court": "Porte moteurs et nacelles.",
    "explication": "L'[[aile-haute|aile haute]] porte les quatre moteurs et les deux nacelles de ravitaillement.",
    "termes": [
@@ -314,19 +270,49 @@
    ],
    "sources": [
     "hg-sirpa-c130j-2021"
-   ]
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.25,
+    "y": 0.45,
+    "l": 0.45,
+    "h": 0.2
+   },
+   "famille": "voilure"
+  },
+  {
+   "id": "helice",
+   "nom": "Hélice à six pales",
+   "x": 0.3,
+   "y": 0.4,
+   "court": "Turbopropulseur AE 2100D3.",
+   "explication": "Mêmes moteurs que le C-130J-30 : Rolls-Royce AE 2100D3 de 4 760 ch, hélices à six pales.",
+   "termes": [
+    "turbopropulseur"
+   ],
+   "sources": [
+    "hg-sirpa-c130j-2021"
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.22,
+    "y": 0.25,
+    "l": 0.14,
+    "h": 0.4
+   },
+   "famille": "motorisation"
   }
  ],
  "anecdotes": [],
  "photo": {
-  "fichier": "assets/appareils/kc-130j.webp",
-  "alt": "Sous l'aile d'un KC-130J français, le tuyau de ravitaillement est déroulé sur le tarmac pendant une intervention de maintenance.",
-  "legende": "KC-130J de l'armée de l'Air et de l'Espace : entretien de l'équipement de ravitaillement avec des aviateurs américains, Royaume-Uni, mars 2021.",
-  "auteur": "Staff Sgt. Brandon Nelson, US Air Force",
-  "licence": "Domaine public (armée américaine)",
-  "url": "https://commons.wikimedia.org/wiki/File:352d_Special_Operations_Wing_assist_in_repairing_air-to-air_refueling_equipment_on_an_Arm%C3%A9e_de_l'Air_et_de_l%E2%80%99Espace_(French_Air_and_Space_Force)_KC-130J_(6555589).jpg",
-  "largeur": 1280,
-  "hauteur": 852
+  "fichier": "assets/vues/kc-130j/profil.png",
+  "alt": "Plan technique en trait d'un KC-130J Hercules vu de profil, nez à gauche : cockpit, aile haute, carénage de train, rampe arrière, grande dérive.",
+  "legende": "Plan « Lockheed Martin KC-130J Hercules 3-view line drawing » : vue de profil extraite. Dessin schématique.",
+  "auteur": "Jetijones",
+  "licence": "CC BY 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Lockheed_Martin_KC-130J_Hercules_3-view_line_drawing.svg",
+  "largeur": 1795,
+  "hauteur": 714
  },
  "photos": [],
  "verifie": {
@@ -335,7 +321,392 @@
   "pointsOuverts": [
    "Aucune photo libre de profil d'un KC-130J français trouvée : la photo principale montre l'équipement de ravitaillement au sol, pas l'avion entier.",
    "Liste des receveurs qualifiés (Caracal, chasseurs) : à confirmer par une source officielle récente.",
-   "Repères placés à la main : à contrôler visuellement."
+   "Plan libre schématique (Jetijones) d'un KC-130J ; les nacelles y sont dessinées aux extrémités des ailes (à vérifier sur un autre plan). Aucune photo libre de profil d'un KC-130J français. La photo « dessous » : version (C-130J-30 ou KC-130J) non précisée par la source."
   ]
- }
+ },
+ "vues": [
+  {
+   "id": "profil",
+   "type": "profil",
+   "titre": "Plan de profil",
+   "image": {
+    "fichier": "assets/vues/kc-130j/profil.png",
+    "alt": "Plan technique en trait d'un KC-130J Hercules vu de profil, nez à gauche : cockpit, aile haute, carénage de train, rampe arrière, grande dérive.",
+    "legende": "Plan « Lockheed Martin KC-130J Hercules 3-view line drawing » : vue de profil extraite. Dessin schématique.",
+    "auteur": "Jetijones",
+    "licence": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Lockheed_Martin_KC-130J_Hercules_3-view_line_drawing.svg",
+    "largeur": 1795,
+    "hauteur": 714
+   },
+   "detoure": true,
+   "reperes": [
+    {
+     "id": "aile",
+     "nom": "Aile haute",
+     "x": 0.5,
+     "y": 0.55,
+     "court": "Porte moteurs et nacelles.",
+     "explication": "L'[[aile-haute|aile haute]] porte les quatre moteurs et les deux nacelles de ravitaillement.",
+     "termes": [
+      "aile-haute"
+     ],
+     "sources": [
+      "hg-sirpa-c130j-2021"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.25,
+      "y": 0.45,
+      "l": 0.45,
+      "h": 0.2
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "helice",
+     "nom": "Hélice à six pales",
+     "x": 0.3,
+     "y": 0.4,
+     "court": "Turbopropulseur AE 2100D3.",
+     "explication": "Mêmes moteurs que le C-130J-30 : Rolls-Royce AE 2100D3 de 4 760 ch, hélices à six pales.",
+     "termes": [
+      "turbopropulseur"
+     ],
+     "sources": [
+      "hg-sirpa-c130j-2021"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.22,
+      "y": 0.25,
+      "l": 0.14,
+      "h": 0.4
+     },
+     "famille": "motorisation"
+    }
+   ],
+   "echelle": 60.23
+  },
+  {
+   "id": "dessus",
+   "type": "dessus",
+   "titre": "Plan vu de dessus",
+   "image": {
+    "fichier": "assets/vues/kc-130j/dessus.png",
+    "alt": "Plan technique en trait d'un KC-130J vu de dessus, nez en bas : aile à quatre moteurs, petits carénages aux extrémités de l'aile, empennage horizontal bas.",
+    "legende": "Plan « Lockheed Martin KC-130J Hercules 3-view line drawing » : vue de dessus extraite, nez en bas (le plan est dessiné ainsi).",
+    "auteur": "Jetijones",
+    "licence": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Lockheed_Martin_KC-130J_Hercules_3-view_line_drawing.svg",
+    "largeur": 2487,
+    "hauteur": 1717
+   },
+   "detoure": true,
+   "reperes": [
+    {
+     "id": "aile",
+     "nom": "Aile haute",
+     "x": 0.2,
+     "y": 0.34,
+     "court": "Porte moteurs et nacelles.",
+     "explication": "L'[[aile-haute|aile haute]] porte les quatre moteurs et les deux nacelles de ravitaillement.",
+     "termes": [
+      "aile-haute"
+     ],
+     "sources": [
+      "hg-sirpa-c130j-2021"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.0,
+      "y": 0.25,
+      "l": 0.38,
+      "h": 0.3
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "nacelle",
+     "nom": "Nacelle de ravitaillement",
+     "x": 0.123,
+     "y": 0.43,
+     "court": "Sous l’aile, contient le tuyau.",
+     "explication": "Une [[nacelle-ravitaillement|nacelle]] sous chaque aile, avec un tuyau enroulé et son panier.",
+     "termes": [
+      "nacelle-ravitaillement",
+      "tuyau-panier"
+     ],
+     "sources": [
+      "hg-sirpa-c130j-2021",
+      "hg-janes-kc130j-2020"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.06,
+      "y": 0.35,
+      "l": 0.14,
+      "h": 0.18
+     },
+     "famille": "ravitaillement"
+    }
+   ],
+   "echelle": 61.56
+  },
+  {
+   "id": "face",
+   "type": "avant",
+   "titre": "Plan de face",
+   "image": {
+    "fichier": "assets/vues/kc-130j/face.png",
+    "alt": "Plan technique en trait d'un KC-130J vu de face : quatre hélices, aile haute, deux nacelles de ravitaillement sous les ailes, grande dérive.",
+    "legende": "Plan « Lockheed Martin KC-130J Hercules 3-view line drawing » : vue de face extraite.",
+    "auteur": "Jetijones",
+    "licence": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Lockheed_Martin_KC-130J_Hercules_3-view_line_drawing.svg",
+    "largeur": 2447,
+    "hauteur": 798
+   },
+   "detoure": true,
+   "reperes": [
+    {
+     "id": "helice",
+     "nom": "Hélice à six pales",
+     "x": 0.37,
+     "y": 0.67,
+     "court": "Turbopropulseur AE 2100D3.",
+     "explication": "Mêmes moteurs que le C-130J-30 : Rolls-Royce AE 2100D3 de 4 760 ch, hélices à six pales.",
+     "termes": [
+      "turbopropulseur"
+     ],
+     "sources": [
+      "hg-sirpa-c130j-2021"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.3,
+      "y": 0.52,
+      "l": 0.2,
+      "h": 0.34
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "nacelle",
+     "nom": "Nacelle de ravitaillement",
+     "x": 0.147,
+     "y": 0.72,
+     "court": "Sous l’aile, contient le tuyau.",
+     "explication": "Une [[nacelle-ravitaillement|nacelle]] sous chaque aile, avec un tuyau enroulé et son panier.",
+     "termes": [
+      "nacelle-ravitaillement",
+      "tuyau-panier"
+     ],
+     "sources": [
+      "hg-sirpa-c130j-2021",
+      "hg-janes-kc130j-2020"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.09,
+      "y": 0.6,
+      "l": 0.12,
+      "h": 0.28
+     },
+     "famille": "ravitaillement"
+    },
+    {
+     "id": "aile",
+     "nom": "Aile haute",
+     "x": 0.2,
+     "y": 0.55,
+     "court": "Porte moteurs et nacelles.",
+     "explication": "L'[[aile-haute|aile haute]] porte les quatre moteurs et les deux nacelles de ravitaillement.",
+     "termes": [
+      "aile-haute"
+     ],
+     "sources": [
+      "hg-sirpa-c130j-2021"
+     ],
+     "cadre": {
+      "x": 0.0,
+      "y": 0.45,
+      "l": 0.35,
+      "h": 0.18
+     },
+     "famille": "voilure"
+    }
+   ],
+   "echelle": 60.57
+  },
+  {
+   "id": "nacelle",
+   "type": "detail",
+   "titre": "La nacelle et son tuyau",
+   "image": {
+    "fichier": "assets/vues/kc-130j/nacelle.webp",
+    "alt": "Nacelle de ravitaillement sous l'aile d'un KC-130J au parking : un tuyau noir et gris, déroulé sur le tarmac, relie la nacelle à un équipement de maintenance ; des aviateurs sont groupés autour d'un chariot.",
+    "legende": "Entretien de l'équipement de ravitaillement d'un KC-130J de l'armée de l'Air et de l'Espace avec des aviateurs américains de la 352d Special Operations Wing, Royaume-Uni, mars 2021.",
+    "auteur": "Staff Sgt. Brandon Nelson, US Air Force",
+    "licence": "Domaine public (armée américaine)",
+    "url": "https://commons.wikimedia.org/wiki/File:352d_Special_Operations_Wing_assist_in_repairing_air-to-air_refueling_equipment_on_an_Arm%C3%A9e_de_l'Air_et_de_l%E2%80%99Espace_(French_Air_and_Space_Force)_KC-130J_(6555589).jpg",
+    "largeur": 2400,
+    "hauteur": 1597
+   },
+   "detoure": false,
+   "reperes": [
+    {
+     "id": "nacelle",
+     "nom": "Nacelle de ravitaillement",
+     "x": 0.66,
+     "y": 0.29,
+     "court": "Sous l’aile, contient le tuyau.",
+     "explication": "Une [[nacelle-ravitaillement|nacelle]] sous chaque aile, avec un tuyau enroulé et son panier.",
+     "termes": [
+      "nacelle-ravitaillement",
+      "tuyau-panier"
+     ],
+     "sources": [
+      "hg-sirpa-c130j-2021",
+      "hg-janes-kc130j-2020"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.56,
+      "y": 0.2,
+      "l": 0.2,
+      "h": 0.18
+     },
+     "famille": "ravitaillement"
+    },
+    {
+     "id": "tuyau",
+     "nom": "Tuyau de ravitaillement",
+     "x": 0.78,
+     "y": 0.68,
+     "court": "Ici déroulé au sol pour l’entretien.",
+     "explication": "Le tuyau sort de la nacelle ; en vol, son panier stabilise l'extrémité pour que le receveur y plante sa perche. Ici, des aviateurs français et américains entretiennent l'équipement (mars 2021).",
+     "termes": [
+      "tuyau-panier"
+     ],
+     "sources": [
+      "hg-sirpa-c130j-2021"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.64,
+      "y": 0.52,
+      "l": 0.3,
+      "h": 0.46
+     },
+     "famille": "ravitaillement"
+    },
+    {
+     "id": "helice",
+     "nom": "Hélice à six pales",
+     "x": 0.87,
+     "y": 0.2,
+     "court": "Turbopropulseur AE 2100D3.",
+     "explication": "Mêmes moteurs que le C-130J-30 : Rolls-Royce AE 2100D3 de 4 760 ch, hélices à six pales.",
+     "termes": [
+      "turbopropulseur"
+     ],
+     "sources": [
+      "hg-sirpa-c130j-2021"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.76,
+      "y": 0.1,
+      "l": 0.24,
+      "h": 0.24
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "aile",
+     "nom": "Aile haute",
+     "x": 0.5,
+     "y": 0.14,
+     "court": "Porte moteurs et nacelles.",
+     "explication": "L'[[aile-haute|aile haute]] porte les quatre moteurs et les deux nacelles de ravitaillement.",
+     "termes": [
+      "aile-haute"
+     ],
+     "sources": [
+      "hg-sirpa-c130j-2021"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.3,
+      "y": 0.08,
+      "l": 0.7,
+      "h": 0.14
+     },
+     "famille": "voilure"
+    }
+   ]
+  },
+  {
+   "id": "dessous",
+   "type": "vol",
+   "titre": "Vu de dessous en vol",
+   "image": {
+    "fichier": "assets/vues/kc-130j/dessous.webp",
+    "alt": "C-130J vu de dessous en vol, nez en haut à droite : quatre hélices à six pales, aile haute avec des carénages sous chaque aile, empennage horizontal bas.",
+    "legende": "Hercules de l'armée de l'Air et de l'Espace au défilé du 14 juillet 2020 à Paris (la légende de la source ne précise pas s'il s'agit d'un C-130J-30 ou d'un KC-130J).",
+    "auteur": "Eric Salard",
+    "licence": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:HERCULES_C-130_FRENCH_AIR_FORCE_(50111092793).jpg",
+    "largeur": 1920,
+    "hauteur": 1280
+   },
+   "detoure": false,
+   "reperes": [
+    {
+     "id": "helice",
+     "nom": "Hélice à six pales",
+     "x": 0.32,
+     "y": 0.24,
+     "court": "Six pales, comme sur tout C-130J.",
+     "explication": "Chaque moteur porte une hélice à six pales : c'est ce qui distingue un C-130J d'un C-130H, qui n'en a que quatre.",
+     "termes": [],
+     "sources": [
+      "hg-sirpa-c130j-2021",
+      "hg-usaf-c130h"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.2,
+      "y": 0.12,
+      "l": 0.26,
+      "h": 0.26
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "aile",
+     "nom": "Aile haute",
+     "x": 0.2,
+     "y": 0.34,
+     "court": "L'aile porte les quatre moteurs.",
+     "explication": "Une [[aile-haute|aile haute]] qui porte les quatre moteurs, vue ici par en dessous.",
+     "termes": [
+      "aile-haute"
+     ],
+     "sources": [
+      "hg-sirpa-c130j-2021"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.03,
+      "y": 0.08,
+      "l": 0.4,
+      "h": 0.34
+     },
+     "famille": "voilure"
+    }
+   ]
+  }
+ ]
 }
