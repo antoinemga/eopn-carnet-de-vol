@@ -15,6 +15,7 @@ import { ATTITUDE_SKILL } from '../gen/attitude';
 import { consumeParam } from '../lib/router';
 import { Vue3D } from '../instruments/Exterieur';
 import { CREDIT } from '../gen/rafale-b';
+import { HudVue } from './HudVue';
 import './calcul.css';
 import './cockpit.css';
 
@@ -57,8 +58,27 @@ export function Cockpit() {
           : 'Prends le manche : les six cadrans réagissent comme en vol. Touche un cadran pour l’expliquer.'
       }
     >
-      {quiz ? <Entrainer onRun={setRun} onAttitude={() => setAtt(true)} /> : <Explorer />}
+      {quiz ? <Entrainer onRun={setRun} onAttitude={() => setAtt(true)} /> : <Decouvrir />}
     </Shell>
+  );
+}
+
+function Decouvrir() {
+  const [vue, setVue] = useState<'planche' | 'hud'>('planche');
+  return (
+    <>
+      <div className="vue-switch-wrap">
+        <div className="hudv-seg vue-switch" role="tablist" aria-label="Instrument">
+          <button type="button" role="tab" aria-selected={vue === 'planche'} className={vue === 'planche' ? 'on' : ''} onClick={() => setVue('planche')}>
+            Planche de bord
+          </button>
+          <button type="button" role="tab" aria-selected={vue === 'hud'} className={vue === 'hud' ? 'on' : ''} onClick={() => setVue('hud')}>
+            Collimateur tête haute
+          </button>
+        </div>
+      </div>
+      {vue === 'planche' ? <Explorer /> : <div className="hudv-wrap"><HudVue /></div>}
+    </>
   );
 }
 

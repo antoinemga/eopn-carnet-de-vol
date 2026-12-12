@@ -86,3 +86,12 @@
 .ext-box .ext-svg { max-height: 360px; }
 .ext-cap { display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; font-size: 10px; letter-spacing: .14em; }
 .ext-credit { font-size: 9px; letter-spacing: .08em; }
+
+.vue-switch-wrap { max-width: 1400px; margin: 0 auto; padding: 18px 30px 0; }
+.hudv-wrap { max-width: 1400px; margin: 0 auto; padding: 18px 30px 40px; }
+@media (max-width: 640px) {
+  .vue-switch-wrap { padding: 12px 14px 0; }
+  .vue-switch { display: flex; width: 100%; }
+  .vue-switch button { flex: 1; padding: 8px 6px; }
+  .hudv-wrap { padding: 12px 14px 30px; }
+}
