@@ -75,7 +75,8 @@ export function Mission() {
   const nav = useMemo(() => {
     if (!A || !B) return null;
     const nm = distanceNm(A, B);
-    return { nm, km: nm * KM_PAR_NM, route: routeVraie(A, B) };
+    // Retour = route vraie initiale de B vers A, pas route + 180 : en orthodromie l'écart atteint 7° (Solenzara-Cazaux).
+    return { nm, km: nm * KM_PAR_NM, route: routeVraie(A, B), retour: routeVraie(B, A) };
   }, [A, B]);
 
   // Le plot radar parcourt la route en temps accéléré (1 minute de vol = 0,25 s).
@@ -307,7 +308,7 @@ export function Mission() {
 }
 
 /* ---------- Planifier ---------- */
-function Planifier({ A, B, nav, vitesse, setVitesse }: { A: BaseAerienne | null; B: BaseAerienne | null; nav: { nm: number; km: number; route: number } | null; vitesse: number; setVitesse: (v: number) => void }) {
+function Planifier({ A, B, nav, vitesse, setVitesse }: { A: BaseAerienne | null; B: BaseAerienne | null; nav: { nm: number; km: number; route: number; retour: number } | null; vitesse: number; setVitesse: (v: number) => void }) {
   if (!A || !B || !nav)
     return (
       <HoloPanel kicker="Planifier" title={A ? `Départ ${court(A)}. Choisis l’arrivée.` : 'Choisis la base de départ.'} from="right">
@@ -322,7 +323,7 @@ function Planifier({ A, B, nav, vitesse, setVitesse }: { A: BaseAerienne | null;
         <div>
           <span className="cap faint">Route vraie</span>
           <span className="mono mdata-v">{fmt3(nav.route)}°</span>
-          <span className="small muted">vers {rose(nav.route).replace(/^(au |à l'|à la )/, '')} · retour {fmt3((nav.route + 180) % 360)}°</span>
+          <span className="small muted">vers {rose(nav.route).replace(/^(au |à l'|à la )/, '')} · retour {fmt3(nav.retour)}°</span>
         </div>
         <div>
           <span className="cap faint">Distance</span>

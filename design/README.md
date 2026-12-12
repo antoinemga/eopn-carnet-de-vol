@@ -1,4 +1,4 @@
-# Système de design « Stark » (révision S-2)
+# Système de design « Stark » (révision S-3)
 
 Livré par le fil Design le 11/12/2026. Ce dossier ne touche ni `src/` ni la racine : le fil Plateforme intègre.
 
@@ -77,6 +77,48 @@ Demande d'Antoine : plus de Stark, plus de dynamisme, et que ces interfaces vive
 - Piste pour l'appli : la planche 04 Carte peut reprendre la table telle quelle (mêmes données, même projection).
 
 Tout ce qui bouge sert une lecture : défilement du sol = vitesse et cap, plot = temps de vol, colonnes = sélection. Pas de balayage radar permanent ni de pulsation.
+
+## Révision S-3 : démarrage, transitions, Hangar, Escadrons (12/12/2026)
+
+Demande d'Antoine : un démarrage bien plus impressionnant, une transition entre chaque menu, des images d'avions qui mettent en valeur les points importants, un menu Escadres et escadrons aussi central que le Hangar. La clarté reste prioritaire. Tout est jouable dans la maquette (planches 00, 02, 03).
+
+### 1. Mise en route (`stark/components/PreVol.tsx`, rétrocompatible)
+
+- Même API qu'en S-2 (`lignes`, `titre`), plus deux props facultatives : `carte` (`{ viewBox, path, points }`, la France et les bases de `src/geo/carte-data.ts`) et `force` (`'longue' | 'courte'`, pour le bouton « Rejouer »).
+- Un seul instrument se construit : grille qui se révèle, cadre à équerres, 72 graduations, rose des caps qui se pose avec un léger dépassement, autotest de l'aiguille, un arc de jauge par ligne de check-list (état **réel**, comme `PreVolEtat.tsx`), balayage radar unique, carte de France et bases qui s'allument (version longue), relevés aux 4 coins dont la vraie date et l'heure. Puis « PRÊT » et ouverture en iris (masque radial, 550 ms).
+- Version longue (3,5 s) au premier lancement du jour (`localStorage eopn.stark.prevol.jour`), courte (1,25 s) ensuite, aucune si `prefers-reduced-motion` ou déjà vue dans la session (`sessionStorage eopn.stark.prevol`). Toute touche ou tout appui saute directement à l'iris.
+- Sur ordinateur (≥ 900 px), les lignes de check-list deviennent des légendes en orbite autour de l'instrument ; au téléphone, liste sous l'instrument et 2 coins seulement.
+- Ne jamais la jouer avant un exercice chronométré : la lancer au démarrage de l'appli, pas à l'ouverture d'une épreuve.
+
+### 2. Transitions entre menus (`stark/components/TransitionPlanche.tsx`)
+
+- `<TransitionPlanche cle={route} rang={indexDuMenu}>` enveloppe le contenu principal. Le sens (avant ou arrière) vient de l'ordre des menus : la planche se dévoile par un balayage (`clip-path`, 420 ms) suivi d'un trait laiton, puis ses blocs montent en cascade (380 ms, décalages 40/80/120 ms). Total sous 600 ms, aucune saisie bloquée.
+- `<DecodeTexte texte={titre} />` : le titre de bandeau se « décode » (caractères qui se fixent, 320 ms). Titres seulement, jamais une donnée, jamais une consigne. `aria-label` porte le texte final.
+- Coupé par `prefers-reduced-motion` et pendant le chrono (`.chrono`).
+
+### 3. Hangar : la planche technique (`playground/screens/Hangar.tsx`, démontré sur le Rafale B)
+
+Constat sur l'appli : détourages approximatifs, angles de trois quarts ou flous, une photo de KC-130J qui montre un tuyau au sol. Réponse : l'avion n'est plus une photo détourée mais **un plan trois vues à l'échelle** (dessin sous licence libre, vectorisé), et les photos passent en photothèque.
+
+- Vues profil / dessus / face (touches 1, 2, 3), passage d'une vue à l'autre par un balayage de scanner. Le trait est un masque (`mask-image`) teinté par la couleur holo : lisible de jour comme de nuit.
+- Repères numérotés posés à la main sur chaque vue. Toucher un repère : la caméra s'approche (zoom 640 ms), la fiche s'ouvre à droite (explication, termes, source, photos liées), flèches pour enchaîner, Échap pour revenir. « L'essentiel » ne montre que les repères marqués `essentiel`. Puces de famille (motorisation, voilure, capteurs, ravitaillement, cabine, train).
+- Cotes tirées de la fiche (longueur, envergure, hauteur), avec la pastille de statut. Contrôle d'échelle fait : 89,28 px/m, hauteur mesurée 5,25 m pour 5,3 m sur la fiche, envergure 10,91 m pour 10,90 m.
+- Fiche express : 6 chiffres, une pastille de statut par chiffre ; un écart entre sources s'ouvre par le bouton « note » (pas de survol : inutilisable au doigt).
+- S'entraîner : 6 pointages (« touche l'entrée d'air »…), tolérance 6 % de la largeur, confiance puis verdict, débriefing.
+- Format de données convenu avec le fil Hangar (schéma Plateforme `04714a6`) : `vues[{ id, type, titre, image, detoure, reperes }]` et, par repère, `essentiel` et `cadre {x, y, l, h}`. Ajouts demandés : `echelle` (px/m) par planche, `famille` par repère (la maquette utilise aussi `train`). Planches : SVG nettoyé (`currentColor`, une vue par fichier, marge 4 %, sans texte) ou PNG 2 400 px noir sur transparent. Photos : 3:2, ≥ 2 400 px, vol ou détail, jamais détourées.
+- Fichiers de démonstration : `playground/public/plans/rafale-b-{profil,dessus,face}.png` (d'après « Dassault Rafale 3-view line drawing », Kaboldy, Wikimedia Commons, CC BY-SA 3.0, crédit dans le cartouche) et deux photos US Air Force du domaine public (`playground/public/photos/`).
+- Ordre de passage proposé au fil Hangar : chasse (Rafale C/B, 2000D, 2000-5F), puis transport et ravitaillement (A400M, A330 MRTT, C-130J/KC-130J, C-130H). Plans libres déjà repérés : KC-130J et C-130H (Jetijones, CC BY 3.0), C-130J (Marek Cel, CC0), A330-200 (Julien.scavini, CC BY-SA 3.0, sans perche ni nacelles MRTT), Mirage 2000C (Henrickson, GFDL / CC BY-SA), A400M (Six Plus by Libé, CC BY-SA 4.0).
+
+### 4. Escadres et escadrons (`playground/screens/Escadrons.tsx`)
+
+Données : `content/epreuves/unites.json` (36 unités, 17 bases, statut et sources par unité). Aucun fait ajouté par le design.
+
+- **Découvrir.** Carte des bases (Lambert-93) : chaque base porte le nombre de ses unités dans un plot dont la taille suit ce nombre ; un filtre par type recalcule la carte. Toucher une base la **verrouille** (réticule à 4 équerres, nom de la base) et déroule ses unités en cartes. Bases hors métropole (Al Dhafra, Djibouti) en puces sous la carte.
+- **Lire le nom.** Le nom de l'unité **éclate** en morceaux numérotés (`EC¹ 1² /3³ Navarre⁴`) et chaque morceau dit ce qu'il signifie : sigle développé, rang dans l'escadre, numéro d'escadre, nom de tradition. Puis base, appareils (puces vers le Hangar), mission, unités de la même escadre, source. Règles : la lecture « n/m = escadron n de la m-ième escadre » ne s'applique qu'aux sigles d'escadron (EC, ET, EH, ED, ER, ETR, ECE, ERVTS, RC, GC) ; ailleurs (CFAMI 5/312) le nombre reste un numéro. Un sigle dont le développement n'est pas sourcé reste affiché sans développement (ER, EAT). Un nom sans sigle (Rhin-Rhein, Patrouille de France) n'est pas décomposé.
+- **S'entraîner, « Qui suis-je ? ».** Indices gradués (type et appareils, base, rang dans l'escadre, initiale et nombre de lettres du nom de tradition) ; chaque indice ouvert coûte un point ; 6 choix dont les pièges du même type ; confiance, verdict, débriefing. Entraîne le rappel, pas la reconnaissance : on essaie de nommer avant de lire les choix.
+- **S'entraîner, « Où est-elle basée ? ».** Le nom d'une unité, une carte sans aucun nom de base : toucher la base. Au doigt, la base la plus proche du point touché (moins de 80 km) est retenue. Correction : la vraie base se verrouille, un trait relie la réponse donnée à la vraie, avec la distance en km.
+- **Ce que le fil Escadres doit fournir pour aller plus loin** (rien de cela n'est inventé ici) : un glossaire des sigles avec source (ER, EAT, ETR…), les escadrilles de tradition de chaque escadron, la devise, les dates de création et de dissolution, l'escadre de rattachement actuelle quand elle diffère du numéro. Avec ces données, deux exercices prévus : « Reconstitue l'escadre » (glisser les escadrons sous leur escadre et leur base) et une frise « Qui a volé sur quoi » (appareils successifs d'une unité).
+- Pas d'insigne d'escadron en image (droits non vérifiés), pas de cocarde.
 
 ## Règles (à garder dans le code)
 
