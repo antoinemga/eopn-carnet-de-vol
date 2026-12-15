@@ -1,0 +1,1778 @@
+{
+ "contenu": "eopn-contenu/1",
+ "competences": [],
+ "items": [
+  {
+   "eopn": [
+    "EOPN-017",
+    "EOPN-019"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-aae-chiffres-2025",
+    "hg-aae-rafale-f4",
+    "hg-aerotime-rafale-2025",
+    "hg-chiffres-cles-2026",
+    "hg-dassault-rafale-adapter",
+    "hg-dassault-rafale-france"
+   ],
+   "termes": [],
+   "id": "hg-oral30-rafale-c",
+   "format": "oral",
+   "competence": "hangar-oral",
+   "niveau": 2,
+   "tempsCible": 60,
+   "preparationS": 20,
+   "paroleS": 30,
+   "enonce": "Le jury : « Présentez-moi le Rafale C en trente secondes. »",
+   "criteres": [
+    "Mission dès la première phrase",
+    "Unité et base exactes",
+    "Un chiffre clé juste, avec sa date",
+    "Une actualité ou un fait d'histoire daté",
+    "Aucun chiffre inventé ni approximatif"
+   ],
+   "attendus": [
+    "Avion de combat omnirôle : supériorité aérienne, frappe dans la profondeur, appui des troupes, reconnaissance et dissuasion nucléaire, parfois dans la même mission.",
+    "Il équipe les escadrons de Saint-Dizier (4e escadre) et de Mont-de-Marsan (30e escadre), et l'escadron 1/7 Provence aux Émirats arabes unis.",
+    "112 Rafale dans l'armée de l'Air et de l'Espace au 31 décembre 2025, versions B et C confondues.",
+    "Mach 1,8, deux moteurs M88 de 7,5 t de poussée avec postcombustion, 14 points d'emport et plus de 9 t de charges externes.",
+    "La cible reste de 225 Rafale, dont 185 pour l'armée de l'Air et de l'Espace ; le standard F5 est attendu vers 2030 (DGA, octobre 2025)."
+   ],
+   "explication": "Trente secondes, c'est quatre phrases : la mission, l'unité, un chiffre daté, une actualité. Le jury retient l'exactitude et l'ordre, pas la quantité.",
+   "attention": "Dites la date d'un effectif (« au 31 décembre 2025 ») : un chiffre sans date est un chiffre faux dans un an.",
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "secondaire"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-017",
+    "EOPN-019"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-aae-chiffres-2025",
+    "hg-aae-rafale-f4",
+    "hg-dassault-dp-2023",
+    "hg-dassault-rafale-adapter",
+    "hg-dassault-rafale-concevoir"
+   ],
+   "termes": [],
+   "id": "hg-oral30-rafale-b",
+   "format": "oral",
+   "competence": "hangar-oral",
+   "niveau": 2,
+   "tempsCible": 60,
+   "preparationS": 20,
+   "paroleS": 30,
+   "enonce": "Le jury : « Présentez-moi le Rafale B en trente secondes. »",
+   "criteres": [
+    "Mission dès la première phrase",
+    "Unité et base exactes",
+    "Un chiffre clé juste, avec sa date",
+    "Une actualité ou un fait d'histoire daté",
+    "Aucun chiffre inventé ni approximatif"
+   ],
+   "attendus": [
+    "Biplace : un pilote devant, un navigateur officier systèmes d'armes derrière, avec la même cellule, les mêmes moteurs, le même canon et le même système d'armes que le monoplace.",
+    "Selon Dassault, ce qui le distingue surtout du C est sa capacité d'avion de formation : l'escadron de transformation Rafale est le 3/4 Aquitaine, à Saint-Dizier.",
+    "Mêmes performances que le C : Mach 1,8, plafond de 50 000 ft, facteur de charge de −3,2 g à +9 g.",
+    "Pour 2025, la synthèse de l'armée de l'Air et de l'Espace annonçait la livraison de 6 Rafale B et de 8 Rafale C.",
+    "Le premier standard de l'armée de l'Air, le F2, est entré en service en 2006 ; le F1 de 2004 n'équipait que la Marine."
+   ],
+   "explication": "Trente secondes, c'est quatre phrases : la mission, l'unité, un chiffre daté, une actualité. Le jury retient l'exactitude et l'ordre, pas la quantité.",
+   "attention": "Dites la date d'un effectif (« au 31 décembre 2025 ») : un chiffre sans date est un chiffre faux dans un an.",
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "constructeur"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-017",
+    "EOPN-019"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-aae-chiffres-2025",
+    "hg-aae-guepe-2026",
+    "hg-aae-mirage-2000d",
+    "hg-chiffres-cles-2026",
+    "hg-dga-2000d-rmv-2026"
+   ],
+   "termes": [],
+   "id": "hg-oral30-mirage-2000d",
+   "format": "oral",
+   "competence": "hangar-oral",
+   "niveau": 2,
+   "tempsCible": 60,
+   "preparationS": 20,
+   "paroleS": 30,
+   "enonce": "Le jury : « Présentez-moi le Mirage 2000D en trente secondes. »",
+   "criteres": [
+    "Mission dès la première phrase",
+    "Unité et base exactes",
+    "Un chiffre clé juste, avec sa date",
+    "Une actualité ou un fait d'histoire daté",
+    "Aucun chiffre inventé ni approximatif"
+   ],
+   "attendus": [
+    "Biplace d'attaque au sol tout temps : un pilote et un navigateur officier systèmes d'armes, spécialistes de la frappe de précision et de l'appui des troupes.",
+    "3e escadre de chasse, base aérienne 133 de Nancy-Ochey : escadrons 1/3 Navarre, 2/3 Champagne et 3/3 Ardennes.",
+    "50 Mirage 2000D au 31 décembre 2025 ; le 50e et dernier rénové à mi-vie a été livré le 16 juin 2026.",
+    "Le système GUEPE analyse en vol, grâce à l'intelligence artificielle, les signaux électromagnétiques captés ; premier emploi réel en mer Noire en 2026.",
+    "En service depuis 1993, il a participé depuis 1995 à tous les engagements français : ex-Yougoslavie, Afghanistan, Libye, Sahel, Levant."
+   ],
+   "explication": "Trente secondes, c'est quatre phrases : la mission, l'unité, un chiffre daté, une actualité. Le jury retient l'exactitude et l'ordre, pas la quantité.",
+   "attention": "Dites la date d'un effectif (« au 31 décembre 2025 ») : un chiffre sans date est un chiffre faux dans un an.",
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-017",
+    "EOPN-019"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-aae-chiffres-2025",
+    "hg-aae-mirage-2000-5f",
+    "hg-aae-rafale-f4",
+    "hg-chiffres-cles-2026",
+    "hg-flightglobal-mirage-ukraine-2026"
+   ],
+   "termes": [],
+   "id": "hg-oral30-mirage-2000-5f",
+   "format": "oral",
+   "competence": "hangar-oral",
+   "niveau": 2,
+   "tempsCible": 60,
+   "preparationS": 20,
+   "paroleS": 30,
+   "enonce": "Le jury : « Présentez-moi le Mirage 2000-5F en trente secondes. »",
+   "criteres": [
+    "Mission dès la première phrase",
+    "Unité et base exactes",
+    "Un chiffre clé juste, avec sa date",
+    "Une actualité ou un fait d'histoire daté",
+    "Aucun chiffre inventé ni approximatif"
+   ],
+   "attendus": [
+    "Chasseur monoplace de défense aérienne : police du ciel, supériorité aérienne et escorte de raids, y compris nucléaires.",
+    "Il équipe le groupe de chasse 1/2 Cigognes, base aérienne 116 de Luxeuil-Saint-Sauveur ; des avions sont aussi stationnés à Djibouti.",
+    "Mach 2,2 contre Mach 1,8 pour le Rafale : pour un intercepteur, la vitesse sert à rejoindre vite une cible haute et lointaine.",
+    "Mis en service en 1999 à Dijon, il a été le premier chasseur français « Fox 3 », grâce au missile MICA EM qui trouve seul sa cible.",
+    "22 Mirage 2000-5F au 31 décembre 2025 ; la France en cède à l'Ukraine depuis février 2025, sans publier le nombre."
+   ],
+   "explication": "Trente secondes, c'est quatre phrases : la mission, l'unité, un chiffre daté, une actualité. Le jury retient l'exactitude et l'ordre, pas la quantité.",
+   "attention": "Dites la date d'un effectif (« au 31 décembre 2025 ») : un chiffre sans date est un chiffre faux dans un an.",
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "secondaire"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-017",
+    "EOPN-019"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-aae-chiffres-2025",
+    "hg-aae-mirage-2000d",
+    "hg-aviatechno-m2000",
+    "hg-chiffres-cles-2026",
+    "hg-scramble-2000c-2022",
+    "hg-traditions-2000b"
+   ],
+   "termes": [],
+   "id": "hg-oral30-mirage-2000b",
+   "format": "oral",
+   "competence": "hangar-oral",
+   "niveau": 2,
+   "tempsCible": 60,
+   "preparationS": 20,
+   "paroleS": 30,
+   "enonce": "Le jury : « Présentez-moi le Mirage 2000B en trente secondes. »",
+   "criteres": [
+    "Mission dès la première phrase",
+    "Unité et base exactes",
+    "Un chiffre clé juste, avec sa date",
+    "Une actualité ou un fait d'histoire daté",
+    "Aucun chiffre inventé ni approximatif"
+   ],
+   "attendus": [
+    "Biplace d'entraînement du Mirage 2000 : il forme les pilotes du 2000-5F, qui n'existe pas en biplace en France.",
+    "Au 1er janvier 2025, l'escadron de chasse 2/3 Champagne de Nancy-Ochey le met en œuvre avec le 2000D.",
+    "7 Mirage 2000B au 31 décembre 2025.",
+    "Mach 2,2 comme les Mirage de défense aérienne, grâce à des souris d'entrée d'air mobiles, contre Mach 1,4 pour le 2000D biplace d'attaque.",
+    "Premier vol du prototype le 11 octobre 1980, mise en service à l'été 1983 à la 2e escadre de chasse de Dijon."
+   ],
+   "explication": "Trente secondes, c'est quatre phrases : la mission, l'unité, un chiffre daté, une actualité. Le jury retient l'exactitude et l'ordre, pas la quantité.",
+   "attention": "Dites la date d'un effectif (« au 31 décembre 2025 ») : un chiffre sans date est un chiffre faux dans un an.",
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "secondaire"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-017",
+    "EOPN-019"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-aae-chiffres-2025",
+    "hg-airbus-a400m-brochure",
+    "hg-airbus-a400m-pms-2026",
+    "hg-an-cemaae-2026",
+    "hg-chiffres-cles-2026",
+    "hg-sirpa-a400m-2019"
+   ],
+   "termes": [],
+   "id": "hg-oral30-a400m-atlas",
+   "format": "oral",
+   "competence": "hangar-oral",
+   "niveau": 2,
+   "tempsCible": 60,
+   "preparationS": 20,
+   "paroleS": 30,
+   "enonce": "Le jury : « Présentez-moi le A400M Atlas en trente secondes. »",
+   "criteres": [
+    "Mission dès la première phrase",
+    "Unité et base exactes",
+    "Un chiffre clé juste, avec sa date",
+    "Une actualité ou un fait d'histoire daté",
+    "Aucun chiffre inventé ni approximatif"
+   ],
+   "attendus": [
+    "Avion de transport tactique à allonge stratégique : il traverse un continent puis se pose sur une piste sommaire de terre ou de sable.",
+    "Base aérienne 123 d'Orléans-Bricy : escadrons de transport 1/61 Touraine, 4/61 Béarn et 3/61 Poitou.",
+    "24 A400M au 31 décembre 2025 ; un seul emporte autant que deux C-130 ou quatre Transall, et largue jusqu'à 116 parachutistes.",
+    "En avril 2026, le chef d'état-major de l'armée de l'Air et de l'Espace a annoncé une flotte de 41 A400M en 2030.",
+    "En juin 2026, la France a lancé un système de mission en soute (capteur optronique, drones largués, coordination des forces) ; premier avion équipé en 2027."
+   ],
+   "explication": "Trente secondes, c'est quatre phrases : la mission, l'unité, un chiffre daté, une actualité. Le jury retient l'exactitude et l'ordre, pas la quantité.",
+   "attention": "Dites la date d'un effectif (« au 31 décembre 2025 ») : un chiffre sans date est un chiffre faux dans un an.",
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "constructeur"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-017",
+    "EOPN-019"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-aae-chiffres-2025",
+    "hg-aae-dissuasion",
+    "hg-chiffres-cles-2026",
+    "hg-flightglobal-phenix-2023",
+    "hg-minarm-phenix-3e-2020",
+    "hg-sirpa-phenix-2018"
+   ],
+   "termes": [],
+   "id": "hg-oral30-a330-mrtt-phenix",
+   "format": "oral",
+   "competence": "hangar-oral",
+   "niveau": 2,
+   "tempsCible": 60,
+   "preparationS": 20,
+   "paroleS": 30,
+   "enonce": "Le jury : « Présentez-moi le A330 Phénix en trente secondes. »",
+   "criteres": [
+    "Mission dès la première phrase",
+    "Unité et base exactes",
+    "Un chiffre clé juste, avec sa date",
+    "Une actualité ou un fait d'histoire daté",
+    "Aucun chiffre inventé ni approximatif"
+   ],
+   "attendus": [
+    "Ravitailleur et transporteur multirôle : sa mission prioritaire est de ravitailler les Rafale de la dissuasion nucléaire ; il transporte aussi jusqu'à 272 passagers.",
+    "31e escadre aérienne de ravitaillement et de transport stratégiques, base aérienne 125 d'Istres : escadrons 1/31 Bretagne et 2/31 Estérel.",
+    "13 Phénix au 31 décembre 2025.",
+    "À 2 000 km de sa base, il délivre 50 t de carburant contre 17 t pour l'ancien C-135, et ravitaille deux chasseurs à la fois.",
+    "Premier livré en octobre 2018, il a remplacé à lui seul les ravitailleurs C-135 et les A310 et A340 de transport."
+   ],
+   "explication": "Trente secondes, c'est quatre phrases : la mission, l'unité, un chiffre daté, une actualité. Le jury retient l'exactitude et l'ordre, pas la quantité.",
+   "attention": "Dites la date d'un effectif (« au 31 décembre 2025 ») : un chiffre sans date est un chiffre faux dans un an.",
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "secondaire"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-017",
+    "EOPN-019"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-aae-chiffres-2025",
+    "hg-aae-cp-c130h30",
+    "hg-an-cemaae-2026",
+    "hg-chiffres-cles-2026"
+   ],
+   "termes": [],
+   "id": "hg-oral30-c-130h",
+   "format": "oral",
+   "competence": "hangar-oral",
+   "niveau": 2,
+   "tempsCible": 60,
+   "preparationS": 20,
+   "paroleS": 30,
+   "enonce": "Le jury : « Présentez-moi le C-130H Hercules en trente secondes. »",
+   "criteres": [
+    "Mission dès la première phrase",
+    "Unité et base exactes",
+    "Un chiffre clé juste, avec sa date",
+    "Une actualité ou un fait d'histoire daté",
+    "Aucun chiffre inventé ni approximatif"
+   ],
+   "attendus": [
+    "Avion de transport logistique et tactique : largage, posé sur terrain court, missions humanitaires et d'intérêt général.",
+    "Au 1er janvier 2025, il volait à l'escadron de transport 3/61 Poitou, base aérienne 123 d'Orléans-Bricy, aux côtés de l'A400M.",
+    "12 C-130H au 31 décembre 2025, dont 3 rénovés ; la version allongée H-30 mesure 34,37 m au lieu de 29,84 m.",
+    "Premier C-130H mis en service dans l'armée de l'Air le 7 décembre 1987, premier H-30 le 26 septembre 1988.",
+    "En avril 2026, le chef d'état-major l'a classé parmi les programmes à abandonner, car son coût d'exploitation n'est plus tenable."
+   ],
+   "explication": "Trente secondes, c'est quatre phrases : la mission, l'unité, un chiffre daté, une actualité. Le jury retient l'exactitude et l'ordre, pas la quantité.",
+   "attention": "Dites la date d'un effectif (« au 31 décembre 2025 ») : un chiffre sans date est un chiffre faux dans un an.",
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-017",
+    "EOPN-019"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-aae-chiffres-2025",
+    "hg-bundeswehr-rhin-rhein",
+    "hg-chiffres-cles-2026",
+    "hg-janes-kc130j-2020",
+    "hg-sirpa-c130j-2021",
+    "hg-usaf-c130h"
+   ],
+   "termes": [],
+   "id": "hg-oral30-c-130j-30",
+   "format": "oral",
+   "competence": "hangar-oral",
+   "niveau": 2,
+   "tempsCible": 60,
+   "preparationS": 20,
+   "paroleS": 30,
+   "enonce": "Le jury : « Présentez-moi le C-130J-30 en trente secondes. »",
+   "criteres": [
+    "Mission dès la première phrase",
+    "Unité et base exactes",
+    "Un chiffre clé juste, avec sa date",
+    "Une actualité ou un fait d'histoire daté",
+    "Aucun chiffre inventé ni approximatif"
+   ],
+   "attendus": [
+    "Version modernisée et allongée de l'Hercules : transport tactique, largage, appui aux forces spéciales, évacuation de ressortissants.",
+    "Depuis le 9 mars 2022, il vole à Évreux dans l'escadron binational franco-allemand Rhin-Rhein, aux équipages et mécaniciens mixtes.",
+    "2 C-130J-30 français au 31 décembre 2025 ; 34,4 m de long, jusqu'à 128 passagers ou 92 parachutistes.",
+    "Quatre turbopropulseurs Rolls-Royce AE 2100D3 de 4 760 ch et des hélices à six pales, contre quatre sur le C-130H.",
+    "Commandé en 2015 avec deux KC-130J pour compenser le retrait des Transall et les retards de l'A400M ; premier vol aux couleurs françaises le 22 novembre 2017."
+   ],
+   "explication": "Trente secondes, c'est quatre phrases : la mission, l'unité, un chiffre daté, une actualité. Le jury retient l'exactitude et l'ordre, pas la quantité.",
+   "attention": "Dites la date d'un effectif (« au 31 décembre 2025 ») : un chiffre sans date est un chiffre faux dans un an.",
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "secondaire"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-017",
+    "EOPN-019"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-aae-chiffres-2025",
+    "hg-bundeswehr-rhin-rhein",
+    "hg-chiffres-cles-2026",
+    "hg-janes-kc130j-2020",
+    "hg-sirpa-c130j-2021"
+   ],
+   "termes": [],
+   "id": "hg-oral30-kc-130j",
+   "format": "oral",
+   "competence": "hangar-oral",
+   "niveau": 2,
+   "tempsCible": 60,
+   "preparationS": 20,
+   "paroleS": 30,
+   "enonce": "Le jury : « Présentez-moi le KC-130J en trente secondes. »",
+   "criteres": [
+    "Mission dès la première phrase",
+    "Unité et base exactes",
+    "Un chiffre clé juste, avec sa date",
+    "Une actualité ou un fait d'histoire daté",
+    "Aucun chiffre inventé ni approximatif"
+   ],
+   "attendus": [
+    "Version ravitailleuse du Super Hercules : avec ses deux nacelles, il ravitaille en vol des hélicoptères comme le Caracal, trop lents pour suivre le Phénix.",
+    "Escadron binational franco-allemand Rhin-Rhein, base aérienne 105 d'Évreux, avec les C-130J-30.",
+    "2 KC-130J français au 31 décembre 2025 ; fuselage court de 29,8 m, il reste un avion de transport de 92 passagers.",
+    "Il sait aussi avitailler au sol : livrer son carburant à d'autres appareils sur un terrain isolé.",
+    "Premier KC-130J français livré fin 2019, le second début 2020."
+   ],
+   "explication": "Trente secondes, c'est quatre phrases : la mission, l'unité, un chiffre daté, une actualité. Le jury retient l'exactitude et l'ordre, pas la quantité.",
+   "attention": "Dites la date d'un effectif (« au 31 décembre 2025 ») : un chiffre sans date est un chiffre faux dans un an.",
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "secondaire"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-017",
+    "EOPN-019"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-aae-chiffres-2025",
+    "hg-an-cemaae-2026",
+    "hg-blm-cn235",
+    "hg-chiffres-cles-2026",
+    "hg-flightglobal-cn235-2023",
+    "hg-minarm-voltige-2024"
+   ],
+   "termes": [],
+   "id": "hg-oral30-cn-235",
+   "format": "oral",
+   "competence": "hangar-oral",
+   "niveau": 2,
+   "tempsCible": 60,
+   "preparationS": 20,
+   "paroleS": 30,
+   "enonce": "Le jury : « Présentez-moi le CN-235 en trente secondes. »",
+   "criteres": [
+    "Mission dès la première phrase",
+    "Unité et base exactes",
+    "Un chiffre clé juste, avec sa date",
+    "Une actualité ou un fait d'histoire daté",
+    "Aucun chiffre inventé ni approximatif"
+   ],
+   "attendus": [
+    "Petit bimoteur de transport tactique : liaisons outre-mer, largage de parachutistes, pistes courtes.",
+    "Escadrons de transport 1/62 Vercors et 3/62 Ventoux à Évreux, et escadrons outre-mer : La Réunion, Nouvelle-Calédonie, Guyane, Polynésie, Djibouti.",
+    "27 CN-235 au 31 décembre 2025 : 19 de la version -200 et 8 de la version -300.",
+    "Une rénovation d'avionique est prévue pour une remise en service en 2027 ; le chef d'état-major évoque un CN-235 en service jusque vers 2035.",
+    "Le capitaine Florent Oddon, double champion du monde de voltige en 2022 et 2024, est pilote de CN-235 à l'escadron 3/62 Ventoux."
+   ],
+   "explication": "Trente secondes, c'est quatre phrases : la mission, l'unité, un chiffre daté, une actualité. Le jury retient l'exactitude et l'ordre, pas la quantité.",
+   "attention": "Dites la date d'un effectif (« au 31 décembre 2025 ») : un chiffre sans date est un chiffre faux dans un an.",
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "secondaire"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-017",
+    "EOPN-019"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-aae-chiffres-2025",
+    "hg-aae-cp-e3f",
+    "hg-chiffres-cles-2026",
+    "hg-ifri-aew-2026",
+    "hg-sirpa-e3f-2019"
+   ],
+   "termes": [],
+   "id": "hg-oral30-e-3f-sdca",
+   "format": "oral",
+   "competence": "hangar-oral",
+   "niveau": 2,
+   "tempsCible": 60,
+   "preparationS": 20,
+   "paroleS": 30,
+   "enonce": "Le jury : « Présentez-moi le E-3F en trente secondes. »",
+   "criteres": [
+    "Mission dès la première phrase",
+    "Unité et base exactes",
+    "Un chiffre clé juste, avec sa date",
+    "Une actualité ou un fait d'histoire daté",
+    "Aucun chiffre inventé ni approximatif"
+   ],
+   "attendus": [
+    "Avion radar et poste de commandement volant : son radar porte à plus de 400 km, il contrôle les chasseurs, les ravitaillements et le sauvetage au combat.",
+    "Escadron de détection et de contrôle aéroportés 36 Berry, base aérienne 702 d'Avord.",
+    "4 E-3F ; 18 personnes à bord, dont 14 pour la mission ; 10 h de vol, 18 h avec ravitaillement en vol.",
+    "Mis en service dans l'armée de l'Air en 1991, il a été le premier avion français équipé de la liaison 16.",
+    "Son successeur est le GlobalEye suédois de Saab : commande ferme le 30 décembre 2025, retrait de l'E-3F d'ici 2035."
+   ],
+   "explication": "Trente secondes, c'est quatre phrases : la mission, l'unité, un chiffre daté, une actualité. Le jury retient l'exactitude et l'ordre, pas la quantité.",
+   "attention": "Dites la date d'un effectif (« au 31 décembre 2025 ») : un chiffre sans date est un chiffre faux dans un an.",
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "secondaire"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-017",
+    "EOPN-019"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-aae-chiffres-2025",
+    "hg-chiffres-cles-2026",
+    "hg-minarm-reaper-lpm",
+    "hg-sirpa-reaper-2019"
+   ],
+   "termes": [],
+   "id": "hg-oral30-mq-9-reaper",
+   "format": "oral",
+   "competence": "hangar-oral",
+   "niveau": 2,
+   "tempsCible": 60,
+   "preparationS": 20,
+   "paroleS": 30,
+   "enonce": "Le jury : « Présentez-moi le Reaper en trente secondes. »",
+   "criteres": [
+    "Mission dès la première phrase",
+    "Unité et base exactes",
+    "Un chiffre clé juste, avec sa date",
+    "Une actualité ou un fait d'histoire daté",
+    "Aucun chiffre inventé ni approximatif"
+   ],
+   "attendus": [
+    "Drone MALE armé : il observe de jour comme de nuit pendant plus de 24 h et peut frapper avec des bombes guidées.",
+    "33e escadre de surveillance, de reconnaissance et d'attaque, base aérienne 709 de Cognac : escadrons de drones 1/33 Belfort, 2/33 Savoie et 3/33 Moselle.",
+    "Équipage de 4, au sol : pilote, opérateur capteurs, coordinateur tactique et opérateur image ; 20 m d'envergure.",
+    "12 Reaper au 31 décembre 2025 ; la synthèse 2025 prévoyait l'arrivée de 5 Reaper Block 5 dans l'année, le parc restant à 12.",
+    "Premiers systèmes livrés en décembre 2013 ; plus de 1 400 missions en 2018, surtout au Sahel depuis Niamey."
+   ],
+   "explication": "Trente secondes, c'est quatre phrases : la mission, l'unité, un chiffre daté, une actualité. Le jury retient l'exactitude et l'ordre, pas la quantité.",
+   "attention": "Dites la date d'un effectif (« au 31 décembre 2025 ») : un chiffre sans date est un chiffre faux dans un an.",
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-017",
+    "EOPN-019"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-aae-chiffres-2025",
+    "hg-chiffres-cles-2026",
+    "hg-minarm-alsr-lpm",
+    "hg-scramble-perigord-2023"
+   ],
+   "termes": [],
+   "id": "hg-oral30-alsr-vador",
+   "format": "oral",
+   "competence": "hangar-oral",
+   "niveau": 2,
+   "tempsCible": 60,
+   "preparationS": 20,
+   "paroleS": 30,
+   "enonce": "Le jury : « Présentez-moi le Vador en trente secondes. »",
+   "criteres": [
+    "Mission dès la première phrase",
+    "Unité et base exactes",
+    "Un chiffre clé juste, avec sa date",
+    "Une actualité ou un fait d'histoire daté",
+    "Aucun chiffre inventé ni approximatif"
+   ],
+   "attendus": [
+    "Avion léger de renseignement : un King Air 350 modifié qui observe, écoute les émissions, suit des cibles mobiles et les désigne au laser.",
+    "Escadron de reconnaissance 4/33 Périgord, réactivé en août 2023 à Cognac au sein de la 33e escadre.",
+    "2 ALSR au 31 décembre 2025 ; 5 personnes à bord : 2 pilotes et 3 spécialistes du renseignement.",
+    "VADOR veut dire vecteur aéroporté de désignation, d'observation et de reconnaissance ; premier avion reçu par la DGA le 31 juillet 2020."
+   ],
+   "explication": "Trente secondes, c'est quatre phrases : la mission, l'unité, un chiffre daté, une actualité. Le jury retient l'exactitude et l'ordre, pas la quantité.",
+   "attention": "Dites la date d'un effectif (« au 31 décembre 2025 ») : un chiffre sans date est un chiffre faux dans un an.",
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "secondaire"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-017",
+    "EOPN-019"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-aae-chiffres-2025",
+    "hg-airbus-h225m-2025",
+    "hg-chiffres-cles-2026",
+    "hg-horizon-caracal-2026",
+    "hg-sirpa-caracal-2019"
+   ],
+   "termes": [],
+   "id": "hg-oral30-h225m-caracal",
+   "format": "oral",
+   "competence": "hangar-oral",
+   "niveau": 2,
+   "tempsCible": 60,
+   "preparationS": 20,
+   "paroleS": 30,
+   "enonce": "Le jury : « Présentez-moi le Caracal en trente secondes. »",
+   "criteres": [
+    "Mission dès la première phrase",
+    "Unité et base exactes",
+    "Un chiffre clé juste, avec sa date",
+    "Une actualité ou un fait d'histoire daté",
+    "Aucun chiffre inventé ni approximatif"
+   ],
+   "attendus": [
+    "Hélicoptère de recherche et sauvetage au combat : il va chercher un équipage abattu ou isolé en zone hostile.",
+    "Escadron d'hélicoptères 1/67 Pyrénées, base aérienne 120 de Cazaux ; depuis 2025, des Caracal neufs remplacent aussi le Puma outre-mer.",
+    "17 Caracal au 31 décembre 2025 ; ravitaillable en vol, il tient jusqu'à 10 heures de mission.",
+    "Équipage de 5 : 2 pilotes, 2 mécaniciens navigants et 1 nageur sauveteur ; jusqu'à 28 combattants.",
+    "Le dernier des 8 Caracal commandés en 2021 a été livré le 8 juin 2026, pour la Nouvelle-Calédonie."
+   ],
+   "explication": "Trente secondes, c'est quatre phrases : la mission, l'unité, un chiffre daté, une actualité. Le jury retient l'exactitude et l'ordre, pas la quantité.",
+   "attention": "Dites la date d'un effectif (« au 31 décembre 2025 ») : un chiffre sans date est un chiffre faux dans un an.",
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "secondaire"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-017",
+    "EOPN-019"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-aae-chiffres-2025",
+    "hg-aae-cp-puma",
+    "hg-airbus-h225m-2025",
+    "hg-an-helicopteres-2020",
+    "hg-aviationnews-puma-guyane-2026",
+    "hg-chiffres-cles-2026"
+   ],
+   "termes": [],
+   "id": "hg-oral30-sa330-puma",
+   "format": "oral",
+   "competence": "hangar-oral",
+   "niveau": 2,
+   "tempsCible": 60,
+   "preparationS": 20,
+   "paroleS": 30,
+   "enonce": "Le jury : « Présentez-moi le Puma en trente secondes. »",
+   "criteres": [
+    "Mission dès la première phrase",
+    "Unité et base exactes",
+    "Un chiffre clé juste, avec sa date",
+    "Une actualité ou un fait d'histoire daté",
+    "Aucun chiffre inventé ni approximatif"
+   ],
+   "attendus": [
+    "Hélicoptère de manœuvre conçu dans les années 1960 : sauvetage, évacuation sanitaire, transport, appui-feu.",
+    "Escadron d'hélicoptères 1/44 Solenzara en Corse et escadrons outre-mer ; il a quitté la Guyane le 31 juillet 2026, après 47 ans.",
+    "Puma et Super Puma comptés ensemble : 15 au 31 décembre 2025 ; en 2020, les 20 Puma avaient 43 ans d'âge moyen.",
+    "Jusqu'à 18 passagers, ou 6 blessés couchés en évacuation sanitaire, et un treuil de 275 kg.",
+    "Le Caracal le remplace outre-mer : Guyane, Djibouti et Nouvelle-Calédonie."
+   ],
+   "explication": "Trente secondes, c'est quatre phrases : la mission, l'unité, un chiffre daté, une actualité. Le jury retient l'exactitude et l'ordre, pas la quantité.",
+   "attention": "Dites la date d'un effectif (« au 31 décembre 2025 ») : un chiffre sans date est un chiffre faux dans un an.",
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "secondaire"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-017",
+    "EOPN-019"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-aae-chiffres-2025",
+    "hg-airbus-h225m",
+    "hg-an-helicopteres-2020",
+    "hg-an-qe-34947",
+    "hg-wiki-as332-en"
+   ],
+   "termes": [],
+   "id": "hg-oral30-as332-super-puma",
+   "format": "oral",
+   "competence": "hangar-oral",
+   "niveau": 2,
+   "tempsCible": 60,
+   "preparationS": 20,
+   "paroleS": 30,
+   "enonce": "Le jury : « Présentez-moi le Super Puma en trente secondes. »",
+   "criteres": [
+    "Mission dès la première phrase",
+    "Unité et base exactes",
+    "Un chiffre clé juste, avec sa date",
+    "Une actualité ou un fait d'histoire daté",
+    "Aucun chiffre inventé ni approximatif"
+   ],
+   "attendus": [
+    "Transport des hautes autorités de l'État, avec 10 passagers en version « VIP », et formation.",
+    "Escadron de transport 60 de Villacoublay, selon la synthèse officielle de 2025.",
+    "3 Super Puma, acquis en 1987 (réponse du ministère à l'Assemblée nationale, 2021).",
+    "Coût horaire moyen en 2019 : 3 813 €, le plus bas des appareils de l'ET 60.",
+    "Puma, Super Puma, Caracal : trois générations de la même lignée d'hélicoptères de manœuvre."
+   ],
+   "explication": "Trente secondes, c'est quatre phrases : la mission, l'unité, un chiffre daté, une actualité. Le jury retient l'exactitude et l'ordre, pas la quantité.",
+   "attention": "Dites la date d'un effectif (« au 31 décembre 2025 ») : un chiffre sans date est un chiffre faux dans un an.",
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "secondaire"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-017",
+    "EOPN-019"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-aae-cieh341-fennec",
+    "hg-an-helicopteres-2020",
+    "hg-chiffres-cles-2026",
+    "hg-minarm-hil-lpm",
+    "hg-sirpa-caracal-2019"
+   ],
+   "termes": [],
+   "id": "hg-oral30-as555-fennec",
+   "format": "oral",
+   "competence": "hangar-oral",
+   "niveau": 2,
+   "tempsCible": 60,
+   "preparationS": 20,
+   "paroleS": 30,
+   "enonce": "Le jury : « Présentez-moi le Fennec en trente secondes. »",
+   "criteres": [
+    "Mission dès la première phrase",
+    "Unité et base exactes",
+    "Un chiffre clé juste, avec sa date",
+    "Une actualité ou un fait d'histoire daté",
+    "Aucun chiffre inventé ni approximatif"
+   ],
+   "attendus": [
+    "Hélicoptère léger biturbine : il tient l'alerte de police du ciel à basse vitesse, en complément des chasseurs, et fait du sauvetage.",
+    "En 2020, les Fennec tenaient l'alerte depuis Villacoublay, Orange, Bordeaux et Saint-Dizier.",
+    "40 Fennec au 31 décembre 2025, en service depuis 1990.",
+    "Il se pose sur des patins et pèse au plus 2,54 t, plus de quatre fois moins qu'un Caracal (11 t).",
+    "Le Guépard (H160M) doit le remplacer : 40 pour l'armée de l'Air et de l'Espace, premières livraisons prévues en 2027."
+   ],
+   "explication": "Trente secondes, c'est quatre phrases : la mission, l'unité, un chiffre daté, une actualité. Le jury retient l'exactitude et l'ordre, pas la quantité.",
+   "attention": "Dites la date d'un effectif (« au 31 décembre 2025 ») : un chiffre sans date est un chiffre faux dans un an.",
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-017",
+    "EOPN-019"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-chiffres-cles-2026",
+    "hg-minarm-eac-cognac-2020",
+    "hg-sirpa-pc21-2019"
+   ],
+   "termes": [],
+   "id": "hg-oral30-pc-21",
+   "format": "oral",
+   "competence": "hangar-oral",
+   "niveau": 2,
+   "tempsCible": 60,
+   "preparationS": 20,
+   "paroleS": 30,
+   "enonce": "Le jury : « Présentez-moi le PC-21 en trente secondes. »",
+   "criteres": [
+    "Mission dès la première phrase",
+    "Unité et base exactes",
+    "Un chiffre clé juste, avec sa date",
+    "Une actualité ou un fait d'histoire daté",
+    "Aucun chiffre inventé ni approximatif"
+   ],
+   "attendus": [
+    "Avion d'entraînement des futurs pilotes de chasse et navigateurs : cockpit proche du Rafale, viseur tête haute, simulation embarquée d'engagements.",
+    "Base aérienne 709 de Cognac, où les deux premiers sont arrivés le 30 août 2018 ; l'école de chasse s'y est installée en quittant Tours.",
+    "26 PC-21 au 31 décembre 2025 ; facteur de charge de −4 g à +8 g, proche de celui du Rafale.",
+    "40 % de la formation, soit 80 heures, se fait au sol, en simulateur.",
+    "Le cursus de 2019 : Cirrus SR20 à Salon, puis Grob 120 à Cognac (tronc commun chasse et transport), puis PC-21 pour la chasse."
+   ],
+   "explication": "Trente secondes, c'est quatre phrases : la mission, l'unité, un chiffre daté, une actualité. Le jury retient l'exactitude et l'ordre, pas la quantité.",
+   "attention": "Dites la date d'un effectif (« au 31 décembre 2025 ») : un chiffre sans date est un chiffre faux dans un an.",
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-017",
+    "EOPN-019"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-aae-chiffres-2025",
+    "hg-aae-eac-alphajet",
+    "hg-chiffres-cles-2026",
+    "hg-minarm-eac-cognac-2020"
+   ],
+   "termes": [],
+   "id": "hg-oral30-alphajet",
+   "format": "oral",
+   "competence": "hangar-oral",
+   "niveau": 2,
+   "tempsCible": 60,
+   "preparationS": 20,
+   "paroleS": 30,
+   "enonce": "Le jury : « Présentez-moi le Alphajet en trente secondes. »",
+   "criteres": [
+    "Mission dès la première phrase",
+    "Unité et base exactes",
+    "Un chiffre clé juste, avec sa date",
+    "Une actualité ou un fait d'histoire daté",
+    "Aucun chiffre inventé ni approximatif"
+   ],
+   "attendus": [
+    "Biréacteur d'entraînement franco-allemand, aujourd'hui avion de la Patrouille de France.",
+    "Au 1er janvier 2025 : Patrouille de France à Salon-de-Provence et escadron de chasse 3/8 Côte-d'Or à Cazaux.",
+    "42 Alphajet au 31 décembre 2025 ; Mach 0,85 avec deux réacteurs Larzac de 1 320 daN.",
+    "Premier vol le 26 octobre 1973, mise en service le 30 janvier 1979 ; il a formé les pilotes de chasse à Tours jusqu'en 2020."
+   ],
+   "explication": "Trente secondes, c'est quatre phrases : la mission, l'unité, un chiffre daté, une actualité. Le jury retient l'exactitude et l'ordre, pas la quantité.",
+   "attention": "Dites la date d'un effectif (« au 31 décembre 2025 ») : un chiffre sans date est un chiffre faux dans un an.",
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-017",
+    "EOPN-019"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-aae-chiffres-2025",
+    "hg-aae-cp-xingu",
+    "hg-chiffres-cles-2026",
+    "hg-embraer-xingu-2014",
+    "hg-zonemilitaire-xingu-2025"
+   ],
+   "termes": [],
+   "id": "hg-oral30-emb-121-xingu",
+   "format": "oral",
+   "competence": "hangar-oral",
+   "niveau": 2,
+   "tempsCible": 60,
+   "preparationS": 20,
+   "paroleS": 30,
+   "enonce": "Le jury : « Présentez-moi le Xingu en trente secondes. »",
+   "criteres": [
+    "Mission dès la première phrase",
+    "Unité et base exactes",
+    "Un chiffre clé juste, avec sa date",
+    "Une actualité ou un fait d'histoire daté",
+    "Aucun chiffre inventé ni approximatif"
+   ],
+   "attendus": [
+    "Bimoteur école : à Avord, il forme les pilotes de l'aviation de transport de l'armée de l'Air et de l'Espace.",
+    "École de l'aviation de transport 319 Capitaine Jean Dartigues, base aérienne 702 d'Avord.",
+    "22 Xingu au 31 décembre 2025 ; deux turbopropulseurs PT6 de 680 ch, croisière à 450 km/h.",
+    "Arrivé à Avord en mars 1983 pour remplacer le Flamant ; en 30 ans, plus de 330 000 heures de vol et 1 900 élèves français formés.",
+    "Son remplacement est lancé : la DGA a ouvert un appel d'offres en juin 2025."
+   ],
+   "explication": "Trente secondes, c'est quatre phrases : la mission, l'unité, un chiffre daté, une actualité. Le jury retient l'exactitude et l'ordre, pas la quantité.",
+   "attention": "Dites la date d'un effectif (« au 31 décembre 2025 ») : un chiffre sans date est un chiffre faux dans un an.",
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "secondaire"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-017",
+    "EOPN-019"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-aae-chiffres-2025",
+    "hg-chiffres-cles-2026",
+    "hg-extra-330sc",
+    "hg-minarm-voltige-2024"
+   ],
+   "termes": [],
+   "id": "hg-oral30-extra-330",
+   "format": "oral",
+   "competence": "hangar-oral",
+   "niveau": 2,
+   "tempsCible": 60,
+   "preparationS": 20,
+   "paroleS": 30,
+   "enonce": "Le jury : « Présentez-moi le Extra 330 en trente secondes. »",
+   "criteres": [
+    "Mission dès la première phrase",
+    "Unité et base exactes",
+    "Un chiffre clé juste, avec sa date",
+    "Une actualité ou un fait d'histoire daté",
+    "Aucun chiffre inventé ni approximatif"
+   ],
+   "attendus": [
+    "Monoplace de voltige de l'Équipe de voltige de l'armée de l'Air et de l'Espace, à Salon-de-Provence, en compétition et en meeting.",
+    "Certifié à ± 10 g en voltige, avec un moteur Lycoming de 315 ch et une aile en carbone.",
+    "3 Extra 300/330 au 31 décembre 2025.",
+    "En août 2024, le capitaine Florent Oddon, de l'équipe de voltige, est devenu double champion du monde ; l'équipe existe depuis 1968."
+   ],
+   "explication": "Trente secondes, c'est quatre phrases : la mission, l'unité, un chiffre daté, une actualité. Le jury retient l'exactitude et l'ordre, pas la quantité.",
+   "attention": "Dites la date d'un effectif (« au 31 décembre 2025 ») : un chiffre sans date est un chiffre faux dans un an.",
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "constructeur"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-017",
+    "EOPN-019"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-aae-chiffres-2025",
+    "hg-an-qe-34947",
+    "hg-chaviation-falcon",
+    "hg-dassault-falcon-famille"
+   ],
+   "termes": [],
+   "id": "hg-oral30-falcon-7x",
+   "format": "oral",
+   "competence": "hangar-oral",
+   "niveau": 2,
+   "tempsCible": 60,
+   "preparationS": 20,
+   "paroleS": 30,
+   "enonce": "Le jury : « Présentez-moi le Falcon 7X en trente secondes. »",
+   "criteres": [
+    "Mission dès la première phrase",
+    "Unité et base exactes",
+    "Un chiffre clé juste, avec sa date",
+    "Une actualité ou un fait d'histoire daté",
+    "Aucun chiffre inventé ni approximatif"
+   ],
+   "attendus": [
+    "Triréacteur d'affaires de l'escadron de transport 60 de Villacoublay : il transporte les hautes autorités de l'État.",
+    "2 Falcon 7X, acquis en 2009 et 2010 (réponse du ministère à l'Assemblée nationale, 2021).",
+    "Selon Dassault : 11 020 km sans escale avec 8 passagers, Mach 0,90 au maximum, plafond de 51 000 ft.",
+    "Coût horaire moyen en 2019 : 5 228 € pour un Falcon 7X, contre 22 791 € pour l'A330.",
+    "La flotte de l'ET 60 se renouvelle : un Falcon 900EX EASy a remplacé un Falcon 2000LX en décembre 2024."
+   ],
+   "explication": "Trente secondes, c'est quatre phrases : la mission, l'unité, un chiffre daté, une actualité. Le jury retient l'exactitude et l'ordre, pas la quantité.",
+   "attention": "Dites la date d'un effectif (« au 31 décembre 2025 ») : un chiffre sans date est un chiffre faux dans un an.",
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "secondaire"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-017",
+    "EOPN-019"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-aae-chiffres-2025",
+    "hg-an-qe-34947",
+    "hg-an-qe-93266"
+   ],
+   "termes": [],
+   "id": "hg-oral30-a330-200",
+   "format": "oral",
+   "competence": "hangar-oral",
+   "niveau": 2,
+   "tempsCible": 60,
+   "preparationS": 20,
+   "paroleS": 30,
+   "enonce": "Le jury : « Présentez-moi le A330 gouvernemental en trente secondes. »",
+   "criteres": [
+    "Mission dès la première phrase",
+    "Unité et base exactes",
+    "Un chiffre clé juste, avec sa date",
+    "Une actualité ou un fait d'histoire daté",
+    "Aucun chiffre inventé ni approximatif"
+   ],
+   "attendus": [
+    "Long-courrier des voyages officiels des hautes autorités de l'État, mis en œuvre par l'escadron de transport 60.",
+    "Acquis en 2010 pour remplacer deux A319 : 156 M€ HT d'achat et d'aménagement, facture réduite de 60 M€ par la vente des deux A319.",
+    "Environ 12 000 km sans escale, contre près de 8 000 km pour l'A319 qu'il remplace (ministère, 2011).",
+    "Coût horaire moyen en 2019 : 22 791 €, le plus élevé des appareils de l'ET 60."
+   ],
+   "explication": "Trente secondes, c'est quatre phrases : la mission, l'unité, un chiffre daté, une actualité. Le jury retient l'exactitude et l'ordre, pas la quantité.",
+   "attention": "Dites la date d'un effectif (« au 31 décembre 2025 ») : un chiffre sans date est un chiffre faux dans un an.",
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-017",
+    "EOPN-019"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-aae-chiffres-2025",
+    "hg-ain-tbm-2021",
+    "hg-daher-alat-2024"
+   ],
+   "termes": [],
+   "id": "hg-oral30-tbm-700",
+   "format": "oral",
+   "competence": "hangar-oral",
+   "niveau": 2,
+   "tempsCible": 60,
+   "preparationS": 20,
+   "paroleS": 30,
+   "enonce": "Le jury : « Présentez-moi le TBM 700 en trente secondes. »",
+   "criteres": [
+    "Mission dès la première phrase",
+    "Unité et base exactes",
+    "Un chiffre clé juste, avec sa date",
+    "Une actualité ou un fait d'histoire daté",
+    "Aucun chiffre inventé ni approximatif"
+   ],
+   "attendus": [
+    "Monomoteur rapide à turbopropulseur, pour les liaisons et le transport de personnel.",
+    "Escadrons de transport 41 Verdun (Villacoublay) et 43 Médoc (Bordeaux), et escadron de chasse et d'expérimentation 1/30 Côte d'Argent (Mont-de-Marsan).",
+    "16 TBM 700 dans l'armée de l'Air et de l'Espace au 1er janvier 2025 ; les armées françaises en comptaient 26 en 2021, dont 3 TBM 700B à large porte.",
+    "L'aviation légère de l'armée de Terre a commandé des TBM 700A en 1992, livrés de 1995 à 1999 ; les TBM 700B à large porte ont suivi en 2000.",
+    "En 2021, le ministère a prolongé de 7 ans le contrat de soutien de Daher pour ses TBM."
+   ],
+   "explication": "Trente secondes, c'est quatre phrases : la mission, l'unité, un chiffre daté, une actualité. Le jury retient l'exactitude et l'ordre, pas la quantité.",
+   "attention": "Dites la date d'un effectif (« au 31 décembre 2025 ») : un chiffre sans date est un chiffre faux dans un an.",
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "secondaire"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-017",
+    "EOPN-019"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-aae-chiffres-2025",
+    "hg-wiki-dhc6-en"
+   ],
+   "termes": [],
+   "id": "hg-oral30-dhc-6-twin-otter",
+   "format": "oral",
+   "competence": "hangar-oral",
+   "niveau": 2,
+   "tempsCible": 60,
+   "preparationS": 20,
+   "paroleS": 30,
+   "enonce": "Le jury : « Présentez-moi le Twin Otter en trente secondes. »",
+   "criteres": [
+    "Mission dès la première phrase",
+    "Unité et base exactes",
+    "Un chiffre clé juste, avec sa date",
+    "Une actualité ou un fait d'histoire daté",
+    "Aucun chiffre inventé ni approximatif"
+   ],
+   "attendus": [
+    "Petit bimoteur canadien à aile haute et train fixe : simple, robuste, fait pour le transport léger.",
+    "Escadron de transport 3/61 Poitou, base aérienne 123 d'Orléans-Bricy, qui vole aussi sur A400M et C-130H.",
+    "5 Twin Otter au 1er janvier 2025 ; jusqu'à 20 passagers.",
+    "Le 6 mai 2007, un Twin Otter de l'armée de l'Air engagé pour la Force multinationale et observateurs s'est écrasé dans le Sinaï : neuf morts."
+   ],
+   "explication": "Trente secondes, c'est quatre phrases : la mission, l'unité, un chiffre daté, une actualité. Le jury retient l'exactitude et l'ordre, pas la quantité.",
+   "attention": "Dites la date d'un effectif (« au 31 décembre 2025 ») : un chiffre sans date est un chiffre faux dans un an.",
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "secondaire"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-dassault-rafale-concevoir",
+    "hg-dassault-rafale-adapter",
+    "hg-aae-rafale-f4"
+   ],
+   "termes": [],
+   "id": "hg-comp-rafale-b-c",
+   "format": "qcm",
+   "competence": "hangar-differences",
+   "niveau": 1,
+   "tempsCible": 15,
+   "enonce": "Selon Dassault, qu'est-ce qui distingue surtout le Rafale B du Rafale C ?",
+   "choix": [
+    {
+     "texte": "Sa capacité d'être un avion de formation, avec une place arrière",
+     "juste": true,
+     "pourquoi": "Même cellule, mêmes moteurs, même système d'armes : la place arrière en fait aussi un avion de formation."
+    },
+    {
+     "texte": "Il n'a pas de canon",
+     "juste": false,
+     "pourquoi": "Faux : le canon de 30 mm est présent sur le monoplace **et** sur le biplace.",
+     "piege": "rafale-b-canon"
+    },
+    {
+     "texte": "Il est moins rapide, à cause de sa masse",
+     "juste": false,
+     "pourquoi": "Les deux sont donnés pour Mach 1,8."
+    },
+    {
+     "texte": "Il a des moteurs plus puissants",
+     "juste": false,
+     "pourquoi": "Mêmes M88-2 de 7,5 t avec postcombustion."
+    }
+   ],
+   "explication": "Le B et le C partagent cellule, moteurs et système d'armes ; le B ajoute un navigateur ou un instructeur.",
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-traditions-2000b",
+    "hg-aae-mirage-2000d",
+    "hg-aviatechno-m2000"
+   ],
+   "termes": [],
+   "id": "hg-comp-2000b-2000d-vitesse",
+   "format": "vrai-faux",
+   "competence": "hangar-differences",
+   "niveau": 2,
+   "tempsCible": 15,
+   "enonce": "Le Mirage 2000B et le Mirage 2000D sont tous deux biplaces ; ils ont donc la même vitesse maximale.",
+   "reponse": false,
+   "justification": "Faux : le 2000B, version d'entraînement du chasseur de défense aérienne, est donné pour Mach 2,2 ; le 2000D, biplace d'attaque, pour Mach 1,4. La place arrière ne dit rien de la mission ; les entrées d'air (souris mobiles ou fixes), si.",
+   "explication": "Deux biplaces, deux métiers : formation au combat aérien d'un côté, attaque au sol de l'autre.",
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "secondaire"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-aae-mirage-2000d",
+    "hg-aae-mirage-2000-5f",
+    "hg-traditions-2000b",
+    "hg-aae-rafale-f4"
+   ],
+   "termes": [],
+   "id": "hg-comp-2000d-5f-mission",
+   "format": "association",
+   "competence": "hangar-differences",
+   "niveau": 2,
+   "tempsCible": 40,
+   "enonce": "Associe chaque appareil à sa mission principale.",
+   "paires": [
+    [
+     "Mirage 2000D",
+     "Attaque au sol de précision, à deux"
+    ],
+    [
+     "Mirage 2000-5F",
+     "Défense aérienne, monoplace"
+    ],
+    [
+     "Mirage 2000B",
+     "Entraînement et transformation, biplace"
+    ],
+    [
+     "Rafale C",
+     "Omnirôle, monoplace"
+    ]
+   ],
+   "explication": "Même famille Mirage 2000, trois métiers ; le Rafale fait tout cela à lui seul, d'où « omnirôle ».",
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-sirpa-c130j-2021",
+    "hg-usaf-c130h"
+   ],
+   "termes": [],
+   "id": "hg-comp-c130h-j-pales",
+   "format": "qcm",
+   "competence": "hangar-differences",
+   "niveau": 1,
+   "tempsCible": 12,
+   "enonce": "Sur une photo, quel détail distingue le plus vite un C-130J d'un C-130H ?",
+   "choix": [
+    {
+     "texte": "Des hélices à six pales",
+     "juste": true,
+     "pourquoi": "Le C-130J a des hélices à six pales et des moteurs AE 2100D3 ; le C-130H garde quatre pales."
+    },
+    {
+     "texte": "Une aile basse",
+     "juste": false,
+     "pourquoi": "Les deux ont l'aile haute."
+    },
+    {
+     "texte": "Deux moteurs au lieu de quatre",
+     "juste": false,
+     "pourquoi": "Les deux sont des quadrimoteurs."
+    },
+    {
+     "texte": "Une rampe arrière",
+     "juste": false,
+     "pourquoi": "Les deux ont une rampe arrière."
+    }
+   ],
+   "explication": "Même silhouette générale : ce sont les hélices qui trahissent la génération.",
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-aae-cp-c130h30"
+   ],
+   "termes": [],
+   "id": "hg-comp-c130h-h30",
+   "format": "nombre",
+   "competence": "hangar-chiffres",
+   "niveau": 2,
+   "tempsCible": 25,
+   "enonce": "Le C-130H mesure 29,84 m et le C-130H-30 34,37 m. De combien de mètres le fuselage a-t-il été allongé (au dixième) ?",
+   "reponse": 4.5,
+   "unite": "m",
+   "tolerance": 0.1,
+   "explication": "34,37 − 29,84 = 4,53 m, soit environ 4,5 m. Le « -30 » désigne toujours la version allongée, chez les H comme chez les J.",
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-an-helicopteres-2020",
+    "hg-wiki-sa330-en",
+    "hg-an-qe-34947",
+    "hg-sirpa-caracal-2019"
+   ],
+   "termes": [],
+   "id": "hg-comp-helicos-ordre",
+   "format": "ordre",
+   "competence": "hangar-differences",
+   "niveau": 2,
+   "tempsCible": 30,
+   "enonce": "Range ces hélicoptères de la même lignée, du plus ancien au plus récent dans l'armée de l'Air.",
+   "ordre": [
+    "Puma (conçu dans les années 1960)",
+    "Super Puma (acquis en 1987)",
+    "Caracal (en service depuis 2006)"
+   ],
+   "explication": "Trois générations d'hélicoptères de manœuvre ; le Caracal remplace aujourd'hui le Puma outre-mer.",
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "secondaire"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-sirpa-caracal-2019",
+    "hg-janes-kc130j-2020"
+   ],
+   "termes": [],
+   "id": "hg-comp-caracal-puma-ravito",
+   "format": "qcm",
+   "competence": "hangar-differences",
+   "niveau": 1,
+   "tempsCible": 12,
+   "enonce": "Lequel de ces hélicoptères de l'armée de l'Air et de l'Espace peut être ravitaillé en vol ?",
+   "choix": [
+    {
+     "texte": "Caracal",
+     "juste": true,
+     "pourquoi": "Sa perche amovible lui permet jusqu'à 10 h de mission ; il se ravitaille derrière un KC-130J."
+    },
+    {
+     "texte": "Puma",
+     "juste": false,
+     "pourquoi": "Pas de perche de ravitaillement."
+    },
+    {
+     "texte": "Fennec",
+     "juste": false,
+     "pourquoi": "Hélicoptère léger, sans perche."
+    },
+    {
+     "texte": "Super Puma",
+     "juste": false,
+     "pourquoi": "Pas de perche de ravitaillement."
+    }
+   ],
+   "explication": "La perche, visible à l'avant droit, est la signature du Caracal de sauvetage au combat.",
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-sirpa-caracal-2019",
+    "hg-aae-cieh341-fennec"
+   ],
+   "termes": [],
+   "id": "hg-comp-fennec-caracal-masse",
+   "format": "nombre",
+   "competence": "hangar-chiffres",
+   "niveau": 2,
+   "tempsCible": 25,
+   "enonce": "Masse maximale : 11 t pour le Caracal, 2,54 t pour le Fennec. Combien de fois le Caracal est-il plus lourd (à l'unité près) ?",
+   "reponse": 4,
+   "tolerance": 0.5,
+   "explication": "11 ÷ 2,54 ≈ 4,3 : un peu plus de quatre fois. Arrondir 2,54 à 2,5 donne 11 ÷ 2,5 = 4,4 de tête.",
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-minarm-phenix-3e-2020",
+    "hg-sirpa-phenix-2018"
+   ],
+   "termes": [],
+   "id": "hg-comp-phenix-c135",
+   "format": "qcm",
+   "competence": "hangar-chiffres",
+   "niveau": 2,
+   "tempsCible": 20,
+   "enonce": "À 2 000 km de sa base, pendant 4 h 30 sur zone, combien de carburant le Phénix délivre-t-il, contre 17 t pour l'ancien C-135 ?",
+   "choix": [
+    {
+     "texte": "50 t",
+     "juste": true,
+     "pourquoi": "Environ trois fois plus : c'est ce qui a permis de remplacer deux flottes par une seule."
+    },
+    {
+     "texte": "25 t",
+     "juste": false
+    },
+    {
+     "texte": "35 t",
+     "juste": false
+    },
+    {
+     "texte": "110 t",
+     "juste": false,
+     "pourquoi": "110 t, c'est sa capacité totale de carburant, pas ce qu'il délivre à 2 000 km.",
+     "piege": "capacite-vs-delestage"
+    }
+   ],
+   "explication": "Chiffre de comparaison donné par le ministère lors de la réception du 3e Phénix (2020).",
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-sirpa-a400m-2019"
+   ],
+   "termes": [],
+   "id": "hg-comp-a400m-capacite",
+   "format": "qcm",
+   "competence": "hangar-chiffres",
+   "niveau": 1,
+   "tempsCible": 15,
+   "enonce": "Selon le ministère, un A400M transporte autant que…",
+   "choix": [
+    {
+     "texte": "deux C-130 ou quatre Transall",
+     "juste": true,
+     "pourquoi": "Ordre de grandeur de la fiche officielle de 2019."
+    },
+    {
+     "texte": "un C-130 ou deux Transall",
+     "juste": false
+    },
+    {
+     "texte": "quatre C-130 ou huit Transall",
+     "juste": false
+    },
+    {
+     "texte": "un Phénix",
+     "juste": false
+    }
+   ],
+   "explication": "Une seule rotation d'A400M remplace plusieurs rotations des anciens avions tactiques.",
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-ifri-aew-2026"
+   ],
+   "termes": [],
+   "id": "hg-comp-e3f-successeur",
+   "format": "vrai-faux",
+   "competence": "hangar-differences",
+   "niveau": 2,
+   "tempsCible": 15,
+   "enonce": "L'E-3F, avion radar américain, sera remplacé par un autre avion américain.",
+   "reponse": false,
+   "justification": "Faux : son successeur est le GlobalEye du suédois Saab, commandé fermement le 30 décembre 2025, pour un retrait de l'E-3F d'ici 2035 (Ifri, 2026).",
+   "explication": "Un fait d'actualité daté, qui montre qu'on suit les choix capacitaires.",
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "secondaire"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-an-qe-34947"
+   ],
+   "termes": [],
+   "id": "hg-comp-et60-cout",
+   "format": "qcm",
+   "competence": "hangar-chiffres",
+   "niveau": 2,
+   "tempsCible": 20,
+   "enonce": "En 2019, quel appareil de l'escadron de transport 60 avait le coût horaire moyen le plus élevé ?",
+   "choix": [
+    {
+     "texte": "A330",
+     "juste": true,
+     "pourquoi": "22 791 € de l'heure, contre 5 228 € pour un Falcon 7X."
+    },
+    {
+     "texte": "Falcon 7X",
+     "juste": false,
+     "pourquoi": "5 228 € de l’heure."
+    },
+    {
+     "texte": "Falcon 900",
+     "juste": false,
+     "pourquoi": "4 505 € de l’heure."
+    },
+    {
+     "texte": "Super Puma",
+     "juste": false,
+     "pourquoi": "3 813 € de l’heure, le moins cher."
+    }
+   ],
+   "explication": "Réponse du ministère des Armées à une question écrite de l'Assemblée nationale, publiée le 13 juillet 2021.",
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-sirpa-pc21-2019",
+    "hg-aae-rafale-f4"
+   ],
+   "termes": [],
+   "id": "hg-comp-pc21-rafale-g",
+   "format": "vrai-faux",
+   "competence": "hangar-differences",
+   "niveau": 1,
+   "tempsCible": 12,
+   "enonce": "Le PC-21, avion à hélice, encaisse un facteur de charge proche de celui du Rafale.",
+   "reponse": true,
+   "justification": "Vrai : −4 g à +8 g pour le PC-21, −3,2 g à +9 g pour le Rafale. C'est l'un des arguments pour former les pilotes de chasse dessus.",
+   "explication": "Un avion école proche de l'avion d'armes fait gagner des heures de vol coûteuses.",
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-sirpa-pc21-2019",
+    "hg-aae-chiffres-2025"
+   ],
+   "termes": [],
+   "id": "hg-comp-ecoles",
+   "format": "association",
+   "competence": "hangar-differences",
+   "niveau": 1,
+   "tempsCible": 30,
+   "enonce": "Associe chaque avion à son usage dans l'armée de l'Air et de l'Espace.",
+   "paires": [
+    [
+     "PC-21",
+     "Former les pilotes de chasse, à Cognac"
+    ],
+    [
+     "Xingu",
+     "Former les pilotes de transport, à Avord"
+    ],
+    [
+     "Alphajet",
+     "Patrouille de France"
+    ],
+    [
+     "Extra 330",
+     "Équipe de voltige"
+    ]
+   ],
+   "explication": "Après le tronc commun, chaque filière a son avion ; les ambassadeurs (Patrouille de France, voltige) ont les leurs.",
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-flugzeuginfo-tbm700",
+    "hg-wiki-dhc6-en"
+   ],
+   "termes": [],
+   "id": "hg-comp-tbm-twin",
+   "format": "vrai-faux",
+   "competence": "hangar-differences",
+   "niveau": 1,
+   "tempsCible": 10,
+   "enonce": "Le TBM 700 et le Twin Otter sont tous deux des bimoteurs.",
+   "reponse": false,
+   "justification": "Faux : le TBM 700 est un **monomoteur** à turbopropulseur ; le Twin Otter (« twin ») est un bimoteur à aile haute et train fixe.",
+   "explication": "Le nom aide : « Twin » veut dire jumeau, comme ses deux moteurs.",
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "secondaire"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-aae-chiffres-2025"
+   ],
+   "termes": [],
+   "id": "hg-comp-escadrons",
+   "format": "association",
+   "competence": "hangar-differences",
+   "niveau": 2,
+   "tempsCible": 40,
+   "enonce": "Associe chaque escadron à l'appareil qu'il met en œuvre (au 1er janvier 2025).",
+   "paires": [
+    [
+     "Groupe de chasse 1/2 Cigognes",
+     "Mirage 2000-5F"
+    ],
+    [
+     "Escadron de chasse 1/3 Navarre",
+     "Mirage 2000D"
+    ],
+    [
+     "Escadron d'hélicoptères 1/67 Pyrénées",
+     "Caracal"
+    ],
+    [
+     "Escadron de drones 1/33 Belfort",
+     "Reaper"
+    ],
+    [
+     "Escadron 36 Berry",
+     "E-3F"
+    ],
+    [
+     "ERVTS 1/31 Bretagne",
+     "Phénix"
+    ]
+   ],
+   "explication": "Unité, base, appareil : la combinaison qu'un jury attend sans hésitation.",
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-aae-mirage-2000-5f",
+    "hg-aae-rafale-f4",
+    "hg-aae-mirage-2000d",
+    "hg-aae-eac-alphajet"
+   ],
+   "termes": [],
+   "id": "hg-comp-rapides",
+   "format": "qcm",
+   "competence": "hangar-chiffres",
+   "niveau": 1,
+   "tempsCible": 12,
+   "enonce": "Quel avion de l'armée de l'Air et de l'Espace a la vitesse maximale officielle la plus élevée ?",
+   "choix": [
+    {
+     "texte": "Mirage 2000-5F (Mach 2,2)",
+     "juste": true,
+     "pourquoi": "Ses souris d'entrée d'air mobiles lui permettent Mach 2,2."
+    },
+    {
+     "texte": "Rafale (Mach 1,8)",
+     "juste": false,
+     "pourquoi": "Le Rafale est donné pour Mach 1,8."
+    },
+    {
+     "texte": "Mirage 2000D (Mach 1,4)",
+     "juste": false,
+     "pourquoi": "Souris fixes : Mach 1,4."
+    },
+    {
+     "texte": "Alphajet (Mach 0,85)",
+     "juste": false
+    }
+   ],
+   "explication": "Plus rapide ne veut pas dire meilleur : le Rafale privilégie l'agilité, l'emport et les capteurs.",
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "officiel"
+   }
+  }
+ ]
+}

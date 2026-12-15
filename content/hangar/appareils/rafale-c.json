@@ -743,6 +743,53 @@
    ]
   }
  ],
+ "entretien": [
+  {
+   "texte": "Avion de combat omnirôle : supériorité aérienne, frappe dans la profondeur, appui des troupes, reconnaissance et dissuasion nucléaire, parfois dans la même mission.",
+   "type": "role",
+   "statut": "officiel",
+   "sources": [
+    "hg-dassault-rafale-adapter",
+    "hg-aae-rafale-f4"
+   ]
+  },
+  {
+   "texte": "Il équipe les escadrons de Saint-Dizier (4e escadre) et de Mont-de-Marsan (30e escadre), et l'escadron 1/7 Provence aux Émirats arabes unis.",
+   "type": "unites",
+   "statut": "officiel",
+   "sources": [
+    "hg-dassault-rafale-france",
+    "hg-aae-chiffres-2025"
+   ],
+   "date": "2025-01-01"
+  },
+  {
+   "texte": "112 Rafale dans l'armée de l'Air et de l'Espace au 31 décembre 2025, versions B et C confondues.",
+   "type": "chiffre",
+   "statut": "officiel",
+   "sources": [
+    "hg-chiffres-cles-2026"
+   ],
+   "date": "2025-12-31"
+  },
+  {
+   "texte": "Mach 1,8, deux moteurs M88 de 7,5 t de poussée avec postcombustion, 14 points d'emport et plus de 9 t de charges externes.",
+   "type": "chiffre",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-rafale-f4"
+   ]
+  },
+  {
+   "texte": "La cible reste de 225 Rafale, dont 185 pour l'armée de l'Air et de l'Espace ; le standard F5 est attendu vers 2030 (DGA, octobre 2025).",
+   "type": "actualite",
+   "statut": "secondaire",
+   "sources": [
+    "hg-aerotime-rafale-2025"
+   ],
+   "date": "2025-10-23"
+  }
+ ],
  "photo": {
   "fichier": "assets/vues/rafale-c/profil.webp",
   "alt": "Rafale C gris de l'armée de l'Air au roulage, vu exactement de profil, nez à gauche, pilote dans le cockpit, réservoirs et missiles sous la voilure.",

@@ -11,11 +11,11 @@
   "depuis": {
    "valeur": 2018,
    "precision": "exacte",
-   "statut": "constructeur",
+   "statut": "officiel",
    "sources": [
-    "hg-pilatus-pc21-2021"
+    "hg-sirpa-pc21-2019"
    ],
-   "note": "En service à Cognac depuis 2018 ; premiers pilotes formés en 2020 (Pilatus, 2021)."
+   "note": "Deux premiers avions arrivés à Cognac le 30 août 2018, quinze autres jusqu'au début 2019 (Sirpa, 2019) ; 9 de plus commandés en 2021 (Pilatus)."
   },
   "effectif": {
    "valeur": 26,
@@ -41,9 +41,10 @@
   "envergure": {
    "valeur": 9.11,
    "precision": "exacte",
-   "statut": "constructeur",
+   "statut": "officiel",
    "sources": [
-    "hg-pilatus-pc21-brochure"
+    "hg-pilatus-pc21-brochure",
+    "hg-sirpa-pc21-2019"
    ],
    "unite": "m",
    "libelle": "Envergure"
@@ -51,9 +52,10 @@
   "longueur": {
    "valeur": 11.22,
    "precision": "exacte",
-   "statut": "constructeur",
+   "statut": "officiel",
    "sources": [
-    "hg-pilatus-pc21-brochure"
+    "hg-pilatus-pc21-brochure",
+    "hg-sirpa-pc21-2019"
    ],
    "unite": "m",
    "libelle": "Longueur du fuselage"
@@ -77,7 +79,7 @@
     "hg-pilatus-pc21-brochure"
    ],
    "unite": "kg",
-   "note": "Avec charges sous les ailes. En configuration voltige : 3 100 kg.",
+   "note": "Avec charges sous les ailes. En configuration voltige : 3 100 kg. La fiche française (Sirpa, 2019) donne 3 100 kg au décollage : valeur de la configuration française, à préférer pour l'avion de Cognac.",
    "libelle": "Masse maximale au décollage"
   },
   "moteurs": {
@@ -115,9 +117,10 @@
   "plafond": {
    "valeur": 25000,
    "precision": "exacte",
-   "statut": "constructeur",
+   "statut": "officiel",
    "sources": [
-    "hg-pilatus-pc21-brochure"
+    "hg-pilatus-pc21-brochure",
+    "hg-sirpa-pc21-2019"
    ],
    "unite": "ft",
    "libelle": "Altitude maximale d’utilisation"
@@ -135,9 +138,10 @@
   "facteurCharge": {
    "valeur": "+8 g / −4 g",
    "precision": "exacte",
-   "statut": "constructeur",
+   "statut": "officiel",
    "sources": [
-    "hg-pilatus-pc21-brochure"
+    "hg-pilatus-pc21-brochure",
+    "hg-sirpa-pc21-2019"
    ],
    "libelle": "Facteur de charge"
   },
@@ -162,6 +166,77 @@
    "unite": "personnes",
    "note": "Élève et instructeur en tandem.",
    "libelle": "Équipage"
+  },
+  "masseMaxFrance": {
+   "valeur": 3100,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-pc21-2019"
+   ],
+   "unite": "kg",
+   "libelle": "Masse maximale au décollage (fiche française)"
+  },
+  "vmo": {
+   "valeur": 689,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-pc21-2019"
+   ],
+   "unite": "km/h",
+   "note": "370 kt, Mach 0,72 : limite à ne pas dépasser. La brochure Pilatus annonce 335 kt en palier à 10 000 ft : ce n'est pas la même grandeur.",
+   "libelle": "Vitesse maximale d'exploitation"
+  },
+  "distanceFranchissable": {
+   "valeur": 1300,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-pc21-2019"
+   ],
+   "unite": "km",
+   "libelle": "Distance franchissable"
+  },
+  "carburantInterne": {
+   "valeur": 544,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-pc21-2019"
+   ],
+   "unite": "kg",
+   "libelle": "Carburant interne"
+  },
+  "roulageDecollage": {
+   "valeur": 490,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-pc21-2019"
+   ],
+   "unite": "m",
+   "libelle": "Distance de décollage"
+  },
+  "roulageAtterrissage": {
+   "valeur": 600,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-pc21-2019"
+   ],
+   "unite": "m",
+   "libelle": "Distance d'atterrissage"
+  },
+  "vitesseDecrochage": {
+   "valeur": 81,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-pc21-2019"
+   ],
+   "unite": "kt",
+   "libelle": "Vitesse de décrochage (configuration atterrissage)"
   }
  },
  "sections": [
@@ -225,6 +300,43 @@
      ]
     }
    ]
+  },
+  {
+   "titre": "Un système de formation, pas seulement un avion",
+   "blocs": [
+    {
+     "texte": "Les 17 premiers PC-21 et leurs simulateurs ont été dimensionnés pour former chaque année 30 pilotes et 10 [[nosa|navigateurs officiers systèmes d'armes]] de l'armée de l'Air, 10 pilotes de la Marine et 10 moniteurs simulateur. La France est devenue le deuxième opérateur européen du PC-21, après la Suisse ; Babcock France exploite les avions (Sirpa, 2019).",
+     "termes": [
+      "nosa"
+     ],
+     "sources": [
+      "hg-sirpa-pc21-2019"
+     ]
+    },
+    {
+     "texte": "40 % de la formation, soit 80 heures, se fait au sol : simulateur complet, simulateur de tâches, simulateur d'éjection et préparation de mission. En vol, la simulation embarquée crée des avions « fantômes », des tirs de missiles, des alertes et des menaces sol-air, et met les avions en réseau comme sur Mirage 2000 ou Rafale.",
+     "termes": [],
+     "sources": [
+      "hg-sirpa-pc21-2019"
+     ]
+    },
+    {
+     "texte": "Cursus décrit en 2019 : phase 1 sur Cirrus SR20 à Salon-de-Provence, phase 2 sur Grob 120 à Cognac (tronc commun chasse et transport), puis, pour les futurs pilotes de chasse, phases Basic et Advanced sur PC-21 : pannes, voltige, patrouille, navigation, vol de nuit, puis premiers thèmes tactiques.",
+     "termes": [],
+     "sources": [
+      "hg-sirpa-pc21-2019"
+     ]
+    },
+    {
+     "texte": "Équipements : trois écrans, [[viseur-tete-haute|viseur tête haute]], système anti-g, générateur d'oxygène embarqué, verrière résistante aux impacts d'oiseaux et compatibilité avec les jumelles de vision nocturne, rare sur un avion école. Hélice en graphite à cinq pales.",
+     "termes": [
+      "viseur-tete-haute"
+     ],
+     "sources": [
+      "hg-sirpa-pc21-2019"
+     ]
+    }
+   ]
   }
  ],
  "differences": [
@@ -236,6 +348,18 @@
    "pourquoi": "L'Alphajet formait les pilotes de chasse à Tours ; c'est maintenant le PC-21 à Cognac, l'Alphajet restant à la Patrouille de France.",
    "sources": [
     "hg-pilatus-pc21-brochure",
+    "hg-aae-eac-alphajet",
+    "hg-minarm-eac-cognac-2020"
+   ]
+  },
+  {
+   "avec": "alphajet",
+   "sujet": "Hélice ou réacteurs pour former les chasseurs",
+   "ici": "Un turbopropulseur de 1 600 ch, cockpit numérique proche du Rafale, simulation embarquée, −4 g à +8 g.",
+   "laBas": "Deux réacteurs Larzac, Mach 0,85, cockpit plus ancien ; il a formé les pilotes de chasse à Tours jusqu'en 2020.",
+   "pourquoi": "Le PC-21 coûte moins cher à l'heure de vol et rapproche l'élève de l'avion de combat moderne : il a remplacé l'Alphajet à l'école de chasse.",
+   "sources": [
+    "hg-sirpa-pc21-2019",
     "hg-aae-eac-alphajet",
     "hg-minarm-eac-cognac-2020"
    ]
@@ -348,6 +472,53 @@
   }
  ],
  "anecdotes": [],
+ "entretien": [
+  {
+   "texte": "Avion d'entraînement des futurs pilotes de chasse et navigateurs : cockpit proche du Rafale, viseur tête haute, simulation embarquée d'engagements.",
+   "type": "role",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-pc21-2019"
+   ]
+  },
+  {
+   "texte": "Base aérienne 709 de Cognac, où les deux premiers sont arrivés le 30 août 2018 ; l'école de chasse s'y est installée en quittant Tours.",
+   "type": "unites",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-pc21-2019",
+    "hg-minarm-eac-cognac-2020"
+   ]
+  },
+  {
+   "texte": "26 PC-21 au 31 décembre 2025 ; facteur de charge de −4 g à +8 g, proche de celui du Rafale.",
+   "type": "chiffre",
+   "statut": "officiel",
+   "sources": [
+    "hg-chiffres-cles-2026",
+    "hg-sirpa-pc21-2019"
+   ],
+   "date": "2025-12-31"
+  },
+  {
+   "texte": "40 % de la formation, soit 80 heures, se fait au sol, en simulateur.",
+   "type": "chiffre",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-pc21-2019"
+   ],
+   "date": "2019-06-01"
+  },
+  {
+   "texte": "Le cursus de 2019 : Cirrus SR20 à Salon, puis Grob 120 à Cognac (tronc commun chasse et transport), puis PC-21 pour la chasse.",
+   "type": "histoire",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-pc21-2019"
+   ],
+   "date": "2019-06-01"
+  }
+ ],
  "photo": {
   "fichier": "assets/vues/pc-21/profil.webp",
   "alt": "PC-21 bleu et blanc de l'armée de l'Air au roulage, vu de profil, nez à droite, deux pilotes sous la verrière en tandem.",
@@ -360,11 +531,11 @@
  },
  "photos": [],
  "verifie": {
-  "date": "2026-12-11",
+  "date": "2026-12-15",
   "par": "fil Hangar",
   "pointsOuverts": [
-   "Caractéristiques du constructeur (brochure Pilatus) ; pas de fiche officielle française trouvée.",
    "Identifiant de l'escadron d'instruction de Cognac à créer par le fil Épreuves.",
+   "Masse maximale : 3 100 kg (Sirpa, configuration française) contre 4 250 kg (brochure Pilatus) ; les deux sont affichées.",
    "Aucun plan en trait sous licence libre trouvé sur Wikimedia Commons (15/12/2026) : photo plein cadre seulement."
   ]
  },

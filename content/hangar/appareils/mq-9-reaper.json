@@ -365,6 +365,52 @@
   }
  ],
  "anecdotes": [],
+ "entretien": [
+  {
+   "texte": "Drone MALE armé : il observe de jour comme de nuit pendant plus de 24 h et peut frapper avec des bombes guidées.",
+   "type": "role",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-reaper-2019",
+    "hg-minarm-reaper-lpm"
+   ]
+  },
+  {
+   "texte": "33e escadre de surveillance, de reconnaissance et d'attaque, base aérienne 709 de Cognac : escadrons de drones 1/33 Belfort, 2/33 Savoie et 3/33 Moselle.",
+   "type": "unites",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-chiffres-2025"
+   ],
+   "date": "2025-01-01"
+  },
+  {
+   "texte": "Équipage de 4, au sol : pilote, opérateur capteurs, coordinateur tactique et opérateur image ; 20 m d'envergure.",
+   "type": "chiffre",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-reaper-2019"
+   ]
+  },
+  {
+   "texte": "12 Reaper au 31 décembre 2025 ; la synthèse 2025 prévoyait l'arrivée de 5 Reaper Block 5 dans l'année, le parc restant à 12.",
+   "type": "chiffre",
+   "statut": "officiel",
+   "sources": [
+    "hg-chiffres-cles-2026",
+    "hg-aae-chiffres-2025"
+   ],
+   "date": "2025-12-31"
+  },
+  {
+   "texte": "Premiers systèmes livrés en décembre 2013 ; plus de 1 400 missions en 2018, surtout au Sahel depuis Niamey.",
+   "type": "histoire",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-reaper-2019"
+   ]
+  }
+ ],
  "photo": {
   "fichier": "assets/vues/mq-9-reaper/profil.webp",
   "alt": "Drone MQ-9 Reaper de l'US Air Force en approche, vu de trois quarts avant, train sorti : boule optronique sous le nez, bombe et missiles sous l'aile, empennage en V, hélice propulsive à l'arrière.",

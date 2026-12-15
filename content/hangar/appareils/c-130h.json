@@ -11,11 +11,11 @@
   "depuis": {
    "valeur": 1987,
    "precision": "exacte",
-   "statut": "secondaire",
+   "statut": "officiel",
    "sources": [
-    "hg-wiki-c130-fr"
+    "hg-aae-cp-c130h30"
    ],
-   "note": "14 C-130H achetés entre 1987 et 1997, en versions courte (H) et allongée (H-30)."
+   "note": "Mise en service dans l'armée de l'Air le 7 décembre 1987 (C-130H) et le 26 septembre 1988 (C-130H-30), selon la plaquette de la 61e escadre de transport."
   },
   "effectif": {
    "valeur": 12,
@@ -49,26 +49,25 @@
  ],
  "specs": {
   "envergure": {
-   "valeur": 39.7,
+   "valeur": 40.5,
    "precision": "exacte",
-   "statut": "secondaire",
+   "statut": "officiel",
    "sources": [
-    "hg-usaf-c130h"
+    "hg-aae-cp-c130h30"
    ],
    "unite": "m",
-   "note": "Données de l'US Air Force pour le C-130H.",
+   "note": "Fiche US Air Force : 39,7 m.",
    "libelle": "Envergure"
   },
   "longueur": {
-   "valeur": 29.3,
+   "valeur": 29.84,
    "precision": "exacte",
-   "statut": "secondaire",
+   "statut": "officiel",
    "sources": [
-    "hg-usaf-c130h"
+    "hg-aae-cp-c130h30"
    ],
    "unite": "m",
-   "note": "Le C-130H-30 est allongé de 4,57 m (source secondaire).",
-   "libelle": "Longueur (version H)"
+   "libelle": "Longueur (C-130H)"
   },
   "allongementH30": {
    "valeur": 4.57,
@@ -81,34 +80,34 @@
    "libelle": "Allongement du C-130H-30"
   },
   "hauteur": {
-   "valeur": 11.9,
+   "valeur": 11.67,
    "precision": "exacte",
-   "statut": "secondaire",
+   "statut": "officiel",
    "sources": [
-    "hg-usaf-c130h"
+    "hg-aae-cp-c130h30"
    ],
    "unite": "m",
    "libelle": "Hauteur"
   },
   "masseMax": {
-   "valeur": 69750,
+   "valeur": 70200,
    "precision": "exacte",
-   "statut": "secondaire",
+   "statut": "officiel",
    "sources": [
-    "hg-usaf-c130h"
+    "hg-aae-cp-c130h30"
    ],
    "unite": "kg",
-   "libelle": "Masse maximale au décollage"
+   "note": "79,2 t en exceptionnel.",
+   "libelle": "Masse maximale au décollage (normale)"
   },
   "charge": {
-   "valeur": 19090,
+   "valeur": "19,7 t / 18 t",
    "precision": "exacte",
-   "statut": "secondaire",
+   "statut": "officiel",
    "sources": [
-    "hg-usaf-c130h"
+    "hg-aae-cp-c130h30"
    ],
-   "unite": "kg",
-   "libelle": "Charge utile maximale"
+   "libelle": "Fret maximal (H / H-30)"
   },
   "moteurs": {
    "valeur": 4,
@@ -122,35 +121,24 @@
    "libelle": "Nombre de moteurs"
   },
   "puissanceUnitaire": {
-   "valeur": 4591,
+   "valeur": "4 200 ch",
    "precision": "exacte",
-   "statut": "secondaire",
+   "statut": "officiel",
    "sources": [
-    "hg-usaf-c130h"
+    "hg-aae-cp-c130h30"
    ],
-   "unite": "shp",
+   "note": "Allison T56-A-15, puissance sur l'hélice (plaquette). US Air Force : 4 591 shp.",
    "libelle": "Puissance par moteur"
   },
-  "vitesseCroisiere": {
-   "valeur": 318,
-   "precision": "exacte",
-   "statut": "secondaire",
-   "sources": [
-    "hg-usaf-c130h"
-   ],
-   "unite": "kt",
-   "note": "Vitesse vraie à 20 000 ft (Mach 0,52).",
-   "libelle": "Vitesse"
-  },
   "plafond": {
-   "valeur": 23000,
+   "valeur": 10000,
    "precision": "exacte",
-   "statut": "secondaire",
+   "statut": "officiel",
    "sources": [
-    "hg-usaf-c130h"
+    "hg-aae-cp-c130h30"
    ],
-   "unite": "ft",
-   "libelle": "Plafond avec 19 t de charge"
+   "unite": "m",
+   "libelle": "Plafond opérationnel"
   },
   "parachutistes": {
    "valeur": 64,
@@ -165,13 +153,73 @@
   "equipage": {
    "valeur": 5,
    "precision": "exacte",
-   "statut": "secondaire",
+   "statut": "officiel",
    "sources": [
-    "hg-usaf-c130h"
+    "hg-aae-cp-c130h30"
    ],
    "unite": "personnes",
-   "note": "2 pilotes, navigateur, mécanicien navigant, chef de soute dans l'US Air Force ; la composition française n'est pas publiée dans les sources consultées.",
-   "libelle": "Équipage (US Air Force)"
+   "note": "2 pilotes, 1 navigateur, 1 mécanicien de conduite, 1 chef de soute.",
+   "libelle": "Équipage"
+  },
+  "longueurH30": {
+   "valeur": 34.37,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-c130h30"
+   ],
+   "unite": "m",
+   "libelle": "Longueur (C-130H-30)"
+  },
+  "masseVide": {
+   "valeur": "35,8 t / 37,5 t",
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-c130h30"
+   ],
+   "libelle": "Masse à vide équipée (H / H-30)"
+  },
+  "vitesseMax": {
+   "valeur": 600,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-c130h30"
+   ],
+   "unite": "km/h",
+   "libelle": "Vitesse maximale"
+  },
+  "rayonActionPlaquette": {
+   "valeur": 3800,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-c130h30"
+   ],
+   "unite": "NM",
+   "note": "Valeur telle quelle sur la plaquette : 3 800 NM, soit environ 7 000 km, est élevé pour un rayon d'action ; il s'agit plus probablement d'une distance franchissable. À recouper.",
+   "libelle": "Rayon d'action maximal (selon la plaquette)"
+  },
+  "passagers": {
+   "valeur": "92 / 128",
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-c130h30"
+   ],
+   "libelle": "Passagers (H / H-30)"
+  },
+  "carburantInterne": {
+   "valeur": 22000,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-c130h30"
+   ],
+   "unite": "L",
+   "note": "31 000 L au maximum.",
+   "libelle": "Carburant interne"
   }
  },
  "sections": [
@@ -239,6 +287,25 @@
      ],
      "sources": [
       "hg-usaf-c130h"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Ce que disait la fiche de la 61e escadre",
+   "blocs": [
+    {
+     "texte": "Missions données par la plaquette de la 61e escadre de transport d'Orléans : préparation du temps de guerre, soutien logistique des armées, missions d'intérêt général et humanitaires. À l'époque, l'escadron 2/61 Franche-Comté le mettait en œuvre.",
+     "termes": [],
+     "sources": [
+      "hg-aae-cp-c130h30"
+     ]
+    },
+    {
+     "texte": "Équipage de cinq : deux pilotes, un navigateur, un mécanicien de conduite et un chef de soute. Décollage en 600 à 1 300 m selon la masse : il se pose sur des terrains courts. Pas de ravitaillement en vol.",
+     "termes": [],
+     "sources": [
+      "hg-aae-cp-c130h30"
      ]
     }
    ]
@@ -407,6 +474,52 @@
   }
  ],
  "anecdotes": [],
+ "entretien": [
+  {
+   "texte": "Avion de transport logistique et tactique : largage, posé sur terrain court, missions humanitaires et d'intérêt général.",
+   "type": "role",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-c130h30"
+   ]
+  },
+  {
+   "texte": "Au 1er janvier 2025, il volait à l'escadron de transport 3/61 Poitou, base aérienne 123 d'Orléans-Bricy, aux côtés de l'A400M.",
+   "type": "unites",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-chiffres-2025"
+   ],
+   "date": "2025-01-01"
+  },
+  {
+   "texte": "12 C-130H au 31 décembre 2025, dont 3 rénovés ; la version allongée H-30 mesure 34,37 m au lieu de 29,84 m.",
+   "type": "chiffre",
+   "statut": "officiel",
+   "sources": [
+    "hg-chiffres-cles-2026",
+    "hg-aae-cp-c130h30"
+   ],
+   "date": "2025-12-31"
+  },
+  {
+   "texte": "Premier C-130H mis en service dans l'armée de l'Air le 7 décembre 1987, premier H-30 le 26 septembre 1988.",
+   "type": "histoire",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-c130h30"
+   ]
+  },
+  {
+   "texte": "En avril 2026, le chef d'état-major l'a classé parmi les programmes à abandonner, car son coût d'exploitation n'est plus tenable.",
+   "type": "actualite",
+   "statut": "officiel",
+   "sources": [
+    "hg-an-cemaae-2026"
+   ],
+   "date": "2026-04-14"
+  }
+ ],
  "photo": {
   "fichier": "assets/vues/c-130h/profil.png",
   "alt": "Plan technique en trait d'un C-130H Hercules vu de profil, nez à droite : radôme, cockpit, aile haute, carénage de train sur le flanc, rampe arrière relevée, grande dérive.",
@@ -419,11 +532,11 @@
  },
  "photos": [],
  "verifie": {
-  "date": "2026-12-11",
+  "date": "2026-12-15",
   "par": "fil Hangar",
   "pointsOuverts": [
-   "Aucune fiche officielle française du C-130H trouvée : les chiffres sont ceux de l'US Air Force pour le C-130H standard.",
    "Répartition H / H-30 de la flotte actuelle et date de retrait : non publiées dans les sources consultées.",
+   "Plaquette de la 61e escadre non datée (avant la rénovation d'avionique) : chiffres de la version d'origine.",
    "Plan libre schématique (Jetijones) : C-130H standard, alors que la photo montre un C-130H-30 à fuselage allongé. La photo est un appareil de 2009 (non français récent) : aucune photo libre plus récente d'un C-130H français trouvée."
   ]
  },

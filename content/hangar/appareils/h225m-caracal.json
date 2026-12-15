@@ -522,6 +522,53 @@
    ]
   }
  ],
+ "entretien": [
+  {
+   "texte": "Hélicoptère de recherche et sauvetage au combat : il va chercher un équipage abattu ou isolé en zone hostile.",
+   "type": "role",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-caracal-2019"
+   ]
+  },
+  {
+   "texte": "Escadron d'hélicoptères 1/67 Pyrénées, base aérienne 120 de Cazaux ; depuis 2025, des Caracal neufs remplacent aussi le Puma outre-mer.",
+   "type": "unites",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-chiffres-2025",
+    "hg-airbus-h225m-2025"
+   ],
+   "date": "2025-01-01"
+  },
+  {
+   "texte": "17 Caracal au 31 décembre 2025 ; ravitaillable en vol, il tient jusqu'à 10 heures de mission.",
+   "type": "chiffre",
+   "statut": "officiel",
+   "sources": [
+    "hg-chiffres-cles-2026",
+    "hg-sirpa-caracal-2019"
+   ],
+   "date": "2025-12-31"
+  },
+  {
+   "texte": "Équipage de 5 : 2 pilotes, 2 mécaniciens navigants et 1 nageur sauveteur ; jusqu'à 28 combattants.",
+   "type": "chiffre",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-caracal-2019"
+   ]
+  },
+  {
+   "texte": "Le dernier des 8 Caracal commandés en 2021 a été livré le 8 juin 2026, pour la Nouvelle-Calédonie.",
+   "type": "actualite",
+   "statut": "secondaire",
+   "sources": [
+    "hg-horizon-caracal-2026"
+   ],
+   "date": "2026-06-08"
+  }
+ ],
  "photo": {
   "fichier": "assets/vues/h225m-caracal/plan.png",
   "alt": "Dessin au trait d'un Caracal vu de profil, nez à gauche : perche de ravitaillement le long du nez, rotor à cinq pales, moteurs sur le toit, vitres de cabine, carénage de train, dérive et rotor anticouple.",

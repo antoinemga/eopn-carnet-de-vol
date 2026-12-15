@@ -281,6 +281,43 @@
    ]
   }
  ],
+ "entretien": [
+  {
+   "texte": "Petit bimoteur canadien à aile haute et train fixe : simple, robuste, fait pour le transport léger.",
+   "type": "role",
+   "statut": "secondaire",
+   "sources": [
+    "hg-wiki-dhc6-en"
+   ]
+  },
+  {
+   "texte": "Escadron de transport 3/61 Poitou, base aérienne 123 d'Orléans-Bricy, qui vole aussi sur A400M et C-130H.",
+   "type": "unites",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-chiffres-2025"
+   ],
+   "date": "2025-01-01"
+  },
+  {
+   "texte": "5 Twin Otter au 1er janvier 2025 ; jusqu'à 20 passagers.",
+   "type": "chiffre",
+   "statut": "secondaire",
+   "sources": [
+    "hg-aae-chiffres-2025",
+    "hg-wiki-dhc6-en"
+   ],
+   "date": "2025-01-01"
+  },
+  {
+   "texte": "Le 6 mai 2007, un Twin Otter de l'armée de l'Air engagé pour la Force multinationale et observateurs s'est écrasé dans le Sinaï : neuf morts.",
+   "type": "histoire",
+   "statut": "secondaire",
+   "sources": [
+    "hg-wiki-dhc6-en"
+   ]
+  }
+ ],
  "photo": {
   "fichier": "assets/vues/dhc-6-twin-otter/plan.png",
   "alt": "Plan en trait épais d'un Twin Otter vu de profil, nez à gauche : aile haute haubanée, moteur et hélice, porte cargo, train fixe, grande dérive.",

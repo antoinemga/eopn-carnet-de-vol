@@ -413,6 +413,53 @@
    ]
   }
  ],
+ "entretien": [
+  {
+   "texte": "Ravitailleur et transporteur multirôle : sa mission prioritaire est de ravitailler les Rafale de la dissuasion nucléaire ; il transporte aussi jusqu'à 272 passagers.",
+   "type": "role",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-phenix-2018",
+    "hg-aae-dissuasion"
+   ]
+  },
+  {
+   "texte": "31e escadre aérienne de ravitaillement et de transport stratégiques, base aérienne 125 d'Istres : escadrons 1/31 Bretagne et 2/31 Estérel.",
+   "type": "unites",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-chiffres-2025"
+   ],
+   "date": "2025-01-01"
+  },
+  {
+   "texte": "13 Phénix au 31 décembre 2025.",
+   "type": "chiffre",
+   "statut": "officiel",
+   "sources": [
+    "hg-chiffres-cles-2026"
+   ],
+   "date": "2025-12-31"
+  },
+  {
+   "texte": "À 2 000 km de sa base, il délivre 50 t de carburant contre 17 t pour l'ancien C-135, et ravitaille deux chasseurs à la fois.",
+   "type": "chiffre",
+   "statut": "officiel",
+   "sources": [
+    "hg-minarm-phenix-3e-2020",
+    "hg-sirpa-phenix-2018"
+   ]
+  },
+  {
+   "texte": "Premier livré en octobre 2018, il a remplacé à lui seul les ravitailleurs C-135 et les A310 et A340 de transport.",
+   "type": "histoire",
+   "statut": "secondaire",
+   "sources": [
+    "hg-flightglobal-phenix-2023",
+    "hg-minarm-phenix-3e-2020"
+   ]
+  }
+ ],
  "photo": {
   "fichier": "assets/vues/a330-mrtt-phenix/profil.webp",
   "alt": "A330 MRTT Phénix gris de l'armée de l'Air au parking, vu de profil, nez à droite : inscription ARMÉE DE L'AIR, réacteur sous l'aile, dérive à cocarde et motif tricolore.",

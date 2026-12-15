@@ -855,6 +855,149 @@
    "publie": null,
    "consulte": "2026-12-11",
    "note": "Caractéristiques de la version à moteurs PT6A-135"
+  },
+  {
+   "id": "hg-an-qe-34947",
+   "titre": "Question écrite n° 34947 : appareils de l'escadron de transport 60 (réponse du ministère des Armées)",
+   "editeur": "Assemblée nationale",
+   "url": "https://questions.assemblee-nationale.fr/dyn/15/questions/QANR5L15QE34947.pdf",
+   "type": "primaire",
+   "publie": "2021-07-13",
+   "consulte": "2026-12-15",
+   "note": "Tableau 2019 : type, nombre, année d’acquisition et coût horaire de chaque appareil"
+  },
+  {
+   "id": "hg-an-qe-93266",
+   "titre": "Question écrite n° 93266 : Airbus A330 de transport gouvernemental (réponse du ministère de la Défense)",
+   "editeur": "Assemblée nationale",
+   "url": "https://questions.assemblee-nationale.fr/dyn/13/questions/QANR5L13QE93266.pdf",
+   "type": "primaire",
+   "publie": "2011-10-25",
+   "consulte": "2026-12-15"
+  },
+  {
+   "id": "hg-aae-cp-c130h30",
+   "titre": "C 130 H 30 Hercules : caractéristiques et performances",
+   "editeur": "Armée de l'air, 61e escadre de transport (Orléans)",
+   "url": "https://www.traditions-air.fr/texte/documents_pdf/CP_C130H30.pdf",
+   "type": "primaire",
+   "publie": null,
+   "consulte": "2026-12-15",
+   "note": "Plaquette d’époque non datée (escadron 2/61 Franche-Comté), copie hébergée par traditions-air.fr ; valeurs de la version H, entre crochets pour la H-30"
+  },
+  {
+   "id": "hg-aae-cp-xingu",
+   "titre": "EMB 121 Xingu : caractéristiques et performances",
+   "editeur": "Armée de l'air, groupement école 319 (Avord)",
+   "url": "https://www.traditions-air.fr/texte/documents_pdf/CP_EMB121Xingu.pdf",
+   "type": "primaire",
+   "publie": null,
+   "consulte": "2026-12-15",
+   "note": "Plaquette d’époque non datée, copie hébergée par traditions-air.fr ; liste d’unités dépassée"
+  },
+  {
+   "id": "hg-aae-cp-puma",
+   "titre": "Puma SA 330 Ba : caractéristiques et performances",
+   "editeur": "Armée de l'air, escadron de transport outre-mer 58",
+   "url": "https://www.traditions-air.fr/texte/documents_pdf/CP_SA330Puma.pdf",
+   "type": "primaire",
+   "publie": null,
+   "consulte": "2026-12-15",
+   "note": "Plaquette d’époque non datée, en partie illisible à la lecture automatique ; seules les valeurs lisibles sont reprises"
+  },
+  {
+   "id": "hg-aae-cp-e3f",
+   "titre": "E3F-SDA : caractéristiques et performances",
+   "editeur": "Armée de l'air, 36e escadre de détection aéroportée (Avord)",
+   "url": "https://www.traditions-air.fr/texte/documents_pdf/CP_E3F-SDA.pdf",
+   "type": "primaire",
+   "publie": null,
+   "consulte": "2026-12-15",
+   "note": "Plaquette d’époque non datée (escadrons EDA 1/36 et 2/36), copie hébergée par traditions-air.fr"
+  },
+  {
+   "id": "hg-sirpa-pc21-2019",
+   "titre": "Pilatus PC-21 : fiche technique",
+   "editeur": "Ministère des Armées, Sirpa Air",
+   "url": "https://www.traditions-air.fr/texte/documents_pdf/fiche_technique_PC-21.pdf",
+   "type": "primaire",
+   "publie": "2019-06-01",
+   "consulte": "2026-12-15",
+   "note": "Édition de juin 2019, copie hébergée par traditions-air.fr"
+  },
+  {
+   "id": "hg-embraer-xingu-2014",
+   "titre": "EMB-121 Xingu Celebrates 30 Years of Operations With the French Air Force",
+   "editeur": "Embraer (communiqué repris par AVweb)",
+   "url": "https://avweb.com/press-releases/emb-121-xingu-celebrates-30-years-of-operations-with-the-french-air-force",
+   "type": "primaire",
+   "publie": "2014-07-16",
+   "consulte": "2026-12-15"
+  },
+  {
+   "id": "hg-zonemilitaire-xingu-2025",
+   "titre": "La DGA a lancé un appel d'offres pour remplacer les avions d'entraînement Xingu",
+   "editeur": "Zone Militaire (opex360), résumé Ground News",
+   "url": "https://ground.news/article/the-general-directorate-of-armaments-has-launched-a-call-for-tenders-to-replace-the-xingu-training-aircraft-military-zone",
+   "type": "secondaire",
+   "publie": "2025-06-21",
+   "consulte": "2026-12-15",
+   "note": "Article original non consulté : seul le résumé est lu"
+  },
+  {
+   "id": "hg-ain-tbm-2021",
+   "titre": "Daher Receives French TBM Mx Contract Extension",
+   "editeur": "AIN (Aviation International News)",
+   "url": "https://ainonline.com/aviation-news/business-aviation/2021-09-15/daher-receives-french-tbm-mx-contract-extension",
+   "type": "secondaire",
+   "publie": "2021-09-15",
+   "consulte": "2026-12-15"
+  },
+  {
+   "id": "hg-daher-alat-2024",
+   "titre": "Daher underscores its relationship with France's Army Light Aviation (ALAT) on the military service's 70th anniversary",
+   "editeur": "Daher",
+   "url": "https://daher.com/en/daher-underscores-its-relationship-with-frances-army-light-aviation-alat-on-the-military-services-70th-anniversary/",
+   "type": "primaire",
+   "publie": "2024-09-25",
+   "consulte": "2026-12-15"
+  },
+  {
+   "id": "hg-minarm-voltige-2024",
+   "titre": "Un aviateur français double champion du monde de voltige aérienne (communiqué)",
+   "editeur": "Ministère des Armées",
+   "url": "https://prod-site-internet-minarm-admin.cloud.defense.gouv.fr/sites/default/files/ministere-armees/Communiqu%C3%A9_Un%20aviateur%20fran%C3%A7ais%20double%20champion%20du%20monde%20de%20voltige%20a%C3%A9rienne.pdf",
+   "type": "primaire",
+   "publie": "2024-08-29",
+   "consulte": "2026-12-15"
+  },
+  {
+   "id": "hg-aerotime-rafale-2025",
+   "titre": "France's DGA denies plan for 61 extra Rafale jets, confirms 225-aircraft target",
+   "editeur": "AeroTime",
+   "url": "https://www.aerotime.aero/?p=129471",
+   "type": "secondaire",
+   "publie": "2025-10-23",
+   "consulte": "2026-12-15"
+  },
+  {
+   "id": "hg-flightglobal-mirage-ukraine-2026",
+   "titre": "Extra Mirage 2000-5 fighters to boost Ukrainian air force’s defences",
+   "editeur": "FlightGlobal",
+   "url": "https://www.flightglobal.com/defence/extra-mirage-2000-5-fighters-to-boost-ukrainian-air-forces-defences/166554.article",
+   "type": "secondaire",
+   "publie": "2026-03-06",
+   "consulte": "2026-12-15"
+  },
+  {
+   "id": "hg-chaviation-falcon",
+   "titre": "France begins Falcon government jet fleet rollover",
+   "editeur": "ch-aviation",
+   "url": "https://www.ch-aviation.com/news/148894-france-begins-falcon-government-jet-fleet-rollover",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-15",
+   "note": "Article non daté, postérieur au 6 décembre 2024"
   }
  ]
 }

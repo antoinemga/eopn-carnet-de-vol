@@ -9,18 +9,24 @@
  "enService": true,
  "service": {
   "depuis": {
-   "valeur": null,
+   "valeur": 2009,
    "precision": "exacte",
-   "statut": "incertain",
-   "sources": [],
-   "note": "Date d'entrée en service dans l'armée de l'Air non trouvée dans les sources consultées (photo de 2010)."
+   "statut": "officiel",
+   "sources": [
+    "hg-an-qe-34947"
+   ],
+   "note": "Deux Falcon 7X acquis en 2009 et 2010 (réponse du ministère à l’Assemblée nationale, 2021)."
   },
   "effectif": {
-   "valeur": null,
+   "valeur": 2,
    "precision": "exacte",
-   "statut": "incertain",
-   "sources": [],
-   "note": "Avions gouvernementaux (A330, Falcon 7X, 900B, 900EX) : 7 au total au 31/12/2025 (Chiffres clés de la Défense 2026). La synthèse 2025 compte 3 Falcon 900 et 1 Falcon 2000 ; le nombre de 7X y est illisible."
+   "statut": "officiel",
+   "sources": [
+    "hg-an-qe-34947"
+   ],
+   "unite": "unités",
+   "date": "2019-12-31",
+   "note": "Flotte cible de l’ET 60 pour 2024-2028 : 2 Falcon 7X, 2 Falcon 900, 2 Falcon 900EX EASy et 1 A330 (source secondaire)."
   },
   "unites": [
    "et-60"
@@ -145,6 +151,17 @@
    ],
    "unite": "m",
    "libelle": "Longueur de cabine"
+  },
+  "coutHoraire": {
+   "valeur": 5228,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-an-qe-34947"
+   ],
+   "date": "2019-12-31",
+   "note": "En euros.",
+   "libelle": "Coût horaire moyen (2019)"
   }
  },
  "sections": [
@@ -190,6 +207,25 @@
      "termes": [],
      "sources": [
       "hg-dassault-falcon-famille"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "La flotte de l'ET 60",
+   "blocs": [
+    {
+     "texte": "Flotte de l'escadron de transport 60 en 2019, selon le ministère : 2 Falcon 900 (1987 et 1990), 2 Falcon 7X (2009 et 2010), 2 Falcon 2000LX (2011 et 2012), 1 A330 (2010) et 3 Super Puma (1987).",
+     "termes": [],
+     "sources": [
+      "hg-an-qe-34947"
+     ]
+    },
+    {
+     "texte": "Le renouvellement a commencé : le Falcon 900EX EASy F-RAFS est entré en service le 6 décembre 2024 à Villacoublay, à la place du Falcon 2000LX F-RAFD retiré en septembre 2024 ; le second 2000LX devait partir début 2025 (source secondaire).",
+     "termes": [],
+     "sources": [
+      "hg-chaviation-falcon"
      ]
     }
    ]
@@ -293,6 +329,53 @@
   }
  ],
  "anecdotes": [],
+ "entretien": [
+  {
+   "texte": "Triréacteur d'affaires de l'escadron de transport 60 de Villacoublay : il transporte les hautes autorités de l'État.",
+   "type": "role",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-chiffres-2025",
+    "hg-an-qe-34947"
+   ],
+   "date": "2025-01-01"
+  },
+  {
+   "texte": "2 Falcon 7X, acquis en 2009 et 2010 (réponse du ministère à l'Assemblée nationale, 2021).",
+   "type": "chiffre",
+   "statut": "officiel",
+   "sources": [
+    "hg-an-qe-34947"
+   ],
+   "date": "2019-12-31"
+  },
+  {
+   "texte": "Selon Dassault : 11 020 km sans escale avec 8 passagers, Mach 0,90 au maximum, plafond de 51 000 ft.",
+   "type": "chiffre",
+   "statut": "constructeur",
+   "sources": [
+    "hg-dassault-falcon-famille"
+   ]
+  },
+  {
+   "texte": "Coût horaire moyen en 2019 : 5 228 € pour un Falcon 7X, contre 22 791 € pour l'A330.",
+   "type": "chiffre",
+   "statut": "officiel",
+   "sources": [
+    "hg-an-qe-34947"
+   ],
+   "date": "2019-12-31"
+  },
+  {
+   "texte": "La flotte de l'ET 60 se renouvelle : un Falcon 900EX EASy a remplacé un Falcon 2000LX en décembre 2024.",
+   "type": "actualite",
+   "statut": "secondaire",
+   "sources": [
+    "hg-chaviation-falcon"
+   ],
+   "date": "2024-12-06"
+  }
+ ],
  "photo": {
   "fichier": "assets/vues/falcon-7x/profil.webp",
   "alt": "Falcon 7X blanc aux couleurs de la République française au roulage, vu de profil, nez à droite : trois réacteurs à l'arrière dont un à la base de la dérive.",
@@ -305,7 +388,7 @@
  },
  "photos": [],
  "verifie": {
-  "date": "2026-12-11",
+  "date": "2026-12-15",
   "par": "fil Hangar",
   "pointsOuverts": [
    "Nombre de Falcon 7X et date d'entrée en service : à trouver dans une source officielle.",

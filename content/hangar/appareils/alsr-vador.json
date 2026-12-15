@@ -122,9 +122,59 @@
    ]
   }
  ],
- "differences": [],
+ "differences": [
+  {
+   "avec": "mq-9-reaper",
+   "sujet": "Avion piloté ou drone",
+   "ici": "Équipage de 5 à bord, avion d'affaires discret et rapide à déployer, non armé.",
+   "laBas": "Équipage de 4 au sol, plus de 24 h de vol, armé de bombes guidées.",
+   "pourquoi": "Les deux font du renseignement depuis Cognac, mais le Vador emporte ses spécialistes et ses capteurs d'écoute au plus près.",
+   "sources": [
+    "hg-minarm-alsr-lpm",
+    "hg-sirpa-reaper-2019"
+   ]
+  }
+ ],
  "reperes": [],
  "anecdotes": [],
+ "entretien": [
+  {
+   "texte": "Avion léger de renseignement : un King Air 350 modifié qui observe, écoute les émissions, suit des cibles mobiles et les désigne au laser.",
+   "type": "role",
+   "statut": "officiel",
+   "sources": [
+    "hg-minarm-alsr-lpm"
+   ]
+  },
+  {
+   "texte": "Escadron de reconnaissance 4/33 Périgord, réactivé en août 2023 à Cognac au sein de la 33e escadre.",
+   "type": "unites",
+   "statut": "secondaire",
+   "sources": [
+    "hg-scramble-perigord-2023",
+    "hg-aae-chiffres-2025"
+   ],
+   "date": "2023-08-21"
+  },
+  {
+   "texte": "2 ALSR au 31 décembre 2025 ; 5 personnes à bord : 2 pilotes et 3 spécialistes du renseignement.",
+   "type": "chiffre",
+   "statut": "officiel",
+   "sources": [
+    "hg-chiffres-cles-2026",
+    "hg-minarm-alsr-lpm"
+   ],
+   "date": "2025-12-31"
+  },
+  {
+   "texte": "VADOR veut dire vecteur aéroporté de désignation, d'observation et de reconnaissance ; premier avion reçu par la DGA le 31 juillet 2020.",
+   "type": "histoire",
+   "statut": "officiel",
+   "sources": [
+    "hg-minarm-alsr-lpm"
+   ]
+  }
+ ],
  "photo": {
   "fichier": "assets/appareils/alsr-vador.webp",
   "alt": "ALSR Vador blanc vu de dessous en vol, ailes et empennage en T visibles, image floue, détouré.",

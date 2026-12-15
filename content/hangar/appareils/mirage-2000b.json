@@ -27,8 +27,10 @@
    "unite": "unités",
    "date": "2025-12-31"
   },
-  "unites": [],
-  "remarques": "Biplace d'entraînement de la famille Mirage 2000. Après le retrait du Mirage 2000C le 23 juin 2022, les 2000B ont été rattachés à Nancy-Ochey pour transformer les équipages de 2000D et de 2000-5F (source secondaire de 2022, à reconfirmer)."
+  "unites": [
+   "ec-2-3-champagne"
+  ],
+  "remarques": "Au 1er janvier 2025, l'escadron de chasse 2/3 Champagne, à Nancy-Ochey, met en œuvre des Mirage 2000B et 2000D (synthèse officielle 2025). À l'origine, le 2000B servait à la 2e escadre de chasse de Dijon."
  },
  "resume": "Version **biplace d'entraînement** du Mirage 2000 de défense aérienne : un élève devant, un instructeur derrière. Il sert à former les équipages qui passent sur Mirage 2000, puisqu'il n'existe pas de 2000-5F biplace en France.",
  "roles": [
@@ -80,22 +82,85 @@
    "libelle": "Équipage"
   },
   "envergure": {
-   "valeur": null,
+   "valeur": 9.1,
    "precision": "exacte",
-   "statut": "incertain",
-   "sources": [],
+   "statut": "secondaire",
+   "sources": [
+    "hg-traditions-2000b"
+   ],
    "unite": "m",
-   "note": "Non publiée par une source officielle consultée.",
+   "note": "Plaquette d'époque de la 2e escadre de chasse (années 1980).",
    "libelle": "Envergure"
   },
   "longueur": {
-   "valeur": null,
+   "valeur": 14.85,
    "precision": "exacte",
-   "statut": "incertain",
-   "sources": [],
+   "statut": "secondaire",
+   "sources": [
+    "hg-traditions-2000b"
+   ],
    "unite": "m",
-   "note": "Non publiée par une source officielle consultée.",
+   "note": "Plaquette d'époque de la 2e escadre ; d'autres publications donnent une valeur plus courte : à recouper.",
    "libelle": "Longueur"
+  },
+  "hauteur": {
+   "valeur": 5.2,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-traditions-2000b"
+   ],
+   "unite": "m",
+   "libelle": "Hauteur"
+  },
+  "masseVide": {
+   "valeur": 7900,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-traditions-2000b"
+   ],
+   "unite": "kg",
+   "libelle": "Masse à vide équipée"
+  },
+  "masseMax": {
+   "valeur": 16500,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-traditions-2000b"
+   ],
+   "unite": "kg",
+   "libelle": "Masse maximale au décollage"
+  },
+  "plafond": {
+   "valeur": 50000,
+   "precision": "plus-de",
+   "statut": "secondaire",
+   "sources": [
+    "hg-traditions-2000b"
+   ],
+   "unite": "ft",
+   "libelle": "Plafond opérationnel"
+  },
+  "rayonAction": {
+   "valeur": 1800,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-traditions-2000b"
+   ],
+   "unite": "km",
+   "libelle": "Rayon d'action maximal"
+  },
+  "carburant": {
+   "valeur": "4 000 L / 8 900 L",
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-traditions-2000b"
+   ],
+   "libelle": "Carburant interne / maximal"
   }
  },
  "sections": [
@@ -328,6 +393,53 @@
    ]
   }
  ],
+ "entretien": [
+  {
+   "texte": "Biplace d'entraînement du Mirage 2000 : il forme les pilotes du 2000-5F, qui n'existe pas en biplace en France.",
+   "type": "role",
+   "statut": "secondaire",
+   "sources": [
+    "hg-traditions-2000b",
+    "hg-scramble-2000c-2022"
+   ]
+  },
+  {
+   "texte": "Au 1er janvier 2025, l'escadron de chasse 2/3 Champagne de Nancy-Ochey le met en œuvre avec le 2000D.",
+   "type": "unites",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-chiffres-2025"
+   ],
+   "date": "2025-01-01"
+  },
+  {
+   "texte": "7 Mirage 2000B au 31 décembre 2025.",
+   "type": "chiffre",
+   "statut": "officiel",
+   "sources": [
+    "hg-chiffres-cles-2026"
+   ],
+   "date": "2025-12-31"
+  },
+  {
+   "texte": "Mach 2,2 comme les Mirage de défense aérienne, grâce à des souris d'entrée d'air mobiles, contre Mach 1,4 pour le 2000D biplace d'attaque.",
+   "type": "chiffre",
+   "statut": "secondaire",
+   "sources": [
+    "hg-traditions-2000b",
+    "hg-aviatechno-m2000",
+    "hg-aae-mirage-2000d"
+   ]
+  },
+  {
+   "texte": "Premier vol du prototype le 11 octobre 1980, mise en service à l'été 1983 à la 2e escadre de chasse de Dijon.",
+   "type": "histoire",
+   "statut": "secondaire",
+   "sources": [
+    "hg-traditions-2000b"
+   ]
+  }
+ ],
  "photo": {
   "fichier": "assets/vues/mirage-2000b/plan.png",
   "alt": "Dessin au trait d'un Mirage 2000B biplace vu de profil, nez à gauche : perche, longue verrière à deux places, souris devant l'entrée d'air, aile delta vue par la tranche, réservoir sous le fuselage, dérive, tuyère.",
@@ -340,12 +452,13 @@
  },
  "photos": [],
  "verifie": {
-  "date": "2026-12-11",
+  "date": "2026-12-15",
   "par": "fil Hangar",
   "pointsOuverts": [
    "Fiche courte : aucune page officielle AAE dédiée au 2000B ; base et unité actuelles à reconfirmer.",
    "Dimensions : non publiées par une source officielle consultée.",
    "Souris mobiles du 2000B : déduites de Mach 2,2 (source secondaire).",
+   "Dimensions et masses d'une plaquette des années 1980 (moteur M53-5 d'origine) : la version actuelle peut différer.",
    "Photos à 1 920 px de large (originaux non téléchargeables depuis l'environnement)."
   ]
  },

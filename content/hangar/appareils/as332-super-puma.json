@@ -9,11 +9,13 @@
  "enService": true,
  "service": {
   "depuis": {
-   "valeur": null,
+   "valeur": 1987,
    "precision": "exacte",
-   "statut": "incertain",
-   "sources": [],
-   "note": "Âge moyen de 31 ans en 2020 (Assemblée nationale) : mise en service vers la fin des années 1980, date exacte non trouvée."
+   "statut": "officiel",
+   "sources": [
+    "hg-an-qe-34947"
+   ],
+   "note": "Trois Super Puma acquis en 1987 (réponse du ministère à l’Assemblée nationale, 2021)."
   },
   "effectif": {
    "valeur": 3,
@@ -149,6 +151,17 @@
    ],
    "unite": "personnes",
    "libelle": "Passagers (version hautes autorités)"
+  },
+  "coutHoraire": {
+   "valeur": 3813,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-an-qe-34947"
+   ],
+   "date": "2019-12-31",
+   "note": "En euros.",
+   "libelle": "Coût horaire moyen (2019)"
   }
  },
  "sections": [
@@ -322,6 +335,52 @@
   }
  ],
  "anecdotes": [],
+ "entretien": [
+  {
+   "texte": "Transport des hautes autorités de l'État, avec 10 passagers en version « VIP », et formation.",
+   "type": "role",
+   "statut": "officiel",
+   "sources": [
+    "hg-an-helicopteres-2020"
+   ]
+  },
+  {
+   "texte": "Escadron de transport 60 de Villacoublay, selon la synthèse officielle de 2025.",
+   "type": "unites",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-chiffres-2025"
+   ],
+   "date": "2025-01-01"
+  },
+  {
+   "texte": "3 Super Puma, acquis en 1987 (réponse du ministère à l'Assemblée nationale, 2021).",
+   "type": "chiffre",
+   "statut": "officiel",
+   "sources": [
+    "hg-an-qe-34947"
+   ],
+   "date": "2019-12-31"
+  },
+  {
+   "texte": "Coût horaire moyen en 2019 : 3 813 €, le plus bas des appareils de l'ET 60.",
+   "type": "chiffre",
+   "statut": "officiel",
+   "sources": [
+    "hg-an-qe-34947"
+   ],
+   "date": "2019-12-31"
+  },
+  {
+   "texte": "Puma, Super Puma, Caracal : trois générations de la même lignée d'hélicoptères de manœuvre.",
+   "type": "histoire",
+   "statut": "secondaire",
+   "sources": [
+    "hg-wiki-as332-en",
+    "hg-airbus-h225m"
+   ]
+  }
+ ],
  "photo": {
   "fichier": "assets/vues/as332-super-puma/plan.png",
   "alt": "Plan technique en trait d'un Super Puma vu de profil, nez à gauche : rotor principal à quatre pales, moteurs sur le toit, cockpit vitré, porte coulissante, roues, poutre de queue et rotor anticouple.",
@@ -334,7 +393,7 @@
  },
  "photos": [],
  "verifie": {
-  "date": "2026-12-11",
+  "date": "2026-12-15",
   "par": "fil Hangar",
   "pointsOuverts": [
    "Caractéristiques génériques de l'AS332 (Wikipédia, d'après Jane's 1993-94), pas celles des versions L1 et M1 françaises.",

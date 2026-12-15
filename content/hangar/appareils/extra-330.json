@@ -328,6 +328,43 @@
   }
  ],
  "anecdotes": [],
+ "entretien": [
+  {
+   "texte": "Monoplace de voltige de l'Équipe de voltige de l'armée de l'Air et de l'Espace, à Salon-de-Provence, en compétition et en meeting.",
+   "type": "role",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-chiffres-2025"
+   ],
+   "date": "2025-01-01"
+  },
+  {
+   "texte": "Certifié à ± 10 g en voltige, avec un moteur Lycoming de 315 ch et une aile en carbone.",
+   "type": "chiffre",
+   "statut": "constructeur",
+   "sources": [
+    "hg-extra-330sc"
+   ]
+  },
+  {
+   "texte": "3 Extra 300/330 au 31 décembre 2025.",
+   "type": "chiffre",
+   "statut": "officiel",
+   "sources": [
+    "hg-chiffres-cles-2026"
+   ],
+   "date": "2025-12-31"
+  },
+  {
+   "texte": "En août 2024, le capitaine Florent Oddon, de l'équipe de voltige, est devenu double champion du monde ; l'équipe existe depuis 1968.",
+   "type": "actualite",
+   "statut": "officiel",
+   "sources": [
+    "hg-minarm-voltige-2024"
+   ],
+   "date": "2024-08-29"
+  }
+ ],
  "photo": {
   "fichier": "assets/vues/extra-330/profil.webp",
   "alt": "Extra 330SC bleu, blanc et rouge de l'équipe de voltige au sol, vu de profil, nez à droite : hélice, verrière, aile basse, train classique à roulette de queue.",

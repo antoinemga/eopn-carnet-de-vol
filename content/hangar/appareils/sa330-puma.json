@@ -115,13 +115,14 @@
    "libelle": "Puissance par moteur"
   },
   "vitesseMax": {
-   "valeur": 257,
+   "valeur": 275,
    "precision": "exacte",
-   "statut": "secondaire",
+   "statut": "officiel",
    "sources": [
-    "hg-wiki-sa330-en"
+    "hg-aae-cp-puma"
    ],
    "unite": "km/h",
+   "note": "Wikipédia : 257 km/h.",
    "libelle": "Vitesse maximale"
   },
   "vitesseCroisiere": {
@@ -155,25 +156,35 @@
    "libelle": "Plafond pratique"
   },
   "passagers": {
-   "valeur": 12,
+   "valeur": 18,
    "precision": "jusqua",
    "statut": "officiel",
    "sources": [
-    "hg-an-helicopteres-2020"
+    "hg-aae-cp-puma"
    ],
    "unite": "personnes",
-   "note": "Wikipédia indique 16 passagers pour le modèle de base.",
+   "note": "15 pour une mission standard, 6 blessés couchés en évacuation sanitaire (plaquette) ; 12 selon l’Assemblée nationale (2020).",
    "libelle": "Passagers"
   },
   "equipage": {
-   "valeur": 3,
+   "valeur": "2 pilotes, 1 mécanicien, + 1 treuilliste ou mécanicien de soute",
    "precision": "exacte",
-   "statut": "secondaire",
+   "statut": "officiel",
    "sources": [
-    "hg-wiki-sa330-en"
+    "hg-aae-cp-puma"
    ],
-   "unite": "personnes",
+   "note": "Plus un sauveteur plongeur selon la mission.",
    "libelle": "Équipage"
+  },
+  "treuil": {
+   "valeur": 275,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-puma"
+   ],
+   "unite": "kg",
+   "libelle": "Charge maximale au treuil"
   }
  },
  "sections": [
@@ -375,6 +386,58 @@
    "texte": "Pendant la crise du Covid, 2 Puma et 3 Caracal ont évacué 22 patients.",
    "sources": [
     "hg-an-helicopteres-2020"
+   ]
+  },
+  {
+   "texte": "La plaquette d'époque de l'escadron de transport outre-mer 58 (Pointe-à-Pitre) listait huit unités sur Puma : Cazaux, Apt, Aix-les-Milles, Solenzara, Toulouse (centre d'instruction), Nouméa, Pointe-à-Pitre et Cayenne. Il pouvait recevoir un canon de 20 mm en sabord, porte droite.",
+   "sources": [
+    "hg-aae-cp-puma"
+   ]
+  }
+ ],
+ "entretien": [
+  {
+   "texte": "Hélicoptère de manœuvre conçu dans les années 1960 : sauvetage, évacuation sanitaire, transport, appui-feu.",
+   "type": "role",
+   "statut": "officiel",
+   "sources": [
+    "hg-an-helicopteres-2020"
+   ]
+  },
+  {
+   "texte": "Escadron d'hélicoptères 1/44 Solenzara en Corse et escadrons outre-mer ; il a quitté la Guyane le 31 juillet 2026, après 47 ans.",
+   "type": "unites",
+   "statut": "secondaire",
+   "sources": [
+    "hg-aae-chiffres-2025",
+    "hg-aviationnews-puma-guyane-2026"
+   ],
+   "date": "2026-07-31"
+  },
+  {
+   "texte": "Puma et Super Puma comptés ensemble : 15 au 31 décembre 2025 ; en 2020, les 20 Puma avaient 43 ans d'âge moyen.",
+   "type": "chiffre",
+   "statut": "officiel",
+   "sources": [
+    "hg-chiffres-cles-2026",
+    "hg-an-helicopteres-2020"
+   ],
+   "date": "2025-12-31"
+  },
+  {
+   "texte": "Jusqu'à 18 passagers, ou 6 blessés couchés en évacuation sanitaire, et un treuil de 275 kg.",
+   "type": "chiffre",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-puma"
+   ]
+  },
+  {
+   "texte": "Le Caracal le remplace outre-mer : Guyane, Djibouti et Nouvelle-Calédonie.",
+   "type": "actualite",
+   "statut": "constructeur",
+   "sources": [
+    "hg-airbus-h225m-2025"
    ]
   }
  ],

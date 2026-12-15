@@ -510,6 +510,53 @@
    ]
   }
  ],
+ "entretien": [
+  {
+   "texte": "Chasseur monoplace de défense aérienne : police du ciel, supériorité aérienne et escorte de raids, y compris nucléaires.",
+   "type": "role",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-mirage-2000-5f"
+   ]
+  },
+  {
+   "texte": "Il équipe le groupe de chasse 1/2 Cigognes, base aérienne 116 de Luxeuil-Saint-Sauveur ; des avions sont aussi stationnés à Djibouti.",
+   "type": "unites",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-mirage-2000-5f",
+    "hg-aae-chiffres-2025"
+   ],
+   "date": "2025-01-01"
+  },
+  {
+   "texte": "Mach 2,2 contre Mach 1,8 pour le Rafale : pour un intercepteur, la vitesse sert à rejoindre vite une cible haute et lointaine.",
+   "type": "chiffre",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-mirage-2000-5f",
+    "hg-aae-rafale-f4"
+   ]
+  },
+  {
+   "texte": "Mis en service en 1999 à Dijon, il a été le premier chasseur français « Fox 3 », grâce au missile MICA EM qui trouve seul sa cible.",
+   "type": "histoire",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-mirage-2000-5f"
+   ]
+  },
+  {
+   "texte": "22 Mirage 2000-5F au 31 décembre 2025 ; la France en cède à l'Ukraine depuis février 2025, sans publier le nombre.",
+   "type": "actualite",
+   "statut": "secondaire",
+   "sources": [
+    "hg-chiffres-cles-2026",
+    "hg-flightglobal-mirage-ukraine-2026"
+   ],
+   "date": "2025-12-31"
+  }
+ ],
  "photo": {
   "fichier": "assets/vues/mirage-2000-5f/plan.png",
   "alt": "Dessin au trait d'un Mirage 2000 monoplace vu de profil, nez à gauche : perche, verrière, souris devant l'entrée d'air, aile delta vue par la tranche, réservoir sous le fuselage, dérive, tuyère.",
