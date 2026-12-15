@@ -1,0 +1,121 @@
+{
+ "contenu": "eopn-contenu/1",
+ "id": "lecon-maths-geometrie-pilote",
+ "titre": "Géométrie du pilote : caps, Pythagore, sinus de tête",
+ "domaine": "maths",
+ "eopn": [
+  "EOPN-001",
+  "EOPN-012"
+ ],
+ "niveau": 2,
+ "dureeMin": 9,
+ "objectifs": [
+  "Calculer un cap inverse et un écart de caps",
+  "Utiliser Pythagore pour une distance",
+  "Retenir quatre valeurs de sinus et passer d'une pente en degrés à une pente en %"
+ ],
+ "prerequis": [
+  "lecon-maths-algebre-pilote"
+ ],
+ "etapes": [
+  {
+   "type": "predis",
+   "question": "30 NM vers l'est, puis 40 NM vers le nord. Distance directe jusqu'au départ ?",
+   "choix": [
+    "70 NM",
+    "50 NM",
+    "35 NM"
+   ],
+   "revelation": "**50 NM.** Triangle rectangle 3-4-5 : √(30² + 40²) = 50. Additionner les côtés (70) donne le chemin parcouru, pas la distance directe."
+  },
+  {
+   "type": "texte",
+   "texte": "**Hypothèse de travail.** Les sources officielles parlent seulement d'**arithmétique** (TAMI-C) et de **problèmes arithmétiques** (CSSA). Ce module va au-delà, parce que ces outils servent à résoudre plus vite les problèmes à étapes et nourrissent la culture scientifique du pilote. Rien ici n'est présenté comme le programme officiel."
+  },
+  {
+   "type": "cartes-memoire",
+   "cartes": [
+    {
+     "recto": "sin 30°",
+     "verso": "0,5"
+    },
+    {
+     "recto": "sin 45°",
+     "verso": "≈ 0,7"
+    },
+    {
+     "recto": "sin 60°",
+     "verso": "≈ 0,87 (0,9 de tête)"
+    },
+    {
+     "recto": "cos x",
+     "verso": "= sin (90° − x)"
+    },
+    {
+     "recto": "Pente de 1°",
+     "verso": "≈ 1,75 %"
+    },
+    {
+     "recto": "Cap inverse",
+     "verso": "± 180°"
+    }
+   ]
+  },
+  {
+   "type": "exemple",
+   "enonce": "Rayon d'un virage au taux standard à 120 kt.",
+   "etapes": [
+    {
+     "texte": "Un tour au taux standard dure 2 min.",
+     "resultat": "2 min"
+    },
+    {
+     "texte": "Distance parcourue en 2 min à 120 kt (2 NM/min).",
+     "resultat": "4 NM = circonférence"
+    },
+    {
+     "texte": "R = C ÷ 2π = 4 ÷ 6,28.",
+     "resultat": "≈ 0,64 NM ≈ 1,2 km"
+    }
+   ],
+   "sources": [
+    "ep-faa-phak-ch8"
+   ]
+  },
+  {
+   "type": "check",
+   "item": "mge-angle-caps"
+  },
+  {
+   "type": "check",
+   "item": "mge-pente-3"
+  },
+  {
+   "type": "check",
+   "item": "mge-echelle"
+  },
+  {
+   "type": "piege",
+   "texte": "Entre 350° et 020°, l'écart est de **30°**, pas 330° : passe par le nord. Règle : si la différence dépasse 180°, retire-la de 360."
+  },
+  {
+   "type": "resume",
+   "points": [
+    "Cap inverse : ± 180°.",
+    "Distance directe : Pythagore, pas la somme des côtés.",
+    "sin 30 = 0,5 ; sin 45 ≈ 0,7 ; sin 60 ≈ 0,87.",
+    "Pente en % = tan × 100 ; 3° ≈ 5,2 %."
+   ]
+  }
+ ],
+ "competences": [
+  "maths-geometrie"
+ ],
+ "verifie": {
+  "date": "2026-12-15",
+  "par": "fil Épreuves",
+  "pointsOuverts": [
+   "Hypothèse de travail : aucune source officielle ne publie de programme de maths au-delà de l'« arithmétique » (EOPN-001, 012). Ce module sert la culture scientifique du pilote et les problèmes à étapes."
+  ]
+ }
+}

@@ -150,6 +150,36 @@
    "publie": null,
    "consulte": "2026-12-15",
    "note": "Facteurs exacts : 1 ft = 0,3048 m ; 1 NM = 1 852 m ; 1 ft/min = 0,00508 m/s. 1 inHg = 3 386,389 Pa."
+  },
+  {
+   "id": "ep-dgac-radiotelephonie-2016",
+   "titre": "Radiotéléphonie : arrêté du 27 juin 2000 modifié relatif aux procédures de radiotéléphonie à l'usage de la circulation aérienne générale, 3e édition",
+   "editeur": "Direction générale de l'aviation civile, imprimé par le SIA",
+   "url": "https://www.sia.aviation-civile.gouv.fr/pub/media/reglementation/file/r/a/radiotel_v3.pdf",
+   "type": "primaire",
+   "publie": "2016-05-01",
+   "consulte": "2026-12-15",
+   "note": "Alphabet d'épellation (Alfa, Juliett), expressions conventionnelles (Roger, Wilco, Affirm, Cleared…), MAYDAY et PAN PAN."
+  },
+  {
+   "id": "ep-dgac-phraseologie-chap1",
+   "titre": "Manuel de phraséologie, chapitre 1 « Généralités »",
+   "editeur": "Direction générale de l'aviation civile (SIA)",
+   "url": "https://www.sia.aviation-civile.gouv.fr/pub/media/reglementation/file/p/h/phraseo_chap01_v12.pdf",
+   "type": "primaire",
+   "publie": null,
+   "consulte": "2026-12-15",
+   "note": "Transmission des nombres : niveau 240 « two four zero », niveau 100 « one hundred », cap 180 « one eight zero », Mach 1,05 « one decimal zero five »."
+  },
+  {
+   "id": "ep-faa-phak-ch5",
+   "titre": "Pilot's Handbook of Aeronautical Knowledge (FAA-H-8083-25C), chapitre 5 « Aerodynamics of Flight »",
+   "editeur": "Federal Aviation Administration (États-Unis)",
+   "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-15",
+   "note": "Quatre forces, formule de portance (200 kt = 4 fois la portance de 100 kt), incidence critique d'environ 16° à 20°, décrochage toujours à la même incidence, vitesse de décrochage plus haute en virage en palier."
   }
  ]
 }
