@@ -1,0 +1,2501 @@
+{
+ "contenu": "eopn-contenu/1",
+ "competences": [
+  {
+   "id": "anglais-aeronautique",
+   "nom": "Anglais aéronautique",
+   "domaine": "anglais",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "description": "Vocabulaire de l'avion et de l'aérodrome, phraséologie radio officielle (alphabet, nombres, expressions conventionnelles). Le contenu du test de présélection n'étant pas publié, c'est une approximation d'entraînement."
+  }
+ ],
+ "items": [
+  {
+   "id": "ang2-t-will-have-finished",
+   "format": "qcm",
+   "competence": "anglais-temps",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 3,
+   "enonce": "By next June, I ____ my training.",
+   "explication": "By + date future → futur antérieur (will have + participe) : l'action sera terminée avant cette date.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "am finishing",
+     "juste": false,
+     "pourquoi": "Le présent en -ing ne dit pas « ce sera fini avant ».",
+     "piege": "temps-futur-anterieur"
+    },
+    {
+     "texte": "finished",
+     "juste": false,
+     "pourquoi": "Past simple : passé, pas futur."
+    },
+    {
+     "texte": "have finished",
+     "juste": false,
+     "pourquoi": "Le present perfect ne vise pas une échéance future.",
+     "piege": "temps-futur-anterieur"
+    },
+    {
+     "texte": "will have finished",
+     "juste": true
+    }
+   ],
+   "pieges": [
+    "temps-futur-anterieur"
+   ]
+  },
+  {
+   "id": "ang2-t-wish-had",
+   "format": "qcm",
+   "competence": "anglais-temps",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 3,
+   "enonce": "I wish I ____ harder for the maths test last year.",
+   "explication": "Regret sur le passé : wish + past perfect (had studied).",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "studied",
+     "juste": false,
+     "pourquoi": "I wish + past simple = regret sur le présent ; ici « last year » → past perfect.",
+     "piege": "wish-temps"
+    },
+    {
+     "texte": "would study",
+     "juste": false,
+     "pourquoi": "Wish + would = souhait qu'autrui change, pas un regret passé.",
+     "piege": "wish-temps"
+    },
+    {
+     "texte": "have studied",
+     "juste": false,
+     "pourquoi": "Pas de present perfect après wish."
+    },
+    {
+     "texte": "had studied",
+     "juste": true
+    }
+   ],
+   "pieges": [
+    "wish-temps"
+   ]
+  },
+  {
+   "id": "ang2-t-while-was",
+   "format": "qcm",
+   "competence": "anglais-temps",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 1,
+   "enonce": "The phone rang while I ____ the checklist.",
+   "explication": "Action en cours (was reading) interrompue par une action brève (rang).",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "read",
+     "juste": false,
+     "pourquoi": "L'action longue interrompue se met au past continuous.",
+     "piege": "action-interrompue"
+    },
+    {
+     "texte": "was reading",
+     "juste": true
+    },
+    {
+     "texte": "have read",
+     "juste": false,
+     "pourquoi": "Le récit est au passé daté (rang)."
+    },
+    {
+     "texte": "am reading",
+     "juste": false,
+     "pourquoi": "Présent, alors que le récit est au passé."
+    }
+   ],
+   "pieges": [
+    "action-interrompue"
+   ]
+  },
+  {
+   "id": "ang2-t-this-time-tomorrow",
+   "format": "qcm",
+   "competence": "anglais-temps",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 2,
+   "enonce": "This time tomorrow, we ____ over the Alps.",
+   "explication": "Action en cours à un moment précis du futur → futur continu (will be + -ing).",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "flew",
+     "juste": false,
+     "pourquoi": "Passé."
+    },
+    {
+     "texte": "will be flying",
+     "juste": true
+    },
+    {
+     "texte": "have flown",
+     "juste": false,
+     "pourquoi": "Present perfect : lien passé-présent, pas futur."
+    },
+    {
+     "texte": "fly",
+     "juste": false,
+     "pourquoi": "Présent simple : habitude, pas une action en cours à un moment futur."
+    }
+   ],
+   "pieges": []
+  },
+  {
+   "id": "ang2-t-mixed-conditional",
+   "format": "qcm",
+   "competence": "anglais-temps",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 4,
+   "enonce": "If I had slept more last night, I ____ so tired now.",
+   "explication": "Condition passée (had slept), conséquence présente (now) → conditionnel mixte : wouldn't be.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "am not",
+     "juste": false,
+     "pourquoi": "Indicatif : la phrase est hypothétique."
+    },
+    {
+     "texte": "won't be",
+     "juste": false,
+     "pourquoi": "Futur : impossible avec une condition irréelle passée."
+    },
+    {
+     "texte": "wouldn't have been",
+     "juste": false,
+     "pourquoi": "Conditionnel passé : il parlerait d'hier ; ici le résultat est « now ».",
+     "piege": "conditionnel-mixte"
+    },
+    {
+     "texte": "wouldn't be",
+     "juste": true
+    }
+   ],
+   "pieges": [
+    "conditionnel-mixte"
+   ]
+  },
+  {
+   "id": "ang2-t-unless",
+   "format": "qcm",
+   "competence": "anglais-temps",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 2,
+   "enonce": "You can't fly solo ____ your instructor signs your logbook.",
+   "explication": "Unless = if… not : tu ne peux pas voler seul, sauf si l'instructeur signe.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "except",
+     "juste": false,
+     "pourquoi": "Except + nom, pas une proposition complète ici."
+    },
+    {
+     "texte": "unless",
+     "juste": true
+    },
+    {
+     "texte": "without",
+     "juste": false,
+     "pourquoi": "Without + nom ou -ing, pas sujet + verbe."
+    },
+    {
+     "texte": "if",
+     "juste": false,
+     "pourquoi": "« ...can't fly solo if he signs » dit l'inverse : la signature interdirait le vol.",
+     "piege": "unless-if"
+    }
+   ],
+   "pieges": [
+    "unless-if"
+   ]
+  },
+  {
+   "id": "ang2-s-passive-pp",
+   "format": "qcm",
+   "competence": "anglais-structures",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 3,
+   "enonce": "Three new pilots ____ to the squadron this year.",
+   "explication": "This year (période non terminée) → present perfect ; les pilotes subissent l'action → passif : have been assigned.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "were assigning",
+     "juste": false,
+     "pourquoi": "Actif et continu : sens faux.",
+     "piege": "passif-actif"
+    },
+    {
+     "texte": "have been assigned",
+     "juste": true
+    },
+    {
+     "texte": "have assigned",
+     "juste": false,
+     "pourquoi": "Actif : les pilotes auraient affecté quelqu'un. Ici ils sont affectés : passif.",
+     "piege": "passif-actif"
+    },
+    {
+     "texte": "has been assigned",
+     "juste": false,
+     "pourquoi": "Sujet pluriel (three pilots) : have.",
+     "piege": "accord-sujet"
+    }
+   ],
+   "pieges": [
+    "passif-actif",
+    "accord-sujet"
+   ]
+  },
+  {
+   "id": "ang2-s-reported-question",
+   "format": "qcm",
+   "competence": "anglais-structures",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 2,
+   "enonce": "She asked me where ____.",
+   "explication": "Question indirecte : ordre affirmatif (sujet + verbe) et concordance des temps.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "I lived",
+     "juste": true
+    },
+    {
+     "texte": "do I live",
+     "juste": false,
+     "pourquoi": "Même faute : ordre sujet + verbe dans une question indirecte.",
+     "piege": "question-indirecte"
+    },
+    {
+     "texte": "did I live",
+     "juste": false,
+     "pourquoi": "Pas d'inversion ni de did dans une question rapportée.",
+     "piege": "question-indirecte"
+    },
+    {
+     "texte": "lived I",
+     "juste": false,
+     "pourquoi": "Ordre des mots inversé.",
+     "piege": "question-indirecte"
+    }
+   ],
+   "pieges": [
+    "question-indirecte"
+   ]
+  },
+  {
+   "id": "ang2-s-should-have",
+   "format": "qcm",
+   "competence": "anglais-structures",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 3,
+   "enonce": "You failed because you didn't revise. You ____ revised.",
+   "explication": "Reproche sur le passé : should have + participe passé.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "must have",
+     "juste": false,
+     "pourquoi": "Must have = déduction (« tu as dû réviser »), pas un reproche.",
+     "piege": "modal-passe"
+    },
+    {
+     "texte": "had to",
+     "juste": false,
+     "pourquoi": "Had to = c'était obligatoire, pas un reproche."
+    },
+    {
+     "texte": "should",
+     "juste": false,
+     "pourquoi": "Il manque have + participe pour parler du passé.",
+     "piege": "modal-passe"
+    },
+    {
+     "texte": "should have",
+     "juste": true
+    }
+   ],
+   "pieges": [
+    "modal-passe"
+   ]
+  },
+  {
+   "id": "ang2-s-cant-have",
+   "format": "qcm",
+   "competence": "anglais-structures",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 4,
+   "enonce": "He ____ the test already: it only started five minutes ago.",
+   "explication": "Déduction négative sur le passé : can't have + participe (« il ne peut pas avoir fini »).",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "shouldn't finish",
+     "juste": false,
+     "pourquoi": "Conseil, hors sujet."
+    },
+    {
+     "texte": "can't finish",
+     "juste": false,
+     "pourquoi": "Can't + base = incapacité, pas une déduction sur le passé.",
+     "piege": "modal-passe"
+    },
+    {
+     "texte": "mustn't have finished",
+     "juste": false,
+     "pourquoi": "Mustn't exprime l'interdiction, pas la déduction négative.",
+     "piege": "modal-passe"
+    },
+    {
+     "texte": "can't have finished",
+     "juste": true
+    }
+   ],
+   "pieges": [
+    "modal-passe"
+   ]
+  },
+  {
+   "id": "ang2-s-before-ing",
+   "format": "qcm",
+   "competence": "anglais-structures",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 1,
+   "enonce": "Before ____ off, the pilot checks the flaps.",
+   "explication": "Préposition + verbe → forme en -ing : before taking, after landing, without asking.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "to take",
+     "juste": false,
+     "pourquoi": "Pas de to après before.",
+     "piege": "preposition-ing"
+    },
+    {
+     "texte": "take",
+     "juste": false,
+     "pourquoi": "Après une préposition (before), le verbe prend -ing.",
+     "piege": "preposition-ing"
+    },
+    {
+     "texte": "took",
+     "juste": false,
+     "pourquoi": "Pas de verbe conjugué après une préposition."
+    },
+    {
+     "texte": "taking",
+     "juste": true
+    }
+   ],
+   "pieges": [
+    "preposition-ing"
+   ]
+  },
+  {
+   "id": "ang2-s-stopped-to",
+   "format": "qcm",
+   "competence": "anglais-structures",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 3,
+   "enonce": "We stopped in Lyon ____ fuel.",
+   "explication": "Stop + to = s'arrêter pour faire ; stop + -ing = cesser de faire.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "buying",
+     "juste": false,
+     "pourquoi": "Stop + -ing = arrêter de faire : « nous avons arrêté d'acheter du carburant ».",
+     "piege": "stop-to-ing"
+    },
+    {
+     "texte": "buy",
+     "juste": false,
+     "pourquoi": "Il faut to pour le but."
+    },
+    {
+     "texte": "for buy",
+     "juste": false,
+     "pourquoi": "For + base verbale n'existe pas."
+    },
+    {
+     "texte": "to buy",
+     "juste": true
+    }
+   ],
+   "pieges": [
+    "stop-to-ing"
+   ]
+  },
+  {
+   "id": "ang2-s-remember-ing",
+   "format": "qcm",
+   "competence": "anglais-structures",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 3,
+   "enonce": "I remember ____ my first flight: it was very windy.",
+   "explication": "Remember + -ing = se souvenir d'avoir fait ; remember + to = ne pas oublier de faire.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "take",
+     "juste": false,
+     "pourquoi": "Forme impossible après remember."
+    },
+    {
+     "texte": "taking",
+     "juste": true
+    },
+    {
+     "texte": "to take",
+     "juste": false,
+     "pourquoi": "Remember + to = penser à faire (dans le futur).",
+     "piege": "remember-to-ing"
+    },
+    {
+     "texte": "took",
+     "juste": false,
+     "pourquoi": "Pas de verbe conjugué directement après remember."
+    }
+   ],
+   "pieges": [
+    "remember-to-ing"
+   ]
+  },
+  {
+   "id": "ang2-s-such",
+   "format": "qcm",
+   "competence": "anglais-structures",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 2,
+   "enonce": "It was ____ a clear day that we could see the Alps.",
+   "explication": "Such + a + adjectif + nom + that ; so + adjectif + that (the day was so clear that…).",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "such",
+     "juste": true
+    },
+    {
+     "texte": "very",
+     "juste": false,
+     "pourquoi": "Very ne s'emploie pas avec « that » de conséquence."
+    },
+    {
+     "texte": "too",
+     "juste": false,
+     "pourquoi": "Too = trop, avec un sens négatif."
+    },
+    {
+     "texte": "so",
+     "juste": false,
+     "pourquoi": "So + adjectif seul (so clear) ; devant a + adjectif + nom : such.",
+     "piege": "so-such"
+    }
+   ],
+   "pieges": [
+    "so-such"
+   ]
+  },
+  {
+   "id": "ang2-s-enough",
+   "format": "qcm",
+   "competence": "anglais-structures",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 1,
+   "enonce": "He is not tall ____ to reach the pedals.",
+   "explication": "Adjectif + enough + to : tall enough to reach.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "so",
+     "juste": false,
+     "pourquoi": "So + adjectif + that, pas + to."
+    },
+    {
+     "texte": "enough",
+     "juste": true
+    },
+    {
+     "texte": "very",
+     "juste": false,
+     "pourquoi": "Very ne se construit pas avec to."
+    },
+    {
+     "texte": "too",
+     "juste": false,
+     "pourquoi": "Too se place avant l'adjectif : too short to reach.",
+     "piege": "too-enough"
+    }
+   ],
+   "pieges": [
+    "too-enough"
+   ]
+  },
+  {
+   "id": "ang2-s-little",
+   "format": "qcm",
+   "competence": "anglais-structures",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 2,
+   "enonce": "There is ____ fuel left: we must land soon.",
+   "explication": "Indénombrable (fuel, information, advice) → little ; dénombrable → few.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "little",
+     "juste": true
+    },
+    {
+     "texte": "few",
+     "juste": false,
+     "pourquoi": "Few va avec un nom dénombrable pluriel ; fuel est indénombrable.",
+     "piege": "denombrable"
+    },
+    {
+     "texte": "many",
+     "juste": false,
+     "pourquoi": "Many + dénombrable, et sens contraire.",
+     "piege": "denombrable"
+    },
+    {
+     "texte": "a few",
+     "juste": false,
+     "pourquoi": "Même problème, et « a » rend le sens positif.",
+     "piege": "denombrable"
+    }
+   ],
+   "pieges": [
+    "denombrable"
+   ]
+  },
+  {
+   "id": "ang2-s-the-specific",
+   "format": "qcm",
+   "competence": "anglais-structures",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 2,
+   "enonce": "____ engineers who designed this aircraft were French.",
+   "explication": "Groupe défini par la relative (who designed this aircraft) → the.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "The",
+     "juste": true
+    },
+    {
+     "texte": "∅ (pas d'article)",
+     "juste": false,
+     "pourquoi": "Sans article, on parle des ingénieurs en général ; ici des ingénieurs précis (who designed this aircraft).",
+     "piege": "article-generique"
+    },
+    {
+     "texte": "Some of",
+     "juste": false,
+     "pourquoi": "Il faudrait « Some of the engineers » : sans the, la phrase est fausse."
+    },
+    {
+     "texte": "A",
+     "juste": false,
+     "pourquoi": "A + singulier ; engineers est pluriel."
+    }
+   ],
+   "pieges": [
+    "article-generique"
+   ]
+  },
+  {
+   "id": "ang2-s-whose",
+   "format": "qcm",
+   "competence": "anglais-structures",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 2,
+   "enonce": "That's the pilot ____ aircraft was damaged.",
+   "explication": "Whose = dont (possession) : le pilote dont l'avion a été endommagé.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "who's",
+     "juste": false,
+     "pourquoi": "Who's = who is.",
+     "piege": "whose-whos"
+    },
+    {
+     "texte": "which",
+     "juste": false,
+     "pourquoi": "Which ne marque pas la possession d'une personne."
+    },
+    {
+     "texte": "that",
+     "juste": false,
+     "pourquoi": "That ne marque pas la possession."
+    },
+    {
+     "texte": "whose",
+     "juste": true
+    }
+   ],
+   "pieges": [
+    "whose-whos"
+   ]
+  },
+  {
+   "id": "ang2-s-tag",
+   "format": "qcm",
+   "competence": "anglais-structures",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 2,
+   "enonce": "You've flown before, ____?",
+   "explication": "Question tag : on reprend l'auxiliaire (have) à la forme inverse (haven't).",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "haven't you",
+     "juste": true
+    },
+    {
+     "texte": "have you",
+     "juste": false,
+     "pourquoi": "Phrase affirmative → tag négatif.",
+     "piege": "question-tag"
+    },
+    {
+     "texte": "don't you",
+     "juste": false,
+     "pourquoi": "Même faute d'auxiliaire.",
+     "piege": "question-tag"
+    },
+    {
+     "texte": "didn't you",
+     "juste": false,
+     "pourquoi": "L'auxiliaire de la phrase est have (you've), pas did.",
+     "piege": "question-tag"
+    }
+   ],
+   "pieges": [
+    "question-tag"
+   ]
+  },
+  {
+   "id": "ang2-s-despite",
+   "format": "qcm",
+   "competence": "anglais-structures",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 2,
+   "enonce": "____ the bad weather, the flight left on time.",
+   "explication": "Despite / in spite of + nom ; although + proposition.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "However",
+     "juste": false,
+     "pourquoi": "However relie deux phrases, il ne se suit pas d'un nom.",
+     "piege": "despite-although"
+    },
+    {
+     "texte": "Even",
+     "juste": false,
+     "pourquoi": "Even seul ne dit pas « malgré »."
+    },
+    {
+     "texte": "Despite",
+     "juste": true
+    },
+    {
+     "texte": "Although",
+     "juste": false,
+     "pourquoi": "Although + sujet + verbe (although the weather was bad).",
+     "piege": "despite-although"
+    }
+   ],
+   "pieges": [
+    "despite-although"
+   ]
+  },
+  {
+   "id": "ang2-s-the-higher",
+   "format": "qcm",
+   "competence": "anglais-structures",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 3,
+   "enonce": "The higher you fly, ____ the air becomes.",
+   "explication": "The + comparatif…, the + comparatif : plus… plus…",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "thinner",
+     "juste": false,
+     "pourquoi": "Il faut the dans les deux parties : the higher…, the thinner.",
+     "piege": "double-comparatif"
+    },
+    {
+     "texte": "the thinner",
+     "juste": true
+    },
+    {
+     "texte": "the more thin",
+     "juste": false,
+     "pourquoi": "Thin est court : thinner."
+    },
+    {
+     "texte": "the thinnest",
+     "juste": false,
+     "pourquoi": "Superlatif, pas comparatif."
+    }
+   ],
+   "pieges": [
+    "double-comparatif"
+   ]
+  },
+  {
+   "id": "ang2-s-neither",
+   "format": "qcm",
+   "competence": "anglais-structures",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 2,
+   "enonce": "« I don't like turbulence. » « ____ do I. »",
+   "explication": "Accord avec une phrase négative : Neither do I (ou I don't either).",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "Either",
+     "juste": false,
+     "pourquoi": "Either s'emploie en fin de phrase : I don't either.",
+     "piege": "so-neither"
+    },
+    {
+     "texte": "Too",
+     "juste": false,
+     "pourquoi": "Too répond à une affirmative : me too.",
+     "piege": "so-neither"
+    },
+    {
+     "texte": "Neither",
+     "juste": true
+    },
+    {
+     "texte": "So",
+     "juste": false,
+     "pourquoi": "So do I répond à une phrase affirmative.",
+     "piege": "so-neither"
+    }
+   ],
+   "pieges": [
+    "so-neither"
+   ]
+  },
+  {
+   "id": "ang2-s-had-better",
+   "format": "qcm",
+   "competence": "anglais-structures",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 3,
+   "enonce": "You ____ check the weather before you go.",
+   "explication": "Had better + base verbale : conseil fort (tu ferais mieux de).",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "'d better",
+     "juste": true
+    },
+    {
+     "texte": "had better checking",
+     "juste": false,
+     "pourquoi": "Had better + base verbale, pas -ing."
+    },
+    {
+     "texte": "'d better to",
+     "juste": false,
+     "pourquoi": "Had better + base verbale, sans to.",
+     "piege": "modal-to"
+    },
+    {
+     "texte": "better to",
+     "juste": false,
+     "pourquoi": "Il manque had et to est en trop.",
+     "piege": "modal-to"
+    }
+   ],
+   "pieges": [
+    "modal-to"
+   ]
+  },
+  {
+   "id": "ang2-s-let-do",
+   "format": "qcm",
+   "competence": "anglais-structures",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 2,
+   "enonce": "The instructor let me ____ the landing.",
+   "explication": "Let / make + objet + base verbale : let me do, made me repeat.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "did",
+     "juste": false,
+     "pourquoi": "Pas de verbe conjugué."
+    },
+    {
+     "texte": "doing",
+     "juste": false,
+     "pourquoi": "Pas de -ing après let + objet."
+    },
+    {
+     "texte": "to do",
+     "juste": false,
+     "pourquoi": "Let + objet + base verbale, sans to.",
+     "piege": "modal-to"
+    },
+    {
+     "texte": "do",
+     "juste": true
+    }
+   ],
+   "pieges": [
+    "modal-to"
+   ]
+  },
+  {
+   "id": "ang2-s-suggest",
+   "format": "qcm",
+   "competence": "anglais-structures",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 3,
+   "enonce": "He suggested ____ earlier to avoid the storm.",
+   "explication": "Suggest + -ing, ou suggest that + sujet + verbe (he suggested that we leave earlier).",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "to leave",
+     "juste": false,
+     "pourquoi": "Suggest ne se construit pas avec to + verbe.",
+     "piege": "suggest"
+    },
+    {
+     "texte": "leaving",
+     "juste": true
+    },
+    {
+     "texte": "us to leave",
+     "juste": false,
+     "pourquoi": "Calque du français « nous a suggéré de partir » : faute classique.",
+     "piege": "suggest"
+    },
+    {
+     "texte": "leave",
+     "juste": false,
+     "pourquoi": "Base verbale seule impossible ici."
+    }
+   ],
+   "pieges": [
+    "suggest"
+   ]
+  },
+  {
+   "id": "ang2-s-it-took",
+   "format": "qcm",
+   "competence": "anglais-structures",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 2,
+   "enonce": "It ____ me three months to learn the checklist by heart.",
+   "explication": "It takes + personne + durée + to + verbe : il m'a fallu trois mois pour…",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "spent",
+     "juste": false,
+     "pourquoi": "Spend a pour sujet la personne : I spent three months learning…",
+     "piege": "calque"
+    },
+    {
+     "texte": "lasted",
+     "juste": false,
+     "pourquoi": "Last = durer, sans complément de personne.",
+     "piege": "calque"
+    },
+    {
+     "texte": "needed",
+     "juste": false,
+     "pourquoi": "Construction impossible avec « it… me… to ».",
+     "piege": "calque"
+    },
+    {
+     "texte": "took",
+     "juste": true
+    }
+   ],
+   "pieges": [
+    "calque"
+   ]
+  },
+  {
+   "id": "ang2-p-on-arrival",
+   "format": "qcm",
+   "competence": "anglais-prepositions",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 2,
+   "enonce": "____ arrival at the base, report to the duty officer.",
+   "explication": "On arrival = dès l'arrivée. Même modèle : on landing, on request.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "By",
+     "juste": false,
+     "pourquoi": "By arrival n'existe pas."
+    },
+    {
+     "texte": "On",
+     "juste": true
+    },
+    {
+     "texte": "In",
+     "juste": false,
+     "pourquoi": "Pas d'in devant arrival dans ce sens.",
+     "piege": "calque-preposition"
+    },
+    {
+     "texte": "At",
+     "juste": false,
+     "pourquoi": "On arrival est l'expression figée (dès l'arrivée).",
+     "piege": "calque-preposition"
+    }
+   ],
+   "pieges": [
+    "calque-preposition"
+   ]
+  },
+  {
+   "id": "ang2-p-in-charge-of",
+   "format": "qcm",
+   "competence": "anglais-prepositions",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 2,
+   "enonce": "Captain Durand is ____ charge of the flight schedule.",
+   "explication": "Be in charge of = être responsable de.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "under",
+     "juste": false,
+     "pourquoi": "Under the charge of existe, mais au sens inverse (placé sous la responsabilité de)."
+    },
+    {
+     "texte": "in",
+     "juste": true
+    },
+    {
+     "texte": "at",
+     "juste": false,
+     "pourquoi": "Idem.",
+     "piege": "calque-preposition"
+    },
+    {
+     "texte": "on",
+     "juste": false,
+     "pourquoi": "L'expression est « in charge of ».",
+     "piege": "calque-preposition"
+    }
+   ],
+   "pieges": [
+    "calque-preposition"
+   ]
+  },
+  {
+   "id": "ang2-p-fill-in",
+   "format": "qcm",
+   "competence": "anglais-prepositions",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 2,
+   "enonce": "Please ____ this form before the medical exam.",
+   "explication": "Fill in (ou fill out) a form = remplir un formulaire ; fill up = remplir un réservoir.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "full in",
+     "juste": false,
+     "pourquoi": "Full est un adjectif."
+    },
+    {
+     "texte": "fill up",
+     "juste": false,
+     "pourquoi": "Fill up = faire le plein (fill up the tank).",
+     "piege": "verbe-particule"
+    },
+    {
+     "texte": "fill in",
+     "juste": true
+    },
+    {
+     "texte": "fill on",
+     "juste": false,
+     "pourquoi": "N'existe pas."
+    }
+   ],
+   "pieges": [
+    "verbe-particule"
+   ]
+  },
+  {
+   "id": "ang2-e-informations",
+   "format": "erreur",
+   "competence": "anglais-structures",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 2,
+   "enonce": "Touche le passage fautif.",
+   "segments": [
+    "The controller gave us",
+    "many useful informations",
+    "before take-off."
+   ],
+   "fautif": 1,
+   "correction": "a lot of useful information",
+   "explication": "Information est indénombrable : pas de s, pas de many.",
+   "tempsCible": 20,
+   "pieges": [
+    "denombrable"
+   ]
+  },
+  {
+   "id": "ang2-e-have-started-ago",
+   "format": "erreur",
+   "competence": "anglais-temps",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 2,
+   "enonce": "Touche le passage fautif.",
+   "segments": [
+    "I have started",
+    "flying lessons",
+    "two years ago."
+   ],
+   "fautif": 0,
+   "correction": "I started",
+   "explication": "Ago impose le past simple : I started… two years ago.",
+   "tempsCible": 20,
+   "pieges": [
+    "present-perfect-date"
+   ]
+  },
+  {
+   "id": "ang2-e-make-photo",
+   "format": "erreur",
+   "competence": "anglais-vocabulaire",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 1,
+   "enonce": "Touche le passage fautif.",
+   "segments": [
+    "Could you",
+    "make a photo",
+    "of the aircraft?"
+   ],
+   "fautif": 1,
+   "correction": "take a photo",
+   "explication": "On dit take a photo (calque de « faire une photo »).",
+   "tempsCible": 20,
+   "pieges": [
+    "calque"
+   ]
+  },
+  {
+   "id": "ang2-e-people-is",
+   "format": "erreur",
+   "competence": "anglais-structures",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 2,
+   "enonce": "Touche le passage fautif.",
+   "segments": [
+    "The people",
+    "in the hangar",
+    "is waiting for the briefing."
+   ],
+   "fautif": 2,
+   "correction": "are waiting for the briefing.",
+   "explication": "People est pluriel : are.",
+   "tempsCible": 20,
+   "pieges": [
+    "accord-sujet"
+   ]
+  },
+  {
+   "id": "ang2-a-rudder",
+   "format": "qcm",
+   "competence": "anglais-aeronautique",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 1,
+   "enonce": "Which control surface, on the tail, moves the nose left and right?",
+   "explication": "Rudder = gouverne de direction (lacet), commandée par le palonnier (rudder pedals).",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "The ailerons",
+     "juste": false,
+     "pourquoi": "Ailerons = roulis, sur les ailes.",
+     "piege": "gouvernes"
+    },
+    {
+     "texte": "The flaps",
+     "juste": false,
+     "pourquoi": "Flaps = volets : plus de portance à basse vitesse.",
+     "piege": "gouvernes"
+    },
+    {
+     "texte": "The elevator",
+     "juste": false,
+     "pourquoi": "Elevator = gouverne de profondeur : le nez monte ou descend.",
+     "piege": "gouvernes"
+    },
+    {
+     "texte": "The rudder",
+     "juste": true
+    }
+   ],
+   "pieges": [
+    "gouvernes"
+   ]
+  },
+  {
+   "id": "ang2-a-ailerons",
+   "format": "qcm",
+   "competence": "anglais-aeronautique",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 1,
+   "enonce": "The movable surfaces near the wing tips that make the aircraft roll are the…",
+   "explication": "Ailerons = roulis ; elevator = tangage ; rudder = lacet.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "elevators",
+     "juste": false,
+     "pourquoi": "Profondeur, sur l'empennage.",
+     "piege": "gouvernes"
+    },
+    {
+     "texte": "flaps",
+     "juste": false,
+     "pourquoi": "Les volets augmentent la portance, ils ne font pas rouler l'avion.",
+     "piege": "gouvernes"
+    },
+    {
+     "texte": "ailerons",
+     "juste": true
+    },
+    {
+     "texte": "rudders",
+     "juste": false,
+     "pourquoi": "Direction, sur la dérive.",
+     "piege": "gouvernes"
+    }
+   ],
+   "pieges": [
+    "gouvernes"
+   ]
+  },
+  {
+   "id": "ang2-a-flaps",
+   "format": "qcm",
+   "competence": "anglais-aeronautique",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 2,
+   "enonce": "On final approach, the pilot extended the ____ to fly slower without stalling.",
+   "explication": "Flaps (volets) : plus de portance, donc une vitesse de décrochage plus basse.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "ailerons",
+     "juste": false,
+     "pourquoi": "Ils servent au roulis.",
+     "piege": "gouvernes"
+    },
+    {
+     "texte": "rudder",
+     "juste": false,
+     "pourquoi": "Il sert au lacet.",
+     "piege": "gouvernes"
+    },
+    {
+     "texte": "landing lights",
+     "juste": false,
+     "pourquoi": "Les phares n'ont aucun effet sur la vitesse."
+    },
+    {
+     "texte": "flaps",
+     "juste": true
+    }
+   ],
+   "pieges": [
+    "gouvernes"
+   ]
+  },
+  {
+   "id": "ang2-a-landing-gear",
+   "format": "qcm",
+   "competence": "anglais-aeronautique",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 1,
+   "enonce": "Comment dit-on « train d'atterrissage » ?",
+   "explication": "Landing gear (gear down, gear up). Les Britanniques disent aussi undercarriage.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "ground gear",
+     "juste": false,
+     "pourquoi": "N'existe pas dans ce sens."
+    },
+    {
+     "texte": "landing train",
+     "juste": false,
+     "pourquoi": "Calque : train = un train sur des rails.",
+     "piege": "calque"
+    },
+    {
+     "texte": "landing wheels",
+     "juste": false,
+     "pourquoi": "Ne désigne pas l'ensemble du train."
+    },
+    {
+     "texte": "landing gear",
+     "juste": true
+    }
+   ],
+   "pieges": [
+    "calque"
+   ]
+  },
+  {
+   "id": "ang2-a-throttle",
+   "format": "qcm",
+   "competence": "anglais-aeronautique",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 2,
+   "enonce": "Que désigne « throttle » dans un cockpit ?",
+   "explication": "Throttle = manette des gaz ; full throttle = plein gaz.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "Le palonnier",
+     "juste": false,
+     "pourquoi": "Le palonnier se dit rudder pedals."
+    },
+    {
+     "texte": "La manette des gaz",
+     "juste": true
+    },
+    {
+     "texte": "Le frein de parc",
+     "juste": false,
+     "pourquoi": "Parking brake."
+    },
+    {
+     "texte": "Le manche",
+     "juste": false,
+     "pourquoi": "Le manche se dit stick (ou yoke pour un volant)."
+    }
+   ],
+   "pieges": []
+  },
+  {
+   "id": "ang2-a-wingspan",
+   "format": "qcm",
+   "competence": "anglais-aeronautique",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 1,
+   "enonce": "Que veut dire « wingspan » ?",
+   "explication": "Wingspan = distance d'un bout d'aile à l'autre.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "La flèche de l'aile",
+     "juste": false,
+     "pourquoi": "Sweep."
+    },
+    {
+     "texte": "La corde de l'aile",
+     "juste": false,
+     "pourquoi": "Chord."
+    },
+    {
+     "texte": "L'envergure",
+     "juste": true
+    },
+    {
+     "texte": "La surface alaire",
+     "juste": false,
+     "pourquoi": "Wing area."
+    }
+   ],
+   "pieges": []
+  },
+  {
+   "id": "ang2-a-stall",
+   "format": "qcm",
+   "competence": "anglais-aeronautique",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 2,
+   "enonce": "« If the airspeed is too low, the wing will stall. » Stall veut dire…",
+   "explication": "Stall = décrochage : l'aile perd brutalement sa portance.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "caler (le moteur)",
+     "juste": false,
+     "pourquoi": "Sens automobile ; ici c'est l'aile qui décroche.",
+     "piege": "faux-ami"
+    },
+    {
+     "texte": "décrocher",
+     "juste": true
+    },
+    {
+     "texte": "piquer",
+     "juste": false,
+     "pourquoi": "Piqué = dive."
+    },
+    {
+     "texte": "vriller",
+     "juste": false,
+     "pourquoi": "Vrille = spin, qui peut suivre un décrochage."
+    }
+   ],
+   "pieges": [
+    "faux-ami"
+   ]
+  },
+  {
+   "id": "ang2-a-go-around",
+   "format": "qcm",
+   "competence": "anglais-aeronautique",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 2,
+   "enonce": "« The pilot initiated a go-around. » C'est…",
+   "explication": "Go-around = on renonce à l'atterrissage et on remonte pour un nouvel essai.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "un demi-tour au sol",
+     "juste": false,
+     "pourquoi": "Ça se dirait turn back ou a 180° turn."
+    },
+    {
+     "texte": "un tour de piste",
+     "juste": false,
+     "pourquoi": "Tour de piste = circuit (ou traffic pattern)."
+    },
+    {
+     "texte": "une remise des gaz",
+     "juste": true
+    },
+    {
+     "texte": "une mise en route",
+     "juste": false,
+     "pourquoi": "Mise en route = engine start."
+    }
+   ],
+   "pieges": []
+  },
+  {
+   "id": "ang2-a-taxi",
+   "format": "qcm",
+   "competence": "anglais-aeronautique",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 1,
+   "enonce": "« The aircraft is taxiing to runway 27. » Il…",
+   "explication": "To taxi = rouler au sol ; taxiway = voie de circulation.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "roule au sol vers la piste 27",
+     "juste": true
+    },
+    {
+     "texte": "décolle de la piste 27",
+     "juste": false,
+     "pourquoi": "Décoller = take off."
+    },
+    {
+     "texte": "est remorqué",
+     "juste": false,
+     "pourquoi": "Remorquer = tow."
+    },
+    {
+     "texte": "prend un taxi",
+     "juste": false,
+     "pourquoi": "Taxi, verbe, = rouler au sol pour un avion.",
+     "piege": "faux-ami"
+    }
+   ],
+   "pieges": [
+    "faux-ami"
+   ]
+  },
+  {
+   "id": "ang2-a-clearance",
+   "format": "qcm",
+   "competence": "anglais-aeronautique",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 2,
+   "enonce": "« We received our take-off clearance. » Clearance signifie ici…",
+   "explication": "Take-off clearance = autorisation de décoller ; cleared for take-off.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "le nettoyage",
+     "juste": false,
+     "pourquoi": "Sens sans rapport.",
+     "piege": "faux-ami"
+    },
+    {
+     "texte": "les soldes",
+     "juste": false,
+     "pourquoi": "Clearance sale = soldes, sens commercial.",
+     "piege": "faux-ami"
+    },
+    {
+     "texte": "le dégagement de la piste",
+     "juste": false,
+     "pourquoi": "Ce sens existe ailleurs (obstacle clearance) mais pas ici."
+    },
+    {
+     "texte": "l'autorisation (du contrôle)",
+     "juste": true
+    }
+   ],
+   "pieges": [
+    "faux-ami"
+   ],
+   "sources": [
+    "ep-dgac-radiotelephonie-2016"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "officiel"
+   }
+  },
+  {
+   "id": "ang2-a-vents",
+   "format": "association",
+   "competence": "anglais-aeronautique",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 1,
+   "enonce": "Relie chaque mot au vent qu'il désigne.",
+   "paires": [
+    [
+     "headwind",
+     "vent de face"
+    ],
+    [
+     "tailwind",
+     "vent arrière"
+    ],
+    [
+     "crosswind",
+     "vent de travers"
+    ],
+    [
+     "gust",
+     "rafale"
+    ]
+   ],
+   "explication": "Headwind ralentit la vitesse sol, tailwind l'augmente, crosswind pousse de côté.",
+   "tempsCible": 40,
+   "pieges": []
+  },
+  {
+   "id": "ang2-a-phraseo",
+   "format": "association",
+   "competence": "anglais-aeronautique",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 2,
+   "enonce": "Relie chaque expression radio à son sens (phraséologie officielle).",
+   "paires": [
+    [
+     "Say again",
+     "Répétez"
+    ],
+    [
+     "Stand by",
+     "Attendez, je vous rappelle"
+    ],
+    [
+     "Read back",
+     "Collationnez : répétez exactement"
+    ],
+    [
+     "Negative",
+     "Non, ou autorisation refusée"
+    ],
+    [
+     "Correction",
+     "Erreur, voici le texte correct"
+    ]
+   ],
+   "explication": "Expressions conventionnelles de l'arrêté du 27 juin 2000 modifié (manuel de radiotéléphonie de la DGAC).",
+   "tempsCible": 40,
+   "pieges": [],
+   "sources": [
+    "ep-dgac-radiotelephonie-2016"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "officiel"
+   }
+  },
+  {
+   "id": "ang2-a-cleared",
+   "format": "qcm",
+   "competence": "anglais-aeronautique",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 2,
+   "enonce": "Quel mot, à la radio, autorise un avion à atterrir ?",
+   "explication": "Cleared = autorisé à poursuivre ; sur un aérodrome, seulement pour le décollage, l'atterrissage, le posé-décollé et l'« option ».",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "Affirm",
+     "juste": false,
+     "pourquoi": "Affirm = oui.",
+     "piege": "phraseo"
+    },
+    {
+     "texte": "Approved",
+     "juste": false,
+     "pourquoi": "Approved accorde une demande (par exemple une mise en route), pas l'atterrissage.",
+     "piege": "phraseo"
+    },
+    {
+     "texte": "Cleared",
+     "juste": true
+    },
+    {
+     "texte": "Roger",
+     "juste": false,
+     "pourquoi": "Roger = message reçu, sans autoriser quoi que ce soit.",
+     "piege": "phraseo"
+    }
+   ],
+   "pieges": [
+    "phraseo"
+   ],
+   "sources": [
+    "ep-dgac-radiotelephonie-2016"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "officiel"
+   }
+  },
+  {
+   "id": "ang2-a-wilco",
+   "format": "qcm",
+   "competence": "anglais-aeronautique",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 2,
+   "enonce": "Que veut dire « WILCO » ?",
+   "explication": "Wilco = will comply.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "Oui",
+     "juste": false,
+     "pourquoi": "C'est Affirm.",
+     "piege": "phraseo"
+    },
+    {
+     "texte": "Message reçu, sans plus",
+     "juste": false,
+     "pourquoi": "C'est Roger.",
+     "piege": "phraseo"
+    },
+    {
+     "texte": "Message compris, il sera exécuté",
+     "juste": true
+    },
+    {
+     "texte": "Répétez",
+     "juste": false,
+     "pourquoi": "C'est Say again.",
+     "piege": "phraseo"
+    }
+   ],
+   "pieges": [
+    "phraseo"
+   ],
+   "sources": [
+    "ep-dgac-radiotelephonie-2016"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "officiel"
+   }
+  },
+  {
+   "id": "ang2-a-roger",
+   "format": "qcm",
+   "competence": "anglais-aeronautique",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 2,
+   "enonce": "Un contrôleur te demande « Confirm altitude 3 000 ft? ». Pourquoi ne pas répondre « Roger » ?",
+   "explication": "Roger = j'ai reçu toute votre dernière transmission. Il ne s'emploie pas pour répondre à une question qui demande un collationnement ou un oui / non.",
+   "tempsCible": 25,
+   "choix": [
+    {
+     "texte": "Roger est réservé aux militaires",
+     "juste": false,
+     "pourquoi": "Faux : Roger est une expression conventionnelle pour tous."
+    },
+    {
+     "texte": "Roger veut dire « je change d'altitude »",
+     "juste": false,
+     "pourquoi": "Roger n'engage à aucune action.",
+     "piege": "phraseo"
+    },
+    {
+     "texte": "Roger dit seulement « bien reçu » : il ne répond pas à une question",
+     "juste": true
+    },
+    {
+     "texte": "Roger veut dire « non »",
+     "juste": false,
+     "pourquoi": "Non = Negative.",
+     "piege": "phraseo"
+    }
+   ],
+   "pieges": [
+    "phraseo"
+   ],
+   "sources": [
+    "ep-dgac-radiotelephonie-2016"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "officiel"
+   }
+  },
+  {
+   "id": "ang2-a-pan-pan",
+   "format": "qcm",
+   "competence": "anglais-aeronautique",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 2,
+   "enonce": "Que signale « PAN PAN » ?",
+   "explication": "MAYDAY = détresse (assistance immédiate) ; PAN PAN = urgence. Chacun se dit de préférence trois fois.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "La fin d'une transmission",
+     "juste": false,
+     "pourquoi": "C'est Out (peu employé en VHF).",
+     "piege": "phraseo"
+    },
+    {
+     "texte": "Une détresse : danger grave et imminent",
+     "juste": false,
+     "pourquoi": "C'est MAYDAY.",
+     "piege": "mayday-panpan"
+    },
+    {
+     "texte": "Une urgence, sans besoin d'assistance immédiate",
+     "juste": true
+    },
+    {
+     "texte": "Une panne radio",
+     "juste": false,
+     "pourquoi": "Ce n'est pas le sens de PAN PAN."
+    }
+   ],
+   "pieges": [
+    "mayday-panpan",
+    "phraseo"
+   ],
+   "sources": [
+    "ep-dgac-radiotelephonie-2016"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "officiel"
+   }
+  },
+  {
+   "id": "ang2-a-alphabet",
+   "format": "qcm",
+   "competence": "anglais-aeronautique",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 1,
+   "enonce": "Comment épelle-t-on EOPN à la radio ?",
+   "explication": "Alphabet d'épellation : Alfa, Bravo, Charlie, Delta, Echo… Oscar, Papa… November.",
+   "tempsCible": 15,
+   "choix": [
+    {
+     "texte": "Echo Oscar Papa November",
+     "juste": true
+    },
+    {
+     "texte": "Easy Oscar Papa Nancy",
+     "juste": false,
+     "pourquoi": "Anciens mots, hors de l'alphabet en vigueur.",
+     "piege": "alphabet"
+    },
+    {
+     "texte": "Echo Ocean Papa November",
+     "juste": false,
+     "pourquoi": "O = Oscar.",
+     "piege": "alphabet"
+    },
+    {
+     "texte": "Echo Oscar Peter November",
+     "juste": false,
+     "pourquoi": "P = Papa.",
+     "piege": "alphabet"
+    }
+   ],
+   "pieges": [
+    "alphabet"
+   ],
+   "sources": [
+    "ep-dgac-radiotelephonie-2016"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "officiel"
+   }
+  },
+  {
+   "id": "ang2-a-alfa-juliett",
+   "format": "qcm",
+   "competence": "anglais-aeronautique",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 3,
+   "enonce": "Quelle orthographe est celle de l'alphabet d'épellation aéronautique ?",
+   "explication": "Alfa et Juliett s'écrivent ainsi pour être prononcés de la même façon par tous les locuteurs.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "Alpha, Juliet",
+     "juste": false,
+     "pourquoi": "Orthographe courante de l'anglais, pas celle de l'alphabet radio.",
+     "piege": "alphabet"
+    },
+    {
+     "texte": "Alpha, Juliett",
+     "juste": false,
+     "pourquoi": "A s'écrit Alfa.",
+     "piege": "alphabet"
+    },
+    {
+     "texte": "Alfa, Juliet",
+     "juste": false,
+     "pourquoi": "J s'écrit Juliett, avec deux t.",
+     "piege": "alphabet"
+    },
+    {
+     "texte": "Alfa, Juliett",
+     "juste": true
+    }
+   ],
+   "pieges": [
+    "alphabet"
+   ],
+   "sources": [
+    "ep-dgac-radiotelephonie-2016"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "officiel"
+   }
+  },
+  {
+   "id": "ang2-a-heading-180",
+   "format": "qcm",
+   "competence": "anglais-aeronautique",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 2,
+   "enonce": "Comment annonce-t-on le cap 180 en anglais ?",
+   "explication": "Cap 180 : one eight zero. Exception du manuel : cap 100 = one hundred.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "Heading one hundred eighty",
+     "juste": false,
+     "pourquoi": "Les caps se disent chiffre par chiffre, sauf les centaines rondes.",
+     "piege": "phraseo-nombres"
+    },
+    {
+     "texte": "Heading eighteen",
+     "juste": false,
+     "pourquoi": "Il faut les trois chiffres.",
+     "piege": "phraseo-nombres"
+    },
+    {
+     "texte": "Heading eighteen zero",
+     "juste": false,
+     "pourquoi": "Chiffre par chiffre : one eight zero.",
+     "piege": "phraseo-nombres"
+    },
+    {
+     "texte": "Heading one eight zero",
+     "juste": true
+    }
+   ],
+   "pieges": [
+    "phraseo-nombres"
+   ],
+   "sources": [
+    "ep-dgac-phraseologie-chap1"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "officiel"
+   }
+  },
+  {
+   "id": "ang2-a-fl-240",
+   "format": "qcm",
+   "competence": "anglais-aeronautique",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 2,
+   "enonce": "Comment annonce-t-on le niveau de vol 240 ?",
+   "explication": "Niveau 240 : two four zero ; niveau 100 : one hundred.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "Flight level two four zero",
+     "juste": true
+    },
+    {
+     "texte": "Flight level two hundred forty",
+     "juste": false,
+     "pourquoi": "Chiffre par chiffre, sauf les centaines rondes (level 100 = one hundred).",
+     "piege": "phraseo-nombres"
+    },
+    {
+     "texte": "Flight level twenty-four",
+     "juste": false,
+     "pourquoi": "Il faut les trois chiffres.",
+     "piege": "phraseo-nombres"
+    },
+    {
+     "texte": "Flight level twenty-four thousand",
+     "juste": false,
+     "pourquoi": "Le niveau ne se dit pas en pieds.",
+     "piege": "phraseo-nombres"
+    }
+   ],
+   "pieges": [
+    "phraseo-nombres"
+   ],
+   "sources": [
+    "ep-dgac-phraseologie-chap1"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "officiel"
+   }
+  },
+  {
+   "id": "ang2-a-mach",
+   "format": "qcm",
+   "competence": "anglais-aeronautique",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 3,
+   "enonce": "Comment annonce-t-on « Mach 1,05 » ?",
+   "explication": "Exemple du manuel de phraséologie : Mach 1,05 = « Mach one decimal zero five ».",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "Mach one hundred five",
+     "juste": false,
+     "pourquoi": "Chiffre par chiffre avec decimal.",
+     "piege": "phraseo-nombres"
+    },
+    {
+     "texte": "Mach one point zero five",
+     "juste": false,
+     "pourquoi": "La phraséologie dit decimal, pas point.",
+     "piege": "phraseo-nombres"
+    },
+    {
+     "texte": "Mach one decimal zero five",
+     "juste": true
+    },
+    {
+     "texte": "Mach one comma five",
+     "juste": false,
+     "pourquoi": "Virgule française et zéro oublié.",
+     "piege": "phraseo-nombres"
+    }
+   ],
+   "pieges": [
+    "phraseo-nombres"
+   ],
+   "sources": [
+    "ep-dgac-phraseologie-chap1"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "officiel"
+   }
+  },
+  {
+   "id": "ang2-a-fuselage",
+   "format": "qcm",
+   "competence": "anglais-aeronautique",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 1,
+   "enonce": "The ____ is the main body of the aircraft, where the crew and cargo are.",
+   "explication": "Fuselage = le corps de l'avion ; nose, wings, tail s'y attachent.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "nose",
+     "juste": false,
+     "pourquoi": "Le nez, à l'avant du fuselage."
+    },
+    {
+     "texte": "fuselage",
+     "juste": true
+    },
+    {
+     "texte": "wing",
+     "juste": false,
+     "pourquoi": "L'aile."
+    },
+    {
+     "texte": "tail",
+     "juste": false,
+     "pourquoi": "L'empennage, à l'arrière."
+    }
+   ],
+   "pieges": []
+  },
+  {
+   "id": "ang2-l-weather-briefing",
+   "format": "lecture",
+   "competence": "anglais-lecture",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 2,
+   "enonce": "Read the text (fictional) and answer. Weather briefing.",
+   "texte": "Morning briefing, Tuesday. Visibility is good this morning, but a band of thunderstorms is expected to reach the airfield around 2 pm. All solo flights must be back on the ground by 1:30 pm. Students scheduled after lunch will use the simulator instead. The crosswind may reach 20 knots in gusts; instructors will decide case by case whether dual flights can go ahead.",
+   "questions": [
+    {
+     "format": "qcm",
+     "enonce": "When must solo flights be back on the ground?",
+     "choix": [
+      {
+       "texte": "Around 2 pm",
+       "juste": false,
+       "pourquoi": "2 pm is when the storms arrive."
+      },
+      {
+       "texte": "After lunch",
+       "juste": false,
+       "pourquoi": "After lunch, students use the simulator."
+      },
+      {
+       "texte": "By 1:30 pm",
+       "juste": true
+      }
+     ],
+     "explication": "« All solo flights must be back on the ground by 1:30 pm »."
+    },
+    {
+     "format": "qcm",
+     "enonce": "What will students scheduled after lunch do?",
+     "choix": [
+      {
+       "texte": "Fly with an instructor",
+       "juste": false,
+       "pourquoi": "Dual flights are decided case by case, not for all."
+      },
+      {
+       "texte": "Go home",
+       "juste": false,
+       "pourquoi": "The text says they will use the simulator."
+      },
+      {
+       "texte": "Train in the simulator",
+       "juste": true
+      }
+     ],
+     "explication": "« Students scheduled after lunch will use the simulator instead »."
+    },
+    {
+     "format": "vrai-faux",
+     "enonce": "Dual flights are cancelled in the afternoon.",
+     "reponse": false,
+     "explication": "Instructors decide « case by case »: nothing is cancelled for sure."
+    },
+    {
+     "format": "qcm",
+     "enonce": "In this text, « gusts » means…",
+     "choix": [
+      {
+       "texte": "rafales",
+       "juste": true
+      },
+      {
+       "texte": "orages",
+       "juste": false,
+       "pourquoi": "Thunderstorms."
+      },
+      {
+       "texte": "visibilité",
+       "juste": false,
+       "pourquoi": "Visibility."
+      }
+     ],
+     "explication": "Gusts = rafales : brief increases in wind speed."
+    }
+   ],
+   "explication": "Repère d'abord les questions, puis cherche la phrase qui répond : chaque réponse s'appuie sur une phrase précise du texte.",
+   "tempsCible": 120,
+   "pieges": []
+  },
+  {
+   "id": "ang2-l-maintenance",
+   "format": "lecture",
+   "competence": "anglais-lecture",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 2,
+   "enonce": "Read the text (fictional) and answer. Maintenance notice.",
+   "texte": "Aircraft 4 is grounded until further notice. During yesterday's inspection, a mechanic found a small crack near the left wing root. The part has been ordered and should arrive within ten days. In the meantime, bookings on Aircraft 4 will be transferred to Aircraft 7, which has the same equipment. Pilots who prefer to cancel will be fully refunded.",
+   "questions": [
+    {
+     "format": "qcm",
+     "enonce": "Why is Aircraft 4 grounded?",
+     "choix": [
+      {
+       "texte": "It is waiting for a new engine",
+       "juste": false,
+       "pourquoi": "The text mentions a part for the wing, not an engine."
+      },
+      {
+       "texte": "A crack was found near a wing root",
+       "juste": true
+      },
+      {
+       "texte": "Its equipment is out of date",
+       "juste": false,
+       "pourquoi": "Aircraft 7 has the same equipment: equipment is not the issue."
+      }
+     ],
+     "explication": "« a mechanic found a small crack near the left wing root »."
+    },
+    {
+     "format": "qcm",
+     "enonce": "« Until further notice » means…",
+     "choix": [
+      {
+       "texte": "pendant dix jours exactement",
+       "juste": false,
+       "pourquoi": "Ten days is when the part should arrive, not a fixed end."
+      },
+      {
+       "texte": "jusqu'à nouvel ordre",
+       "juste": true
+      },
+      {
+       "texte": "après avertissement",
+       "juste": false,
+       "pourquoi": "Faux sens."
+      }
+     ],
+     "explication": "Until further notice = jusqu'à nouvel ordre."
+    },
+    {
+     "format": "vrai-faux",
+     "enonce": "The part will arrive tomorrow.",
+     "reponse": false,
+     "explication": "« should arrive within ten days »."
+    },
+    {
+     "format": "vrai-faux",
+     "enonce": "Pilots who cancel get all their money back.",
+     "reponse": true,
+     "explication": "« will be fully refunded »."
+    }
+   ],
+   "explication": "Repère d'abord les questions, puis cherche la phrase qui répond : chaque réponse s'appuie sur une phrase précise du texte.",
+   "tempsCible": 120,
+   "pieges": []
+  },
+  {
+   "id": "ang2-l-fatigue",
+   "format": "lecture",
+   "competence": "anglais-lecture",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 3,
+   "enonce": "Read the text (fictional) and answer. Fatigue.",
+   "texte": "Fatigue is one of the most underestimated risks in aviation. A tired pilot does not always feel tired: reaction times become longer, attention narrows, and small errors go unnoticed. Coffee may hide the symptoms for a while, but it does not replace sleep. This is why many operators set limits on duty time, and why pilots are trained to recognise the early signs in themselves and in their colleagues.",
+   "questions": [
+    {
+     "format": "qcm",
+     "enonce": "What is the main idea of the text?",
+     "choix": [
+      {
+       "texte": "Operators make pilots work too much",
+       "juste": false,
+       "pourquoi": "The text says operators set limits, the opposite."
+      },
+      {
+       "texte": "Fatigue is a serious risk that pilots do not always notice",
+       "juste": true
+      },
+      {
+       "texte": "Coffee is dangerous for pilots",
+       "juste": false,
+       "pourquoi": "Coffee is only mentioned as hiding symptoms."
+      }
+     ],
+     "explication": "Sentence 1 and 2: underestimated risk, not always felt."
+    },
+    {
+     "format": "qcm",
+     "enonce": "« Underestimated » means…",
+     "choix": [
+      {
+       "texte": "surestimé",
+       "juste": false,
+       "pourquoi": "Overestimated."
+      },
+      {
+       "texte": "sous-estimé",
+       "juste": true
+      },
+      {
+       "texte": "inconnu",
+       "juste": false,
+       "pourquoi": "Unknown."
+      }
+     ],
+     "explication": "Under = sous ; estimated = estimé."
+    },
+    {
+     "format": "vrai-faux",
+     "enonce": "According to the text, coffee can replace sleep.",
+     "reponse": false,
+     "explication": "« it does not replace sleep »."
+    },
+    {
+     "format": "qcm",
+     "enonce": "Why are duty time limits set, according to the text?",
+     "choix": [
+      {
+       "texte": "Because pilots drink too much coffee",
+       "juste": false,
+       "pourquoi": "Not the reason given."
+      },
+      {
+       "texte": "Because aircraft need maintenance",
+       "juste": false,
+       "pourquoi": "Not in the text."
+      },
+      {
+       "texte": "Because tired pilots may not realise they are tired",
+       "juste": true
+      }
+     ],
+     "explication": "« This is why » renvoie à la phrase précédente : la fatigue passe inaperçue."
+    }
+   ],
+   "explication": "Repère d'abord les questions, puis cherche la phrase qui répond : chaque réponse s'appuie sur une phrase précise du texte.",
+   "tempsCible": 150,
+   "pieges": []
+  },
+  {
+   "id": "ang2-l-interview",
+   "format": "lecture",
+   "competence": "anglais-lecture",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 2,
+   "enonce": "Read the text (fictional) and answer. An email from a friend.",
+   "texte": "Hi Tom,\nThe interview went better than I expected. At first, the panel didn't ask any technical questions; they wanted to know why I had chosen this career and how I handle stress. Then one of them asked me to describe a mistake I had made and what I had learnt from it. I hadn't prepared for that, so I took a few seconds to think before answering. Looking back, I think honesty mattered more than a perfect answer.\nGood luck with yours next month!\nSam",
+   "questions": [
+    {
+     "format": "qcm",
+     "enonce": "How did Sam feel about the interview?",
+     "choix": [
+      {
+       "texte": "It was too technical",
+       "juste": false,
+       "pourquoi": "No technical questions at first."
+      },
+      {
+       "texte": "It was a disaster",
+       "juste": false,
+       "pourquoi": "« better than I expected »."
+      },
+      {
+       "texte": "It went better than he expected",
+       "juste": true
+      }
+     ],
+     "explication": "First sentence."
+    },
+    {
+     "format": "qcm",
+     "enonce": "Which question had Sam not prepared?",
+     "choix": [
+      {
+       "texte": "How he handles stress",
+       "juste": false,
+       "pourquoi": "Same."
+      },
+      {
+       "texte": "Why he chose this career",
+       "juste": false,
+       "pourquoi": "Asked, but nothing says he hadn't prepared it."
+      },
+      {
+       "texte": "Describe a mistake and what he learnt from it",
+       "juste": true
+      }
+     ],
+     "explication": "« I hadn't prepared for that »: « that » = the mistake question."
+    },
+    {
+     "format": "vrai-faux",
+     "enonce": "The panel started with technical questions.",
+     "reponse": false,
+     "explication": "« At first, the panel didn't ask any technical questions »."
+    },
+    {
+     "format": "qcm",
+     "enonce": "What does Sam conclude?",
+     "choix": [
+      {
+       "texte": "Being honest counted more than giving a perfect answer",
+       "juste": true
+      },
+      {
+       "texte": "Silence is always a bad sign",
+       "juste": false,
+       "pourquoi": "He took a few seconds to think, and it went well."
+      },
+      {
+       "texte": "He should have prepared every question",
+       "juste": false,
+       "pourquoi": "Not his conclusion."
+      }
+     ],
+     "explication": "« honesty mattered more than a perfect answer »."
+    }
+   ],
+   "explication": "Repère d'abord les questions, puis cherche la phrase qui répond : chaque réponse s'appuie sur une phrase précise du texte.",
+   "tempsCible": 120,
+   "pieges": []
+  },
+  {
+   "id": "ang2-l-airshow",
+   "format": "lecture",
+   "competence": "anglais-lecture",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "niveau": 1,
+   "enonce": "Read the text (fictional) and answer. Visitor information.",
+   "texte": "The airfield opens to the public at 9 am. The flying display starts at 2 pm and lasts about three hours. Parking is free, but places are limited, so visitors are advised to use the shuttle buses that leave the train station every 20 minutes from 8 am. Drones are strictly forbidden on the site. Children under 12 must be accompanied by an adult.",
+   "questions": [
+    {
+     "format": "qcm",
+     "enonce": "At about what time does the flying display end?",
+     "choix": [
+      {
+       "texte": "2 pm",
+       "juste": false,
+       "pourquoi": "That is when it starts."
+      },
+      {
+       "texte": "5 pm",
+       "juste": true
+      },
+      {
+       "texte": "9 am",
+       "juste": false,
+       "pourquoi": "That is when the airfield opens."
+      }
+     ],
+     "explication": "2 pm + about three hours = about 5 pm."
+    },
+    {
+     "format": "qcm",
+     "enonce": "How often do the shuttle buses leave?",
+     "choix": [
+      {
+       "texte": "Every 20 minutes",
+       "juste": true
+      },
+      {
+       "texte": "Every hour",
+       "juste": false,
+       "pourquoi": "« every 20 minutes »."
+      },
+      {
+       "texte": "Only at 8 am",
+       "juste": false,
+       "pourquoi": "8 am is the first bus."
+      }
+     ],
+     "explication": "« every 20 minutes from 8 am »."
+    },
+    {
+     "format": "vrai-faux",
+     "enonce": "Small drones are allowed if they stay low.",
+     "reponse": false,
+     "explication": "« Drones are strictly forbidden »: no exception."
+    },
+    {
+     "format": "qcm",
+     "enonce": "« Visitors are advised to » means…",
+     "choix": [
+      {
+       "texte": "On conseille aux visiteurs de",
+       "juste": true
+      },
+      {
+       "texte": "On avertit les visiteurs que",
+       "juste": false,
+       "pourquoi": "Advise ≠ avertir (warn)."
+      },
+      {
+       "texte": "On oblige les visiteurs à",
+       "juste": false,
+       "pourquoi": "Advised = conseillé, pas obligatoire."
+      }
+     ],
+     "explication": "To advise = conseiller ; advice = un conseil."
+    }
+   ],
+   "explication": "Repère d'abord les questions, puis cherche la phrase qui répond : chaque réponse s'appuie sur une phrase précise du texte.",
+   "tempsCible": 120,
+   "pieges": []
+  }
+ ]
+}
