@@ -1,7 +1,7 @@
 // Hangar : les appareils de l'armée de l'Air et de l'Espace, fiches sourcées livrées par le fil Hangar.
 // Découvrir = la fiche (photo à repères, chiffres sourcés, comparateur, leçons) ; S'entraîner = les compétences hangar-*.
 
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { SourceLine } from '../components/ItemView';
 import { RichText } from '../components/RichText';
 import { SkillChips, SkillTable } from '../components/Skills';
@@ -80,9 +80,21 @@ function Explorer({ onLecon }: { onLecon: (id: string) => void }) {
   const familles = [...new Set(list.map((x) => x.famille))];
   const lecons = [...REGISTRE.lecons.values()].filter((l) => l.domaine === 'hangar');
 
+  // Sur téléphone la flotte défile : l'appareil ouvert (lien profond, comparateur) est ramené au centre de la bande.
+  const flotte = useRef<HTMLElement>(null);
+  useEffect(() => {
+    const nav = flotte.current;
+    const on = nav?.querySelector<HTMLElement>('.hangar-tab.on');
+    if (!nav || !on || nav.scrollWidth <= nav.clientWidth) return;
+    const r = on.getBoundingClientRect();
+    const n = nav.getBoundingClientRect();
+    if (r.left >= n.left && r.right <= n.right) return;
+    nav.scrollTo({ left: nav.scrollLeft + r.left - n.left - (n.width - r.width) / 2, behavior: 'auto' });
+  }, [a.id]);
+
   return (
     <div className="hangar">
-      <nav className="hangar-flotte" aria-label="Flotte">
+      <nav ref={flotte} className="hangar-flotte" aria-label="Flotte">
         {familles.map((f) => (
           <div key={f} className="hangar-fam">
             <span className="mono accent hangar-fam-h">{FAMILLES[f].toUpperCase()}</span>
