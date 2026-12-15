@@ -1,0 +1,803 @@
+{
+ "contenu": "eopn-contenu/1",
+ "competences": [
+  {
+   "id": "maths-algebre",
+   "nom": "Algèbre utile",
+   "domaine": "maths",
+   "eopn": [
+    "EOPN-001",
+    "EOPN-012"
+   ],
+   "description": "Isoler une inconnue dans une formule, proportionnalité directe et inverse, pourcentages successifs, puissances de 10. Hypothèse de travail : aucune source officielle ne publie de programme de maths au-delà de l'« arithmétique » (EOPN-001, 012). Ce module sert la culture scientifique du pilote et les problèmes à étapes."
+  },
+  {
+   "id": "maths-geometrie",
+   "nom": "Géométrie et trigonométrie du pilote",
+   "domaine": "maths",
+   "eopn": [
+    "EOPN-001",
+    "EOPN-012"
+   ],
+   "description": "Angles et caps, Pythagore, repères de sinus, pentes, cercle et rayon de virage, échelles. Hypothèse de travail : aucune source officielle ne publie de programme de maths au-delà de l'« arithmétique » (EOPN-001, 012). Ce module sert la culture scientifique du pilote et les problèmes à étapes."
+  },
+  {
+   "id": "meca-vol",
+   "nom": "Mécanique du vol",
+   "domaine": "aeronautique",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "description": "Les quatre forces, la portance et la vitesse, le facteur de charge en virage, le décrochage, l'énergie. Culture aéronautique (EOPN-020, secondaire)."
+  }
+ ],
+ "items": [
+  {
+   "id": "mal-isoler-v",
+   "format": "qcm",
+   "competence": "maths-algebre",
+   "eopn": [
+    "EOPN-001",
+    "EOPN-012"
+   ],
+   "niveau": 1,
+   "enonce": "Dans d = v × t, comment isoler v ?",
+   "explication": "Ce qui multiplie v passe de l'autre côté en divisant : d = v × t ⇒ v = d ÷ t, et t = d ÷ v.",
+   "tempsCible": 15,
+   "pieges": [
+    "isoler-inconnue"
+   ],
+   "choix": [
+    {
+     "texte": "v = t ÷ d",
+     "juste": false,
+     "pourquoi": "Fraction renversée.",
+     "piege": "isoler-inconnue"
+    },
+    {
+     "texte": "v = d − t",
+     "juste": false,
+     "pourquoi": "On ne soustrait pas un facteur.",
+     "piege": "isoler-inconnue"
+    },
+    {
+     "texte": "v = d × t",
+     "juste": false,
+     "pourquoi": "On divise les deux membres par t, on ne multiplie pas.",
+     "piege": "isoler-inconnue"
+    },
+    {
+     "texte": "v = d ÷ t",
+     "juste": true
+    }
+   ]
+  },
+  {
+   "id": "mal-conso-t",
+   "format": "nombre",
+   "competence": "maths-algebre",
+   "eopn": [
+    "EOPN-012"
+   ],
+   "niveau": 2,
+   "enonce": "Carburant consommé C = débit × t. Avec C = 2 400 kg et un débit de 1 600 kg/h, combien de minutes de vol ?",
+   "explication": "t = C ÷ débit = 2 400 ÷ 1 600 = 1,5 h = 90 min.",
+   "tempsCible": 30,
+   "pieges": [
+    "minutes-decimales"
+   ],
+   "reponse": 90,
+   "tolerance": 0,
+   "unite": "min"
+  },
+  {
+   "id": "mal-eq1",
+   "format": "nombre",
+   "competence": "maths-algebre",
+   "eopn": [
+    "EOPN-001"
+   ],
+   "niveau": 1,
+   "enonce": "3x + 7 = 31. Que vaut x ?",
+   "explication": "3x = 31 − 7 = 24, donc x = 24 ÷ 3 = 8. Vérifie : 3 × 8 + 7 = 31.",
+   "tempsCible": 20,
+   "pieges": [],
+   "reponse": 8,
+   "tolerance": 0
+  },
+  {
+   "id": "mal-eq2",
+   "format": "nombre",
+   "competence": "maths-algebre",
+   "eopn": [
+    "EOPN-001"
+   ],
+   "niveau": 2,
+   "enonce": "2x − 5 = x + 9. Que vaut x ?",
+   "explication": "On regroupe les x : 2x − x = 9 + 5, donc x = 14. Vérifie : 23 = 23.",
+   "tempsCible": 25,
+   "pieges": [],
+   "reponse": 14,
+   "tolerance": 0
+  },
+  {
+   "id": "mal-pct-successifs",
+   "format": "nombre",
+   "competence": "maths-algebre",
+   "eopn": [
+    "EOPN-001",
+    "EOPN-012"
+   ],
+   "niveau": 3,
+   "enonce": "Une valeur augmente de 20 % puis baisse de 20 %. Variation totale, en % ?",
+   "explication": "× 1,2 puis × 0,8 = × 0,96 : − 4 %. Les pourcentages successifs se multiplient, ils ne s'additionnent pas.",
+   "tempsCible": 30,
+   "pieges": [
+    "pourcentages-additionnes"
+   ],
+   "reponse": -4,
+   "tolerance": 0,
+   "unite": "%"
+  },
+  {
+   "id": "mal-produit-croix",
+   "format": "nombre",
+   "competence": "maths-algebre",
+   "eopn": [
+    "EOPN-001"
+   ],
+   "niveau": 1,
+   "enonce": "x ÷ 4 = 18 ÷ 12. Que vaut x ?",
+   "explication": "x = 4 × 18 ÷ 12 = 72 ÷ 12 = 6.",
+   "tempsCible": 20,
+   "pieges": [],
+   "reponse": 6,
+   "tolerance": 0
+  },
+  {
+   "id": "mal-systeme",
+   "format": "nombre",
+   "competence": "maths-algebre",
+   "eopn": [
+    "EOPN-001",
+    "EOPN-012"
+   ],
+   "niveau": 3,
+   "enonce": "Deux nombres ont pour somme 50 et pour différence 14. Quel est le plus grand ?",
+   "explication": "Le plus grand = (somme + différence) ÷ 2 = 64 ÷ 2 = 32 ; l'autre vaut 18.",
+   "tempsCible": 35,
+   "pieges": [],
+   "reponse": 32,
+   "tolerance": 0
+  },
+  {
+   "id": "mal-puissances",
+   "format": "nombre",
+   "competence": "maths-algebre",
+   "eopn": [
+    "EOPN-001"
+   ],
+   "niveau": 2,
+   "enonce": "2,5 × 10³ multiplié par 4 × 10². Résultat en écriture décimale ?",
+   "explication": "2,5 × 4 = 10 ; 10³ × 10² = 10⁵ ; 10 × 10⁵ = 10⁶ = 1 000 000. Les exposants s'additionnent.",
+   "tempsCible": 25,
+   "pieges": [
+    "exposants"
+   ],
+   "reponse": 1000000,
+   "tolerance": 0
+  },
+  {
+   "id": "mal-inverse",
+   "format": "qcm",
+   "competence": "maths-algebre",
+   "eopn": [
+    "EOPN-012"
+   ],
+   "niveau": 2,
+   "enonce": "À 200 kt, un trajet dure 45 min. Combien à 300 kt ?",
+   "explication": "Distance fixe : temps et vitesse sont inversement proportionnels. 45 × 200 ÷ 300 = 30 min.",
+   "tempsCible": 25,
+   "pieges": [
+    "proportion-inverse"
+   ],
+   "choix": [
+    {
+     "texte": "67,5 min",
+     "juste": false,
+     "pourquoi": "Proportionnalité directe appliquée à tort : plus vite, c'est plus court.",
+     "piege": "proportion-inverse"
+    },
+    {
+     "texte": "30 min",
+     "juste": true
+    },
+    {
+     "texte": "22,5 min",
+     "juste": false,
+     "pourquoi": "Ce serait à 400 kt."
+    },
+    {
+     "texte": "40 min",
+     "juste": false,
+     "pourquoi": "Soustraction au hasard : 45 − 5."
+    }
+   ]
+  },
+  {
+   "id": "mal-carre",
+   "format": "qcm",
+   "competence": "maths-algebre",
+   "eopn": [
+    "EOPN-001",
+    "EOPN-012"
+   ],
+   "niveau": 2,
+   "enonce": "Énergie cinétique Ec = ½ m v². Si la vitesse double, Ec est multipliée par…",
+   "explication": "Une grandeur au carré : × 2 sur v donne × 4 sur v². Même raisonnement pour la portance.",
+   "tempsCible": 20,
+   "pieges": [
+    "carre-oublie"
+   ],
+   "choix": [
+    {
+     "texte": "√2",
+     "juste": false,
+     "pourquoi": "Racine au lieu du carré."
+    },
+    {
+     "texte": "2",
+     "juste": false,
+     "pourquoi": "La vitesse est au carré : 2² = 4.",
+     "piege": "carre-oublie"
+    },
+    {
+     "texte": "8",
+     "juste": false,
+     "pourquoi": "Ce serait un cube."
+    },
+    {
+     "texte": "4",
+     "juste": true
+    }
+   ]
+  },
+  {
+   "id": "mge-pythagore",
+   "format": "nombre",
+   "competence": "maths-geometrie",
+   "eopn": [
+    "EOPN-001",
+    "EOPN-012"
+   ],
+   "niveau": 2,
+   "enonce": "Tu voles 30 NM vers l'est puis 40 NM vers le nord. À quelle distance directe es-tu du départ ?",
+   "explication": "Triangle rectangle : √(30² + 40²) = √(900 + 1 600) = √2 500 = 50 NM (triangle 3-4-5).",
+   "tempsCible": 30,
+   "pieges": [],
+   "reponse": 50,
+   "tolerance": 0,
+   "unite": "NM"
+  },
+  {
+   "id": "mge-cap-inverse",
+   "format": "nombre",
+   "competence": "maths-geometrie",
+   "eopn": [
+    "EOPN-001",
+    "EOPN-011"
+   ],
+   "niveau": 1,
+   "enonce": "Quel est le cap inverse de 075° ?",
+   "explication": "Cap < 180 : + 180. 075 + 180 = 255°.",
+   "tempsCible": 10,
+   "pieges": [],
+   "reponse": 255,
+   "tolerance": 0,
+   "unite": "°"
+  },
+  {
+   "id": "mge-angle-caps",
+   "format": "nombre",
+   "competence": "maths-geometrie",
+   "eopn": [
+    "EOPN-001"
+   ],
+   "niveau": 2,
+   "enonce": "Plus petit angle entre le cap 350° et le cap 020° ?",
+   "explication": "On passe par le nord : 10° jusqu'à 360, puis 20° : 30°.",
+   "tempsCible": 15,
+   "pieges": [
+    "passage-nord"
+   ],
+   "reponse": 30,
+   "tolerance": 0,
+   "unite": "°"
+  },
+  {
+   "id": "mge-triangle",
+   "format": "nombre",
+   "competence": "maths-geometrie",
+   "eopn": [
+    "EOPN-001"
+   ],
+   "niveau": 1,
+   "enonce": "Un triangle a deux angles de 50° et 70°. Le troisième ?",
+   "explication": "Somme des angles = 180° : 180 − 50 − 70 = 60°.",
+   "tempsCible": 10,
+   "pieges": [],
+   "reponse": 60,
+   "tolerance": 0,
+   "unite": "°"
+  },
+  {
+   "id": "mge-sinus",
+   "format": "qcm",
+   "competence": "maths-geometrie",
+   "eopn": [
+    "EOPN-001"
+   ],
+   "niveau": 2,
+   "enonce": "Laquelle de ces valeurs vaut environ 0,7 ?",
+   "explication": "Repères : sin 30° = 0,5 ; sin 45° ≈ 0,71 ; sin 60° ≈ 0,87 ; et cos x = sin (90° − x).",
+   "tempsCible": 15,
+   "pieges": [
+    "repere-sinus"
+   ],
+   "choix": [
+    {
+     "texte": "cos 30°",
+     "juste": false,
+     "pourquoi": "cos 30° ≈ 0,87.",
+     "piege": "repere-sinus"
+    },
+    {
+     "texte": "sin 45°",
+     "juste": true
+    },
+    {
+     "texte": "sin 30°",
+     "juste": false,
+     "pourquoi": "sin 30° = 0,5.",
+     "piege": "repere-sinus"
+    },
+    {
+     "texte": "tan 45°",
+     "juste": false,
+     "pourquoi": "tan 45° = 1.",
+     "piege": "repere-sinus"
+    }
+   ]
+  },
+  {
+   "id": "mge-pente-pct",
+   "format": "nombre",
+   "competence": "maths-geometrie",
+   "eopn": [
+    "EOPN-001"
+   ],
+   "niveau": 2,
+   "enonce": "Une pente de 5 % : de combien de mètres monte-t-on sur 2 km ?",
+   "explication": "5 % de 2 000 m = 100 m.",
+   "tempsCible": 20,
+   "pieges": [],
+   "reponse": 100,
+   "tolerance": 0,
+   "unite": "m"
+  },
+  {
+   "id": "mge-pente-3",
+   "format": "nombre",
+   "competence": "maths-geometrie",
+   "eopn": [
+    "EOPN-001",
+    "EOPN-012"
+   ],
+   "niveau": 3,
+   "enonce": "Une pente de 3° correspond à combien de %, environ (tan 3° ≈ 0,052) ?",
+   "explication": "Pente en % = tan(angle) × 100 = 5,2 %. Petits angles : 1° ≈ 1,75 %.",
+   "tempsCible": 25,
+   "pieges": [],
+   "reponse": 5.2,
+   "tolerance": 0.3,
+   "unite": "%"
+  },
+  {
+   "id": "mge-cercle",
+   "format": "nombre",
+   "competence": "maths-geometrie",
+   "eopn": [
+    "EOPN-001"
+   ],
+   "niveau": 2,
+   "enonce": "Circonférence d'un cercle de 2 NM de rayon (π ≈ 3,14), à 0,1 près ?",
+   "explication": "C = 2 π R = 2 × 3,14 × 2 = 12,56 ≈ 12,6 NM.",
+   "tempsCible": 25,
+   "pieges": [],
+   "reponse": 12.6,
+   "tolerance": 0.1,
+   "unite": "NM"
+  },
+  {
+   "id": "mge-rayon-std",
+   "format": "nombre",
+   "competence": "maths-geometrie",
+   "eopn": [
+    "EOPN-012"
+   ],
+   "niveau": 4,
+   "enonce": "Virage au taux standard (un tour en 2 min) à 120 kt. Rayon du virage, en NM, à 0,05 près ?",
+   "explication": "En 2 min à 120 kt, on parcourt 4 NM : c'est la circonférence. R = 4 ÷ (2π) ≈ 0,64 NM (≈ 1,2 km).",
+   "tempsCible": 45,
+   "pieges": [],
+   "sources": [
+    "ep-faa-phak-ch8"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "secondaire"
+   },
+   "reponse": 0.64,
+   "tolerance": 0.05,
+   "unite": "NM"
+  },
+  {
+   "id": "mge-echelle",
+   "format": "nombre",
+   "competence": "maths-geometrie",
+   "eopn": [
+    "EOPN-001"
+   ],
+   "niveau": 1,
+   "enonce": "Carte au 1/500 000 : 8 cm sur la carte font combien de km ?",
+   "explication": "8 cm × 500 000 = 4 000 000 cm = 40 km.",
+   "tempsCible": 20,
+   "pieges": [
+    "echelle-unites"
+   ],
+   "reponse": 40,
+   "tolerance": 0,
+   "unite": "km"
+  },
+  {
+   "id": "mge-vent-piste",
+   "format": "nombre",
+   "competence": "maths-geometrie",
+   "eopn": [
+    "EOPN-001",
+    "EOPN-012"
+   ],
+   "niveau": 2,
+   "enonce": "Le vent vient du 270°, la piste est orientée 240°. Angle entre le vent et l'axe de piste ?",
+   "explication": "270 − 240 = 30° : composante de travers ≈ la moitié du vent.",
+   "tempsCible": 15,
+   "pieges": [],
+   "reponse": 30,
+   "tolerance": 0,
+   "unite": "°"
+  },
+  {
+   "id": "mv-quatre-forces",
+   "format": "qcm",
+   "competence": "meca-vol",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 1,
+   "enonce": "En vol rectiligne en palier, à vitesse constante, la portance équilibre…",
+   "explication": "Quatre forces : portance et poids, traction et traînée. En vol stabilisé, leur somme est nulle.",
+   "tempsCible": 15,
+   "pieges": [
+    "forces"
+   ],
+   "sources": [
+    "ep-faa-phak-ch5"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "secondaire"
+   },
+   "choix": [
+    {
+     "texte": "le poids",
+     "juste": true
+    },
+    {
+     "texte": "rien : elle l'emporte sur toutes",
+     "juste": false,
+     "pourquoi": "En vol stabilisé, la somme des forces est nulle."
+    },
+    {
+     "texte": "la traction",
+     "juste": false,
+     "pourquoi": "Elle équilibre la traînée.",
+     "piege": "forces"
+    },
+    {
+     "texte": "la traînée",
+     "juste": false,
+     "pourquoi": "La traînée est équilibrée par la traction (ou la poussée).",
+     "piege": "forces"
+    }
+   ]
+  },
+  {
+   "id": "mv-portance-v2",
+   "format": "qcm",
+   "competence": "meca-vol",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 2,
+   "enonce": "À incidence constante, l'avion passe de 100 à 200 kt. Sa portance est multipliée par…",
+   "explication": "L = ½ ρ V² S Cz : × 2 sur V donne × 4 sur la portance (exemple du manuel FAA : 200 kt contre 100 kt).",
+   "tempsCible": 20,
+   "pieges": [
+    "carre-oublie"
+   ],
+   "sources": [
+    "ep-faa-phak-ch5"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "secondaire"
+   },
+   "termes": [
+    "pression-dynamique"
+   ],
+   "choix": [
+    {
+     "texte": "8",
+     "juste": false,
+     "pourquoi": "Ce serait un cube."
+    },
+    {
+     "texte": "2",
+     "juste": false,
+     "pourquoi": "La vitesse est au carré dans la formule de la portance.",
+     "piege": "carre-oublie"
+    },
+    {
+     "texte": "4",
+     "juste": true
+    },
+    {
+     "texte": "1 : elle ne dépend pas de la vitesse",
+     "juste": false,
+     "pourquoi": "Elle en dépend au carré."
+    }
+   ]
+  },
+  {
+   "id": "mv-n-60",
+   "format": "nombre",
+   "competence": "meca-vol",
+   "eopn": [
+    "EOPN-020",
+    "EOPN-012"
+   ],
+   "niveau": 2,
+   "enonce": "Virage en palier à 60° d'inclinaison. Facteur de charge (n = 1 ÷ cos φ) ?",
+   "explication": "cos 60° = 0,5 ; n = 1 ÷ 0,5 = 2 : l'aile porte deux fois le poids. À 30° : 1,15 ; à 45° : 1,41.",
+   "tempsCible": 20,
+   "pieges": [],
+   "reponse": 2,
+   "tolerance": 0,
+   "unite": "g"
+  },
+  {
+   "id": "mv-vs-60",
+   "format": "nombre",
+   "competence": "meca-vol",
+   "eopn": [
+    "EOPN-020",
+    "EOPN-012"
+   ],
+   "niveau": 3,
+   "enonce": "La vitesse de décrochage est multipliée par √n. À 60° d'inclinaison (n = 2), de combien de % augmente-t-elle ?",
+   "explication": "√2 ≈ 1,41 : + 41 %. Un avion qui décroche à 60 kt en ligne droite décroche vers 85 kt dans ce virage.",
+   "tempsCible": 30,
+   "pieges": [],
+   "sources": [
+    "ep-faa-phak-ch5"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "secondaire"
+   },
+   "reponse": 41,
+   "tolerance": 1,
+   "unite": "%"
+  },
+  {
+   "id": "mv-decroche-vitesse",
+   "format": "vrai-faux",
+   "competence": "meca-vol",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 2,
+   "enonce": "Un avion décroche toujours à la même vitesse.",
+   "explication": "C'est l'incidence critique qui décide, d'environ 16° à 20° selon les avions. En virage, la vitesse de décrochage monte.",
+   "tempsCible": 15,
+   "pieges": [
+    "decrochage-vitesse"
+   ],
+   "sources": [
+    "ep-faa-phak-ch5"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "secondaire"
+   },
+   "reponse": false,
+   "justification": "Faux : il décroche toujours à la même incidence (angle d'attaque), quelle que soit la vitesse, la masse ou le facteur de charge."
+  },
+  {
+   "id": "mv-incidence-critique",
+   "format": "qcm",
+   "competence": "meca-vol",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 3,
+   "enonce": "L'incidence critique (décrochage) d'une aile classique est d'environ…",
+   "explication": "Valeur donnée par le manuel FAA : environ 16° à 20° selon la conception de l'avion.",
+   "tempsCible": 15,
+   "pieges": [],
+   "sources": [
+    "ep-faa-phak-ch5"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "secondaire"
+   },
+   "choix": [
+    {
+     "texte": "90°",
+     "juste": false,
+     "pourquoi": "L'aile serait perpendiculaire au vent relatif."
+    },
+    {
+     "texte": "16° à 20°",
+     "juste": true
+    },
+    {
+     "texte": "2° à 5°",
+     "juste": false,
+     "pourquoi": "Ce sont des incidences de croisière."
+    },
+    {
+     "texte": "45°",
+     "juste": false,
+     "pourquoi": "Bien au-delà du décrochage d'une aile classique."
+    }
+   ]
+  },
+  {
+   "id": "mv-virage-decrochage",
+   "format": "qcm",
+   "competence": "meca-vol",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 3,
+   "enonce": "Pourquoi la vitesse de décrochage augmente-t-elle dans un virage en palier ?",
+   "explication": "En virage, seule la composante verticale de la portance tient le poids : il faut plus de portance, donc plus d'incidence à vitesse égale.",
+   "tempsCible": 25,
+   "pieges": [
+    "masse-charge"
+   ],
+   "sources": [
+    "ep-faa-phak-ch5"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "secondaire"
+   },
+   "choix": [
+    {
+     "texte": "Parce que l'avion devient plus lourd",
+     "juste": false,
+     "pourquoi": "Sa masse ne change pas ; c'est la charge sur l'aile qui augmente.",
+     "piege": "masse-charge"
+    },
+    {
+     "texte": "L'aile doit porter plus que le poids : elle atteint plus tôt l'incidence critique",
+     "juste": true
+    },
+    {
+     "texte": "Parce que le moteur perd de la puissance",
+     "juste": false,
+     "pourquoi": "Sans rapport."
+    },
+    {
+     "texte": "Parce que l'air est moins dense en virage",
+     "juste": false,
+     "pourquoi": "La densité ne change pas."
+    }
+   ]
+  },
+  {
+   "id": "mv-tirer-virage",
+   "format": "vrai-faux",
+   "competence": "meca-vol",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 2,
+   "enonce": "Pour garder l'altitude dans un virage serré, il faut tirer sur le manche.",
+   "explication": "D'où le facteur de charge : à 60°, l'aile porte deux fois le poids.",
+   "tempsCible": 15,
+   "pieges": [],
+   "sources": [
+    "ep-faa-phak-ch5"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "secondaire"
+   },
+   "reponse": true,
+   "justification": "Vrai : la portance inclinée ne compense plus tout le poids, il faut l'augmenter en augmentant l'incidence."
+  },
+  {
+   "id": "mv-ec",
+   "format": "nombre",
+   "competence": "meca-vol",
+   "eopn": [
+    "EOPN-020",
+    "EOPN-012"
+   ],
+   "niveau": 3,
+   "enonce": "Énergie cinétique (½ m v²) d'un avion de 10 t à 100 m/s, en MJ ?",
+   "explication": "½ × 10 000 × 100² = 50 000 000 J = 50 MJ.",
+   "tempsCible": 35,
+   "pieges": [
+    "carre-oublie"
+   ],
+   "reponse": 50,
+   "tolerance": 0,
+   "unite": "MJ"
+  },
+  {
+   "id": "mv-zoom",
+   "format": "nombre",
+   "competence": "meca-vol",
+   "eopn": [
+    "EOPN-020",
+    "EOPN-012"
+   ],
+   "niveau": 4,
+   "enonce": "Sans traînée, un avion à 100 m/s transforme toute sa vitesse en altitude. De combien de mètres monte-t-il (h = v² ÷ 2g, g ≈ 10) ?",
+   "explication": "h = 100² ÷ 20 = 500 m. En vrai, la traînée en prend une partie : c'est un maximum.",
+   "tempsCible": 35,
+   "pieges": [],
+   "reponse": 500,
+   "tolerance": 10,
+   "unite": "m"
+  },
+  {
+   "id": "mv-rho",
+   "format": "nombre",
+   "competence": "meca-vol",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 3,
+   "enonce": "Masse volumique de l'air au niveau de la mer en atmosphère type, en kg/m³ (à 0,01 près) ?",
+   "explication": "1,225 kg/m³ : un mètre cube d'air pèse un peu plus d'un kilo.",
+   "tempsCible": 20,
+   "pieges": [],
+   "sources": [
+    "ep-wikipedia-en-isa"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "secondaire"
+   },
+   "reponse": 1.225,
+   "tolerance": 0.01,
+   "unite": "kg/m³"
+  }
+ ]
+}

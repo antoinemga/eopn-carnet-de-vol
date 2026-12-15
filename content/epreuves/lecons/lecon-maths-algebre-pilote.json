@@ -1,0 +1,124 @@
+{
+ "contenu": "eopn-contenu/1",
+ "id": "lecon-maths-algebre-pilote",
+ "titre": "Algèbre utile : isoler l'inconnue, proportions, pourcentages",
+ "domaine": "maths",
+ "eopn": [
+  "EOPN-001",
+  "EOPN-012"
+ ],
+ "niveau": 2,
+ "dureeMin": 9,
+ "objectifs": [
+  "Isoler une inconnue dans une formule de pilote",
+  "Reconnaître une proportion directe ou inverse",
+  "Enchaîner des pourcentages sans se tromper"
+ ],
+ "prerequis": [
+  "lecon-calcul-tete-pilote"
+ ],
+ "etapes": [
+  {
+   "type": "predis",
+   "question": "Un carburant augmente de 20 %, puis baisse de 20 %. Par rapport au départ, il est…",
+   "choix": [
+    "au même prix",
+    "4 % moins cher",
+    "4 % plus cher"
+   ],
+   "revelation": "**4 % moins cher.** × 1,20 puis × 0,80 = × 0,96. Le second pourcentage porte sur un prix déjà augmenté."
+  },
+  {
+   "type": "texte",
+   "texte": "**Hypothèse de travail.** Les sources officielles parlent seulement d'**arithmétique** (TAMI-C) et de **problèmes arithmétiques** (CSSA). Ce module va au-delà, parce que ces outils servent à résoudre plus vite les problèmes à étapes et nourrissent la culture scientifique du pilote. Rien ici n'est présenté comme le programme officiel."
+  },
+  {
+   "type": "exemple",
+   "enonce": "Isoler t dans d = v × t, puis l'appliquer : 175 NM à 350 kt.",
+   "etapes": [
+    {
+     "texte": "t multiplie v : on divise les deux membres par v.",
+     "resultat": "t = d ÷ v"
+    },
+    {
+     "texte": "Application : 175 ÷ 350.",
+     "resultat": "0,5 h"
+    },
+    {
+     "texte": "En minutes.",
+     "resultat": "30 min"
+    },
+    {
+     "texte": "Contrôle d'ordre de grandeur : 350 kt ≈ 6 NM/min ; 175 ÷ 6.",
+     "resultat": "≈ 29 min, cohérent"
+    }
+   ]
+  },
+  {
+   "type": "comparaison",
+   "titre": "Directe ou inverse ?",
+   "colonnes": [
+    "Proportion directe",
+    "Proportion inverse"
+   ],
+   "lignes": [
+    {
+     "libelle": "Quand",
+     "cellules": [
+      "L'un double, l'autre double",
+      "L'un double, l'autre est divisé par 2"
+     ]
+    },
+    {
+     "libelle": "Exemple de pilote",
+     "cellules": [
+      "Carburant et temps de vol (débit fixe)",
+      "Vitesse et temps de vol (distance fixe)"
+     ]
+    },
+    {
+     "libelle": "Calcul",
+     "cellules": [
+      "Produit en croix : a ÷ b = c ÷ x",
+      "Produit constant : v₁ × t₁ = v₂ × t₂"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "check",
+   "item": "mal-inverse"
+  },
+  {
+   "type": "check",
+   "item": "mal-pct-successifs"
+  },
+  {
+   "type": "check",
+   "item": "mal-eq2"
+  },
+  {
+   "type": "piege",
+   "texte": "Une grandeur **au carré** change plus vite qu'on ne croit : vitesse × 2 donne énergie cinétique × 4 et portance × 4. Avant de répondre, cherche l'exposant dans la formule."
+  },
+  {
+   "type": "resume",
+   "points": [
+    "Ce qui multiplie passe en divisant de l'autre côté.",
+    "Distance fixe : vitesse et temps sont inverses.",
+    "Pourcentages successifs : on multiplie les coefficients.",
+    "Au carré : × 2 devient × 4."
+   ]
+  }
+ ],
+ "competences": [
+  "maths-algebre"
+ ],
+ "verifie": {
+  "date": "2026-12-15",
+  "par": "fil Épreuves",
+  "pointsOuverts": [
+   "Hypothèse de travail : aucune source officielle ne publie de programme de maths au-delà de l'« arithmétique » (EOPN-001, 012). Ce module sert la culture scientifique du pilote et les problèmes à étapes."
+  ]
+ }
+}

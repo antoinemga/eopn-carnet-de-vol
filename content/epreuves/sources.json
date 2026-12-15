@@ -170,6 +170,16 @@
    "publie": null,
    "consulte": "2026-12-15",
    "note": "Transmission des nombres : niveau 240 « two four zero », niveau 100 « one hundred », cap 180 « one eight zero », Mach 1,05 « one decimal zero five »."
+  },
+  {
+   "id": "ep-faa-phak-ch5",
+   "titre": "Pilot's Handbook of Aeronautical Knowledge (FAA-H-8083-25C), chapitre 5 « Aerodynamics of Flight »",
+   "editeur": "Federal Aviation Administration (États-Unis)",
+   "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-15",
+   "note": "Quatre forces, formule de portance (200 kt = 4 fois la portance de 100 kt), incidence critique d'environ 16° à 20°, décrochage toujours à la même incidence, vitesse de décrochage plus haute en virage en palier."
   }
  ]
 }

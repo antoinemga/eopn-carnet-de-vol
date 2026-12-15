@@ -1,0 +1,120 @@
+{
+ "contenu": "eopn-contenu/1",
+ "id": "lecon-meca-vol-forces",
+ "titre": "Pourquoi un avion vole : forces, portance, facteur de charge",
+ "domaine": "aeronautique",
+ "eopn": [
+  "EOPN-020"
+ ],
+ "niveau": 2,
+ "dureeMin": 9,
+ "objectifs": [
+  "Nommer les quatre forces et leurs équilibres",
+  "Savoir comment la portance dépend de la vitesse",
+  "Calculer le facteur de charge et la hausse de la vitesse de décrochage en virage"
+ ],
+ "prerequis": [
+  "lecon-maths-algebre-pilote"
+ ],
+ "etapes": [
+  {
+   "type": "predis",
+   "question": "À incidence égale, un avion passe de 100 à 200 kt. Sa portance…",
+   "choix": [
+    "double",
+    "quadruple",
+    "ne change pas"
+   ],
+   "revelation": "**Quadruple.** La portance dépend du carré de la vitesse : L = ½ ρ V² S Cz.",
+   "sources": [
+    "ep-faa-phak-ch5"
+   ]
+  },
+  {
+   "type": "texte",
+   "texte": "**Quatre forces.** La **portance** (perpendiculaire au vent relatif) s'oppose au **poids** ; la **traction** ou poussée s'oppose à la **traînée**. En vol stabilisé, leur somme est nulle : ni accélération, ni changement de trajectoire.\n\n**La formule.** L = ½ ρ V² S Cz : densité de l'air (ρ), vitesse au carré (V²), surface de l'aile (S), et un coefficient qui croît avec l'incidence (Cz).",
+   "sources": [
+    "ep-faa-phak-ch5"
+   ]
+  },
+  {
+   "type": "widget",
+   "widget": "planche",
+   "params": {
+    "alt": 4000,
+    "spd": 140,
+    "hdg": 0,
+    "vs": 0,
+    "bank": 60,
+    "pitch": 3
+   },
+   "consigne": "Virage à 60° d'inclinaison en palier. L'aile doit porter deux fois le poids : le pilote ressent 2 g, et la vitesse de décrochage monte de 41 %."
+  },
+  {
+   "type": "exemple",
+   "enonce": "Facteur de charge et décrochage à 45° d'inclinaison, avion qui décroche à 60 kt en ligne droite.",
+   "etapes": [
+    {
+     "texte": "n = 1 ÷ cos 45° = 1 ÷ 0,71.",
+     "resultat": "≈ 1,41 g"
+    },
+    {
+     "texte": "Vitesse de décrochage × √n = × √1,41.",
+     "resultat": "× 1,19"
+    },
+    {
+     "texte": "60 × 1,19.",
+     "resultat": "≈ 71 kt"
+    }
+   ]
+  },
+  {
+   "type": "texte",
+   "texte": "**Le décrochage.** Une aile décroche toujours à la même **incidence** (environ 16° à 20° selon les avions), quelle que soit la vitesse, la masse ou le facteur de charge. La vitesse de décrochage, elle, change : plus haute en virage, avec plus de masse.",
+   "sources": [
+    "ep-faa-phak-ch5"
+   ]
+  },
+  {
+   "type": "check",
+   "item": "mv-portance-v2"
+  },
+  {
+   "type": "check",
+   "item": "mv-n-60"
+  },
+  {
+   "type": "check",
+   "item": "mv-decroche-vitesse"
+  },
+  {
+   "type": "piege",
+   "texte": "« Il a décroché parce qu'il volait trop lentement » est incomplet : il a décroché parce que l'incidence a dépassé l'incidence critique. À grande vitesse, un virage très serré peut aussi faire décrocher.",
+   "sources": [
+    "ep-faa-phak-ch5"
+   ]
+  },
+  {
+   "type": "resume",
+   "points": [
+    "Portance ↔ poids, traction ↔ traînée.",
+    "Portance ∝ V² : vitesse × 2, portance × 4.",
+    "Virage en palier : n = 1 ÷ cos φ ; 60° → 2 g.",
+    "Décrochage = incidence critique ; vitesse de décrochage × √n."
+   ],
+   "sources": [
+    "ep-faa-phak-ch5"
+   ]
+  }
+ ],
+ "competences": [
+  "meca-vol"
+ ],
+ "verifie": {
+  "date": "2026-12-15",
+  "par": "fil Épreuves",
+  "pointsOuverts": [
+   "Facteur de charge et √n : dérivés de la formule de portance (calcul), le chapitre FAA consulté ne les chiffre pas."
+  ]
+ }
+}
