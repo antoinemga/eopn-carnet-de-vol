@@ -270,27 +270,27 @@
   {
    "id": "nez",
    "nom": "Nez",
-   "x": 0.955,
-   "y": 0.67,
+   "x": 0.015,
+   "y": 0.86,
    "court": "Radôme.",
    "explication": "Nez arrondi abritant le radar.",
    "termes": [],
    "sources": [
     "hg-blm-cn235"
    ],
-   "essentiel": true,
    "cadre": {
-    "x": 0.86,
-    "y": 0.52,
-    "l": 0.14,
-    "h": 0.25
-   }
+    "x": 0.0,
+    "y": 0.78,
+    "l": 0.05,
+    "h": 0.16
+   },
+   "famille": "capteurs"
   },
   {
    "id": "cockpit",
    "nom": "Poste de pilotage",
-   "x": 0.88,
-   "y": 0.56,
+   "x": 0.07,
+   "y": 0.72,
    "court": "Deux pilotes.",
    "explication": "Cockpit à deux pilotes, en cours de modernisation (instruments dérivés de l'ATR 72-600).",
    "termes": [],
@@ -299,36 +299,18 @@
    ],
    "essentiel": true,
    "cadre": {
-    "x": 0.8,
-    "y": 0.47,
-    "l": 0.15,
-    "h": 0.17
+    "x": 0.03,
+    "y": 0.64,
+    "l": 0.08,
+    "h": 0.14
    },
    "famille": "cabine"
   },
   {
-   "id": "porte-avant",
-   "nom": "Porte d'équipage",
-   "x": 0.795,
-   "y": 0.62,
-   "court": "À l’avant.",
-   "explication": "Porte d'entrée de l'équipage.",
-   "termes": [],
-   "sources": [
-    "hg-blm-cn235"
-   ],
-   "cadre": {
-    "x": 0.76,
-    "y": 0.5,
-    "l": 0.1,
-    "h": 0.22
-   }
-  },
-  {
    "id": "moteur",
    "nom": "Turbopropulseur CT7",
-   "x": 0.63,
-   "y": 0.42,
+   "x": 0.31,
+   "y": 0.66,
    "court": "2 × 1 750 shp.",
    "explication": "Deux General Electric CT7 de 1 750 shp, avec une réserve automatique à 1 870 shp si un moteur tombe en panne au décollage.",
    "termes": [
@@ -340,18 +322,18 @@
    ],
    "essentiel": true,
    "cadre": {
-    "x": 0.5,
-    "y": 0.28,
-    "l": 0.2,
-    "h": 0.22
+    "x": 0.25,
+    "y": 0.44,
+    "l": 0.27,
+    "h": 0.3
    },
    "famille": "motorisation"
   },
   {
    "id": "aile",
    "nom": "Aile haute",
-   "x": 0.48,
-   "y": 0.25,
+   "x": 0.46,
+   "y": 0.58,
    "court": "Au-dessus du fuselage.",
    "explication": "Une [[aile-haute|aile haute]] qui porte les deux moteurs.",
    "termes": [
@@ -362,18 +344,18 @@
    ],
    "essentiel": true,
    "cadre": {
-    "x": 0.3,
-    "y": 0.05,
-    "l": 0.3,
-    "h": 0.3
+    "x": 0.36,
+    "y": 0.52,
+    "l": 0.24,
+    "h": 0.1
    },
    "famille": "voilure"
   },
   {
    "id": "porte-para",
    "nom": "Porte latérale de largage",
-   "x": 0.445,
-   "y": 0.6,
+   "x": 0.55,
+   "y": 0.77,
    "court": "Sortie des parachutistes.",
    "explication": "Deux portes latérales arrière (1,75 m × 0,90 m) pour les parachutistes, en plus de la rampe.",
    "termes": [
@@ -382,19 +364,19 @@
    "sources": [
     "hg-blm-cn235"
    ],
-   "essentiel": true,
    "cadre": {
-    "x": 0.38,
-    "y": 0.5,
-    "l": 0.14,
-    "h": 0.2
-   }
+    "x": 0.52,
+    "y": 0.66,
+    "l": 0.06,
+    "h": 0.22
+   },
+   "famille": "cabine"
   },
   {
    "id": "train",
    "nom": "Train principal",
-   "x": 0.56,
-   "y": 0.88,
+   "x": 0.4,
+   "y": 0.86,
    "court": "Dans des carénages.",
    "explication": "Train principal à roues en tandem, logé dans des carénages sous le fuselage.",
    "termes": [
@@ -403,37 +385,19 @@
    "sources": [
     "hg-blm-cn235"
    ],
+   "essentiel": true,
    "cadre": {
-    "x": 0.48,
-    "y": 0.78,
-    "l": 0.15,
-    "h": 0.2
+    "x": 0.28,
+    "y": 0.8,
+    "l": 0.26,
+    "h": 0.18
    }
-  },
-  {
-   "id": "derive",
-   "nom": "Dérive",
-   "x": 0.11,
-   "y": 0.25,
-   "court": "Grande dérive unique.",
-   "explication": "Dérive haute et empennage horizontal bas, sous l'arrière relevé du fuselage.",
-   "termes": [],
-   "sources": [
-    "hg-blm-cn235"
-   ],
-   "cadre": {
-    "x": 0.02,
-    "y": 0.05,
-    "l": 0.18,
-    "h": 0.4
-   },
-   "famille": "voilure"
   },
   {
    "id": "rampe",
    "nom": "Rampe arrière",
-   "x": 0.14,
-   "y": 0.62,
+   "x": 0.72,
+   "y": 0.84,
    "court": "Manœuvrable en vol.",
    "explication": "La [[rampe-cargo|rampe]] (3,04 m) s'ouvre en vol pour les largages.",
    "termes": [
@@ -443,12 +407,32 @@
    "sources": [
     "hg-blm-cn235"
    ],
+   "essentiel": true,
    "cadre": {
-    "x": 0.04,
-    "y": 0.52,
-    "l": 0.2,
-    "h": 0.22
+    "x": 0.6,
+    "y": 0.72,
+    "l": 0.22,
+    "h": 0.2
    }
+  },
+  {
+   "id": "derive",
+   "nom": "Dérive",
+   "x": 0.93,
+   "y": 0.3,
+   "court": "Grande dérive unique.",
+   "explication": "Dérive haute et empennage horizontal bas, sous l'arrière relevé du fuselage.",
+   "termes": [],
+   "sources": [
+    "hg-blm-cn235"
+   ],
+   "cadre": {
+    "x": 0.85,
+    "y": 0.0,
+    "l": 0.15,
+    "h": 0.6
+   },
+   "famille": "voilure"
   }
  ],
  "anecdotes": [
@@ -460,14 +444,14 @@
   }
  ],
  "photo": {
-  "fichier": "assets/vues/cn-235/profil.webp",
-  "alt": "CN-235 gris de l'armée de l'Air en approche, vu de profil, nez à droite, train sorti : aile haute, nacelle du turbopropulseur, empennage à dérive haute et plan horizontal bas.",
-  "legende": "CASA CN-235-300M n° 200 (code 64-HH) en approche à Berlin-Schönefeld, 3 octobre 2026. Recadré.",
-  "auteur": "André Gerwing",
-  "licence": "CC BY-SA 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:CASA_CN-235-300M_(c-n_200,_64-HH)_2026-10-03_Andre_Gerwing_Collection_ID_031238.jpg",
-  "largeur": 2400,
-  "hauteur": 1078
+  "fichier": "assets/vues/cn-235/plan.png",
+  "alt": "Plan technique en trait d'un CN-235 vu de profil, nez à gauche : cockpit, hélice, aile haute avec son carénage, carénage du train, porte latérale arrière, fuselage relevé vers la rampe, dérive.",
+  "legende": "Plan deux vues « EADS CASA CN-235 » (avion de démonstration du constructeur, inscriptions retirées) : vue de profil extraite et convertie en trait. Échelle contrôlée : 21,40 m de long et environ 8,1 m de haut pour 8,17 m.",
+  "auteur": "Sorruno",
+  "licence": "CC BY-SA 3.0 + GFDL",
+  "url": "https://commons.wikimedia.org/wiki/File:EADS_CASA_CN-235.svg",
+  "largeur": 1843,
+  "hauteur": 698
  },
  "photos": [],
  "verifie": {
@@ -481,6 +465,315 @@
   ]
  },
  "vues": [
+  {
+   "id": "plan",
+   "type": "profil",
+   "titre": "Plan de profil",
+   "image": {
+    "fichier": "assets/vues/cn-235/plan.png",
+    "alt": "Plan technique en trait d'un CN-235 vu de profil, nez à gauche : cockpit, hélice, aile haute avec son carénage, carénage du train, porte latérale arrière, fuselage relevé vers la rampe, dérive.",
+    "legende": "Plan deux vues « EADS CASA CN-235 » (avion de démonstration du constructeur, inscriptions retirées) : vue de profil extraite et convertie en trait. Échelle contrôlée : 21,40 m de long et environ 8,1 m de haut pour 8,17 m.",
+    "auteur": "Sorruno",
+    "licence": "CC BY-SA 3.0 + GFDL",
+    "url": "https://commons.wikimedia.org/wiki/File:EADS_CASA_CN-235.svg",
+    "largeur": 1843,
+    "hauteur": 698
+   },
+   "detoure": true,
+   "reperes": [
+    {
+     "id": "nez",
+     "nom": "Nez",
+     "x": 0.015,
+     "y": 0.86,
+     "court": "Radôme.",
+     "explication": "Nez arrondi abritant le radar.",
+     "termes": [],
+     "sources": [
+      "hg-blm-cn235"
+     ],
+     "cadre": {
+      "x": 0.0,
+      "y": 0.78,
+      "l": 0.05,
+      "h": 0.16
+     },
+     "famille": "capteurs"
+    },
+    {
+     "id": "cockpit",
+     "nom": "Poste de pilotage",
+     "x": 0.07,
+     "y": 0.72,
+     "court": "Deux pilotes.",
+     "explication": "Cockpit à deux pilotes, en cours de modernisation (instruments dérivés de l'ATR 72-600).",
+     "termes": [],
+     "sources": [
+      "hg-flightglobal-cn235-2023"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.03,
+      "y": 0.64,
+      "l": 0.08,
+      "h": 0.14
+     },
+     "famille": "cabine"
+    },
+    {
+     "id": "moteur",
+     "nom": "Turbopropulseur CT7",
+     "x": 0.31,
+     "y": 0.66,
+     "court": "2 × 1 750 shp.",
+     "explication": "Deux General Electric CT7 de 1 750 shp, avec une réserve automatique à 1 870 shp si un moteur tombe en panne au décollage.",
+     "termes": [
+      "turbopropulseur",
+      "puissance-shp"
+     ],
+     "sources": [
+      "hg-blm-cn235"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.25,
+      "y": 0.44,
+      "l": 0.27,
+      "h": 0.3
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "aile",
+     "nom": "Aile haute",
+     "x": 0.46,
+     "y": 0.58,
+     "court": "Au-dessus du fuselage.",
+     "explication": "Une [[aile-haute|aile haute]] qui porte les deux moteurs.",
+     "termes": [
+      "aile-haute"
+     ],
+     "sources": [
+      "hg-blm-cn235"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.36,
+      "y": 0.52,
+      "l": 0.24,
+      "h": 0.1
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "porte-para",
+     "nom": "Porte latérale de largage",
+     "x": 0.55,
+     "y": 0.77,
+     "court": "Sortie des parachutistes.",
+     "explication": "Deux portes latérales arrière (1,75 m × 0,90 m) pour les parachutistes, en plus de la rampe.",
+     "termes": [
+      "largage"
+     ],
+     "sources": [
+      "hg-blm-cn235"
+     ],
+     "cadre": {
+      "x": 0.52,
+      "y": 0.66,
+      "l": 0.06,
+      "h": 0.22
+     },
+     "famille": "cabine"
+    },
+    {
+     "id": "train",
+     "nom": "Train principal",
+     "x": 0.4,
+     "y": 0.86,
+     "court": "Dans des carénages.",
+     "explication": "Train principal à roues en tandem, logé dans des carénages sous le fuselage.",
+     "termes": [
+      "piste-sommaire"
+     ],
+     "sources": [
+      "hg-blm-cn235"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.28,
+      "y": 0.8,
+      "l": 0.26,
+      "h": 0.18
+     }
+    },
+    {
+     "id": "rampe",
+     "nom": "Rampe arrière",
+     "x": 0.72,
+     "y": 0.84,
+     "court": "Manœuvrable en vol.",
+     "explication": "La [[rampe-cargo|rampe]] (3,04 m) s'ouvre en vol pour les largages.",
+     "termes": [
+      "rampe-cargo",
+      "largage"
+     ],
+     "sources": [
+      "hg-blm-cn235"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.6,
+      "y": 0.72,
+      "l": 0.22,
+      "h": 0.2
+     }
+    },
+    {
+     "id": "derive",
+     "nom": "Dérive",
+     "x": 0.93,
+     "y": 0.3,
+     "court": "Grande dérive unique.",
+     "explication": "Dérive haute et empennage horizontal bas, sous l'arrière relevé du fuselage.",
+     "termes": [],
+     "sources": [
+      "hg-blm-cn235"
+     ],
+     "cadre": {
+      "x": 0.85,
+      "y": 0.0,
+      "l": 0.15,
+      "h": 0.6
+     },
+     "famille": "voilure"
+    }
+   ],
+   "echelle": 86.12
+  },
+  {
+   "id": "plan-dessus",
+   "type": "dessus",
+   "titre": "Plan vu de dessus",
+   "image": {
+    "fichier": "assets/vues/cn-235/plan-dessus.png",
+    "alt": "Plan technique en trait d'un CN-235 vu de dessus, nez en haut : aile droite non effilée, deux moteurs, carénages de train de chaque côté du fuselage, empennage horizontal.",
+    "legende": "Plan deux vues « EADS CASA CN-235 » : vue de dessus extraite, tournée nez en haut, convertie en trait. Échelle contrôlée : 25,81 m d'envergure et 21,3 m de long mesurés pour 21,40 m.",
+    "auteur": "Sorruno",
+    "licence": "CC BY-SA 3.0 + GFDL",
+    "url": "https://commons.wikimedia.org/wiki/File:EADS_CASA_CN-235.svg",
+    "largeur": 2228,
+    "hauteur": 1836
+   },
+   "detoure": true,
+   "reperes": [
+    {
+     "id": "cockpit",
+     "nom": "Poste de pilotage",
+     "x": 0.5,
+     "y": 0.1,
+     "court": "Deux pilotes.",
+     "explication": "Cockpit à deux pilotes, en cours de modernisation (instruments dérivés de l'ATR 72-600).",
+     "termes": [],
+     "sources": [
+      "hg-flightglobal-cn235-2023"
+     ],
+     "cadre": {
+      "x": 0.42,
+      "y": 0.04,
+      "l": 0.16,
+      "h": 0.1
+     },
+     "famille": "cabine"
+    },
+    {
+     "id": "moteur",
+     "nom": "Turbopropulseur CT7",
+     "x": 0.36,
+     "y": 0.33,
+     "court": "2 × 1 750 shp.",
+     "explication": "Deux General Electric CT7 de 1 750 shp, avec une réserve automatique à 1 870 shp si un moteur tombe en panne au décollage.",
+     "termes": [
+      "turbopropulseur",
+      "puissance-shp"
+     ],
+     "sources": [
+      "hg-blm-cn235"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.3,
+      "y": 0.27,
+      "l": 0.12,
+      "h": 0.2
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "aile",
+     "nom": "Aile haute",
+     "x": 0.12,
+     "y": 0.48,
+     "court": "Au-dessus du fuselage.",
+     "explication": "Une [[aile-haute|aile haute]] qui porte les deux moteurs.",
+     "termes": [
+      "aile-haute"
+     ],
+     "sources": [
+      "hg-blm-cn235"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.0,
+      "y": 0.4,
+      "l": 0.33,
+      "h": 0.16
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "train",
+     "nom": "Train principal",
+     "x": 0.43,
+     "y": 0.58,
+     "court": "Dans des carénages.",
+     "explication": "Train principal à roues en tandem, logé dans des carénages sous le fuselage.",
+     "termes": [
+      "piste-sommaire"
+     ],
+     "sources": [
+      "hg-blm-cn235"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.4,
+      "y": 0.52,
+      "l": 0.06,
+      "h": 0.12
+     }
+    },
+    {
+     "id": "derive",
+     "nom": "Dérive",
+     "x": 0.5,
+     "y": 0.85,
+     "court": "Grande dérive unique.",
+     "explication": "Dérive haute et empennage horizontal bas, sous l'arrière relevé du fuselage.",
+     "termes": [],
+     "sources": [
+      "hg-blm-cn235"
+     ],
+     "cadre": {
+      "x": 0.45,
+      "y": 0.7,
+      "l": 0.1,
+      "h": 0.3
+     },
+     "famille": "voilure"
+    }
+   ],
+   "echelle": 86.32
+  },
   {
    "id": "profil",
    "type": "profil",

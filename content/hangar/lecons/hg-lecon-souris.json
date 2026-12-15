@@ -42,21 +42,21 @@
   {
    "type": "image",
    "image": {
-    "fichier": "assets/vues/mirage-2000b/profil.webp",
-    "alt": "Mirage 2000B biplace gris-bleu au parking, vu de profil, nez à gauche : perche, double verrière, demi-cône dans l'entrée d'air, réservoir ventral.",
-    "legende": "Mirage 2000B n° 529 (code 12-KJ) à Volkel (Pays-Bas), juin 2007. Recadré.",
-    "auteur": "Gerard van der Schaaf",
-    "licence": "CC BY 2.0",
-    "url": "https://commons.wikimedia.org/wiki/File:KLu_Open_Dagen_2007_529_12-KJ_(51684971508).jpg",
-    "largeur": 1824,
-    "hauteur": 664
+    "fichier": "assets/vues/mirage-2000b/plan.png",
+    "alt": "Dessin au trait d'un Mirage 2000B biplace vu de profil, nez à gauche : perche, longue verrière à deux places, souris devant l'entrée d'air, aile delta vue par la tranche, réservoir sous le fuselage, dérive, tuyère.",
+    "legende": "Profil du Mirage 2000B (titre de l'auteur). Dessin simplifié converti en trait pour l'appli (couleurs retirées) ; ce n'est pas un plan coté, les proportions sont approchées.",
+    "auteur": "Six Plus by Libé",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:MIRAGE_2000-B_-_illustration.svg",
+    "largeur": 3761,
+    "hauteur": 1174
    },
    "reperes": [
     {
      "id": "souris",
      "nom": "Souris d’entrée d’air",
-     "x": 0.39,
-     "y": 0.56,
+     "x": 0.33,
+     "y": 0.67,
      "court": "Le demi-cône, bien visible.",
      "explication": "Le demi-cône au centre de l'[[entree-d-air|entrée d'air]] est la [[souris]]. Elle place les [[onde-de-choc|ondes de choc]] à haute vitesse.",
      "termes": [
@@ -69,10 +69,10 @@
      ],
      "essentiel": true,
      "cadre": {
-      "x": 0.33,
-      "y": 0.46,
-      "l": 0.12,
-      "h": 0.18
+      "x": 0.31,
+      "y": 0.61,
+      "l": 0.05,
+      "h": 0.11
      },
      "famille": "motorisation"
     }
