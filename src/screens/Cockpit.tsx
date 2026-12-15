@@ -2,6 +2,7 @@ import { useCallback, useEffect, useRef, useState, type KeyboardEvent, type Poin
 import { Grandeur } from '../components/Grandeur';
 import { RichText } from '../components/RichText';
 import { FICHES, SOURCE_FICHES } from '../instruments/fiches';
+import { brut, useContexteJarvis } from '../jarvis/contexte';
 import { SkillChips, SkillTable } from '../components/Skills';
 import { useCarnet } from '../engine/carnet';
 import { INST_ALL } from '../engine/mission';
@@ -253,6 +254,14 @@ function Explorer() {
 function FicheCadran({ sel, name, tip, sim, stdBank }: { sel: string; name: string; tip: string; sim: FlightState; stdBank: number }) {
   const f = FICHES[sel];
   const [k, setK] = useState(0);
+  useContexteJarvis(
+    f
+      ? {
+          sujet: `la fiche de l’instrument « ${name} » dans le Cockpit (simulation de cadrans d’avion léger)`,
+          faits: [f.role, ...f.sections.map((x) => `${x.titre} : ${brut(x.texte)}`), `Astuce : ${tip}`, `Source : ${SOURCE_FICHES}`].join('\n'),
+        }
+      : null,
+  );
   if (!f) return null;
   const sec = f.sections[Math.min(k, f.sections.length - 1)];
   return (

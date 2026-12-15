@@ -5,6 +5,7 @@ import { useCarnet } from '../engine/carnet';
 import { CARTE_ALL, CARTE_SKILLS, nomBase, type CarteSkill } from '../gen/carte';
 import { BASES, type BaseAerienne } from '../geo/carte-data';
 import { Grandeur, MemoUnites } from '../components/Grandeur';
+import { useContexteJarvis } from '../jarvis/contexte';
 import { KM_PAR_NM, distanceNm, rose, routeVraie } from '../geo/nav';
 import { fmtNum } from '../lib/day';
 import { UnitesListe, unitesDe } from '../components/Unites';
@@ -96,6 +97,19 @@ function Explorer() {
 
   const a = BASES.find((b) => b.id === sel[0]);
   const b = BASES.find((x) => x.id === sel[1]);
+  useContexteJarvis(
+    a && b
+      ? {
+          sujet: `la route ${a.nom} → ${b.nom} sur la carte de navigation`,
+          faits: `Distance orthodromique ${Math.round(distanceNm(a, b))} NM (${Math.round(km(a, b))} km). Route vraie au départ ${cap3(routeVraie(a, b))}, retour ${cap3(routeVraie(b, a))}. Temps à 300 kt : ${minutes(distanceNm(a, b), 300)} min. Calculs de l’appli sur les coordonnées OurAirports (domaine public).`,
+        }
+      : a
+        ? {
+            sujet: `la base aérienne ${a.num} ${a.nom} (${a.oaci}) sur la carte`,
+            faits: `BA ${a.num} ${a.nom}, code OACI ${a.oaci}, latitude ${dms(a.lat, 'N', 'S')}, longitude ${dms(a.lon, 'E', 'O')}. Unités stationnées selon l’appli : ${unitesDe(a.id).map((u) => u.designation).join(', ') || 'aucune listée'}. Numéros et noms : carte d’implantation officielle de l’AAE (2021), recoupée en 2026.`,
+          }
+        : { sujet: 'la carte des bases aériennes de métropole', faits: `${BASES.length} bases aériennes en métropole, carte en projection Lambert-93.` },
+  );
 
   return (
     <div className="carte-explore">

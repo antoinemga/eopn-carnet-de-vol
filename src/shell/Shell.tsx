@@ -1,3 +1,4 @@
+import { JarvisBouton } from '../jarvis/Jarvis';
 import { useMemo, useState, type ReactNode } from 'react';
 import { CommandPalette, DecodeTexte, type Commande } from '../../design/stark/components';
 import { getPrefs, setPrefs } from '../../design/stark/feedback';
@@ -102,6 +103,7 @@ export function Shell({ route, children, focus = false, hint, showBand = true }:
           </nav>
         )}
         <div className="head-tools">
+          <JarvisBouton route={route} focus={focus} />
           {!focus && <Recherche />}
           {!focus && <ModeSwitch />}
           <ThemeToggle />

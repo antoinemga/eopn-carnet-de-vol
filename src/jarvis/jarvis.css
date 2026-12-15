@@ -1,0 +1,48 @@
+/* JARVIS : bouton d'en-tête et panneau de question. Préfixe jv-. */
+.jv-b { gap: 7px; }
+.jv-b .jv-glyphe { color: var(--accent); }
+.jv-fond {
+  position: fixed; inset: 0; z-index: 900; display: flex; align-items: flex-start; justify-content: center;
+  padding: 72px 16px 16px; background: rgba(4, 8, 16, .55); backdrop-filter: blur(3px); -webkit-backdrop-filter: blur(3px);
+  animation: jv-fond .18s ease-out both;
+}
+@keyframes jv-fond { from { opacity: 0; } }
+.jv {
+  width: min(620px, 100%); max-height: calc(100svh - 96px); overflow: auto; box-sizing: border-box;
+  padding: 18px 20px 16px; background: var(--bg); background-image: linear-gradient(var(--panel), var(--panel));
+  border: 1px solid var(--rule2); border-top: 2px solid var(--accent); border-radius: 6px;
+  box-shadow: 0 30px 80px -20px rgba(0, 0, 0, .6); color: var(--text);
+  animation: jv-in .22s var(--ease, ease-out) both;
+}
+@keyframes jv-in { from { opacity: 0; transform: translateY(-8px) scale(.985); } }
+.jv-tete { display: flex; justify-content: space-between; align-items: center; }
+.jv-kick { display: inline-flex; align-items: center; gap: 8px; font-size: 10.5px; letter-spacing: .16em; color: var(--accent); }
+.jv-x { width: 32px; height: 32px; border: 1px solid var(--rule); border-radius: 50%; background: none; color: var(--muted); font-size: 18px; line-height: 1; cursor: pointer; }
+.jv-x:hover { color: var(--text); border-color: var(--rule2); }
+.jv-h { margin: 6px 0 10px; font-size: 28px; font-weight: 400; font-style: italic; }
+.jv-ctx { margin: 0 0 10px; font-size: 13px; color: var(--lead); }
+.jv-ctx summary { cursor: pointer; list-style: none; padding: 7px 10px; border-left: 2px solid var(--accent); background: var(--accent-soft); }
+.jv-ctx summary::-webkit-details-marker { display: none; }
+.jv-ctx summary .mono { margin-right: 6px; font-size: 9.5px; letter-spacing: .14em; color: var(--muted); }
+.jv-ctx pre { margin: 6px 0 0; max-height: 180px; overflow: auto; padding: 8px 10px; border: 1px solid var(--rule); font: 11.5px/1.5 var(--mono); white-space: pre-wrap; color: var(--muted); }
+.jv-q {
+  width: 100%; box-sizing: border-box; resize: vertical; min-height: 96px; padding: 12px 14px;
+  border: 1px solid var(--rule2); border-radius: 4px; background: var(--bg); color: var(--text); font: 16px/1.45 var(--sans);
+}
+.jv-q:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+.jv-raccourcis { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0 14px; }
+.jv-r { padding: 6px 10px; border: 1px solid var(--rule2); border-radius: 999px; background: none; color: var(--lead); font: 12.5px/1.25 var(--sans); text-align: left; cursor: pointer; }
+.jv-r:hover { color: var(--text); border-color: var(--accent); }
+.jv-actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.jv-go { text-decoration: none; }
+.jv-note { margin: 12px 0 0; font-size: 12px; line-height: 1.45; color: var(--muted); }
+@media (max-width: 640px) {
+  .jv-fond { padding: 60px 8px 8px; }
+  .jv { padding: 14px 14px 12px; }
+  .jv-h { font-size: 24px; }
+  .jv-go { flex: 1; justify-content: center; text-align: center; }
+}
+@media (prefers-reduced-motion: reduce) { .jv-fond, .jv { animation: none; } }
+.jv-b { border-color: color-mix(in srgb, var(--accent) 45%, var(--rule)); }
+@media (max-width: 1700px) { .jv-b span { display: none; } .jv-b { width: 36px; padding: 0; justify-content: center; } }
+@media (max-width: 640px) { .jv-actions > * { flex: 1 1 100%; justify-content: center; text-align: center; } }

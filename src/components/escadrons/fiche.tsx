@@ -7,6 +7,8 @@ import type { TUnite } from '../../content/schema';
 import { actif, dateLisible, lire, nomBase, ordinal, ordinalF, typeLabel } from '../../gen/escadrons';
 import { go } from '../../lib/router';
 import { nomAppareil } from '../Unites';
+import { brut, useContexteJarvis } from '../../jarvis/contexte';
+import { sourcesTexte } from '../../jarvis/faits';
 
 export const UNITES: TUnite[] = [...REGISTRE.unites.values()];
 export const uniteDe = (id: string | null | undefined) => (id ? REGISTRE.unites.get(id) : undefined);
@@ -60,6 +62,23 @@ export function UniteFiche({ u, onSelect, surligne }: { u: TUnite; onSelect?: (i
   const enfants = UNITES.filter((x) => x.parent === u.id).sort((a, b) => (a.numero ?? '').localeCompare(b.numero ?? ''));
   const ouvre = (id: string) => (onSelect ? onSelect(id) : undefined);
   const hl = (r: string) => (surligne?.has(r) ? ' ob-hl' : '');
+  useContexteJarvis({
+    sujet: `la fiche de l’unité ${u.designation} (menu Escadres et escadrons)`,
+    faits: [
+      `${u.designation} : ${typeLabel(u.type)}, ${u.rang ?? 'unité'}, ${actif(u) ? 'active' : 'en sommeil ou dissoute'}. Base : ${nomBase(u.base)}.`,
+      u.appareils.length ? `Appareils : ${u.appareils.map(nomAppareil).join(', ')}.` : '',
+      parent ? `Rattachée à : ${parent.designation}.` : '',
+      enfants.length ? `Unités subordonnées : ${enfants.map((x) => x.designation).join(', ')}.` : '',
+      ...u.missions.map((m) => `Mission : ${brut(m)}`),
+      u.devise ? `Devise : « ${u.devise.texte} » [${u.devise.statut}]` : '',
+      ...(u.jalons ?? []).map((j) => `${j.date} : ${brut(j.texte)}`),
+      u.traditions ? `Traditions : ${brut(u.traditions)}` : '',
+      `Statut de la fiche : ${u.statut}, vérifiée le ${u.verifie}.`,
+      sourcesTexte(u.sources),
+    ]
+      .filter(Boolean)
+      .join('\n'),
+  });
   return (
     <HoloPanel kicker={`${typeLabel(u.type).toUpperCase()} · ${(u.rang ?? 'unité').toUpperCase()}`} title={u.designation} from="right" playKey={u.id} className="ob-fiche">
       <div className="ob-fiche-in">

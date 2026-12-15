@@ -9,6 +9,8 @@ import { REGISTRE, imageUrl } from '../content/registry';
 import { VuesAppareil } from '../components/VuesAppareil';
 import { Grandeur } from '../components/Grandeur';
 import { convertir, type UniteAero } from '../lib/grandeurs';
+import { brut, useContexteJarvis } from '../jarvis/contexte';
+import { sourcesTexte } from '../jarvis/faits';
 import type { TAppareil, TValeur } from '../content/schema';
 import { useCarnet } from '../engine/carnet';
 import { consumeParam } from '../lib/router';
@@ -148,6 +150,7 @@ function Fiche({ a, b, cmp, setCmp, others, onOpen }: { a: TAppareil; b?: TAppar
   const fil = REGISTRE.fil.get(a.id) ?? '';
   const t = terme ? REGISTRE.termes.get(terme) : undefined;
   const keys = useMemo(() => [...new Set([...Object.keys(a.specs), ...(b ? Object.keys(b.specs) : [])])], [a, b]);
+  useContexteJarvis(useMemo(() => contexteAppareil(a), [a]));
 
   return (
     <article className="fiche">
@@ -343,6 +346,26 @@ function Cell({ v, annee }: { v?: TValeur; annee?: boolean }) {
       {v && v.valeur !== null && <span className={`statut s-${v.statut}`}>{ABR[v.statut]}</span>}
     </td>
   );
+}
+
+/** Ce que JARVIS reçoit de la fiche : résumé, chiffres avec leur statut, sources. */
+function contexteAppareil(a: TAppareil) {
+  const ids: string[] = [];
+  const lignes = Object.values(a.specs).map((v) => {
+    ids.push(...v.sources);
+    return `- ${v.libelle} : ${fmt(v)}${v.valeur === null ? '' : ` [${v.statut}]`}${v.note ? ` (${v.note})` : ''}`;
+  });
+  ids.push(...a.service.effectif.sources, ...a.service.depuis.sources);
+  return {
+    sujet: `la fiche du ${a.nom} dans le Hangar`,
+    faits: [
+      `${a.nom} (${a.constructeur}, ${a.pays}) : ${brut(a.resume)}`,
+      `En service depuis ${fmt(a.service.depuis, true)} ; effectif : ${fmt(a.service.effectif)}${a.service.effectif.date ? ` au ${a.service.effectif.date}` : ''}.`,
+      'Caractéristiques :',
+      ...lignes,
+      sourcesTexte(ids),
+    ].join('\n'),
+  };
 }
 
 function Ligne({ label, va, vb, cmp, annee }: { label: string; va?: TValeur; vb?: TValeur; cmp: boolean; annee?: boolean }) {

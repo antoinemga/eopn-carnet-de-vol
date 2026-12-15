@@ -1,6 +1,7 @@
 // Lecteur de leçon (mode Découvrir) : une étape à la fois, on avance quand on a compris.
 // Les questions « predis » engagent avant l'explication ; les « check » sont notés comme en entraînement.
 
+import { brut, useContexteJarvis } from '../jarvis/contexte';
 import { useState } from 'react';
 import { REGISTRE, imageUrl } from '../content/registry';
 import type { TEtape, TLecon } from '../content/schema';
@@ -54,6 +55,21 @@ function FriseWidget({ depuis }: { depuis: string }) {
 import { RichText } from './RichText';
 import './lecon.css';
 
+const CHAMPS = new Set(['texte', 'question', 'revelation', 'enonce', 'consigne', 'legende', 'recto', 'verso', 'titre', 'points', 'cellules', 'libelle', 'colonnes', 'nom', 'explication']);
+
+/** Le texte lisible d'une étape, pour JARVIS ; la révélation d'une prédiction n'est envoyée qu'une fois faite. */
+function textesEtape(e: unknown, revele: boolean): string {
+  const out: string[] = [];
+  const walk = (v: unknown, cle: string) => {
+    if (typeof v === 'string') {
+      if (CHAMPS.has(cle) && (revele || cle !== 'revelation')) out.push(brut(v));
+    } else if (Array.isArray(v)) v.forEach((x) => walk(x, cle));
+    else if (v && typeof v === 'object') for (const [c, x] of Object.entries(v)) walk(x, CHAMPS.has(c) ? c : c === 'etapes' || c === 'lignes' || c === 'cartes' || c === 'evenements' ? cle : c);
+  };
+  walk(e, '');
+  return out.join(' ');
+}
+
 export function LeconView({ lecon, onExit }: { lecon: TLecon; onExit: () => void }) {
   const [k, setKRaw] = useState(0);
   const [maxK, setMaxK] = useState(0);
@@ -69,6 +85,15 @@ export function LeconView({ lecon, onExit }: { lecon: TLecon; onExit: () => void
   const bloquante = e && (e.type === 'predis' || e.type === 'check' || e.type === 'exemple');
   const canNext = !bloquante || ready[k];
   const done = () => setReady((r) => ({ ...r, [k]: true }));
+  useContexteJarvis({
+    sujet: `la leçon « ${lecon.titre} », étape ${Math.min(k + 1, etapes.length)} sur ${etapes.length}`,
+    faits: etapes
+      .slice(0, Math.min(k + 1, etapes.length))
+      .map((x, i) => textesEtape(x, i < k || !!ready[k]))
+      .filter(Boolean)
+      .join('\n'),
+    pendantFocus: true,
+  });
 
   return (
     <div className="lecon">
