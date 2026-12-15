@@ -39,21 +39,21 @@
   {
    "type": "image",
    "image": {
-    "fichier": "assets/appareils/h225m-caracal.webp",
-    "alt": "Caracal gris de l'armée de l'Air en vol, vu de trois quarts, nez à droite, perche de ravitaillement visible, détouré.",
-    "legende": "Caracal (n° de série 2802, code SK, titré « EC-725 » par son auteur) à la base aérienne 701 de Salon-de-Provence, mai 2013. Détourage pour l'appli.",
-    "auteur": "Laurent Errera",
-    "licence": "CC BY-SA 2.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Eurocopter_EC-725_Caracal_Arm%C3%A9e_de_lAir_(FAF)_SK_-_MSN_2802_(9690095936).jpg",
-    "largeur": 1205,
-    "hauteur": 518
+    "fichier": "assets/vues/h225m-caracal/plan.png",
+    "alt": "Dessin au trait d'un Caracal vu de profil, nez à gauche : perche de ravitaillement le long du nez, rotor à cinq pales, moteurs sur le toit, vitres de cabine, carénage de train, dérive et rotor anticouple.",
+    "legende": "Profil du Caracal de l'armée de l'Air (titre de l'auteur). Dessin simplifié converti en trait pour l'appli (couleurs retirées) ; ce n'est pas un plan coté, les proportions sont approchées.",
+    "auteur": "Six Plus by Libé",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Eurocopter_EC725_Caracal_-_illustration.svg",
+    "largeur": 3477,
+    "hauteur": 927
    },
    "reperes": [
     {
      "id": "rotor",
      "nom": "Rotor principal à 5 pales",
-     "x": 0.56,
-     "y": 0.3,
+     "x": 0.4,
+     "y": 0.1,
      "court": "Diamètre 16,2 m.",
      "explication": "Rotor de 16,2 m de diamètre à cinq pales. Il s'incline pour faire avancer l'hélicoptère ([[collectif-cyclique|pas cyclique]]).",
      "termes": [
@@ -63,13 +63,21 @@
       "hg-sirpa-caracal-2019",
       "hg-airbus-h225m",
       "hg-faa-hfh-ch2"
-     ]
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.0,
+      "y": 0.0,
+      "l": 0.8,
+      "h": 0.2
+     },
+     "famille": "voilure"
     },
     {
      "id": "anticouple",
      "nom": "Rotor anticouple",
-     "x": 0.09,
-     "y": 0.48,
+     "x": 0.92,
+     "y": 0.28,
      "court": "Compense le couple.",
      "explication": "Le [[rotor-anticouple|rotor de queue]] empêche le fuselage de tourner dans le sens inverse du rotor principal.",
      "termes": [
@@ -77,13 +85,20 @@
      ],
      "sources": [
       "hg-faa-hfh-ch2"
-     ]
+     ],
+     "cadre": {
+      "x": 0.85,
+      "y": 0.2,
+      "l": 0.15,
+      "h": 0.2
+     },
+     "famille": "voilure"
     },
     {
      "id": "moteurs",
      "nom": "Prise d’air des moteurs",
-     "x": 0.61,
-     "y": 0.46,
+     "x": 0.38,
+     "y": 0.32,
      "court": "2 × Makila 2A1, 1 567 kW.",
      "explication": "Deux [[turbomoteur|turbomoteurs]] Safran Makila 2A1 de 1 567 kW chacun au décollage.",
      "termes": [
@@ -91,7 +106,15 @@
      ],
      "sources": [
       "hg-airbus-h225m"
-     ]
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.3,
+      "y": 0.22,
+      "l": 0.22,
+      "h": 0.2
+     },
+     "famille": "motorisation"
     }
    ],
    "sources": [

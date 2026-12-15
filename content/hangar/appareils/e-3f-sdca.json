@@ -285,7 +285,7 @@
   {
    "id": "rotodome",
    "nom": "Rotodome",
-   "x": 0.4,
+   "x": 0.65,
    "y": 0.2,
    "court": "9,10 m, 6 tours/min.",
    "explication": "Le [[rotodome]] abrite l'antenne du radar AN/APY-2, qui porte à plus de 400 km.",
@@ -294,37 +294,61 @@
    ],
    "sources": [
     "hg-sirpa-e3f-2019"
-   ]
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.54,
+    "y": 0.1,
+    "l": 0.22,
+    "h": 0.4
+   },
+   "famille": "capteurs"
   },
   {
    "id": "reacteurs",
    "nom": "Réacteurs CFM 56",
-   "x": 0.6,
-   "y": 0.75,
+   "x": 0.42,
+   "y": 0.84,
    "court": "4 réacteurs.",
    "explication": "Quatre réacteurs CFM 56-2-A3.",
    "termes": [],
    "sources": [
     "hg-sirpa-e3f-2019"
-   ]
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.32,
+    "y": 0.76,
+    "l": 0.24,
+    "h": 0.24
+   },
+   "famille": "motorisation"
   },
   {
    "id": "cockpit",
    "nom": "Poste de pilotage",
-   "x": 0.95,
-   "y": 0.65,
+   "x": 0.04,
+   "y": 0.66,
    "court": "4 navigants.",
    "explication": "2 pilotes, 1 navigateur et 1 mécanicien navigant.",
    "termes": [],
    "sources": [
     "hg-sirpa-e3f-2019"
-   ]
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.0,
+    "y": 0.6,
+    "l": 0.08,
+    "h": 0.12
+   },
+   "famille": "cabine"
   },
   {
    "id": "cabine",
    "nom": "Cabine de mission",
-   "x": 0.72,
-   "y": 0.62,
+   "x": 0.3,
+   "y": 0.7,
    "court": "14 postes.",
    "explication": "14 contrôleurs, opérateurs et techniciens depuis la modernisation de 2015.",
    "termes": [
@@ -332,19 +356,26 @@
    ],
    "sources": [
     "hg-sirpa-e3f-2019"
-   ]
+   ],
+   "cadre": {
+    "x": 0.1,
+    "y": 0.62,
+    "l": 0.4,
+    "h": 0.16
+   },
+   "famille": "cabine"
   }
  ],
  "anecdotes": [],
  "photo": {
-  "fichier": "assets/appareils/e-3f-sdca.webp",
-  "alt": "E-3F gris de l'armée de l'Air au sol, vu de profil, nez à droite, rotodome au-dessus du fuselage, détouré.",
-  "legende": "E-3F n° 201 (code 36-CA) de l'escadron 1/36, Fairford (Royaume-Uni), 20 juillet 2025. Détourage pour l'appli.",
-  "auteur": "Colin Cooke",
+  "fichier": "assets/vues/e-3f-sdca/plan.png",
+  "alt": "Dessin au trait d'un E-3F vu de profil, nez à gauche : rotodome sur son mât au-dessus du fuselage, réacteurs sous l'aile, grande dérive.",
+  "legende": "Profil de l'E-3F de l'armée de l'Air (titre de l'auteur : « E-3 FAWACKS »). Dessin simplifié converti en trait pour l'appli (couleurs retirées) ; ce n'est pas un plan coté, les proportions sont approchées.",
+  "auteur": "Six Plus by Libé",
   "licence": "CC BY-SA 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:201_36-CA_Boeing_E-3F_French_Air_Force_EDCA01.036_SAL58_RAF_Fairford_20.7.25_(55039726644).jpg",
-  "largeur": 1246,
-  "hauteur": 339
+  "url": "https://commons.wikimedia.org/wiki/File:E-3_FAWACKS_-_illustration.svg",
+  "largeur": 3760,
+  "hauteur": 995
  },
  "photos": [],
  "verifie": {
@@ -354,5 +385,209 @@
    "Fiche officielle de 2019 : modernisations après 2019 et calendrier du GlobalEye d'après l'Ifri (secondaire).",
    "Repères placés à la main : à contrôler visuellement."
   ]
- }
+ },
+ "vues": [
+  {
+   "id": "plan",
+   "type": "profil",
+   "titre": "Profil dessiné",
+   "image": {
+    "fichier": "assets/vues/e-3f-sdca/plan.png",
+    "alt": "Dessin au trait d'un E-3F vu de profil, nez à gauche : rotodome sur son mât au-dessus du fuselage, réacteurs sous l'aile, grande dérive.",
+    "legende": "Profil de l'E-3F de l'armée de l'Air (titre de l'auteur : « E-3 FAWACKS »). Dessin simplifié converti en trait pour l'appli (couleurs retirées) ; ce n'est pas un plan coté, les proportions sont approchées.",
+    "auteur": "Six Plus by Libé",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:E-3_FAWACKS_-_illustration.svg",
+    "largeur": 3760,
+    "hauteur": 995
+   },
+   "detoure": true,
+   "reperes": [
+    {
+     "id": "rotodome",
+     "nom": "Rotodome",
+     "x": 0.65,
+     "y": 0.2,
+     "court": "9,10 m, 6 tours/min.",
+     "explication": "Le [[rotodome]] abrite l'antenne du radar AN/APY-2, qui porte à plus de 400 km.",
+     "termes": [
+      "rotodome"
+     ],
+     "sources": [
+      "hg-sirpa-e3f-2019"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.54,
+      "y": 0.1,
+      "l": 0.22,
+      "h": 0.4
+     },
+     "famille": "capteurs"
+    },
+    {
+     "id": "reacteurs",
+     "nom": "Réacteurs CFM 56",
+     "x": 0.42,
+     "y": 0.84,
+     "court": "4 réacteurs.",
+     "explication": "Quatre réacteurs CFM 56-2-A3.",
+     "termes": [],
+     "sources": [
+      "hg-sirpa-e3f-2019"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.32,
+      "y": 0.76,
+      "l": 0.24,
+      "h": 0.24
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "cockpit",
+     "nom": "Poste de pilotage",
+     "x": 0.04,
+     "y": 0.66,
+     "court": "4 navigants.",
+     "explication": "2 pilotes, 1 navigateur et 1 mécanicien navigant.",
+     "termes": [],
+     "sources": [
+      "hg-sirpa-e3f-2019"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.0,
+      "y": 0.6,
+      "l": 0.08,
+      "h": 0.12
+     },
+     "famille": "cabine"
+    },
+    {
+     "id": "cabine",
+     "nom": "Cabine de mission",
+     "x": 0.3,
+     "y": 0.7,
+     "court": "14 postes.",
+     "explication": "14 contrôleurs, opérateurs et techniciens depuis la modernisation de 2015.",
+     "termes": [
+      "sdca"
+     ],
+     "sources": [
+      "hg-sirpa-e3f-2019"
+     ],
+     "cadre": {
+      "x": 0.1,
+      "y": 0.62,
+      "l": 0.4,
+      "h": 0.16
+     },
+     "famille": "cabine"
+    }
+   ]
+  },
+  {
+   "id": "photo",
+   "type": "profil",
+   "titre": "Photo de profil",
+   "image": {
+    "fichier": "assets/vues/e-3f-sdca/photo.webp",
+    "alt": "E-3F gris de l'armée de l'Air au sol, vu de profil, nez à droite, rotodome au-dessus du fuselage, réacteurs sous l'aile, public en arrière-plan.",
+    "legende": "E-3F n° 201 (code 36-CA) de l'escadron 1/36, Fairford (Royaume-Uni), 20 juillet 2025. Recadré.",
+    "auteur": "Colin Cooke",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:201_36-CA_Boeing_E-3F_French_Air_Force_EDCA01.036_SAL58_RAF_Fairford_20.7.25_(55039726644).jpg",
+    "largeur": 2400,
+    "hauteur": 736
+   },
+   "detoure": false,
+   "reperes": [
+    {
+     "id": "rotodome",
+     "nom": "Rotodome",
+     "x": 0.39,
+     "y": 0.24,
+     "court": "9,10 m, 6 tours/min.",
+     "explication": "Le [[rotodome]] abrite l'antenne du radar AN/APY-2, qui porte à plus de 400 km.",
+     "termes": [
+      "rotodome"
+     ],
+     "sources": [
+      "hg-sirpa-e3f-2019"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.29,
+      "y": 0.13,
+      "l": 0.2,
+      "h": 0.43
+     },
+     "famille": "capteurs"
+    },
+    {
+     "id": "reacteurs",
+     "nom": "Réacteurs CFM 56",
+     "x": 0.55,
+     "y": 0.74,
+     "court": "4 réacteurs.",
+     "explication": "Quatre réacteurs CFM 56-2-A3.",
+     "termes": [],
+     "sources": [
+      "hg-sirpa-e3f-2019"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.48,
+      "y": 0.6,
+      "l": 0.23,
+      "h": 0.27
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "cockpit",
+     "nom": "Poste de pilotage",
+     "x": 0.94,
+     "y": 0.65,
+     "court": "4 navigants.",
+     "explication": "2 pilotes, 1 navigateur et 1 mécanicien navigant.",
+     "termes": [],
+     "sources": [
+      "hg-sirpa-e3f-2019"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.88,
+      "y": 0.55,
+      "l": 0.1,
+      "h": 0.18
+     },
+     "famille": "cabine"
+    },
+    {
+     "id": "cabine",
+     "nom": "Cabine de mission",
+     "x": 0.7,
+     "y": 0.65,
+     "court": "14 postes.",
+     "explication": "14 contrôleurs, opérateurs et techniciens depuis la modernisation de 2015.",
+     "termes": [
+      "sdca"
+     ],
+     "sources": [
+      "hg-sirpa-e3f-2019"
+     ],
+     "cadre": {
+      "x": 0.3,
+      "y": 0.53,
+      "l": 0.6,
+      "h": 0.2
+     },
+     "famille": "cabine"
+    }
+   ]
+  }
+ ]
 }

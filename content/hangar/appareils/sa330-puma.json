@@ -263,8 +263,8 @@
   {
    "id": "rotor",
    "nom": "Rotor principal à 4 pales",
-   "x": 0.57,
-   "y": 0.26,
+   "x": 0.4,
+   "y": 0.12,
    "court": "Diamètre 15 m.",
    "explication": "Rotor principal de 15 m de diamètre (source secondaire), à quatre pales.",
    "termes": [
@@ -273,13 +273,21 @@
    "sources": [
     "hg-wiki-sa330-en",
     "hg-faa-hfh-ch2"
-   ]
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.0,
+    "y": 0.02,
+    "l": 0.82,
+    "h": 0.24
+   },
+   "famille": "voilure"
   },
   {
    "id": "anticouple",
    "nom": "Rotor anticouple",
-   "x": 0.05,
-   "y": 0.42,
+   "x": 0.92,
+   "y": 0.3,
    "court": "Au bout de la poutre.",
    "explication": "Le [[rotor-anticouple|rotor de queue]] compense le couple du rotor principal.",
    "termes": [
@@ -287,13 +295,21 @@
    ],
    "sources": [
     "hg-faa-hfh-ch2"
-   ]
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.84,
+    "y": 0.0,
+    "l": 0.16,
+    "h": 0.42
+   },
+   "famille": "voilure"
   },
   {
    "id": "moteurs",
    "nom": "Capot des moteurs",
-   "x": 0.68,
-   "y": 0.42,
+   "x": 0.39,
+   "y": 0.4,
    "court": "2 × Turmo IVC.",
    "explication": "Deux [[turbomoteur|turbomoteurs]] Turbomeca Turmo IVC, au-dessus de la cabine (source secondaire).",
    "termes": [
@@ -301,13 +317,21 @@
    ],
    "sources": [
     "hg-wiki-sa330-en"
-   ]
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.26,
+    "y": 0.3,
+    "l": 0.24,
+    "h": 0.16
+   },
+   "famille": "motorisation"
   },
   {
    "id": "porte",
    "nom": "Porte latérale",
-   "x": 0.61,
-   "y": 0.75,
+   "x": 0.4,
+   "y": 0.6,
    "court": "Ici, un nageur sauveteur saute.",
    "explication": "Entraînement au sauvetage en mer au large de Djibouti, août 2018 : un nageur sauveteur français saute de la porte latérale.",
    "termes": [
@@ -315,19 +339,35 @@
    ],
    "sources": [
     "hg-an-helicopteres-2020"
-   ]
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.36,
+    "y": 0.5,
+    "l": 0.08,
+    "h": 0.38
+   },
+   "famille": "cabine"
   },
   {
    "id": "cockpit",
    "nom": "Poste de pilotage",
-   "x": 0.79,
-   "y": 0.62,
+   "x": 0.21,
+   "y": 0.7,
    "court": "Équipage de 3.",
    "explication": "Deux pilotes et un mécanicien navigant (source secondaire).",
    "termes": [],
    "sources": [
     "hg-wiki-sa330-en"
-   ]
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.16,
+    "y": 0.5,
+    "l": 0.11,
+    "h": 0.36
+   },
+   "famille": "cabine"
   }
  ],
  "anecdotes": [
@@ -339,14 +379,14 @@
   }
  ],
  "photo": {
-  "fichier": "assets/appareils/sa330-puma.webp",
-  "alt": "Puma gris de l'armée de l'Air en vol stationnaire, vu de profil, nez à droite, un nageur sauveteur sautant de la porte latérale, détouré.",
-  "legende": "Puma de l'armée de l'Air (code AM) à l'entraînement au sauvetage en mer au large de Djibouti, 13 août 2018. Détourage pour l'appli.",
-  "auteur": "Senior Airman Haley D. Phillips, US Air Force",
-  "licence": "Domaine public (armée américaine)",
-  "url": "https://commons.wikimedia.org/wiki/File:82nd_ERQS,_French_Armed_Forces_perform_rescue_dive_training_(180813-F-MQ811-0684).jpg",
-  "largeur": 1155,
-  "hauteur": 405
+  "fichier": "assets/vues/sa330-puma/plan.png",
+  "alt": "Plan technique en trait d'un Puma vu de profil, nez à gauche : rotor à quatre pales, moteurs sur le toit, cockpit vitré, porte coulissante, carénage de train, poutre de queue et rotor anticouple.",
+  "legende": "Plan trois vues « SA330 Puma » : vue de profil extraite et convertie en trait. Pas d'échelle indiquée : le rotor dépasse du fuselage, la largeur du dessin n'est pas la longueur de l'appareil.",
+  "auteur": "Jetijones",
+  "licence": "CC BY 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Aérospatiale_SA_330_Puma_Drawing.svg",
+  "largeur": 2640,
+  "hauteur": 736
  },
  "photos": [],
  "verifie": {
@@ -358,5 +398,445 @@
    "Date de retrait complet et unités restantes (Solenzara, Djibouti, Nouvelle-Calédonie, GIH) : à vérifier.",
    "Repères placés à la main : à contrôler visuellement."
   ]
- }
+ },
+ "vues": [
+  {
+   "id": "plan",
+   "type": "profil",
+   "titre": "Plan de profil",
+   "image": {
+    "fichier": "assets/vues/sa330-puma/plan.png",
+    "alt": "Plan technique en trait d'un Puma vu de profil, nez à gauche : rotor à quatre pales, moteurs sur le toit, cockpit vitré, porte coulissante, carénage de train, poutre de queue et rotor anticouple.",
+    "legende": "Plan trois vues « SA330 Puma » : vue de profil extraite et convertie en trait. Pas d'échelle indiquée : le rotor dépasse du fuselage, la largeur du dessin n'est pas la longueur de l'appareil.",
+    "auteur": "Jetijones",
+    "licence": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Aérospatiale_SA_330_Puma_Drawing.svg",
+    "largeur": 2640,
+    "hauteur": 736
+   },
+   "detoure": true,
+   "reperes": [
+    {
+     "id": "rotor",
+     "nom": "Rotor principal à 4 pales",
+     "x": 0.4,
+     "y": 0.12,
+     "court": "Diamètre 15 m.",
+     "explication": "Rotor principal de 15 m de diamètre (source secondaire), à quatre pales.",
+     "termes": [
+      "collectif-cyclique"
+     ],
+     "sources": [
+      "hg-wiki-sa330-en",
+      "hg-faa-hfh-ch2"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.0,
+      "y": 0.02,
+      "l": 0.82,
+      "h": 0.24
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "anticouple",
+     "nom": "Rotor anticouple",
+     "x": 0.92,
+     "y": 0.3,
+     "court": "Au bout de la poutre.",
+     "explication": "Le [[rotor-anticouple|rotor de queue]] compense le couple du rotor principal.",
+     "termes": [
+      "rotor-anticouple"
+     ],
+     "sources": [
+      "hg-faa-hfh-ch2"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.84,
+      "y": 0.0,
+      "l": 0.16,
+      "h": 0.42
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "moteurs",
+     "nom": "Capot des moteurs",
+     "x": 0.39,
+     "y": 0.4,
+     "court": "2 × Turmo IVC.",
+     "explication": "Deux [[turbomoteur|turbomoteurs]] Turbomeca Turmo IVC, au-dessus de la cabine (source secondaire).",
+     "termes": [
+      "turbomoteur"
+     ],
+     "sources": [
+      "hg-wiki-sa330-en"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.26,
+      "y": 0.3,
+      "l": 0.24,
+      "h": 0.16
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "porte",
+     "nom": "Porte latérale",
+     "x": 0.4,
+     "y": 0.6,
+     "court": "Ici, un nageur sauveteur saute.",
+     "explication": "Entraînement au sauvetage en mer au large de Djibouti, août 2018 : un nageur sauveteur français saute de la porte latérale.",
+     "termes": [
+      "sar"
+     ],
+     "sources": [
+      "hg-an-helicopteres-2020"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.36,
+      "y": 0.5,
+      "l": 0.08,
+      "h": 0.38
+     },
+     "famille": "cabine"
+    },
+    {
+     "id": "cockpit",
+     "nom": "Poste de pilotage",
+     "x": 0.21,
+     "y": 0.7,
+     "court": "Équipage de 3.",
+     "explication": "Deux pilotes et un mécanicien navigant (source secondaire).",
+     "termes": [],
+     "sources": [
+      "hg-wiki-sa330-en"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.16,
+      "y": 0.5,
+      "l": 0.11,
+      "h": 0.36
+     },
+     "famille": "cabine"
+    }
+   ]
+  },
+  {
+   "id": "plan-dessus",
+   "type": "dessus",
+   "titre": "Plan vu de dessus",
+   "image": {
+    "fichier": "assets/vues/sa330-puma/plan-dessus.png",
+    "alt": "Plan technique en trait d'un Puma vu de dessus, nez en haut : quatre pales en croix, moteurs derrière le cockpit, carénages de train, stabilisateur et rotor anticouple.",
+    "legende": "Plan trois vues « SA330 Puma » : vue de dessus extraite et convertie en trait.",
+    "auteur": "Jetijones",
+    "licence": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Aérospatiale_SA_330_Puma_Drawing.svg",
+    "largeur": 1463,
+    "hauteur": 2252
+   },
+   "detoure": true,
+   "reperes": [
+    {
+     "id": "rotor",
+     "nom": "Rotor principal à 4 pales",
+     "x": 0.5,
+     "y": 0.33,
+     "court": "Diamètre 15 m.",
+     "explication": "Rotor principal de 15 m de diamètre (source secondaire), à quatre pales.",
+     "termes": [
+      "collectif-cyclique"
+     ],
+     "sources": [
+      "hg-wiki-sa330-en",
+      "hg-faa-hfh-ch2"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.0,
+      "y": 0.0,
+      "l": 1.0,
+      "h": 0.65
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "cockpit",
+     "nom": "Poste de pilotage",
+     "x": 0.5,
+     "y": 0.13,
+     "court": "Équipage de 3.",
+     "explication": "Deux pilotes et un mécanicien navigant (source secondaire).",
+     "termes": [],
+     "sources": [
+      "hg-wiki-sa330-en"
+     ],
+     "cadre": {
+      "x": 0.4,
+      "y": 0.06,
+      "l": 0.2,
+      "h": 0.12
+     },
+     "famille": "cabine"
+    },
+    {
+     "id": "moteurs",
+     "nom": "Capot des moteurs",
+     "x": 0.5,
+     "y": 0.24,
+     "court": "2 × Turmo IVC.",
+     "explication": "Deux [[turbomoteur|turbomoteurs]] Turbomeca Turmo IVC, au-dessus de la cabine (source secondaire).",
+     "termes": [
+      "turbomoteur"
+     ],
+     "sources": [
+      "hg-wiki-sa330-en"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.42,
+      "y": 0.19,
+      "l": 0.16,
+      "h": 0.1
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "anticouple",
+     "nom": "Rotor anticouple",
+     "x": 0.54,
+     "y": 0.9,
+     "court": "Au bout de la poutre.",
+     "explication": "Le [[rotor-anticouple|rotor de queue]] compense le couple du rotor principal.",
+     "termes": [
+      "rotor-anticouple"
+     ],
+     "sources": [
+      "hg-faa-hfh-ch2"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.5,
+      "y": 0.81,
+      "l": 0.08,
+      "h": 0.18
+     },
+     "famille": "voilure"
+    }
+   ]
+  },
+  {
+   "id": "plan-face",
+   "type": "avant",
+   "titre": "Plan de face",
+   "image": {
+    "fichier": "assets/vues/sa330-puma/plan-face.png",
+    "alt": "Plan technique en trait d'un Puma vu de face : rotor, deux entrées d'air rondes au-dessus du cockpit, vitres, carénages et roues.",
+    "legende": "Plan trois vues « SA330 Puma » : vue de face extraite et convertie en trait.",
+    "auteur": "Jetijones",
+    "licence": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Aérospatiale_SA_330_Puma_Drawing.svg",
+    "largeur": 1954,
+    "hauteur": 674
+   },
+   "detoure": true,
+   "reperes": [
+    {
+     "id": "rotor",
+     "nom": "Rotor principal à 4 pales",
+     "x": 0.15,
+     "y": 0.14,
+     "court": "Diamètre 15 m.",
+     "explication": "Rotor principal de 15 m de diamètre (source secondaire), à quatre pales.",
+     "termes": [
+      "collectif-cyclique"
+     ],
+     "sources": [
+      "hg-wiki-sa330-en",
+      "hg-faa-hfh-ch2"
+     ],
+     "cadre": {
+      "x": 0.0,
+      "y": 0.1,
+      "l": 1.0,
+      "h": 0.08
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "moteurs",
+     "nom": "Capot des moteurs",
+     "x": 0.48,
+     "y": 0.33,
+     "court": "2 × Turmo IVC.",
+     "explication": "Deux [[turbomoteur|turbomoteurs]] Turbomeca Turmo IVC, au-dessus de la cabine (source secondaire).",
+     "termes": [
+      "turbomoteur"
+     ],
+     "sources": [
+      "hg-wiki-sa330-en"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.45,
+      "y": 0.28,
+      "l": 0.11,
+      "h": 0.12
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "cockpit",
+     "nom": "Poste de pilotage",
+     "x": 0.5,
+     "y": 0.6,
+     "court": "Équipage de 3.",
+     "explication": "Deux pilotes et un mécanicien navigant (source secondaire).",
+     "termes": [],
+     "sources": [
+      "hg-wiki-sa330-en"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.43,
+      "y": 0.45,
+      "l": 0.15,
+      "h": 0.25
+     },
+     "famille": "cabine"
+    }
+   ]
+  },
+  {
+   "id": "photo",
+   "type": "vol",
+   "titre": "Sauvetage en mer",
+   "image": {
+    "fichier": "assets/vues/sa330-puma/photo.webp",
+    "alt": "Puma gris de l'armée de l'Air en vol stationnaire au-dessus de la mer, vu de profil, nez à droite, un nageur sauveteur sautant par la porte latérale ouverte.",
+    "legende": "Puma de l'armée de l'Air (code AM) à l'entraînement au sauvetage en mer au large de Djibouti, 13 août 2018. Recadré.",
+    "auteur": "Senior Airman Haley D. Phillips, US Air Force",
+    "licence": "Domaine public (armée américaine)",
+    "url": "https://commons.wikimedia.org/wiki/File:82nd_ERQS,_French_Armed_Forces_perform_rescue_dive_training_(180813-F-MQ811-0684).jpg",
+    "largeur": 2400,
+    "hauteur": 1011
+   },
+   "detoure": false,
+   "reperes": [
+    {
+     "id": "rotor",
+     "nom": "Rotor principal à 4 pales",
+     "x": 0.58,
+     "y": 0.33,
+     "court": "Diamètre 15 m.",
+     "explication": "Rotor principal de 15 m de diamètre (source secondaire), à quatre pales.",
+     "termes": [
+      "collectif-cyclique"
+     ],
+     "sources": [
+      "hg-wiki-sa330-en",
+      "hg-faa-hfh-ch2"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.24,
+      "y": 0.06,
+      "l": 0.74,
+      "h": 0.36
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "anticouple",
+     "nom": "Rotor anticouple",
+     "x": 0.084,
+     "y": 0.42,
+     "court": "Au bout de la poutre.",
+     "explication": "Le [[rotor-anticouple|rotor de queue]] compense le couple du rotor principal.",
+     "termes": [
+      "rotor-anticouple"
+     ],
+     "sources": [
+      "hg-faa-hfh-ch2"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.0,
+      "y": 0.24,
+      "l": 0.17,
+      "h": 0.34
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "moteurs",
+     "nom": "Capot des moteurs",
+     "x": 0.65,
+     "y": 0.45,
+     "court": "2 × Turmo IVC.",
+     "explication": "Deux [[turbomoteur|turbomoteurs]] Turbomeca Turmo IVC, au-dessus de la cabine (source secondaire).",
+     "termes": [
+      "turbomoteur"
+     ],
+     "sources": [
+      "hg-wiki-sa330-en"
+     ],
+     "cadre": {
+      "x": 0.45,
+      "y": 0.38,
+      "l": 0.3,
+      "h": 0.13
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "porte",
+     "nom": "Porte latérale",
+     "x": 0.59,
+     "y": 0.63,
+     "court": "Ici, un nageur sauveteur saute.",
+     "explication": "Entraînement au sauvetage en mer au large de Djibouti, août 2018 : un nageur sauveteur français saute de la porte latérale.",
+     "termes": [
+      "sar"
+     ],
+     "sources": [
+      "hg-an-helicopteres-2020"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.55,
+      "y": 0.55,
+      "l": 0.08,
+      "h": 0.2
+     },
+     "famille": "cabine"
+    },
+    {
+     "id": "cockpit",
+     "nom": "Poste de pilotage",
+     "x": 0.76,
+     "y": 0.55,
+     "court": "Équipage de 3.",
+     "explication": "Deux pilotes et un mécanicien navigant (source secondaire).",
+     "termes": [],
+     "sources": [
+      "hg-wiki-sa330-en"
+     ],
+     "cadre": {
+      "x": 0.7,
+      "y": 0.45,
+      "l": 0.1,
+      "h": 0.2
+     },
+     "famille": "cabine"
+    }
+   ]
+  }
+ ]
 }

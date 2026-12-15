@@ -225,14 +225,14 @@
    "media": [
     {
      "image": {
-      "fichier": "assets/appareils/alphajet.webp",
-      "alt": "Alphajet de la Patrouille de France en livrée bleu, blanc, rouge étoilée, au sol, vu de profil, nez à gauche, détouré.",
-      "legende": "Alphajet E F-TENA de la Patrouille de France en décoration spéciale, 24 juin 2017. Détourage pour l'appli.",
-      "auteur": "Anna Zvereva",
-      "licence": "CC BY-SA 2.0",
-      "url": "https://commons.wikimedia.org/wiki/File:French_Air_Force,_F-TENA,_Dassault-Dornier_Alpha_Jet_E_(34870333953).jpg",
-      "largeur": 1164,
-      "hauteur": 422
+      "fichier": "assets/vues/alphajet/plan.png",
+      "alt": "Plan technique en trait d'un Alphajet vu de profil, nez à gauche : double verrière en gradins, entrée d'air sur le flanc, aile haute en flèche, tuyère, empennage ; roues dessinées sous l'avion.",
+      "legende": "Plan trois vues « Dassault-Dornier Alpha Jet 3-view line drawing » : vue de profil extraite. Échelle contrôlée : 11,85 m de long et 4,18 m de haut mesurés pour 4,19 m.",
+      "auteur": "Kaboldy",
+      "licence": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Dassault-Dornier_Alpha_Jet_3-view_line_drawing.svg",
+      "largeur": 2709,
+      "hauteur": 956
      },
      "appareil": "alphajet"
     }
@@ -252,7 +252,7 @@
    "enonce": "Touche l'entrée d'air d'un des réacteurs Larzac.",
    "cible": {
     "x": 0.34,
-    "y": 0.66,
+    "y": 0.68,
     "rayon": 0.06
    },
    "repere": "entree-air",

@@ -199,7 +199,7 @@
   {
    "id": "rotor",
    "nom": "Rotor principal",
-   "x": 0.37,
+   "x": 0.4,
    "y": 0.12,
    "court": "4 pales, 16,2 m.",
    "explication": "Rotor principal à quatre pales de 16,2 m de diamètre (source secondaire).",
@@ -209,13 +209,21 @@
    "sources": [
     "hg-wiki-as332-en",
     "hg-faa-hfh-ch2"
-   ]
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.0,
+    "y": 0.0,
+    "l": 0.82,
+    "h": 0.26
+   },
+   "famille": "voilure"
   },
   {
    "id": "moteurs",
    "nom": "Prise d’air des moteurs",
-   "x": 0.34,
-   "y": 0.4,
+   "x": 0.4,
+   "y": 0.37,
    "court": "2 × Makila 1A.",
    "explication": "Entrée d'air des deux [[turbomoteur|turbomoteurs]] Turbomeca Makila 1A, au-dessus de la cabine.",
    "termes": [
@@ -223,49 +231,79 @@
    ],
    "sources": [
     "hg-wiki-as332-en"
-   ]
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.24,
+    "y": 0.28,
+    "l": 0.32,
+    "h": 0.16
+   },
+   "famille": "motorisation"
   },
   {
    "id": "cockpit",
    "nom": "Poste de pilotage",
-   "x": 0.11,
-   "y": 0.6,
+   "x": 0.17,
+   "y": 0.62,
    "court": "Deux pilotes.",
    "explication": "Deux pilotes à l'avant (source secondaire).",
    "termes": [],
    "sources": [
     "hg-wiki-as332-en"
-   ]
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.12,
+    "y": 0.42,
+    "l": 0.13,
+    "h": 0.42
+   },
+   "famille": "cabine"
   },
   {
    "id": "cabine",
    "nom": "Cabine",
-   "x": 0.38,
-   "y": 0.58,
+   "x": 0.4,
+   "y": 0.67,
    "court": "10 passagers en version VIP.",
    "explication": "Cabine aménagée pour 10 passagers dans la version de transport des hautes autorités.",
    "termes": [],
    "sources": [
     "hg-an-helicopteres-2020"
-   ]
+   ],
+   "cadre": {
+    "x": 0.28,
+    "y": 0.5,
+    "l": 0.17,
+    "h": 0.36
+   },
+   "famille": "cabine"
   },
   {
    "id": "train",
    "nom": "Train à roues",
-   "x": 0.43,
+   "x": 0.22,
    "y": 0.93,
    "court": "Sur roues.",
    "explication": "Train d'atterrissage à roues, logé en partie dans des carénages latéraux.",
    "termes": [],
    "sources": [
     "hg-wiki-as332-en"
-   ]
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.18,
+    "y": 0.84,
+    "l": 0.34,
+    "h": 0.16
+   }
   },
   {
    "id": "derive",
    "nom": "Dérive et rotor anticouple",
-   "x": 0.92,
-   "y": 0.36,
+   "x": 0.88,
+   "y": 0.45,
    "court": "Compense le couple.",
    "explication": "La dérive porte le [[rotor-anticouple|rotor anticouple]], qui empêche le fuselage de tourner.",
    "termes": [
@@ -273,19 +311,26 @@
    ],
    "sources": [
     "hg-faa-hfh-ch2"
-   ]
+   ],
+   "cadre": {
+    "x": 0.78,
+    "y": 0.0,
+    "l": 0.22,
+    "h": 0.78
+   },
+   "famille": "voilure"
   }
  ],
  "anecdotes": [],
  "photo": {
-  "fichier": "assets/appareils/as332-super-puma.webp",
-  "alt": "Super Puma gris de l'armée de l'Air au roulage, vu de profil, nez à gauche, détouré.",
-  "legende": "Super Puma F-RAFY (code FY) de l'armée de l'Air, octobre 2013. Détourage pour l'appli.",
-  "auteur": "Mark Harkin",
-  "licence": "CC BY 2.0",
-  "url": "https://commons.wikimedia.org/wiki/File:F-RAFY_(2233-FY)_Eurocopter_AS332_Super_Puma_French_Air_Force_(10297148166).jpg",
-  "largeur": 896,
-  "hauteur": 297
+  "fichier": "assets/vues/as332-super-puma/plan.png",
+  "alt": "Plan technique en trait d'un Super Puma vu de profil, nez à gauche : rotor principal à quatre pales, moteurs sur le toit, cockpit vitré, porte coulissante, roues, poutre de queue et rotor anticouple.",
+  "legende": "Plan trois vues « AS 332 Super Puma » : vue de profil extraite et convertie en trait. Pas d'échelle indiquée : le rotor dépasse du fuselage, la largeur du dessin n'est pas la longueur de l'appareil.",
+  "auteur": "Jetijones",
+  "licence": "CC BY 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Eurocopter_AS332_Super_Puma_Line_Drawing.svg",
+  "largeur": 2506,
+  "hauteur": 683
  },
  "photos": [],
  "verifie": {
@@ -294,7 +339,514 @@
   "pointsOuverts": [
    "Caractéristiques génériques de l'AS332 (Wikipédia, d'après Jane's 1993-94), pas celles des versions L1 et M1 françaises.",
    "Escadron de rattachement : ET 60 (synthèse officielle 2025) ou EH 3/67 Parisis (Helis.com) ; à trancher.",
-   "Repères placés à la main : à contrôler visuellement."
+   "Plan Jetijones de l'AS332 (version civile ou militaire non précisée par l'auteur) ; silhouette générale identique au Super Puma de l'armée de l'Air, détails d'équipement non garantis."
   ]
- }
+ },
+ "vues": [
+  {
+   "id": "plan",
+   "type": "profil",
+   "titre": "Plan de profil",
+   "image": {
+    "fichier": "assets/vues/as332-super-puma/plan.png",
+    "alt": "Plan technique en trait d'un Super Puma vu de profil, nez à gauche : rotor principal à quatre pales, moteurs sur le toit, cockpit vitré, porte coulissante, roues, poutre de queue et rotor anticouple.",
+    "legende": "Plan trois vues « AS 332 Super Puma » : vue de profil extraite et convertie en trait. Pas d'échelle indiquée : le rotor dépasse du fuselage, la largeur du dessin n'est pas la longueur de l'appareil.",
+    "auteur": "Jetijones",
+    "licence": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Eurocopter_AS332_Super_Puma_Line_Drawing.svg",
+    "largeur": 2506,
+    "hauteur": 683
+   },
+   "detoure": true,
+   "reperes": [
+    {
+     "id": "rotor",
+     "nom": "Rotor principal",
+     "x": 0.4,
+     "y": 0.12,
+     "court": "4 pales, 16,2 m.",
+     "explication": "Rotor principal à quatre pales de 16,2 m de diamètre (source secondaire).",
+     "termes": [
+      "collectif-cyclique"
+     ],
+     "sources": [
+      "hg-wiki-as332-en",
+      "hg-faa-hfh-ch2"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.0,
+      "y": 0.0,
+      "l": 0.82,
+      "h": 0.26
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "moteurs",
+     "nom": "Prise d’air des moteurs",
+     "x": 0.4,
+     "y": 0.37,
+     "court": "2 × Makila 1A.",
+     "explication": "Entrée d'air des deux [[turbomoteur|turbomoteurs]] Turbomeca Makila 1A, au-dessus de la cabine.",
+     "termes": [
+      "turbomoteur"
+     ],
+     "sources": [
+      "hg-wiki-as332-en"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.24,
+      "y": 0.28,
+      "l": 0.32,
+      "h": 0.16
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "cockpit",
+     "nom": "Poste de pilotage",
+     "x": 0.17,
+     "y": 0.62,
+     "court": "Deux pilotes.",
+     "explication": "Deux pilotes à l'avant (source secondaire).",
+     "termes": [],
+     "sources": [
+      "hg-wiki-as332-en"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.12,
+      "y": 0.42,
+      "l": 0.13,
+      "h": 0.42
+     },
+     "famille": "cabine"
+    },
+    {
+     "id": "cabine",
+     "nom": "Cabine",
+     "x": 0.4,
+     "y": 0.67,
+     "court": "10 passagers en version VIP.",
+     "explication": "Cabine aménagée pour 10 passagers dans la version de transport des hautes autorités.",
+     "termes": [],
+     "sources": [
+      "hg-an-helicopteres-2020"
+     ],
+     "cadre": {
+      "x": 0.28,
+      "y": 0.5,
+      "l": 0.17,
+      "h": 0.36
+     },
+     "famille": "cabine"
+    },
+    {
+     "id": "train",
+     "nom": "Train à roues",
+     "x": 0.22,
+     "y": 0.93,
+     "court": "Sur roues.",
+     "explication": "Train d'atterrissage à roues, logé en partie dans des carénages latéraux.",
+     "termes": [],
+     "sources": [
+      "hg-wiki-as332-en"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.18,
+      "y": 0.84,
+      "l": 0.34,
+      "h": 0.16
+     }
+    },
+    {
+     "id": "derive",
+     "nom": "Dérive et rotor anticouple",
+     "x": 0.88,
+     "y": 0.45,
+     "court": "Compense le couple.",
+     "explication": "La dérive porte le [[rotor-anticouple|rotor anticouple]], qui empêche le fuselage de tourner.",
+     "termes": [
+      "rotor-anticouple"
+     ],
+     "sources": [
+      "hg-faa-hfh-ch2"
+     ],
+     "cadre": {
+      "x": 0.78,
+      "y": 0.0,
+      "l": 0.22,
+      "h": 0.78
+     },
+     "famille": "voilure"
+    }
+   ]
+  },
+  {
+   "id": "plan-dessus",
+   "type": "dessus",
+   "titre": "Plan vu de dessus",
+   "image": {
+    "fichier": "assets/vues/as332-super-puma/plan-dessus.png",
+    "alt": "Plan technique en trait d'un Super Puma vu de dessus, nez en haut : quatre pales en croix, entrées d'air des moteurs derrière le cockpit, carénages de train de chaque côté, stabilisateur et rotor anticouple au bout de la poutre.",
+    "legende": "Plan trois vues « AS 332 Super Puma » : vue de dessus extraite et convertie en trait.",
+    "auteur": "Jetijones",
+    "licence": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Eurocopter_AS332_Super_Puma_Line_Drawing.svg",
+    "largeur": 1438,
+    "hauteur": 2201
+   },
+   "detoure": true,
+   "reperes": [
+    {
+     "id": "rotor",
+     "nom": "Rotor principal",
+     "x": 0.5,
+     "y": 0.33,
+     "court": "4 pales, 16,2 m.",
+     "explication": "Rotor principal à quatre pales de 16,2 m de diamètre (source secondaire).",
+     "termes": [
+      "collectif-cyclique"
+     ],
+     "sources": [
+      "hg-wiki-as332-en",
+      "hg-faa-hfh-ch2"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.0,
+      "y": 0.0,
+      "l": 1.0,
+      "h": 0.66
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "cockpit",
+     "nom": "Poste de pilotage",
+     "x": 0.5,
+     "y": 0.14,
+     "court": "Deux pilotes.",
+     "explication": "Deux pilotes à l'avant (source secondaire).",
+     "termes": [],
+     "sources": [
+      "hg-wiki-as332-en"
+     ],
+     "cadre": {
+      "x": 0.39,
+      "y": 0.06,
+      "l": 0.22,
+      "h": 0.12
+     },
+     "famille": "cabine"
+    },
+    {
+     "id": "moteurs",
+     "nom": "Prise d’air des moteurs",
+     "x": 0.5,
+     "y": 0.21,
+     "court": "2 × Makila 1A.",
+     "explication": "Entrée d'air des deux [[turbomoteur|turbomoteurs]] Turbomeca Makila 1A, au-dessus de la cabine.",
+     "termes": [
+      "turbomoteur"
+     ],
+     "sources": [
+      "hg-wiki-as332-en"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.43,
+      "y": 0.17,
+      "l": 0.14,
+      "h": 0.08
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "train",
+     "nom": "Train à roues",
+     "x": 0.35,
+     "y": 0.42,
+     "court": "Sur roues.",
+     "explication": "Train d'atterrissage à roues, logé en partie dans des carénages latéraux.",
+     "termes": [],
+     "sources": [
+      "hg-wiki-as332-en"
+     ],
+     "cadre": {
+      "x": 0.32,
+      "y": 0.36,
+      "l": 0.34,
+      "h": 0.14
+     }
+    },
+    {
+     "id": "derive",
+     "nom": "Dérive et rotor anticouple",
+     "x": 0.5,
+     "y": 0.9,
+     "court": "Compense le couple.",
+     "explication": "La dérive porte le [[rotor-anticouple|rotor anticouple]], qui empêche le fuselage de tourner.",
+     "termes": [
+      "rotor-anticouple"
+     ],
+     "sources": [
+      "hg-faa-hfh-ch2"
+     ],
+     "cadre": {
+      "x": 0.26,
+      "y": 0.82,
+      "l": 0.32,
+      "h": 0.16
+     },
+     "famille": "voilure"
+    }
+   ]
+  },
+  {
+   "id": "plan-face",
+   "type": "avant",
+   "titre": "Plan de face",
+   "image": {
+    "fichier": "assets/vues/as332-super-puma/plan-face.png",
+    "alt": "Plan technique en trait d'un Super Puma vu de face : rotor, deux entrées d'air rondes au-dessus du cockpit, grandes vitres, carénages de train et roues.",
+    "legende": "Plan trois vues « AS 332 Super Puma » : vue de face extraite et convertie en trait.",
+    "auteur": "Jetijones",
+    "licence": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Eurocopter_AS332_Super_Puma_Line_Drawing.svg",
+    "largeur": 1910,
+    "hauteur": 659
+   },
+   "detoure": true,
+   "reperes": [
+    {
+     "id": "rotor",
+     "nom": "Rotor principal",
+     "x": 0.15,
+     "y": 0.14,
+     "court": "4 pales, 16,2 m.",
+     "explication": "Rotor principal à quatre pales de 16,2 m de diamètre (source secondaire).",
+     "termes": [
+      "collectif-cyclique"
+     ],
+     "sources": [
+      "hg-wiki-as332-en",
+      "hg-faa-hfh-ch2"
+     ],
+     "cadre": {
+      "x": 0.0,
+      "y": 0.08,
+      "l": 1.0,
+      "h": 0.1
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "moteurs",
+     "nom": "Prise d’air des moteurs",
+     "x": 0.5,
+     "y": 0.35,
+     "court": "2 × Makila 1A.",
+     "explication": "Entrée d'air des deux [[turbomoteur|turbomoteurs]] Turbomeca Makila 1A, au-dessus de la cabine.",
+     "termes": [
+      "turbomoteur"
+     ],
+     "sources": [
+      "hg-wiki-as332-en"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.45,
+      "y": 0.27,
+      "l": 0.11,
+      "h": 0.15
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "cockpit",
+     "nom": "Poste de pilotage",
+     "x": 0.5,
+     "y": 0.55,
+     "court": "Deux pilotes.",
+     "explication": "Deux pilotes à l'avant (source secondaire).",
+     "termes": [],
+     "sources": [
+      "hg-wiki-as332-en"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.43,
+      "y": 0.43,
+      "l": 0.15,
+      "h": 0.2
+     },
+     "famille": "cabine"
+    },
+    {
+     "id": "train",
+     "nom": "Train à roues",
+     "x": 0.39,
+     "y": 0.92,
+     "court": "Sur roues.",
+     "explication": "Train d'atterrissage à roues, logé en partie dans des carénages latéraux.",
+     "termes": [],
+     "sources": [
+      "hg-wiki-as332-en"
+     ],
+     "cadre": {
+      "x": 0.37,
+      "y": 0.84,
+      "l": 0.25,
+      "h": 0.16
+     }
+    }
+   ]
+  },
+  {
+   "id": "photo",
+   "type": "profil",
+   "titre": "Photo de profil",
+   "image": {
+    "fichier": "assets/vues/as332-super-puma/photo.webp",
+    "alt": "Super Puma gris de l'armée de l'Air au roulage sur une piste, vu de profil, nez à gauche, rotor tournant, inscription « Armée de l'Air » sur la poutre.",
+    "legende": "Super Puma F-RAFY (code FY) de l'armée de l'Air, octobre 2013. Recadré.",
+    "auteur": "Mark Harkin",
+    "licence": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:F-RAFY_(2233-FY)_Eurocopter_AS332_Super_Puma_French_Air_Force_(10297148166).jpg",
+    "largeur": 1920,
+    "hauteur": 743
+   },
+   "detoure": false,
+   "reperes": [
+    {
+     "id": "rotor",
+     "nom": "Rotor principal",
+     "x": 0.33,
+     "y": 0.21,
+     "court": "4 pales, 16,2 m.",
+     "explication": "Rotor principal à quatre pales de 16,2 m de diamètre (source secondaire).",
+     "termes": [
+      "collectif-cyclique"
+     ],
+     "sources": [
+      "hg-wiki-as332-en",
+      "hg-faa-hfh-ch2"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.0,
+      "y": 0.06,
+      "l": 0.82,
+      "h": 0.28
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "moteurs",
+     "nom": "Prise d’air des moteurs",
+     "x": 0.31,
+     "y": 0.41,
+     "court": "2 × Makila 1A.",
+     "explication": "Entrée d'air des deux [[turbomoteur|turbomoteurs]] Turbomeca Makila 1A, au-dessus de la cabine.",
+     "termes": [
+      "turbomoteur"
+     ],
+     "sources": [
+      "hg-wiki-as332-en"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.15,
+      "y": 0.31,
+      "l": 0.36,
+      "h": 0.2
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "cockpit",
+     "nom": "Poste de pilotage",
+     "x": 0.1,
+     "y": 0.6,
+     "court": "Deux pilotes.",
+     "explication": "Deux pilotes à l'avant (source secondaire).",
+     "termes": [],
+     "sources": [
+      "hg-wiki-as332-en"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.04,
+      "y": 0.45,
+      "l": 0.13,
+      "h": 0.3
+     },
+     "famille": "cabine"
+    },
+    {
+     "id": "cabine",
+     "nom": "Cabine",
+     "x": 0.3,
+     "y": 0.62,
+     "court": "10 passagers en version VIP.",
+     "explication": "Cabine aménagée pour 10 passagers dans la version de transport des hautes autorités.",
+     "termes": [],
+     "sources": [
+      "hg-an-helicopteres-2020"
+     ],
+     "cadre": {
+      "x": 0.19,
+      "y": 0.48,
+      "l": 0.3,
+      "h": 0.22
+     },
+     "famille": "cabine"
+    },
+    {
+     "id": "train",
+     "nom": "Train à roues",
+     "x": 0.4,
+     "y": 0.88,
+     "court": "Sur roues.",
+     "explication": "Train d'atterrissage à roues, logé en partie dans des carénages latéraux.",
+     "termes": [],
+     "sources": [
+      "hg-wiki-as332-en"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.12,
+      "y": 0.78,
+      "l": 0.4,
+      "h": 0.2
+     }
+    },
+    {
+     "id": "derive",
+     "nom": "Dérive et rotor anticouple",
+     "x": 0.87,
+     "y": 0.48,
+     "court": "Compense le couple.",
+     "explication": "La dérive porte le [[rotor-anticouple|rotor anticouple]], qui empêche le fuselage de tourner.",
+     "termes": [
+      "rotor-anticouple"
+     ],
+     "sources": [
+      "hg-faa-hfh-ch2"
+     ],
+     "cadre": {
+      "x": 0.78,
+      "y": 0.24,
+      "l": 0.16,
+      "h": 0.42
+     },
+     "famille": "voilure"
+    }
+   ]
+  }
+ ]
 }
