@@ -261,8 +261,8 @@
   {
    "id": "boule",
    "nom": "Boule optronique",
-   "x": 0.57,
-   "y": 0.58,
+   "x": 0.59,
+   "y": 0.55,
    "court": "Caméras jour et infrarouge, laser.",
    "explication": "La [[boule-optronique|boule optronique]] tourne pour garder la cible dans l'image ; son désignateur laser guide les bombes.",
    "termes": [
@@ -271,13 +271,21 @@
    "sources": [
     "hg-sirpa-reaper-2019",
     "hg-minarm-reaper-lpm"
-   ]
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.54,
+    "y": 0.46,
+    "l": 0.1,
+    "h": 0.18
+   },
+   "famille": "capteurs"
   },
   {
    "id": "armement",
    "nom": "Armement sous l’aile",
-   "x": 0.29,
-   "y": 0.7,
+   "x": 0.28,
+   "y": 0.67,
    "court": "Ici, un drone américain armé.",
    "explication": "Sur cette photo de l'US Air Force, des missiles sont accrochés sous l'aile. Les Reaper français emportent des bombes guidées laser GBU-12.",
    "termes": [
@@ -285,13 +293,21 @@
    ],
    "sources": [
     "hg-minarm-reaper-lpm"
-   ]
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.23,
+    "y": 0.58,
+    "l": 0.18,
+    "h": 0.18
+   },
+   "famille": "emports"
   },
   {
    "id": "aile",
    "nom": "Aile",
-   "x": 0.85,
-   "y": 0.22,
+   "x": 0.75,
+   "y": 0.32,
    "court": "20 m d’envergure.",
    "explication": "Une aile longue et fine de 20 m d'envergure, pour un drone de 11 m de long.",
    "termes": [
@@ -299,43 +315,65 @@
    ],
    "sources": [
     "hg-sirpa-reaper-2019"
-   ]
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.6,
+    "y": 0.15,
+    "l": 0.4,
+    "h": 0.25
+   },
+   "famille": "voilure"
   },
   {
    "id": "queue",
    "nom": "Empennage en V",
-   "x": 0.47,
-   "y": 0.12,
+   "x": 0.45,
+   "y": 0.23,
    "court": "En V vers le haut.",
    "explication": "Empennage en V, à l'arrière du drone.",
    "termes": [],
    "sources": [
     "hg-sirpa-reaper-2019"
-   ]
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.38,
+    "y": 0.03,
+    "l": 0.17,
+    "h": 0.4
+   },
+   "famille": "voilure"
   },
   {
    "id": "train",
    "nom": "Train d’atterrissage",
-   "x": 0.56,
-   "y": 0.9,
+   "x": 0.55,
+   "y": 0.77,
    "court": "Le drone décolle d’une piste.",
    "explication": "Le Reaper décolle et atterrit sur une piste, comme un avion.",
    "termes": [],
    "sources": [
     "hg-sirpa-reaper-2019"
-   ]
+   ],
+   "cadre": {
+    "x": 0.31,
+    "y": 0.66,
+    "l": 0.29,
+    "h": 0.32
+   }
   }
  ],
  "anecdotes": [],
  "photo": {
-  "fichier": "assets/appareils/mq-9-reaper.webp",
-  "alt": "Drone MQ-9 Reaper de l'US Air Force en vol, train sorti, vu de trois quarts avant, détouré.",
-  "legende": "MQ-9 Reaper de l'US Air Force en approche, Afghanistan, décembre 2007 : même modèle que les Reaper français, mais aucune photo libre d'un Reaper français n'a été trouvée. Détourage pour l'appli.",
+  "fichier": "assets/vues/mq-9-reaper/profil.webp",
+  "alt": "Drone MQ-9 Reaper de l'US Air Force en approche, vu de trois quarts avant, train sorti : boule optronique sous le nez, bombe et missiles sous l'aile, empennage en V, hélice propulsive à l'arrière.",
+  "legende": "MQ-9 Reaper de l'US Air Force en approche, Afghanistan, décembre 2007 : même modèle que les Reaper français, mais aucune photo libre d'un Reaper français n'a été trouvée. Recadré.",
   "auteur": "Staff Sgt. Brian Ferguson, US Air Force",
   "licence": "Domaine public (armée américaine)",
   "url": "https://commons.wikimedia.org/wiki/File:MQ-9_Reaper_in_flight_(2007).jpg",
-  "largeur": 1280,
-  "hauteur": 488
+  "largeur": 1920,
+  "hauteur": 823
  },
  "photos": [],
  "verifie": {
@@ -344,7 +382,132 @@
   "pointsOuverts": [
    "Photo d'un Reaper américain : aucune photo libre d'un Reaper français trouvée.",
    "Caractéristiques du Block 1 (fiche 2019) ; celles du Block 5 français restent à sourcer officiellement.",
-   "Repères placés à la main : à contrôler visuellement."
+   "Aucun plan libre du MQ-9 sur Commons (seulement du RQ-1 Predator, appareil différent) ; photo d'un Reaper américain, vue de trois quarts et non de profil strict."
   ]
- }
+ },
+ "vues": [
+  {
+   "id": "profil",
+   "type": "profil",
+   "titre": "En approche (trois quarts avant)",
+   "image": {
+    "fichier": "assets/vues/mq-9-reaper/profil.webp",
+    "alt": "Drone MQ-9 Reaper de l'US Air Force en approche, vu de trois quarts avant, train sorti : boule optronique sous le nez, bombe et missiles sous l'aile, empennage en V, hélice propulsive à l'arrière.",
+    "legende": "MQ-9 Reaper de l'US Air Force en approche, Afghanistan, décembre 2007 : même modèle que les Reaper français, mais aucune photo libre d'un Reaper français n'a été trouvée. Recadré.",
+    "auteur": "Staff Sgt. Brian Ferguson, US Air Force",
+    "licence": "Domaine public (armée américaine)",
+    "url": "https://commons.wikimedia.org/wiki/File:MQ-9_Reaper_in_flight_(2007).jpg",
+    "largeur": 1920,
+    "hauteur": 823
+   },
+   "detoure": false,
+   "reperes": [
+    {
+     "id": "boule",
+     "nom": "Boule optronique",
+     "x": 0.59,
+     "y": 0.55,
+     "court": "Caméras jour et infrarouge, laser.",
+     "explication": "La [[boule-optronique|boule optronique]] tourne pour garder la cible dans l'image ; son désignateur laser guide les bombes.",
+     "termes": [
+      "boule-optronique"
+     ],
+     "sources": [
+      "hg-sirpa-reaper-2019",
+      "hg-minarm-reaper-lpm"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.54,
+      "y": 0.46,
+      "l": 0.1,
+      "h": 0.18
+     },
+     "famille": "capteurs"
+    },
+    {
+     "id": "armement",
+     "nom": "Armement sous l’aile",
+     "x": 0.28,
+     "y": 0.67,
+     "court": "Ici, un drone américain armé.",
+     "explication": "Sur cette photo de l'US Air Force, des missiles sont accrochés sous l'aile. Les Reaper français emportent des bombes guidées laser GBU-12.",
+     "termes": [
+      "bombe-guidee"
+     ],
+     "sources": [
+      "hg-minarm-reaper-lpm"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.23,
+      "y": 0.58,
+      "l": 0.18,
+      "h": 0.18
+     },
+     "famille": "emports"
+    },
+    {
+     "id": "aile",
+     "nom": "Aile",
+     "x": 0.75,
+     "y": 0.32,
+     "court": "20 m d’envergure.",
+     "explication": "Une aile longue et fine de 20 m d'envergure, pour un drone de 11 m de long.",
+     "termes": [
+      "drone-male"
+     ],
+     "sources": [
+      "hg-sirpa-reaper-2019"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.6,
+      "y": 0.15,
+      "l": 0.4,
+      "h": 0.25
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "queue",
+     "nom": "Empennage en V",
+     "x": 0.45,
+     "y": 0.23,
+     "court": "En V vers le haut.",
+     "explication": "Empennage en V, à l'arrière du drone.",
+     "termes": [],
+     "sources": [
+      "hg-sirpa-reaper-2019"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.38,
+      "y": 0.03,
+      "l": 0.17,
+      "h": 0.4
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "train",
+     "nom": "Train d’atterrissage",
+     "x": 0.55,
+     "y": 0.77,
+     "court": "Le drone décolle d’une piste.",
+     "explication": "Le Reaper décolle et atterrit sur une piste, comme un avion.",
+     "termes": [],
+     "sources": [
+      "hg-sirpa-reaper-2019"
+     ],
+     "cadre": {
+      "x": 0.31,
+      "y": 0.66,
+      "l": 0.29,
+      "h": 0.32
+     }
+    }
+   ]
+  }
+ ]
 }

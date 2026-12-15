@@ -209,44 +209,68 @@
   {
    "id": "helice",
    "nom": "Hélice tripale",
-   "x": 0.96,
-   "y": 0.45,
+   "x": 0.92,
+   "y": 0.37,
    "court": "Lycoming, 315 ch.",
    "explication": "Hélice à trois pales, entraînée par un moteur à pistons Lycoming AEIO-580 de 315 ch.",
    "termes": [],
    "sources": [
     "hg-extra-330sc"
-   ]
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.89,
+    "y": 0.02,
+    "l": 0.09,
+    "h": 0.62
+   },
+   "famille": "motorisation"
   },
   {
    "id": "cockpit",
    "nom": "Cockpit monoplace",
    "x": 0.48,
-   "y": 0.42,
+   "y": 0.43,
    "court": "1 pilote.",
    "explication": "Un seul pilote, sous une verrière.",
    "termes": [],
    "sources": [
     "hg-extra-330sc"
-   ]
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.4,
+    "y": 0.34,
+    "l": 0.17,
+    "h": 0.17
+   },
+   "famille": "cabine"
   },
   {
    "id": "aile",
    "nom": "Aile en carbone",
-   "x": 0.75,
-   "y": 0.58,
+   "x": 0.8,
+   "y": 0.57,
    "court": "7,50 m d’envergure.",
    "explication": "Aile basse en carbone de 7,50 m d'envergure.",
    "termes": [],
    "sources": [
     "hg-extra-330sc"
-   ]
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.53,
+    "y": 0.47,
+    "l": 0.38,
+    "h": 0.14
+   },
+   "famille": "voilure"
   },
   {
    "id": "train",
    "nom": "Train principal fixe",
-   "x": 0.78,
-   "y": 0.86,
+   "x": 0.76,
+   "y": 0.83,
    "court": "Ne rentre pas.",
    "explication": "Deux roues principales fixes, carénées.",
    "termes": [
@@ -254,13 +278,19 @@
    ],
    "sources": [
     "hg-extra-330sc"
-   ]
+   ],
+   "cadre": {
+    "x": 0.64,
+    "y": 0.64,
+    "l": 0.24,
+    "h": 0.3
+   }
   },
   {
    "id": "roulette",
    "nom": "Roulette de queue",
-   "x": 0.06,
-   "y": 0.94,
+   "x": 0.08,
+   "y": 0.9,
    "court": "Train classique.",
    "explication": "Petite roue sous la queue : c'est un [[train-classique|train classique]].",
    "termes": [
@@ -268,31 +298,45 @@
    ],
    "sources": [
     "hg-extra-330sc"
-   ]
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.05,
+    "y": 0.8,
+    "l": 0.09,
+    "h": 0.16
+   }
   },
   {
    "id": "derive",
    "nom": "Dérive",
-   "x": 0.08,
-   "y": 0.45,
+   "x": 0.1,
+   "y": 0.48,
    "court": "Grande gouverne de direction.",
    "explication": "Dérive et gouverne de direction, commandée au palonnier.",
    "termes": [],
    "sources": [
     "hg-extra-330sc"
-   ]
+   ],
+   "cadre": {
+    "x": 0.02,
+    "y": 0.22,
+    "l": 0.18,
+    "h": 0.5
+   },
+   "famille": "voilure"
   }
  ],
  "anecdotes": [],
  "photo": {
-  "fichier": "assets/appareils/extra-330.webp",
-  "alt": "Extra 330SC bleu, blanc et rouge de l'équipe de voltige au sol, vu de profil, nez à droite, détouré.",
-  "legende": "Extra 330SC F-TGCJ (n° 05) de l'équipe de voltige, La Ferté-Alais, 17 mai 2013. Détourage pour l'appli.",
+  "fichier": "assets/vues/extra-330/profil.webp",
+  "alt": "Extra 330SC bleu, blanc et rouge de l'équipe de voltige au sol, vu de profil, nez à droite : hélice, verrière, aile basse, train classique à roulette de queue.",
+  "legende": "Extra 330SC F-TGCJ (n° 05) de l'équipe de voltige, La Ferté-Alais, 17 mai 2013. Recadré.",
   "auteur": "Aldo Bidini",
   "licence": "GFDL 1.2",
   "url": "https://commons.wikimedia.org/wiki/File:Extra_330SC,_France_-_Air_Force_JP7619835.jpg",
-  "largeur": 1223,
-  "hauteur": 464
+  "largeur": 2400,
+  "hauteur": 972
  },
  "photos": [],
  "verifie": {
@@ -300,7 +344,147 @@
   "par": "fil Hangar",
   "pointsOuverts": [
    "Caractéristiques du constructeur pour la version 330SC ; les versions exactes en service ne sont pas publiées (« Extra 300/330 »).",
-   "Repères placés à la main : à contrôler visuellement."
+   "Aucun plan en trait sous licence libre trouvé sur Wikimedia Commons (15/12/2026) : photo plein cadre seulement."
   ]
- }
+ },
+ "vues": [
+  {
+   "id": "profil",
+   "type": "profil",
+   "titre": "Profil",
+   "image": {
+    "fichier": "assets/vues/extra-330/profil.webp",
+    "alt": "Extra 330SC bleu, blanc et rouge de l'équipe de voltige au sol, vu de profil, nez à droite : hélice, verrière, aile basse, train classique à roulette de queue.",
+    "legende": "Extra 330SC F-TGCJ (n° 05) de l'équipe de voltige, La Ferté-Alais, 17 mai 2013. Recadré.",
+    "auteur": "Aldo Bidini",
+    "licence": "GFDL 1.2",
+    "url": "https://commons.wikimedia.org/wiki/File:Extra_330SC,_France_-_Air_Force_JP7619835.jpg",
+    "largeur": 2400,
+    "hauteur": 972
+   },
+   "detoure": false,
+   "reperes": [
+    {
+     "id": "helice",
+     "nom": "Hélice tripale",
+     "x": 0.92,
+     "y": 0.37,
+     "court": "Lycoming, 315 ch.",
+     "explication": "Hélice à trois pales, entraînée par un moteur à pistons Lycoming AEIO-580 de 315 ch.",
+     "termes": [],
+     "sources": [
+      "hg-extra-330sc"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.89,
+      "y": 0.02,
+      "l": 0.09,
+      "h": 0.62
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "cockpit",
+     "nom": "Cockpit monoplace",
+     "x": 0.48,
+     "y": 0.43,
+     "court": "1 pilote.",
+     "explication": "Un seul pilote, sous une verrière.",
+     "termes": [],
+     "sources": [
+      "hg-extra-330sc"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.4,
+      "y": 0.34,
+      "l": 0.17,
+      "h": 0.17
+     },
+     "famille": "cabine"
+    },
+    {
+     "id": "aile",
+     "nom": "Aile en carbone",
+     "x": 0.8,
+     "y": 0.57,
+     "court": "7,50 m d’envergure.",
+     "explication": "Aile basse en carbone de 7,50 m d'envergure.",
+     "termes": [],
+     "sources": [
+      "hg-extra-330sc"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.53,
+      "y": 0.47,
+      "l": 0.38,
+      "h": 0.14
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "train",
+     "nom": "Train principal fixe",
+     "x": 0.76,
+     "y": 0.83,
+     "court": "Ne rentre pas.",
+     "explication": "Deux roues principales fixes, carénées.",
+     "termes": [
+      "train-classique"
+     ],
+     "sources": [
+      "hg-extra-330sc"
+     ],
+     "cadre": {
+      "x": 0.64,
+      "y": 0.64,
+      "l": 0.24,
+      "h": 0.3
+     }
+    },
+    {
+     "id": "roulette",
+     "nom": "Roulette de queue",
+     "x": 0.08,
+     "y": 0.9,
+     "court": "Train classique.",
+     "explication": "Petite roue sous la queue : c'est un [[train-classique|train classique]].",
+     "termes": [
+      "train-classique"
+     ],
+     "sources": [
+      "hg-extra-330sc"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.05,
+      "y": 0.8,
+      "l": 0.09,
+      "h": 0.16
+     }
+    },
+    {
+     "id": "derive",
+     "nom": "Dérive",
+     "x": 0.1,
+     "y": 0.48,
+     "court": "Grande gouverne de direction.",
+     "explication": "Dérive et gouverne de direction, commandée au palonnier.",
+     "termes": [],
+     "sources": [
+      "hg-extra-330sc"
+     ],
+     "cadre": {
+      "x": 0.02,
+      "y": 0.22,
+      "l": 0.18,
+      "h": 0.5
+     },
+     "famille": "voilure"
+    }
+   ]
+  }
+ ]
 }

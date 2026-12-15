@@ -212,8 +212,8 @@
   {
    "id": "helice",
    "nom": "Hélice et moteur",
-   "x": 0.64,
-   "y": 0.66,
+   "x": 0.6,
+   "y": 0.6,
    "court": "PT6A-135, 559 kW.",
    "explication": "Un des deux [[turbopropulseur|turbopropulseurs]] PT6A-135 de 559 kW, dans sa nacelle sur l'aile.",
    "termes": [
@@ -221,38 +221,61 @@
    ],
    "sources": [
     "hg-wiki-xingu-en"
-   ]
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.55,
+    "y": 0.36,
+    "l": 0.09,
+    "h": 0.4
+   },
+   "famille": "motorisation"
   },
   {
    "id": "cockpit",
    "nom": "Poste de pilotage",
-   "x": 0.72,
-   "y": 0.46,
+   "x": 0.62,
+   "y": 0.38,
    "court": "2 pilotes côte à côte.",
    "explication": "Deux places de pilote côte à côte, comme sur les avions de transport.",
    "termes": [],
    "sources": [
     "hg-wiki-xingu-en",
     "hg-aae-chiffres-2025"
-   ]
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.6,
+    "y": 0.3,
+    "l": 0.12,
+    "h": 0.14
+   },
+   "famille": "cabine"
   },
   {
    "id": "cabine",
    "nom": "Cabine",
-   "x": 0.5,
-   "y": 0.48,
+   "x": 0.46,
+   "y": 0.42,
    "court": "Jusqu'à 9 passagers.",
    "explication": "Cabine pressurisée pour 9 passagers au maximum.",
    "termes": [],
    "sources": [
     "hg-wiki-xingu-en"
-   ]
+   ],
+   "cadre": {
+    "x": 0.39,
+    "y": 0.32,
+    "l": 0.18,
+    "h": 0.16
+   },
+   "famille": "cabine"
   },
   {
    "id": "empennage",
    "nom": "Empennage en T",
-   "x": 0.1,
-   "y": 0.06,
+   "x": 0.17,
+   "y": 0.15,
    "court": "Gouverne de profondeur en haut.",
    "explication": "Le plan horizontal est perché en haut de la dérive : c'est un [[empennage-en-t|empennage en T]].",
    "termes": [
@@ -260,31 +283,45 @@
    ],
    "sources": [
     "hg-wiki-xingu-en"
-   ]
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.04,
+    "y": 0.0,
+    "l": 0.3,
+    "h": 0.36
+   },
+   "famille": "voilure"
   },
   {
    "id": "train",
    "nom": "Train principal",
-   "x": 0.42,
-   "y": 0.9,
+   "x": 0.41,
+   "y": 0.76,
    "court": "Rentrant.",
    "explication": "Train rentrant, ici sorti au sol.",
    "termes": [],
    "sources": [
     "hg-wiki-xingu-en"
-   ]
+   ],
+   "cadre": {
+    "x": 0.38,
+    "y": 0.66,
+    "l": 0.35,
+    "h": 0.22
+   }
   }
  ],
  "anecdotes": [],
  "photo": {
-  "fichier": "assets/appareils/emb-121-xingu.webp",
-  "alt": "Xingu gris clair de l'armée de l'Air au sol, vu de trois quarts avant, nez à droite, empennage en T, détouré.",
-  "legende": "Xingu n° 078 (code YE), Kleine-Brogel (Belgique), 8 septembre 2018. Détourage pour l'appli.",
+  "fichier": "assets/vues/emb-121-xingu/profil.webp",
+  "alt": "Xingu gris clair de l'armée de l'Air au parking, vu de trois quarts avant, nez à droite : hélices, cockpit, hublots, empennage en T.",
+  "legende": "Xingu n° 078 (code YE), Kleine-Brogel (Belgique), 8 septembre 2018. Recadré.",
   "auteur": "Alf van Beem",
   "licence": "Domaine public (versé par l’auteur)",
   "url": "https://commons.wikimedia.org/wiki/File:Embraer_EMB121_Xingu_YE078_pic1.jpg",
-  "largeur": 990,
-  "hauteur": 432
+  "largeur": 2400,
+  "hauteur": 1100
  },
  "photos": [],
  "verifie": {
@@ -292,7 +329,129 @@
   "par": "fil Hangar",
   "pointsOuverts": [
    "Caractéristiques de Wikipédia (secondaire) ; pas de fiche officielle trouvée.",
-   "Repères placés à la main : à contrôler visuellement."
+   "Aucun plan en trait sous licence libre trouvé sur Wikimedia Commons (15/12/2026) : photo plein cadre seulement."
   ]
- }
+ },
+ "vues": [
+  {
+   "id": "profil",
+   "type": "profil",
+   "titre": "Profil",
+   "image": {
+    "fichier": "assets/vues/emb-121-xingu/profil.webp",
+    "alt": "Xingu gris clair de l'armée de l'Air au parking, vu de trois quarts avant, nez à droite : hélices, cockpit, hublots, empennage en T.",
+    "legende": "Xingu n° 078 (code YE), Kleine-Brogel (Belgique), 8 septembre 2018. Recadré.",
+    "auteur": "Alf van Beem",
+    "licence": "Domaine public (versé par l’auteur)",
+    "url": "https://commons.wikimedia.org/wiki/File:Embraer_EMB121_Xingu_YE078_pic1.jpg",
+    "largeur": 2400,
+    "hauteur": 1100
+   },
+   "detoure": false,
+   "reperes": [
+    {
+     "id": "helice",
+     "nom": "Hélice et moteur",
+     "x": 0.6,
+     "y": 0.6,
+     "court": "PT6A-135, 559 kW.",
+     "explication": "Un des deux [[turbopropulseur|turbopropulseurs]] PT6A-135 de 559 kW, dans sa nacelle sur l'aile.",
+     "termes": [
+      "turbopropulseur"
+     ],
+     "sources": [
+      "hg-wiki-xingu-en"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.55,
+      "y": 0.36,
+      "l": 0.09,
+      "h": 0.4
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "cockpit",
+     "nom": "Poste de pilotage",
+     "x": 0.62,
+     "y": 0.38,
+     "court": "2 pilotes côte à côte.",
+     "explication": "Deux places de pilote côte à côte, comme sur les avions de transport.",
+     "termes": [],
+     "sources": [
+      "hg-wiki-xingu-en",
+      "hg-aae-chiffres-2025"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.6,
+      "y": 0.3,
+      "l": 0.12,
+      "h": 0.14
+     },
+     "famille": "cabine"
+    },
+    {
+     "id": "cabine",
+     "nom": "Cabine",
+     "x": 0.46,
+     "y": 0.42,
+     "court": "Jusqu'à 9 passagers.",
+     "explication": "Cabine pressurisée pour 9 passagers au maximum.",
+     "termes": [],
+     "sources": [
+      "hg-wiki-xingu-en"
+     ],
+     "cadre": {
+      "x": 0.39,
+      "y": 0.32,
+      "l": 0.18,
+      "h": 0.16
+     },
+     "famille": "cabine"
+    },
+    {
+     "id": "empennage",
+     "nom": "Empennage en T",
+     "x": 0.17,
+     "y": 0.15,
+     "court": "Gouverne de profondeur en haut.",
+     "explication": "Le plan horizontal est perché en haut de la dérive : c'est un [[empennage-en-t|empennage en T]].",
+     "termes": [
+      "empennage-en-t"
+     ],
+     "sources": [
+      "hg-wiki-xingu-en"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.04,
+      "y": 0.0,
+      "l": 0.3,
+      "h": 0.36
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "train",
+     "nom": "Train principal",
+     "x": 0.41,
+     "y": 0.76,
+     "court": "Rentrant.",
+     "explication": "Train rentrant, ici sorti au sol.",
+     "termes": [],
+     "sources": [
+      "hg-wiki-xingu-en"
+     ],
+     "cadre": {
+      "x": 0.38,
+      "y": 0.66,
+      "l": 0.35,
+      "h": 0.22
+     }
+    }
+   ]
+  }
+ ]
 }

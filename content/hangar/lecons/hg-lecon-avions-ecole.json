@@ -49,21 +49,21 @@
   {
    "type": "image",
    "image": {
-    "fichier": "assets/appareils/pc-21.webp",
-    "alt": "PC-21 bleu et blanc de l'armée de l'Air au sol, vu de profil, nez à droite, deux pilotes dans le cockpit, détouré.",
-    "legende": "PC-21 n° 02 (code 709-FD), Fairford (Royaume-Uni), 14 juillet 2022. Détourage pour l'appli.",
+    "fichier": "assets/vues/pc-21/profil.webp",
+    "alt": "PC-21 bleu et blanc de l'armée de l'Air au roulage, vu de profil, nez à droite, deux pilotes sous la verrière en tandem.",
+    "legende": "PC-21 n° 02 (code 709-FD), Fairford (Royaume-Uni), 14 juillet 2022. Recadré.",
     "auteur": "Colin Cooke",
     "licence": "CC BY-SA 2.0",
     "url": "https://commons.wikimedia.org/wiki/File:02_709-FD_Pilatus_PC-21_French_Air_Force_RAF_Fairford_14.7.22_(52476233286).jpg",
-    "largeur": 1249,
-    "hauteur": 400
+    "largeur": 2400,
+    "hauteur": 832
    },
    "reperes": [
     {
      "id": "cockpit",
      "nom": "Cockpit en tandem",
-     "x": 0.6,
-     "y": 0.3,
+     "x": 0.57,
+     "y": 0.37,
      "court": "Élève et instructeur.",
      "explication": "Deux places [[places-en-tandem|en tandem]] sous une verrière unique, avec écrans, [[viseur-tete-haute|viseur tête haute]] et [[siege-zero-zero|sièges éjectables zéro-zéro]].",
      "termes": [
@@ -73,13 +73,21 @@
      ],
      "sources": [
       "hg-pilatus-pc21-brochure"
-     ]
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.43,
+      "y": 0.26,
+      "l": 0.29,
+      "h": 0.2
+     },
+     "famille": "cabine"
     },
     {
      "id": "helice",
      "nom": "Hélice à 5 pales",
-     "x": 0.97,
-     "y": 0.53,
+     "x": 0.91,
+     "y": 0.58,
      "court": "2,39 m de diamètre.",
      "explication": "Hélice à cinq pales de 2,39 m, entraînée par un [[turbopropulseur]] PT6A-68B de 1 600 shp.",
      "termes": [
@@ -87,19 +95,35 @@
      ],
      "sources": [
       "hg-pilatus-pc21-brochure"
-     ]
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.88,
+      "y": 0.44,
+      "l": 0.07,
+      "h": 0.32
+     },
+     "famille": "motorisation"
     },
     {
      "id": "derive",
      "nom": "Dérive",
-     "x": 0.13,
-     "y": 0.2,
+     "x": 0.14,
+     "y": 0.23,
      "court": "Stabilité de route.",
      "explication": "La dérive empêche l'avion de déraper ; la gouverne de direction, à son bord arrière, se commande au palonnier.",
      "termes": [],
      "sources": [
       "hg-pilatus-pc21-brochure"
-     ]
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.09,
+      "y": 0.05,
+      "l": 0.12,
+      "h": 0.4
+     },
+     "famille": "voilure"
     }
    ],
    "sources": [
