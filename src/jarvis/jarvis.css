@@ -58,3 +58,32 @@
 .jv-branche { margin: 10px 0 0; font-size: 9.5px; letter-spacing: .12em; color: var(--muted); }
 .jv-lien { padding: 0; border: 0; background: none; color: var(--accent); font: inherit; letter-spacing: inherit; cursor: pointer; text-decoration: underline; }
 @media (prefers-reduced-motion: reduce) { .jv-attente { animation: none; } }
+/* JARVIS 2 : voix, citations, états */
+.jv-tete-d { display: inline-flex; gap: 8px; }
+.jv-voix { display: inline-grid; place-items: center; }
+.jv-voix.on { color: var(--accent); border-color: var(--accent); }
+.jv-iris { display: inline-grid; place-items: center; }
+.jv-etat-attente .jv-iris, .jv-etat-ecoute .jv-iris { animation: jv-tour 1.6s linear infinite; }
+@keyframes jv-tour { to { transform: rotate(360deg); } }
+.jv-qz { position: relative; }
+.jv-qz .jv-q { padding-right: 56px; }
+.jv-micro {
+  position: absolute; right: 10px; bottom: 12px; width: 38px; height: 38px; display: grid; place-items: center;
+  border: 1px solid var(--rule2); border-radius: 50%; background: var(--bg); color: var(--lead); cursor: pointer;
+}
+.jv-micro:hover { color: var(--accent); border-color: var(--accent); }
+.jv-micro.on { color: var(--bg); background: var(--accent); border-color: var(--accent); box-shadow: 0 0 0 0 var(--accent-soft); animation: jv-onde 1.2s ease-out infinite; }
+@keyframes jv-onde { to { box-shadow: 0 0 0 12px transparent; } }
+.jv-p { margin: 0 0 8px; }
+.jv-p:last-of-type { margin-bottom: 0; }
+.jv-cite {
+  display: inline-block; margin: 0 2px; padding: 1px 6px; border: 1px solid color-mix(in srgb, var(--accent) 55%, transparent); border-radius: 999px;
+  font-size: 9.5px; letter-spacing: .06em; line-height: 1.5; color: var(--accent); text-decoration: none; vertical-align: 1px; white-space: nowrap;
+}
+.jv-cite:hover { background: var(--accent); color: var(--bg); }
+.jv-srcs { margin: 10px 0 0; padding: 8px 0 0 18px; border-top: 1px solid var(--rule); font-size: 12px; line-height: 1.45; color: var(--muted); }
+.jv-srcs a { color: var(--lead); }
+.jv-srcs .mono { font-size: 8.5px; letter-spacing: .12em; color: var(--muted); }
+
+.jv-pourquoi { border-color: color-mix(in srgb, var(--accent) 55%, var(--rule2)); }
+@media (prefers-reduced-motion: reduce) { .jv-iris, .jv-micro.on { animation: none !important; } }

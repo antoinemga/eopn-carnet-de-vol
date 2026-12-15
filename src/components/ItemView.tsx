@@ -14,6 +14,7 @@ import { MapView, type Pin } from './MapView';
 import { NumberEntry } from './NumberEntry';
 import { ConfidencePicker, SourceTag, Verdict, type Statut } from '../../design/stark/components';
 import { signal } from '../../design/stark/feedback';
+import { ouvrirJarvis } from '../jarvis/contexte';
 import { bonneReponse } from '../engine/banque';
 import { RichText, plain } from './RichText';
 import './item.css';
@@ -161,9 +162,16 @@ export function ItemView({ item, seed, head, onAnswer, onNext, nextLabel }: Prop
           }
           source={item.sources.length > 0 ? <SourceLine ids={item.sources} statut={item.verifie?.statut} date={item.verifie?.date} /> : undefined}
           actions={
-            <button type="button" className="btn small" onClick={onNext} autoFocus>
-              {nextLabel}
-            </button>
+            <>
+              <button type="button" className="btn small" onClick={onNext} autoFocus>
+                {nextLabel}
+              </button>
+              {!out.ok && (
+                <button type="button" className="btn ghost small jv-pourquoi" onClick={() => pourquoiJarvis(item, out.reponse)}>
+                  Pourquoi ? · JARVIS
+                </button>
+              )}
+            </>
           }
         />
       )}
@@ -839,4 +847,25 @@ function Oral({ item, out, finish }: { item: Extract<TItem, { format: 'oral' }> 
       )}
     </div>
   );
+}
+
+/** « Pourquoi ? » : JARVIS reçoit l'énoncé, ta réponse, la bonne réponse, l'explication et les sources de l'item. */
+function pourquoiJarvis(item: TItem, reponse: string) {
+  const attendu = plain(bonneReponse(item));
+  const enonce = 'enonce' in item && typeof item.enonce === 'string' ? plain(item.enonce) : '';
+  const faits = [
+    enonce && `Énoncé : ${enonce}`,
+    `Ma réponse : ${reponse || '—'}`,
+    `Bonne réponse : ${attendu}`,
+    item.explication && `Explication de l’appli : ${plain(item.explication)}`,
+    item.attention && `Piège signalé : ${plain(item.attention)}`,
+    item.sources.length ? `Sources de l’item : ${item.sources.join(', ')}` : '',
+  ]
+    .filter(Boolean)
+    .join('\n');
+  ouvrirJarvis({
+    question: `Pourquoi ma réponse « ${reponse || '—'} » est fausse alors que la bonne est « ${attendu} » ? Explique l’erreur de raisonnement et donne-moi un moyen de ne plus la refaire.`,
+    contexte: { sujet: `la correction d’une question${enonce ? ` : « ${enonce.slice(0, 90)}${enonce.length > 90 ? '…' : ''} »` : ''}`, faits },
+    envoyer: true,
+  });
 }

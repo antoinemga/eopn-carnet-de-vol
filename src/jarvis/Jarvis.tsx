@@ -5,7 +5,8 @@
 import { useEffect, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import type { Route } from '../lib/router';
-import { useJarvisContexte } from './contexte';
+import { ouvrirJarvis, useJarvisContexte, useOuvertureJarvis, type OuvertureJarvis } from './contexte';
+import { decouperCitations, source } from './corpus';
 import { RichText } from '../components/RichText';
 import {
   DOMAINES,
@@ -32,58 +33,195 @@ function Glyphe() {
   );
 }
 
-export function JarvisBouton({ route, focus }: { route: Route; focus: boolean }) {
+export function JarvisBouton({ focus }: { route: Route; focus: boolean }) {
   const ctx = useJarvisContexte();
-  const [open, setOpen] = useState(false);
   if (focus && !ctx?.pendantFocus) return null;
   return (
+    <button type="button" className="theme-toggle jv-b" onClick={() => ouvrirJarvis({ question: '' })} aria-label="Demander à JARVIS" aria-haspopup="dialog">
+      <Glyphe />
+      <span className="mono">JARVIS</span>
+    </button>
+  );
+}
+
+/** Toujours monté dans la coquille : ouvre le panneau à la demande, même pendant un exercice (bouton « Pourquoi ? »). */
+export function JarvisHote({ route }: { route: Route }) {
+  const o = useOuvertureJarvis();
+  if (!o) return null;
+  return <JarvisPanneau key={`${o.question}\u0000${o.contexte?.sujet ?? ''}`} route={route} ouverture={o} onClose={() => ouvrirJarvis(null)} />;
+}
+
+// ---------- Voix : dictée et lecture (API du navigateur, gratuites, rien ne passe par nos serveurs) ----------
+
+type Reco = { lang: string; interimResults: boolean; continuous: boolean; start: () => void; stop: () => void; onresult: ((e: { results: ArrayLike<ArrayLike<{ transcript: string }> & { isFinal: boolean }> }) => void) | null; onend: (() => void) | null; onerror: (() => void) | null };
+const RecoCtor = (): (new () => Reco) | null => {
+  const w = window as unknown as { SpeechRecognition?: new () => Reco; webkitSpeechRecognition?: new () => Reco };
+  return w.SpeechRecognition ?? w.webkitSpeechRecognition ?? null;
+};
+const CLE_VOIX = 'eopn.jarvis.voix';
+const lireVoix = () => {
+  try {
+    return localStorage.getItem(CLE_VOIX) === '1';
+  } catch {
+    return false;
+  }
+};
+/** Texte lu à voix haute : sans ids de sources ni balisage. */
+const aDire = (t: string) => t.replace(/\[[a-z0-9][a-z0-9 ,;-]*\]/g, '').replace(/\*\*|\*/g, '').replace(/\(hors fiches, à vérifier\)/g, '');
+function parler(t: string) {
+  if (!('speechSynthesis' in window)) return;
+  const u = new SpeechSynthesisUtterance(aDire(t));
+  u.lang = 'fr-FR';
+  const v = speechSynthesis.getVoices().find((x) => x.lang.startsWith('fr'));
+  if (v) u.voice = v;
+  u.rate = 1.05;
+  speechSynthesis.cancel();
+  speechSynthesis.speak(u);
+}
+
+function Reponse({ texte }: { texte: string }) {
+  const paras = texte.split(/\n{2,}/).filter((p) => p.trim());
+  return (
     <>
-      <button type="button" className="theme-toggle jv-b" onClick={() => setOpen(true)} aria-label="Demander à JARVIS" aria-haspopup="dialog">
-        <Glyphe />
-        <span className="mono">JARVIS</span>
-      </button>
-      {open && <JarvisPanneau route={route} onClose={() => setOpen(false)} />}
+      {paras.map((p, i) => (
+        <p key={i} className="jv-p">
+          {decouperCitations(p).map((m, j) =>
+            'texte' in m ? (
+              <RichText key={j} text={m.texte} />
+            ) : (
+              m.ids.map((id) => {
+                const s = source(id);
+                return (
+                  <a key={`${j}-${id}`} className="jv-cite mono" href={s?.url ?? undefined} target="_blank" rel="noopener noreferrer" title={s ? `${s.editeur}, « ${s.titre} »${s.publie ? `, ${s.publie}` : ''}` : id}>
+                    {(s?.editeur ?? id).split(/[,(]/)[0].trim().slice(0, 28)}
+                  </a>
+                );
+              })
+            ),
+          )}
+        </p>
+      ))}
     </>
   );
 }
 
-function JarvisPanneau({ route, onClose }: { route: Route; onClose: () => void }) {
-  const ctx = useJarvisContexte();
-  const [q, setQ] = useState('');
+function SourcesCitees({ texte }: { texte: string }) {
+  const ids = [...new Set(decouperCitations(texte).flatMap((m) => ('ids' in m ? m.ids : [])))];
+  if (!ids.length) return null;
+  return (
+    <ol className="jv-srcs">
+      {ids.map((id) => {
+        const s = source(id);
+        if (!s) return null;
+        return (
+          <li key={id}>
+            {s.url ? (
+              <a href={s.url} target="_blank" rel="noopener noreferrer">
+                {s.editeur}, « {s.titre} »
+              </a>
+            ) : (
+              `${s.editeur}, « ${s.titre} »`
+            )}
+            {s.publie ? ` · ${s.publie}` : ''} <span className="mono">{s.type === 'primaire' ? 'PRIMAIRE' : 'SECONDAIRE'}</span>
+          </li>
+        );
+      })}
+    </ol>
+  );
+}
+
+function JarvisPanneau({ route, ouverture, onClose }: { route: Route; ouverture: OuvertureJarvis; onClose: () => void }) {
+  const ecran = useJarvisContexte();
+  const ctx = ouverture.contexte ?? ecran;
+  const [q, setQ] = useState(ouverture.question);
   const [copie, setCopie] = useState<'non' | 'ok' | 'echec'>('non');
   const [reglages, setReglages] = useState<ReglagesJarvis | null>(() => lireReglages());
-  const [etat, setEtat] = useState<'repos' | 'attente' | 'ok' | 'erreur'>('repos');
+  const [etat, setEtat] = useState<'repos' | 'ecoute' | 'attente' | 'ok' | 'erreur'>('repos');
   const [reponse, setReponse] = useState('');
+  const [nFiches, setNFiches] = useState(0);
+  const [voix, setVoix] = useState(lireVoix);
   const appel = useRef<AbortController | null>(null);
-  useEffect(() => () => appel.current?.abort(), []);
-  const demanderIci = async () => {
+  const reco = useRef<Reco | null>(null);
+  useEffect(
+    () => () => {
+      appel.current?.abort();
+      reco.current?.stop();
+      if ('speechSynthesis' in window) speechSynthesis.cancel();
+    },
+    [],
+  );
+  const demanderIci = async (question = q) => {
     if (!reglages || etat === 'attente') return;
     appel.current?.abort();
     const ac = new AbortController();
     appel.current = ac;
     setEtat('attente');
     setReponse('');
+    const qq = question.trim() || QUESTION_DEFAUT;
+    const { systeme, fiches } = construireSysteme(route, ctx, qq);
+    setNFiches(fiches.length);
     try {
-      const t = await demanderIntegre(reglages, construireSysteme(route, ctx), q.trim() || QUESTION_DEFAUT, ac.signal);
-      setReponse(t.replace(/^#{1,6}\s*/gm, ''));
+      const t = (await demanderIntegre(reglages, systeme, qq, ac.signal)).replace(/^#{1,6}\s*/gm, '');
+      setReponse(t);
       setEtat('ok');
+      if (lireVoix()) parler(t);
     } catch (e) {
       if (ac.signal.aborted) return;
       setReponse(e instanceof Error ? e.message : 'Erreur inconnue.');
       setEtat('erreur');
     }
   };
+  // « Pourquoi ? » : la question part toute seule quand JARVIS est branché
+  const parti = useRef(false);
+  useEffect(() => {
+    if (ouverture.envoyer && reglages && !parti.current) {
+      parti.current = true;
+      void demanderIci(ouverture.question);
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
+  const Ctor = typeof window !== 'undefined' ? RecoCtor() : null;
+  const dicter = () => {
+    if (!Ctor) return;
+    if (etat === 'ecoute') {
+      reco.current?.stop();
+      return;
+    }
+    const r = new Ctor();
+    reco.current = r;
+    r.lang = 'fr-FR';
+    r.interimResults = true;
+    r.continuous = false;
+    const base = q ? `${q.trim()} ` : '';
+    let fin = '';
+    r.onresult = (e) => {
+      let t = '';
+      for (let i = 0; i < e.results.length; i++) t += e.results[i][0].transcript;
+      fin = t;
+      setQ(base + t);
+    };
+    r.onend = () => {
+      reco.current = null;
+      setEtat((x) => (x === 'ecoute' ? 'repos' : x));
+      if (fin.trim() && reglages) void demanderIci(base + fin);
+    };
+    r.onerror = () => setEtat((x) => (x === 'ecoute' ? 'repos' : x));
+    setEtat('ecoute');
+    r.start();
+  };
+
   const zone = useRef<HTMLTextAreaElement>(null);
   const lien = useRef<HTMLAnchorElement>(null);
   const d = DOMAINES[route] ?? DOMAINES.accueil;
   const demande = construireDemande(route, ctx, q);
 
   useEffect(() => {
-    zone.current?.focus();
+    if (!ouverture.envoyer) zone.current?.focus();
     const esc = (e: KeyboardEvent) => e.key === 'Escape' && onClose();
     window.addEventListener('keydown', esc);
     return () => window.removeEventListener('keydown', esc);
-  }, [onClose]);
+  }, [onClose, ouverture.envoyer]);
 
   const copier = async () => {
     try {
@@ -93,61 +231,115 @@ function JarvisPanneau({ route, onClose }: { route: Route; onClose: () => void }
       setCopie('echec');
     }
   };
+  const basculerVoix = () => {
+    const v = !voix;
+    setVoix(v);
+    try {
+      localStorage.setItem(CLE_VOIX, v ? '1' : '0');
+    } catch {
+      /* stockage indisponible */
+    }
+    if (v && etat === 'ok') parler(reponse);
+    if (!v && 'speechSynthesis' in window) speechSynthesis.cancel();
+  };
 
   return createPortal(
     <div className="jv-fond" onPointerDown={(e) => e.target === e.currentTarget && onClose()}>
-      <div className="jv" role="dialog" aria-modal="true" aria-labelledby="jv-titre">
+      <div className={`jv jv-etat-${etat}`} role="dialog" aria-modal="true" aria-labelledby="jv-titre">
         <div className="jv-tete">
           <span className="jv-kick mono">
-            <Glyphe /> JARVIS · {d.nom.toUpperCase()}
+            <span className="jv-iris" aria-hidden="true">
+              <Glyphe />
+            </span>{' '}
+            JARVIS · {d.nom.toUpperCase()}
           </span>
-          <button type="button" className="jv-x" onClick={onClose} aria-label="Fermer">
-            ×
-          </button>
+          <span className="jv-tete-d">
+            {'speechSynthesis' in window && (
+              <button type="button" className={`jv-x jv-voix${voix ? ' on' : ''}`} onClick={basculerVoix} aria-pressed={voix} aria-label={voix ? 'Ne plus lire les réponses' : 'Lire les réponses à voix haute'} title="Lecture à voix haute">
+                <svg viewBox="0 0 20 20" width="15" height="15" aria-hidden="true">
+                  <path d="M3 8h3l4-3v10l-4-3H3z" fill="currentColor" />
+                  {voix && <path d="M13 7.5a3.5 3.5 0 0 1 0 5M15 5.5a6.5 6.5 0 0 1 0 9" stroke="currentColor" strokeWidth="1.3" fill="none" />}
+                </svg>
+              </button>
+            )}
+            <button type="button" className="jv-x" onClick={onClose} aria-label="Fermer">
+              ×
+            </button>
+          </span>
         </div>
         <h2 id="jv-titre" className="serif jv-h">
-          Que veux-tu comprendre ?
+          {etat === 'ecoute' ? 'Je t’écoute.' : etat === 'attente' ? 'Je consulte les fiches…' : 'Que veux-tu comprendre ?'}
         </h2>
         {ctx && (
           <details className="jv-ctx">
             <summary>
-              <span className="mono">À L’ÉCRAN</span> {ctx.sujet}
+              <span className="mono">{ouverture.contexte ? 'TA RÉPONSE' : 'À L’ÉCRAN'}</span> {ctx.sujet}
             </summary>
             <pre>{ctx.faits}</pre>
           </details>
         )}
-        <textarea
-          ref={zone}
-          className="jv-q"
-          rows={4}
-          value={q}
-          placeholder="Pose ta question, comme à un instructeur."
-          onChange={(e) => setQ(e.target.value)}
-          onKeyDown={(e) => {
-            if (e.key === 'Enter' && (e.metaKey || e.ctrlKey)) {
-              if (reglages) void demanderIci();
-              else lien.current?.click();
-            }
-          }}
-        />
+        <div className="jv-qz">
+          <textarea
+            ref={zone}
+            className="jv-q"
+            rows={3}
+            value={q}
+            placeholder={Ctor ? 'Pose ta question, ou touche le micro.' : 'Pose ta question, comme à un instructeur.'}
+            onChange={(e) => setQ(e.target.value)}
+            onKeyDown={(e) => {
+              if (e.key === 'Enter' && (e.metaKey || e.ctrlKey)) {
+                if (reglages) void demanderIci();
+                else lien.current?.click();
+              }
+            }}
+          />
+          {Ctor && (
+            <button type="button" className={`jv-micro${etat === 'ecoute' ? ' on' : ''}`} onClick={dicter} aria-label={etat === 'ecoute' ? 'Arrêter la dictée' : 'Dicter la question'} aria-pressed={etat === 'ecoute'}>
+              <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true">
+                <rect x="7" y="2.5" width="6" height="10" rx="3" fill="currentColor" />
+                <path d="M4.5 9.5a5.5 5.5 0 0 0 11 0M10 15v2.5" stroke="currentColor" strokeWidth="1.4" fill="none" strokeLinecap="round" />
+              </svg>
+            </button>
+          )}
+        </div>
         <div className="jv-raccourcis">
           {RACCOURCIS.map((r) => (
-            <button key={r} type="button" className="jv-r" onClick={() => setQ(r)}>
+            <button
+              key={r}
+              type="button"
+              className="jv-r"
+              onClick={() => {
+                setQ(r);
+                if (reglages) void demanderIci(r);
+              }}
+            >
               {r}
             </button>
           ))}
         </div>
         {reglages && (
           <div className="jv-actions">
-            <button type="button" className="btn jv-go" onClick={demanderIci} disabled={etat === 'attente'}>
+            <button type="button" className="btn jv-go" onClick={() => void demanderIci()} disabled={etat === 'attente'}>
               {etat === 'attente' ? 'JARVIS réfléchit…' : 'Demander à JARVIS'}
             </button>
           </div>
         )}
-        {reglages && etat !== 'repos' && (
-          <div className={`jv-rep${etat === 'erreur' ? ' err' : ''}`} aria-live="polite">
-            {etat === 'attente' ? <span className="jv-attente" aria-label="Réponse en cours" /> : <RichText text={reponse} />}
-            {etat === 'ok' && <p className="jv-rep-note mono">GEMINI, SANS RECHERCHE WEB · À VÉRIFIER AVEC CLAUDE POUR UN FAIT DATÉ</p>}
+        {reglages && (etat === 'attente' || etat === 'ok' || etat === 'erreur') && (
+          <div ref={(el) => el?.scrollIntoView({ block: 'nearest', behavior: 'smooth' })} className={`jv-rep${etat === 'erreur' ? ' err' : ''}`} aria-live="polite">
+            {etat === 'attente' ? (
+              <>
+                <span className="jv-attente" aria-hidden="true" />
+                <p className="jv-rep-note mono">{nFiches} FICHES VÉRIFIÉES CONSULTÉES</p>
+              </>
+            ) : etat === 'ok' ? (
+              <>
+                <Reponse texte={reponse} />
+                <SourcesCitees texte={reponse} />
+                <p className="jv-rep-note mono">GEMINI SUR {nFiches} FICHES DE L’APPLI · SANS WEB · « HORS FICHES » = À VÉRIFIER</p>
+              </>
+            ) : (
+              <RichText text={reponse} />
+            )}
           </div>
         )}
         <div className="jv-actions">
@@ -170,8 +362,8 @@ function JarvisPanneau({ route, onClose }: { route: Route; onClose: () => void }
         </div>
         <p className="jv-note">
           {reglages
-            ? 'JARVIS répond ici, sans garder d’historique : fermer le panneau efface tout. Pour un fait daté, utilise Claude, qui cherche sur le web (compte dans ton abonnement Pro).'
-            : 'Chaque question ouvre une discussion Claude neuve : rien de ce que tu as demandé avant ne s’affiche ici. Claude reçoit le rôle d’instructeur EOPN de ce menu, les faits vérifiés de l’écran et l’ordre de citer ses sources. Ça compte dans ton abonnement Claude Pro. Si le texte n’apparaît pas dans Claude, colle-le : il est copié.'}
+            ? 'Aucun historique : fermer le panneau efface tout. JARVIS répond d’après les fiches sourcées de l’appli et cite leurs sources ; pour un fait daté absent des fiches, Claude cherche sur le web.'
+            : 'Chaque question ouvre une discussion Claude neuve : rien de ce que tu as demandé avant ne s’affiche ici. Claude reçoit le rôle d’instructeur EOPN de ce menu, les faits de l’écran et les fiches sourcées les plus proches. Ça compte dans ton abonnement Claude Pro. Si le texte n’apparaît pas dans Claude, colle-le : il est copié.'}
         </p>
         <Branchement reglages={reglages} onChange={(r) => (ecrireReglages(r), setReglages(r), setEtat('repos'))} />
       </div>

@@ -3,6 +3,7 @@
 
 import type { Route } from '../lib/router';
 import type { ContexteJarvis } from './contexte';
+import { blocCorpus, chercher, type Fiche } from './corpus';
 
 export interface Domaine {
   nom: string;
@@ -67,11 +68,12 @@ const REGLES = [
 const MAX_FAITS = 5_000;
 const QUESTION_DEFAUT_ = 'Explique-moi ce que j’ai à l’écran, plus en profondeur.';
 
-/** Le rôle, les règles et les faits de l'écran, sans la question (instruction système du panneau intégré). */
-export function construireSysteme(route: Route, ctx: ContexteJarvis | null): string {
+/** Le rôle, les règles, les faits de l'écran et les fiches du corpus proches de la question (instruction du panneau intégré). */
+export function construireSysteme(route: Route, ctx: ContexteJarvis | null, question = ''): { systeme: string; fiches: Fiche[] } {
   const d = DOMAINES[route] ?? DOMAINES.accueil;
   const faits = ctx?.faits ? (ctx.faits.length > MAX_FAITS ? `${ctx.faits.slice(0, MAX_FAITS)}…` : ctx.faits) : '';
-  return [
+  const fiches = chercher(question || QUESTION_DEFAUT_, ctx?.sujet ?? '', 12);
+  const systeme = [
     `Tu es JARVIS, instructeur spécialisé dans la préparation aux sélections EOPN (élève officier du personnel navigant, filière pilote) de l’armée de l’Air et de l’Espace. Domaine de cette question : ${d.nom}. ${d.consigne}`,
     '',
     'Règles :',
@@ -79,18 +81,23 @@ export function construireSysteme(route: Route, ctx: ContexteJarvis | null): str
     '',
     ctx ? `Ce que l’élève a à l’écran dans son appli d’entraînement : ${ctx.sujet}.` : '',
     faits ? `Faits affichés (vérifiés et sourcés dans l’appli) :\n${faits}` : '',
+    '',
+    blocCorpus(fiches),
   ]
     .filter((l, i, a) => l !== '' || a[i - 1] !== '')
     .join('\n');
+  return { systeme, fiches };
 }
 
 /** Sans recherche web : le modèle gratuit répond sur les faits de l'écran et ses connaissances, et renvoie vers Claude pour le daté. */
 const REGLES_INTEGRE = [
-  'Réponds en français, de façon claire, structurée et concise (moins de 250 mots sauf demande contraire), en tutoyant l’élève.',
-  'Appuie-toi d’abord sur les faits de l’écran. N’invente rien : si tu n’es pas sûr, dis-le.',
-  'Tu n’as pas accès au web : pour un fait daté (effectifs, unités, bases, matériels en service, déroulement des sélections), dis qu’il faut le vérifier avec le bouton « Demander à Claude ».',
+  'Réponds en français, de façon claire, structurée et concise (moins de 220 mots sauf demande contraire), en tutoyant l’élève. Pas de titres Markdown.',
+  'Appuie-toi d’abord sur les faits de l’écran et les fiches vérifiées ci-dessous. Après chaque phrase qui en vient, écris l’id de sa source entre crochets, exactement comme dans la fiche, par exemple [hg-sirpa-rafale-2019]. N’invente jamais d’id.',
+  'Ce qui ne vient pas des fiches (tes connaissances générales) : signale-le une fois par « (hors fiches, à vérifier) ». N’invente rien ; si tu n’es pas sûr, dis-le.',
+  'Si deux fiches se contredisent, dis-le et donne les deux valeurs avec leurs sources.',
+  'Tu n’as pas accès au web : pour un fait daté absent des fiches (effectifs, unités, bases, déroulement des sélections), dis qu’il faut le vérifier avec le bouton « Demander à Claude ».',
   'À chaque valeur en kt, NM, ft, km/h, km ou m, donne la conversion et le calcul de tête (1 NM = 1,852 km ; 1 kt = 1,852 km/h ; 1 ft = 0,3048 m).',
-  'Termine par « À retenir pour l’épreuve » en une ligne.',
+  'Termine par une ligne « À retenir : » d’une phrase.',
 ];
 
 export function construireDemande(route: Route, ctx: ContexteJarvis | null, question: string): string {
@@ -104,6 +111,8 @@ export function construireDemande(route: Route, ctx: ContexteJarvis | null, ques
     '',
     ctx ? `Ce que j’ai à l’écran dans mon appli d’entraînement : ${ctx.sujet}.` : '',
     faits ? `Faits affichés (vérifiés et sourcés dans l’appli) :\n${faits}` : '',
+    '',
+    blocCorpus(chercher(question.trim() || QUESTION_DEFAUT_, ctx?.sujet ?? '', 8)),
     '',
     `Ma question : ${question.trim() || QUESTION_DEFAUT_}`,
   ]

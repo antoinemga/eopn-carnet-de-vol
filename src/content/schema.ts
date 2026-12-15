@@ -192,6 +192,18 @@ export const Appareil = z.object({
     .default([]),
   reperes: z.array(Repere).default([]),
   anecdotes: z.array(z.object({ texte: Texte, sources: Refs })).default([]),
+  /** Ajout du 15/12 : faits d'entretien, une phrase récitable en 10 s chacun. */
+  entretien: z
+    .array(
+      z.object({
+        texte: Texte,
+        type: z.enum(['role', 'unites', 'chiffre', 'actualite', 'histoire']),
+        statut: Statut,
+        sources: Refs,
+        date: Jour.optional(),
+      }),
+    )
+    .default([]),
   photo: Image,
   photos: z.array(Image).default([]),
   vues: z.array(Vue).optional(), // ajout du 12/12 : plusieurs angles, la première est le profil

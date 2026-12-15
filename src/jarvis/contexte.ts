@@ -46,3 +46,30 @@ export function useJarvisContexte(): ContexteJarvis | null {
 
 /** Texte brut d'un contenu à balisage léger (gras, termes) : JARVIS reçoit du texte simple. */
 export const brut = (t: string) => t.replace(/\*\*|\*/g, '').replace(/\[\[([a-z0-9-]+)\|([^\]]+)\]\]/g, '$2').replace(/\[\[([a-z0-9-]+)\]\]/g, '$1');
+
+// ---------- Ouverture du panneau depuis n'importe où (bouton d'en-tête, « Pourquoi ? » d'une correction) ----------
+
+export interface OuvertureJarvis {
+  /** Question préremplie (vide : l'élève l'écrit) */
+  question: string;
+  /** Contexte propre à cette demande, prioritaire sur celui de l'écran (ex. l'item corrigé) */
+  contexte?: ContexteJarvis;
+  /** Envoyer tout de suite si le panneau intégré est branché */
+  envoyer?: boolean;
+}
+
+let ouverture: OuvertureJarvis | null = null;
+const abonnesO = new Set<() => void>();
+export function ouvrirJarvis(o: OuvertureJarvis | null) {
+  ouverture = o;
+  abonnesO.forEach((f) => f());
+}
+export function useOuvertureJarvis(): OuvertureJarvis | null {
+  return useSyncExternalStore(
+    (f) => {
+      abonnesO.add(f);
+      return () => abonnesO.delete(f);
+    },
+    () => ouverture,
+  );
+}
