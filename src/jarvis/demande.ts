@@ -65,6 +65,33 @@ const REGLES = [
 
 /** Plafond prudent : Claude tronque le texte prérempli vers 14 000 caractères. */
 const MAX_FAITS = 5_000;
+const QUESTION_DEFAUT_ = 'Explique-moi ce que j’ai à l’écran, plus en profondeur.';
+
+/** Le rôle, les règles et les faits de l'écran, sans la question (instruction système du panneau intégré). */
+export function construireSysteme(route: Route, ctx: ContexteJarvis | null): string {
+  const d = DOMAINES[route] ?? DOMAINES.accueil;
+  const faits = ctx?.faits ? (ctx.faits.length > MAX_FAITS ? `${ctx.faits.slice(0, MAX_FAITS)}…` : ctx.faits) : '';
+  return [
+    `Tu es JARVIS, instructeur spécialisé dans la préparation aux sélections EOPN (élève officier du personnel navigant, filière pilote) de l’armée de l’Air et de l’Espace. Domaine de cette question : ${d.nom}. ${d.consigne}`,
+    '',
+    'Règles :',
+    ...REGLES_INTEGRE.map((r) => `- ${r}`),
+    '',
+    ctx ? `Ce que l’élève a à l’écran dans son appli d’entraînement : ${ctx.sujet}.` : '',
+    faits ? `Faits affichés (vérifiés et sourcés dans l’appli) :\n${faits}` : '',
+  ]
+    .filter((l, i, a) => l !== '' || a[i - 1] !== '')
+    .join('\n');
+}
+
+/** Sans recherche web : le modèle gratuit répond sur les faits de l'écran et ses connaissances, et renvoie vers Claude pour le daté. */
+const REGLES_INTEGRE = [
+  'Réponds en français, de façon claire, structurée et concise (moins de 250 mots sauf demande contraire), en tutoyant l’élève.',
+  'Appuie-toi d’abord sur les faits de l’écran. N’invente rien : si tu n’es pas sûr, dis-le.',
+  'Tu n’as pas accès au web : pour un fait daté (effectifs, unités, bases, matériels en service, déroulement des sélections), dis qu’il faut le vérifier avec le bouton « Demander à Claude ».',
+  'À chaque valeur en kt, NM, ft, km/h, km ou m, donne la conversion et le calcul de tête (1 NM = 1,852 km ; 1 kt = 1,852 km/h ; 1 ft = 0,3048 m).',
+  'Termine par « À retenir pour l’épreuve » en une ligne.',
+];
 
 export function construireDemande(route: Route, ctx: ContexteJarvis | null, question: string): string {
   const d = DOMAINES[route] ?? DOMAINES.accueil;
@@ -78,10 +105,76 @@ export function construireDemande(route: Route, ctx: ContexteJarvis | null, ques
     ctx ? `Ce que j’ai à l’écran dans mon appli d’entraînement : ${ctx.sujet}.` : '',
     faits ? `Faits affichés (vérifiés et sourcés dans l’appli) :\n${faits}` : '',
     '',
-    `Ma question : ${question.trim() || 'Explique-moi ce que j’ai à l’écran, plus en profondeur.'}`,
+    `Ma question : ${question.trim() || QUESTION_DEFAUT_}`,
   ]
     .filter((l, i, a) => l !== '' || a[i - 1] !== '')
     .join('\n');
 }
 
 export const lienClaude = (demande: string) => `https://claude.ai/new?q=${encodeURIComponent(demande)}`;
+
+export const QUESTION_DEFAUT = 'Explique-moi ce que j’ai à l’écran, plus en profondeur.';
+
+// ---------- Panneau intégré : réglages locaux (adresse du serveur et phrase de passe, jamais la clé) ----------
+
+const CLE_REGLAGES = 'eopn.jarvis';
+export interface ReglagesJarvis {
+  url: string;
+  code: string;
+}
+export function lireReglages(): ReglagesJarvis | null {
+  try {
+    const r = JSON.parse(localStorage.getItem(CLE_REGLAGES) ?? 'null');
+    return r && typeof r.url === 'string' && typeof r.code === 'string' && r.url && r.code ? r : null;
+  } catch {
+    return null;
+  }
+}
+export function ecrireReglages(r: ReglagesJarvis | null) {
+  try {
+    if (r) localStorage.setItem(CLE_REGLAGES, JSON.stringify(r));
+    else localStorage.removeItem(CLE_REGLAGES);
+  } catch {
+    /* stockage indisponible */
+  }
+}
+
+/** Adresse saisie par l'élève, normalisée : https obligatoire, domaine workers.dev attendu. */
+export function normaliserUrl(u: string): string | null {
+  const t = u.trim().replace(/\/+$/, '');
+  const avec = /^https?:\/\//.test(t) ? t : `https://${t}`;
+  try {
+    const x = new URL(avec);
+    if (x.protocol !== 'https:') return null;
+    return x.origin;
+  } catch {
+    return null;
+  }
+}
+
+export const MSG_INJOIGNABLE =
+  "JARVIS est injoignable d'ici. Soit l'adresse est fausse ou le réseau coupé, soit tu es dans l'aperçu Claude : il interdit à l'appli d'appeler un autre site. Le panneau intégré marchera dans la version hébergée de l'appli. En attendant, le bouton « Demander à Claude » marche partout.";
+
+export async function demanderIntegre(r: ReglagesJarvis, systeme: string, question: string, signal?: AbortSignal): Promise<string> {
+  let res: Response;
+  try {
+    res = await fetch(r.url, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'X-Jarvis-Code': r.code },
+      body: JSON.stringify({ systeme, question }),
+      signal,
+    });
+  } catch (e) {
+    if (signal?.aborted) throw e;
+    // Réseau coupé, adresse fausse, ou page qui interdit d'appeler un autre site (aperçu Claude).
+    throw new Error(MSG_INJOIGNABLE);
+  }
+  let d: { texte?: string; erreur?: string } = {};
+  try {
+    d = await res.json();
+  } catch {
+    /* corps vide */
+  }
+  if (!res.ok) throw new Error(d.erreur ?? `Le serveur JARVIS a répondu ${res.status}.`);
+  return d.texte ?? '';
+}

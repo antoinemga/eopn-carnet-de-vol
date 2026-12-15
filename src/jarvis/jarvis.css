@@ -46,3 +46,15 @@
 .jv-b { border-color: color-mix(in srgb, var(--accent) 45%, var(--rule)); }
 @media (max-width: 1700px) { .jv-b span { display: none; } .jv-b { width: 36px; padding: 0; justify-content: center; } }
 @media (max-width: 640px) { .jv-actions > * { flex: 1 1 100%; justify-content: center; text-align: center; } }
+.jv-rep { margin: 14px 0 4px; padding: 12px 14px; border-left: 2px solid var(--accent); background: var(--accent-soft); font-size: 14.5px; line-height: 1.55; color: var(--text); max-height: 46svh; overflow: auto; }
+.jv-rep.err { border-left-color: var(--bad); background: var(--bad-bg); }
+.jv-rep-note { margin: 10px 0 0; font-size: 9.5px; letter-spacing: .12em; color: var(--muted); }
+.jv-attente { display: block; height: 2px; width: 40%; background: var(--accent); animation: jv-scan 1.1s ease-in-out infinite alternate; }
+@keyframes jv-scan { from { transform: translateX(0); } to { transform: translateX(150%); } }
+.jv-brancher { margin-top: 12px; padding-top: 10px; border-top: 1px solid var(--rule); }
+.jv-brancher summary { cursor: pointer; font-size: 10px; letter-spacing: .14em; color: var(--muted); }
+.jv-brancher label { display: grid; gap: 4px; margin: 10px 0; font-size: 12.5px; color: var(--lead); }
+.jv-brancher input { height: 38px; padding: 0 10px; border: 1px solid var(--rule2); border-radius: 4px; background: var(--bg); color: var(--text); font: 15px var(--sans); }
+.jv-branche { margin: 10px 0 0; font-size: 9.5px; letter-spacing: .12em; color: var(--muted); }
+.jv-lien { padding: 0; border: 0; background: none; color: var(--accent); font: inherit; letter-spacing: inherit; cursor: pointer; text-decoration: underline; }
+@media (prefers-reduced-motion: reduce) { .jv-attente { animation: none; } }
