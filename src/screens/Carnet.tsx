@@ -1,3 +1,4 @@
+import { synchroniser, useStatutSync } from '../engine/sync';
 import { useEffect, useRef, useState } from 'react';
 import { getPrefs, onPrefs, setPrefs, signal } from '../../design/stark/feedback';
 import { useCarnet } from '../engine/carnet';
@@ -148,6 +149,7 @@ export function Carnet() {
                 <input ref={fileRef} type="file" accept="application/json,.json" hidden onChange={(e) => doImport(e.target.files?.[0])} />
               </div>
               {msg && <p className={`save-msg ${msg.ok ? 'ok' : 'bad'}`}>{msg.text}</p>}
+              <SyncLigne />
               <p className="save-note">
                 L’import ajoute les séances absentes et ne remplace jamais une séance existante : tu peux réimporter le même fichier sans risque.
               </p>
@@ -246,5 +248,36 @@ function RetoursSetting() {
         })}
       </div>
     </div>
+  );
+}
+
+function SyncLigne() {
+  const st = useStatutSync();
+  const { reload } = useCarnet();
+  if (st.etat === 'off')
+    return (
+      <p className="save-note">
+        <b>Synchronisation PC ↔ iPhone :</b> branche JARVIS sur chaque appareil (bouton JARVIS, « Brancher ») avec la même phrase de passe, et le carnet se partage tout seul.
+      </p>
+    );
+  const il = (t: number) => {
+    const m = Math.round((Date.now() - t) / 60000);
+    return m < 1 ? 'à l’instant' : m < 60 ? `il y a ${m} min` : `il y a ${Math.round(m / 60)} h`;
+  };
+  return (
+    <p className={`save-msg ${st.etat === 'erreur' ? 'bad' : 'ok'}`}>
+      {st.etat === 'en-cours'
+        ? 'Synchronisation…'
+        : st.etat === 'erreur'
+          ? `Synchronisation impossible : ${st.message}`
+          : st.derniere
+            ? `Synchronisé ${il(st.derniere)} · ${st.total} séances sur le serveur${st.recues ? ` · ${st.recues} reçues` : ''}.`
+            : 'Synchronisation prête.'}{' '}
+      {st.etat !== 'en-cours' && (
+        <button type="button" className="jv-lien" onClick={() => void synchroniser().then((n) => { if (n > 0) void reload(); })}>
+          Synchroniser
+        </button>
+      )}
+    </p>
   );
 }

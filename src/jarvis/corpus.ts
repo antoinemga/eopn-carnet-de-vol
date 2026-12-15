@@ -196,7 +196,7 @@ export function blocCorpus(fiches: Fiche[]): string {
   const ids = [...new Set(fiches.flatMap((f) => f.sources))];
   return [
     'FICHES VÉRIFIÉES DE L’APPLI (les plus proches de la question) :',
-    ...fiches.map((f) => `- [${f.sources.join(', ')}] ${f.texte}${f.statut ? ` (statut : ${f.statut})` : ''} — ${f.lieu}`),
+    ...fiches.map((f) => `- [${f.sources.join(', ')}] ${f.texte.length > 600 ? `${f.texte.slice(0, 600)}…` : f.texte}${f.statut ? ` (statut : ${f.statut})` : ''} — ${f.lieu}`),
     '',
     'SOURCES (id = référence) :',
     ...ids.map((id) => {

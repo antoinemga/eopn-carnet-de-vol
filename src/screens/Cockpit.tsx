@@ -21,6 +21,8 @@ import { CREDIT } from '../gen/rafale-b';
 import { HudVue } from './HudVue';
 import { PilotageRun } from './Pilotage';
 import { PILOTAGE_SKILL } from '../gen/pilotage';
+import { BanqueDomaine, LeconsDomaine } from '../components/ContenuDomaine';
+import { BanqueRun, LeconRun } from './Labo';
 import './calcul.css';
 import './cockpit.css';
 
@@ -56,7 +58,11 @@ export function Cockpit() {
   const [pil, setPil] = useState(() => train === PILOTAGE_SKILL);
   if (att) return <AttitudeRun route="cockpit" onExit={() => setAtt(false)} />;
   if (pil) return <PilotageRun route="cockpit" onExit={() => setPil(false)} />;
+  const [banque, setBanque] = useState<string[] | null>(null);
+  const [lecon, setLecon] = useState<string | null>(null);
   if (run) return <FreeRun kind="cadrans" skills={run.skills} budget={run.budget} route="cockpit" onExit={() => setRun(null)} />;
+  if (banque) return <BanqueRun competences={banque} route="cockpit" onExit={() => setBanque(null)} />;
+  if (lecon) return <LeconRun id={lecon} route="cockpit" onExit={() => setLecon(null)} />;
   return (
     <Shell
       route="cockpit"
@@ -66,7 +72,16 @@ export function Cockpit() {
           : 'Prends le manche : les six cadrans réagissent comme en vol. Touche un cadran pour l’expliquer.'
       }
     >
-      {quiz ? <Entrainer onRun={setRun} onAttitude={() => setAtt(true)} onPilotage={() => setPil(true)} /> : <Decouvrir />}
+      {quiz ? (
+        <Entrainer onRun={setRun} onAttitude={() => setAtt(true)} onPilotage={() => setPil(true)} onBanque={setBanque} />
+      ) : (
+        <>
+          <Decouvrir />
+          <div className="page">
+            <LeconsDomaine domaines={['instruments']} titre="Leçons des cadrans" caption="Comment ils marchent, comment ils mentent, comment les lire" onLecon={setLecon} />
+          </div>
+        </>
+      )}
     </Shell>
   );
 }
@@ -290,7 +305,7 @@ function FicheCadran({ sel, name, tip, sim, stdBank }: { sel: string; name: stri
   );
 }
 
-function Entrainer({ onRun, onAttitude, onPilotage }: { onRun: (r: { skills: InstSkill[]; budget: number }) => void; onAttitude: () => void; onPilotage: () => void }) {
+function Entrainer({ onRun, onAttitude, onPilotage, onBanque }: { onRun: (r: { skills: InstSkill[]; budget: number }) => void; onAttitude: () => void; onPilotage: () => void; onBanque: (c: string[]) => void }) {
   const { etats } = useCarnet();
   const [skill, setSkill] = useState<string | null>(null);
   const [n, setN] = useState(10);
@@ -348,6 +363,14 @@ function Entrainer({ onRun, onAttitude, onPilotage }: { onRun: (r: { skills: Ins
             </button>
           </div>
         </section>
+        <BanqueDomaine
+          className="rise d3"
+          domaines={['instruments']}
+          eyebrow="EOPN-010 · EOPN-011 · COMPRENDRE LES CADRANS"
+          titre="Pannes et pièges"
+          texte="Pitot bouché, calage oublié, gyroscope qui dérive : des questions sur le fonctionnement des cadrans, avec l’explication au corrigé."
+          onRun={onBanque}
+        />
         <section className="launch panel rise d3">
           <span className="mono accent launch-eopn">MÉTHODE</span>
           <h2 className="serif launch-h">L’ordre de lecture</h2>

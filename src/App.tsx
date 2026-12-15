@@ -1,3 +1,4 @@
+import { SyncAuto } from './engine/sync';
 import { CarnetProvider, useCarnet } from './engine/carnet';
 import { Fragment } from 'react';
 import { useNav, type Route } from './lib/router';
@@ -56,6 +57,7 @@ function ecran(route: Route) {
 export function App() {
   return (
     <CarnetProvider>
+      <SyncAuto />
       <Router />
     </CarnetProvider>
   );

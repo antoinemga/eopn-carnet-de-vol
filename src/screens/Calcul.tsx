@@ -4,6 +4,8 @@ import { useCarnet } from '../engine/carnet';
 import { MENTAL, PROBLEMS, SKILLS, makeMathItem, type MathItem, type MathSkill } from '../gen/maths';
 import { newSeed } from '../lib/rng';
 import { Shell, SectionHead } from '../shell/Shell';
+import { BanqueDomaine, LeconsDomaine } from '../components/ContenuDomaine';
+import { BanqueRun, LeconRun } from './Labo';
 import { Icon, ICON_PATHS } from '../shell/icons';
 import { FreeRun } from './FreeRun';
 import './calcul.css';
@@ -109,7 +111,12 @@ export function Calcul() {
   const [probSkill, setProbSkill] = useState<string | null>(null);
   const [probN, setProbN] = useState(4);
 
+  const [banque, setBanque] = useState<string[] | null>(null);
+  const [lecon, setLecon] = useState<string | null>(null);
+
   if (run) return <FreeRun kind={run.kind} skills={run.skills} budget={run.budget} route="calcul" onExit={() => setRun(null)} />;
+  if (banque) return <BanqueRun competences={banque} route="calcul" onExit={() => setBanque(null)} />;
+  if (lecon) return <LeconRun id={lecon} route="calcul" onExit={() => setLecon(null)} />;
 
   const quiz = mode === 'entrainer';
   return (
@@ -151,6 +158,14 @@ export function Calcul() {
                   </button>
                 </div>
               </section>
+              <BanqueDomaine
+                className="rise d3"
+                domaines={['maths']}
+                eyebrow="EOPN-001 · EOPN-012 · CALCUL DU PILOTE"
+                titre="Unités et calcul aéro"
+                texte="Conversions NM, kt, ft, pente, taux de descente : les calculs de tête qu’on fait en vol, corrigés avec la méthode."
+                onRun={setBanque}
+              />
             </div>
 
             <SectionHead title="Niveau par compétence" caption="Échelon de 1 à 5, réglé pour viser environ 80 % de réussite" />
@@ -170,6 +185,7 @@ export function Calcul() {
                 <MethodCard key={m.skill} m={m} delay={Math.min(5, i + 1)} />
               ))}
             </div>
+            <LeconsDomaine domaines={['maths']} titre="Leçons de calcul" caption="Pas à pas, avec questions" onLecon={setLecon} />
           </>
         )}
       </div>

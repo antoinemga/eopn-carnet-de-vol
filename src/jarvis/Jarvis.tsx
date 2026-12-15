@@ -21,6 +21,7 @@ import {
   normaliserUrl,
   type ReglagesJarvis,
 } from './demande';
+import { synchroniser } from '../engine/sync';
 import './jarvis.css';
 
 function Glyphe() {
@@ -388,6 +389,7 @@ function Branchement({ reglages, onChange }: { reglages: ReglagesJarvis | null; 
       await demanderIntegre({ url: u, code: code.trim() }, 'Réponds seulement : OK.', 'Test de connexion.');
       onChange({ url: u, code: code.trim() });
       setMsg('');
+      void synchroniser();
     } catch (e) {
       setMsg(e instanceof Error ? e.message : 'Connexion impossible.');
     }
