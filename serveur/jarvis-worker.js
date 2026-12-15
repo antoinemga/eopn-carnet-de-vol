@@ -57,7 +57,7 @@ export default {
     try {
       d = await r.json();
     } catch {
-      /* réponse vide */
+      // réponse vide
     }
     if (!r.ok) {
       const quota = r.status === 429;
@@ -68,7 +68,7 @@ export default {
   },
 };
 
-/** Fusionne les séances reçues avec celles du serveur et renvoie celles que l'appareil n'a pas encore vues. */
+// Fusionne les séances reçues avec celles du serveur et renvoie celles que l'appareil n'a pas encore vues.
 async function synchroniser(req, env, cors) {
   if (!env.CARNET) return reponse({ erreur: 'Synchronisation non installée : il manque l’espace KV « CARNET » dans Cloudflare.' }, 501, cors);
   let corps;
