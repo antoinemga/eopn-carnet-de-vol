@@ -1,0 +1,180 @@
+{
+ "contenu": "eopn-contenu/1",
+ "id": "lecon-calcul-tete-pilote",
+ "titre": "Calcul de tête du pilote : six règles qui servent partout",
+ "domaine": "maths",
+ "eopn": [
+  "EOPN-012"
+ ],
+ "niveau": 2,
+ "dureeMin": 9,
+ "objectifs": [
+  "Appliquer la règle du 60",
+  "Calculer un taux de descente sur une pente de 3°",
+  "Estimer une température standard et une composante de vent"
+ ],
+ "prerequis": [
+  "lecon-unites-aviation"
+ ],
+ "etapes": [
+  {
+   "type": "predis",
+   "question": "Après 60 NM de vol, tu es à 3 NM à droite de ta route. De combien de degrés t'es-tu trompé de cap ?",
+   "choix": [
+    "Environ 1°",
+    "Environ 3°",
+    "Environ 10°"
+   ],
+   "revelation": "**Environ 3°.** Règle du 60 : à 60 NM, 1 NM d'écart = 1°. Le calcul exact (arctan 3/60) donne 2,9°."
+  },
+  {
+   "type": "exemple",
+   "enonce": "Règle 1 · Règle du 60. Après 40 NM, 2 NM d'écart à gauche.",
+   "etapes": [
+    {
+     "texte": "Écart en degrés = écart en NM × 60 ÷ distance.",
+     "resultat": "2 × 60 ÷ 40"
+    },
+    {
+     "texte": "Résultat.",
+     "resultat": "3°"
+    },
+    {
+     "texte": "Vérification exacte : arctan(2/40).",
+     "resultat": "2,9°"
+    }
+   ]
+  },
+  {
+   "type": "exemple",
+   "enonce": "Règle 2 · Pente de 3° à 140 kt de vitesse sol.",
+   "etapes": [
+    {
+     "texte": "Pente de 3° : environ 300 ft par NM (exact 318).",
+     "resultat": "300 ft/NM"
+    },
+    {
+     "texte": "Taux de descente de tête : vitesse sol × 5.",
+     "resultat": "700 ft/min"
+    },
+    {
+     "texte": "Exact : 140 ÷ 60 × 318.",
+     "resultat": "742 ft/min"
+    }
+   ]
+  },
+  {
+   "type": "exemple",
+   "enonce": "Règle 3 · Temps de vol : 210 NM à 280 kt.",
+   "etapes": [
+    {
+     "texte": "NM par minute : 280 ÷ 60.",
+     "resultat": "≈ 4,67"
+    },
+    {
+     "texte": "Plus simple : 210 ÷ 280 h.",
+     "resultat": "0,75 h"
+    },
+    {
+     "texte": "En minutes.",
+     "resultat": "45 min"
+    }
+   ]
+  },
+  {
+   "type": "exemple",
+   "enonce": "Règle 4 · Température standard au FL 180.",
+   "etapes": [
+    {
+     "texte": "15 °C au niveau de la mer, − 2 °C par 1 000 ft.",
+     "resultat": "15 − 36"
+    },
+    {
+     "texte": "Résultat.",
+     "resultat": "− 21 °C (exact − 20,7 °C)"
+    }
+   ],
+   "sources": [
+    "ep-wikipedia-en-isa"
+   ]
+  },
+  {
+   "type": "exemple",
+   "enonce": "Règle 5 · Vent de 24 kt à 45° de la piste : composante de travers.",
+   "etapes": [
+    {
+     "texte": "Repères : 30° → 0,5 ; 45° → 0,7 ; 60° → 0,9 ; 90° → 1.",
+     "resultat": "0,7"
+    },
+    {
+     "texte": "24 × 0,7.",
+     "resultat": "≈ 17 kt (exact 17,0)"
+    }
+   ]
+  },
+  {
+   "type": "exemple",
+   "enonce": "Règle 6 · Recalage : QNH 1028 annoncé, altimètre resté sur 1013. Écart ?",
+   "etapes": [
+    {
+     "texte": "1028 − 1013.",
+     "resultat": "15 hPa"
+    },
+    {
+     "texte": "× 27 ft.",
+     "resultat": "≈ 400 ft"
+    },
+    {
+     "texte": "Sens : pression du jour plus haute que le calage → l'altimètre sous-estime.",
+     "resultat": "tu es 400 ft plus haut qu'affiché"
+    }
+   ],
+   "sources": [
+    "ep-wikipedia-en-isa"
+   ]
+  },
+  {
+   "type": "check",
+   "item": "ca-regle-60-b"
+  },
+  {
+   "type": "check",
+   "item": "ca-vz-3"
+  },
+  {
+   "type": "check",
+   "item": "ca-carburant"
+  },
+  {
+   "type": "check",
+   "item": "ca-vent-60"
+  },
+  {
+   "type": "texte",
+   "texte": "**Pourquoi ces règles ?** Le CSSA comporte un test de problèmes arithmétiques (EOPN-012), dont le contenu n'est pas publié. Ces règles entraînent exactement les gestes qu'il demande vraisemblablement (proportions, pourcentages, temps), avec des données de pilote : c'est une **approximation d'entraînement**."
+  },
+  {
+   "type": "resume",
+   "points": [
+    "Règle du 60 : degrés = NM d'écart × 60 ÷ distance.",
+    "Pente de 3° : 300 ft/NM ; taux ≈ vitesse sol × 5.",
+    "Température standard : 15 − 2 par 1 000 ft.",
+    "Vent de travers : 30° → ½, 45° → 0,7, 60° → 0,9."
+   ],
+   "sources": [
+    "ep-wikipedia-en-isa"
+   ]
+  }
+ ],
+ "competences": [
+  "calcul-aero",
+  "unites-aero"
+ ],
+ "verifie": {
+  "date": "2026-12-15",
+  "par": "fil Épreuves",
+  "pointsOuverts": [
+   "Contenu du test EOPN-012 non publié : règles proposées comme approximation d'entraînement."
+  ]
+ }
+}

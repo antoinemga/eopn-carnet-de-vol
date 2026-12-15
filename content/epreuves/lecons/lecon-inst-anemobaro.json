@@ -1,0 +1,242 @@
+{
+ "contenu": "eopn-contenu/1",
+ "id": "lecon-inst-anemobaro",
+ "titre": "Pitot et statique : trois cadrans, deux tuyaux",
+ "domaine": "instruments",
+ "eopn": [
+  "EOPN-011",
+  "EOPN-020"
+ ],
+ "niveau": 2,
+ "dureeMin": 8,
+ "objectifs": [
+  "Savoir quelle pression alimente quel cadran",
+  "Reconnaître une panne de Pitot ou de statique à ses symptômes"
+ ],
+ "prerequis": [],
+ "etapes": [
+  {
+   "type": "predis",
+   "question": "Le Pitot ET son trou de purge sont bouchés par le givre. L'avion monte à vitesse constante. Que fait l'anémomètre ?",
+   "choix": [
+    "Il descend",
+    "Il reste figé",
+    "Il monte"
+   ],
+   "revelation": "**Il monte**, comme un altimètre. La pression totale est piégée ; en montée, la statique baisse ; la différence grandit. Un pilote qui croit accélérer réduit… jusqu'au décrochage.",
+   "sources": [
+    "ep-faa-phak-ch8"
+   ]
+  },
+  {
+   "type": "image",
+   "image": {
+    "fichier": "assets/instruments/circuit-pitot-statique.svg",
+    "alt": "Schéma : le tube de Pitot alimente l'anémomètre seul ; la prise statique alimente l'anémomètre, l'altimètre et le variomètre ; une source statique de secours se branche sur la ligne statique.",
+    "legende": "Circuit anémobarométrique simplifié (dessin original du fil Épreuves).",
+    "auteur": "EOPN · Carnet de vol (fil Épreuves)",
+    "licence": "CC0 1.0",
+    "url": "https://github.com/antoinemga/eopn-carnet-de-vol/blob/main/content/epreuves/assets/instruments/circuit-pitot-statique.svg",
+    "largeur": 800,
+    "hauteur": 460
+   },
+   "reperes": [
+    {
+     "id": "r-pitot",
+     "nom": "Tube de Pitot",
+     "x": 0.09,
+     "y": 0.26,
+     "court": "Pression totale : seulement pour l'anémomètre",
+     "explication": "Tourné vers l'avant, il reçoit l'air qui s'écrase dedans : pression dynamique + statique. Réchauffé pour éviter le givre.",
+     "termes": [
+      "tube-de-pitot"
+     ],
+     "sources": [
+      "ep-faa-phak-ch8"
+     ],
+     "essentiel": true
+    },
+    {
+     "id": "r-purge",
+     "nom": "Trou de purge",
+     "x": 0.12,
+     "y": 0.29,
+     "court": "Évacue l'eau du tube",
+     "explication": "Petit trou qui laisse sortir l'humidité. Libre ou bouché, il change complètement le symptôme d'un Pitot givré.",
+     "termes": [],
+     "sources": [
+      "ep-faa-phak-ch8"
+     ],
+     "essentiel": false
+    },
+    {
+     "id": "r-statique",
+     "nom": "Prise statique",
+     "x": 0.09,
+     "y": 0.72,
+     "court": "Pression de l'air immobile : trois cadrans",
+     "explication": "Sur le flanc, à l'abri du vent relatif. Elle alimente l'anémomètre, l'altimètre et le variomètre.",
+     "termes": [
+      "prise-statique"
+     ],
+     "sources": [
+      "ep-faa-phak-ch8"
+     ],
+     "essentiel": true
+    },
+    {
+     "id": "r-anemo",
+     "nom": "Anémomètre",
+     "x": 0.46,
+     "y": 0.5,
+     "court": "Totale − statique",
+     "explication": "Il affiche la pression dynamique, graduée en nœuds.",
+     "termes": [
+      "pression-dynamique"
+     ],
+     "sources": [
+      "ep-faa-phak-ch8"
+     ],
+     "essentiel": true
+    },
+    {
+     "id": "r-alti",
+     "nom": "Altimètre",
+     "x": 0.675,
+     "y": 0.5,
+     "court": "Statique seule",
+     "explication": "Des capsules vidées d'air se dilatent quand la pression baisse, donc quand on monte.",
+     "termes": [],
+     "sources": [
+      "ep-faa-phak-ch8"
+     ],
+     "essentiel": true
+    },
+    {
+     "id": "r-vario",
+     "nom": "Variomètre",
+     "x": 0.9,
+     "y": 0.5,
+     "court": "Variation de la statique",
+     "explication": "La capsule reçoit la statique directement, son boîtier par une fuite calibrée : l'écart mesure la vitesse verticale, avec 6 à 9 s de retard.",
+     "termes": [],
+     "sources": [
+      "ep-faa-phak-ch8"
+     ],
+     "essentiel": true
+    },
+    {
+     "id": "r-secours",
+     "nom": "Source statique de secours",
+     "x": 0.25,
+     "y": 0.89,
+     "court": "Prend la pression de la cabine",
+     "explication": "Pression un peu plus basse que dehors : altimètre un peu haut, anémomètre un peu fort, variomètre qui marque une montée passagère.",
+     "termes": [],
+     "sources": [
+      "ep-faa-phak-ch8"
+     ],
+     "essentiel": false
+    }
+   ]
+  },
+  {
+   "type": "texte",
+   "texte": "**La règle qui résout tout.** Quand quelque chose cloche, demande-toi **combien de cadrans** sont faux.\n\n- **Un seul**, l'anémomètre → le problème vient du **Pitot**.\n- **Les trois** (anémomètre, altimètre, variomètre) → il vient de la **statique**.\n- Horizon ou cap faux, tout le reste juste → ce sont les **gyroscopes**.",
+   "sources": [
+    "ep-faa-phak-ch8"
+   ]
+  },
+  {
+   "type": "comparaison",
+   "titre": "Les quatre pannes à connaître",
+   "colonnes": [
+    "Anémomètre",
+    "Altimètre",
+    "Variomètre"
+   ],
+   "lignes": [
+    {
+     "libelle": "Pitot bouché, purge libre",
+     "cellules": [
+      "Tombe à 0",
+      "Juste",
+      "Juste"
+     ]
+    },
+    {
+     "libelle": "Pitot et purge bouchés",
+     "cellules": [
+      "Figé en palier, monte en montée, descend en descente",
+      "Juste",
+      "Juste"
+     ]
+    },
+    {
+     "libelle": "Statique bouchée",
+     "cellules": [
+      "Trop faible au-dessus du blocage, trop fort au-dessous",
+      "Figé",
+      "Bloqué sur 0"
+     ]
+    },
+    {
+     "libelle": "Source statique de secours",
+     "cellules": [
+      "Un peu fort",
+      "Un peu haut",
+      "Montée passagère, puis juste"
+     ]
+    }
+   ],
+   "sources": [
+    "ep-faa-phak-ch8"
+   ]
+  },
+  {
+   "type": "check",
+   "item": "ia-pitot-bouche-purge-libre"
+  },
+  {
+   "type": "check",
+   "item": "ia-statique-bouchee-alti"
+  },
+  {
+   "type": "check",
+   "item": "ia-statique-bouchee-anemo"
+  },
+  {
+   "type": "piege",
+   "texte": "Ne confonds pas **Pitot bouché, purge libre** (aiguille à 0) et **Pitot et purge bouchés** (aiguille qui suit l'altitude). Le second est le plus dangereux : l'anémomètre a l'air de marcher.",
+   "sources": [
+    "ep-faa-phak-ch8"
+   ]
+  },
+  {
+   "type": "texte",
+   "texte": "**Pourquoi ça sert à la sélection.** Le test de lecture rapide d'instruments du CSSA (EOPN-011) demande de lire vite, pas d'expliquer un Pitot. Mais comprendre ce que chaque cadran mesure rend la lecture plus sûre, et un jury de personnels navigants peut tester ta culture aéronautique (EOPN-020, secondaire)."
+  },
+  {
+   "type": "resume",
+   "points": [
+    "Pitot = pression totale, pour l'anémomètre seul.",
+    "Statique = air immobile, pour anémomètre, altimètre et variomètre.",
+    "Un cadran faux → Pitot ; trois faux → statique.",
+    "Pitot et purge bouchés : l'anémomètre devient un altimètre."
+   ],
+   "sources": [
+    "ep-faa-phak-ch8"
+   ]
+  }
+ ],
+ "competences": [
+  "inst-anemobaro"
+ ],
+ "verifie": {
+  "date": "2026-12-15",
+  "par": "fil Épreuves",
+  "pointsOuverts": [
+   "Source principale américaine (FAA, manuel civil) : principes physiques universels, mais pas de document AAE public équivalent."
+  ]
+ }
+}

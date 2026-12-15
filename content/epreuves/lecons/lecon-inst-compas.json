@@ -1,0 +1,97 @@
+{
+ "contenu": "eopn-contenu/1",
+ "id": "lecon-inst-compas",
+ "titre": "Le compas : fiable en ligne droite, menteur en virage",
+ "domaine": "instruments",
+ "eopn": [
+  "EOPN-011",
+  "EOPN-020"
+ ],
+ "niveau": 3,
+ "dureeMin": 6,
+ "objectifs": [
+  "Distinguer variation et déviation",
+  "Corriger un virage au compas (15° + demi-latitude)",
+  "Connaître l'erreur d'accélération (ANDS)"
+ ],
+ "prerequis": [
+  "lecon-inst-gyroscopes"
+ ],
+ "etapes": [
+  {
+   "type": "predis",
+   "question": "Cap à l'est, hémisphère Nord, tu accélères en ligne droite. Que fait le compas ?",
+   "choix": [
+    "Il indique un virage vers le nord",
+    "Il indique un virage vers le sud",
+    "Rien"
+   ],
+   "revelation": "**Un virage vers le nord**, alors que tu vas tout droit. Mnémonique ANDS : Accélération → Nord, Décélération → Sud. Erreur la plus forte aux caps est et ouest.",
+   "sources": [
+    "ep-faa-phak-ch8"
+   ]
+  },
+  {
+   "type": "texte",
+   "texte": "**Deux écarts permanents.** La **variation** est l'angle entre le nord géographique et le nord magnétique : elle dépend du lieu. La **déviation** vient du métal et de l'électricité de l'avion : elle dépend du cap, et figure sur une carte près du compas.\n\n**Une erreur de virage.** Les lignes de champ plongent vers le sol (inclinaison magnétique). En virage, la carte penche et se trompe ; au-delà d'environ 18° d'inclinaison, elle devient fantaisiste.",
+   "sources": [
+    "ep-faa-phak-ch8"
+   ]
+  },
+  {
+   "type": "exemple",
+   "enonce": "Tu vires vers le nord au compas, à 46° de latitude (Bourges, Clermont…). Quand arrêter le virage ?",
+   "etapes": [
+    {
+     "texte": "Règle : 15° + la moitié de la latitude.",
+     "resultat": "15 + 23"
+    },
+    {
+     "texte": "Avance à prendre.",
+     "resultat": "38°"
+    },
+    {
+     "texte": "Vers le sud, c'est l'inverse : on dépasse le cap d'autant.",
+     "resultat": "± 38°"
+    }
+   ],
+   "sources": [
+    "ep-faa-phak-ch8"
+   ]
+  },
+  {
+   "type": "check",
+   "item": "icp-ands"
+  },
+  {
+   "type": "check",
+   "item": "icp-virage-nord"
+  },
+  {
+   "type": "check",
+   "item": "icp-erreurs"
+  },
+  {
+   "type": "resume",
+   "points": [
+    "Variation : dépend du lieu ; déviation : dépend du cap.",
+    "ANDS : accélération → nord, décélération → sud (hémisphère Nord).",
+    "Vers le nord, arrêter le virage 15° + demi-latitude avant ; vers le sud, après.",
+    "On ne lit le compas qu'en ligne droite, à vitesse stable."
+   ],
+   "sources": [
+    "ep-faa-phak-ch8"
+   ]
+  }
+ ],
+ "competences": [
+  "inst-compas"
+ ],
+ "verifie": {
+  "date": "2026-12-15",
+  "par": "fil Épreuves",
+  "pointsOuverts": [
+   "Sens des erreurs donné pour l'hémisphère Nord seulement (source)."
+  ]
+ }
+}

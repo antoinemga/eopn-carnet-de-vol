@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" width="800" height="460" role="img" aria-label="Schéma du circuit anémobarométrique : le tube de Pitot alimente l'anémomètre seul ; la prise statique alimente l'anémomètre, l'altimètre et le variomètre">
+<rect width="800" height="460" fill="none"/>
+<g font-family="Atkinson Hyperlegible, Helvetica, Arial, sans-serif" fill="#ECE6D6">
+<!-- Pitot -->
+<path d="M 30 112 L 110 112 L 110 128 L 30 128 Z" fill="#E8A33D" fill-opacity="0.25" stroke="#E8A33D" stroke-width="2"/>
+<path d="M 30 112 L 22 120 L 30 128" fill="none" stroke="#E8A33D" stroke-width="2"/>
+<circle cx="95" cy="133" r="4" fill="#0B1220" stroke="#E8A33D" stroke-width="2"/>
+<text x="20" y="96" font-size="16" font-weight="700">Tube de Pitot</text>
+<text x="20" y="78" font-size="13" fill="#E8A33D">pression totale (air qui s'écrase)</text>
+<text x="70" y="156" font-size="12">trou de purge</text>
+<!-- ligne totale -->
+<path d="M 110 120 L 370 120 L 370 172" fill="none" stroke="#E8A33D" stroke-width="4"/>
+<!-- Statique -->
+<circle cx="70" cy="330" r="10" fill="#8DB6DA" fill-opacity="0.25" stroke="#8DB6DA" stroke-width="2"/>
+<line x1="70" y1="300" x2="70" y2="318" stroke="#8DB6DA" stroke-width="2"/>
+<text x="20" y="290" font-size="16" font-weight="700">Prise statique</text>
+<text x="20" y="272" font-size="13" fill="#8DB6DA">pression de l'air immobile</text>
+<path d="M 80 330 L 80 360 L 720 360" fill="none" stroke="#8DB6DA" stroke-width="4"/>
+<path d="M 380 360 L 380 288" fill="none" stroke="#8DB6DA" stroke-width="4"/>
+<path d="M 540 360 L 540 288" fill="none" stroke="#8DB6DA" stroke-width="4"/>
+<path d="M 720 360 L 720 288" fill="none" stroke="#8DB6DA" stroke-width="4"/>
+<!-- Secours -->
+<path d="M 200 360 L 200 405" fill="none" stroke="#8DB6DA" stroke-width="3" stroke-dasharray="6 5"/>
+<path d="M 188 405 L 212 405 L 200 420 Z" fill="none" stroke="#8DB6DA" stroke-width="2"/>
+<text x="120" y="442" font-size="13">source statique de secours (cabine)</text>
+<!-- Instruments -->
+<circle cx="370" cy="230" r="58" fill="#0B1220" fill-opacity="0.4" stroke="#ECE6D6" stroke-width="2"/>
+<text x="370" y="226" font-size="13" font-weight="700" text-anchor="middle">ANÉMOMÈTRE</text>
+<text x="370" y="246" font-size="11" text-anchor="middle">totale − statique</text>
+<circle cx="540" cy="230" r="58" fill="#0B1220" fill-opacity="0.4" stroke="#ECE6D6" stroke-width="2"/>
+<text x="540" y="226" font-size="13" font-weight="700" text-anchor="middle">ALTIMÈTRE</text>
+<text x="540" y="246" font-size="11" text-anchor="middle">statique</text>
+<circle cx="720" cy="230" r="58" fill="#0B1220" fill-opacity="0.4" stroke="#ECE6D6" stroke-width="2"/>
+<text x="720" y="226" font-size="13" font-weight="700" text-anchor="middle">VARIOMÈTRE</text>
+<text x="720" y="246" font-size="11" text-anchor="middle">variation de</text>
+<text x="720" y="260" font-size="11" text-anchor="middle">la statique</text>
+</g>
+</svg>

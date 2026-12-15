@@ -1,0 +1,151 @@
+{
+ "contenu": "eopn-contenu/1",
+ "id": "lecon-inst-gyroscopes",
+ "titre": "Horizon, cap, virage : les trois gyroscopes",
+ "domaine": "instruments",
+ "eopn": [
+  "EOPN-010",
+  "EOPN-011"
+ ],
+ "niveau": 2,
+ "dureeMin": 9,
+ "objectifs": [
+  "Lire l'horizon artificiel sans inverser le sens",
+  "Utiliser le taux standard et la bille",
+  "Savoir quoi croire en panne de dépression"
+ ],
+ "prerequis": [],
+ "etapes": [
+  {
+   "type": "predis",
+   "question": "L'avion s'incline à droite. Sur l'horizon artificiel, la ligne d'horizon penche…",
+   "choix": [
+    "à droite",
+    "à gauche",
+    "elle ne bouge pas"
+   ],
+   "revelation": "**À gauche.** C'est le monde qui penche, pas toi : comme par le pare-brise. La maquette est fixée au boîtier, donc à l'avion.",
+   "sources": [
+    "ep-faa-phak-ch8"
+   ]
+  },
+  {
+   "type": "widget",
+   "widget": "planche",
+   "params": {
+    "alt": 5000,
+    "spd": 140,
+    "hdg": 40,
+    "vs": 0,
+    "bank": 20,
+    "pitch": 0
+   },
+   "consigne": "Tableau en virage à droite, 20° d'inclinaison. Regarde l'horizon (ligne penchée à gauche) puis l'indicateur de virage (maquette vers la droite)."
+  },
+  {
+   "type": "texte",
+   "texte": "**Deux propriétés d'une toupie.**\n\n- **Rigidité** : elle garde la direction de son axe dans l'espace. L'horizon et le conservateur de cap s'en servent.\n- **Précession** : une force qui la pousse agit 90° plus loin dans le sens de rotation. C'est pourquoi le conservateur de cap dérive avec les frottements, et se recale sur le compas toutes les 15 minutes environ (la rotation de la Terre ajoute jusqu'à 15° par heure).",
+   "sources": [
+    "ep-faa-phak-ch8"
+   ]
+  },
+  {
+   "type": "exemple",
+   "enonce": "Virage au taux standard de 040° à 220°. Combien de temps, et quelle inclinaison à 120 kt ?",
+   "etapes": [
+    {
+     "texte": "Angle à parcourir : 220 − 40.",
+     "resultat": "180°"
+    },
+    {
+     "texte": "Taux standard : 3° par seconde.",
+     "resultat": "60 s"
+    },
+    {
+     "texte": "Inclinaison de tête : 120 ÷ 10 + 7.",
+     "resultat": "≈ 19°"
+    },
+    {
+     "texte": "Vérification exacte (tan φ = taux × vitesse ÷ g).",
+     "resultat": "18,2°"
+    }
+   ],
+   "sources": [
+    "ep-faa-phak-ch8"
+   ]
+  },
+  {
+   "type": "comparaison",
+   "titre": "La bille",
+   "colonnes": [
+    "Glissade",
+    "Dérapage"
+   ],
+   "lignes": [
+    {
+     "libelle": "Où va la bille",
+     "cellules": [
+      "Vers l'intérieur du virage",
+      "Vers l'extérieur du virage"
+     ]
+    },
+    {
+     "libelle": "Ce qui cloche",
+     "cellules": [
+      "Trop d'inclinaison pour le taux de virage",
+      "Trop de taux pour l'inclinaison"
+     ]
+    },
+    {
+     "libelle": "Correction",
+     "cellules": [
+      "Pied du côté de la bille",
+      "Pied du côté de la bille"
+     ]
+    }
+   ],
+   "sources": [
+    "ep-faa-phak-ch8"
+   ]
+  },
+  {
+   "type": "check",
+   "item": "ig-horizon-virage-droite"
+  },
+  {
+   "type": "check",
+   "item": "ig-bille-glissade"
+  },
+  {
+   "type": "check",
+   "item": "ig-panne-depression"
+  },
+  {
+   "type": "piege",
+   "texte": "L'indicateur de virage ne donne **pas** l'inclinaison : c'est un taux de rotation. La maquette sur le repère à 300 kt demande bien plus d'inclinaison qu'à 100 kt.",
+   "sources": [
+    "ep-faa-phak-ch8"
+   ]
+  },
+  {
+   "type": "resume",
+   "points": [
+    "Horizon : c'est la ligne qui bouge, la maquette est fixe.",
+    "Taux standard : 3°/s, 2 min le tour ; inclinaison ≈ vitesse ÷ 10 + 7.",
+    "Le pied chasse la bille.",
+    "Dépression faible : horizon et cap douteux, l'indicateur de virage électrique tient."
+   ],
+   "sources": [
+    "ep-faa-phak-ch8"
+   ]
+  }
+ ],
+ "competences": [
+  "inst-gyroscopes"
+ ],
+ "verifie": {
+  "date": "2026-12-15",
+  "par": "fil Épreuves",
+  "pointsOuverts": []
+ }
+}

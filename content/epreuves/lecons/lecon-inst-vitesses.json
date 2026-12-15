@@ -1,0 +1,175 @@
+{
+ "contenu": "eopn-contenu/1",
+ "id": "lecon-inst-vitesses",
+ "titre": "Indiquée, vraie, sol : trois vitesses pour un seul avion",
+ "domaine": "instruments",
+ "eopn": [
+  "EOPN-011",
+  "EOPN-020"
+ ],
+ "niveau": 2,
+ "dureeMin": 8,
+ "objectifs": [
+  "Distinguer IAS, TAS, GS et Mach",
+  "Estimer de tête la vitesse vraie et la vitesse sol",
+  "Lire les arcs de l'anémomètre"
+ ],
+ "prerequis": [
+  "lecon-inst-anemobaro"
+ ],
+ "etapes": [
+  {
+   "type": "predis",
+   "question": "Même avion, même vitesse indiquée de 150 kt : une fois à 1 000 ft, une fois à 10 000 ft. Où va-t-il le plus vite par rapport à l'air ?",
+   "choix": [
+    "À 1 000 ft",
+    "À 10 000 ft",
+    "Pareil"
+   ],
+   "revelation": "**À 10 000 ft.** L'air y est moins dense : pour la même pression dynamique, il faut aller plus vite. Règle de tête : + 2 % par 1 000 ft → environ 180 kt (175 kt en calcul exact).",
+   "sources": [
+    "ep-faa-phak-ch8",
+    "ep-wikipedia-en-isa"
+   ]
+  },
+  {
+   "type": "texte",
+   "texte": "**La chaîne des vitesses.**\n\n1. **IAS**, vitesse indiquée : ce que lit l'aiguille.\n2. **CAS**, vitesse corrigée : l'IAS corrigée des erreurs d'installation et d'instrument.\n3. **TAS**, vitesse vraie : la CAS corrigée de l'altitude et de la température. C'est la vitesse dans l'air.\n4. **GS**, vitesse sol : la TAS plus ou moins le vent. C'est elle qui donne le temps de vol.",
+   "sources": [
+    "ep-faa-phak-ch8"
+   ]
+  },
+  {
+   "type": "exemple",
+   "enonce": "CAS 200 kt à 8 000 ft, vent de face 30 kt. Combien de temps pour 100 NM ?",
+   "etapes": [
+    {
+     "texte": "TAS : 8 × 2 % = 16 %, 200 × 1,16.",
+     "resultat": "≈ 232 kt"
+    },
+    {
+     "texte": "GS : vent de face, on retire 30.",
+     "resultat": "≈ 202 kt"
+    },
+    {
+     "texte": "NM par minute : 202 ÷ 60.",
+     "resultat": "≈ 3,4 NM/min"
+    },
+    {
+     "texte": "Temps : 100 ÷ 3,4.",
+     "resultat": "≈ 30 min"
+    }
+   ],
+   "sources": [
+    "ep-faa-phak-ch8"
+   ]
+  },
+  {
+   "type": "widget",
+   "widget": "planche",
+   "params": {
+    "alt": 3000,
+    "spd": 165,
+    "hdg": 90,
+    "vs": 0,
+    "bank": 0,
+    "pitch": 0
+   },
+   "consigne": "Regarde l'anémomètre : l'aiguille est dans l'arc jaune (au-dessus de 160 kt sur ce cadran simulé). Cet arc veut dire : air calme seulement."
+  },
+  {
+   "type": "comparaison",
+   "titre": "Les marques de l'anémomètre",
+   "colonnes": [
+    "Marque",
+    "De… à…",
+    "Ce que ça veut dire"
+   ],
+   "lignes": [
+    {
+     "libelle": "Arc blanc",
+     "cellules": [
+      "Blanc",
+      "VS0 → VFE",
+      "Volets sortis permis ; bas = décrochage volets sortis"
+     ]
+    },
+    {
+     "libelle": "Arc vert",
+     "cellules": [
+      "Vert",
+      "VS1 → VNO",
+      "Utilisation normale ; bas = décrochage en lisse"
+     ]
+    },
+    {
+     "libelle": "Arc jaune",
+     "cellules": [
+      "Jaune",
+      "VNO → VNE",
+      "Prudence, air calme seulement"
+     ]
+    },
+    {
+     "libelle": "Trait rouge",
+     "cellules": [
+      "Rouge",
+      "VNE",
+      "Jamais au-delà"
+     ]
+    }
+   ],
+   "sources": [
+    "ep-faa-phak-ch8"
+   ]
+  },
+  {
+   "type": "texte",
+   "texte": "**Et le Mach ?** Près de la vitesse du son, c'est le Mach qui compte : vitesse vraie ÷ vitesse du son. Le son va moins vite dans l'air froid : **661 kt à 15 °C**, **573 kt à − 56,5 °C** (atmosphère type au-dessus de 11 000 m). À vitesse vraie égale, le Mach monte quand l'air se refroidit.",
+   "sources": [
+    "ep-wikipedia-en-isa"
+   ]
+  },
+  {
+   "type": "check",
+   "item": "iv-vent"
+  },
+  {
+   "type": "check",
+   "item": "iv-tas-regle"
+  },
+  {
+   "type": "check",
+   "item": "iv-arcs"
+  },
+  {
+   "type": "piege",
+   "texte": "Le vent ne change **pas** la vitesse indiquée : un vent régulier emporte toute la masse d'air avec l'avion. Il change la vitesse sol, donc le temps de vol et le carburant.",
+   "sources": [
+    "ep-faa-phak-ch8"
+   ]
+  },
+  {
+   "type": "resume",
+   "points": [
+    "IAS → CAS → TAS → GS.",
+    "TAS ≈ CAS + 2 % par 1 000 ft.",
+    "Le vent change la GS, jamais l'IAS.",
+    "Mach = TAS ÷ vitesse du son, plus lente dans le froid."
+   ],
+   "sources": [
+    "ep-faa-phak-ch8",
+    "ep-wikipedia-en-isa"
+   ]
+  }
+ ],
+ "competences": [
+  "inst-vitesses",
+  "calcul-aero"
+ ],
+ "verifie": {
+  "date": "2026-12-15",
+  "par": "fil Épreuves",
+  "pointsOuverts": []
+ }
+}
