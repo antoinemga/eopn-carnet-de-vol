@@ -1,0 +1,192 @@
+{
+ "contenu": "eopn-contenu/1",
+ "id": "lecon-unites-aviation",
+ "titre": "Les unités du pilote : NM, kt, ft, FL",
+ "domaine": "maths",
+ "eopn": [
+  "EOPN-001",
+  "EOPN-012"
+ ],
+ "niveau": 1,
+ "dureeMin": 7,
+ "objectifs": [
+  "Connaître la valeur exacte de chaque unité",
+  "Convertir de tête à 2 % près",
+  "Savoir dans quel sens appliquer la règle"
+ ],
+ "prerequis": [],
+ "etapes": [
+  {
+   "type": "predis",
+   "question": "Pourquoi les pilotes mesurent-ils les distances en milles nautiques (1 852 m) plutôt qu'en kilomètres ?",
+   "choix": [
+    "Par tradition anglaise",
+    "Parce qu'un mille nautique est une minute d'arc de latitude",
+    "Parce que c'est plus précis"
+   ],
+   "revelation": "**Une minute d'arc de latitude.** 60 NM = 1° : la distance se lit directement sur l'échelle des latitudes de la carte. Et le nœud suit : 1 kt = 1 NM par heure.",
+   "sources": [
+    "ep-nist-sp811-b8"
+   ]
+  },
+  {
+   "type": "comparaison",
+   "titre": "Les valeurs exactes",
+   "colonnes": [
+    "Unité",
+    "Vaut exactement",
+    "Règle de tête"
+   ],
+   "lignes": [
+    {
+     "libelle": "Distance",
+     "cellules": [
+      "1 NM",
+      "1 852 m",
+      "NM → km : × 2 − 15 %"
+     ]
+    },
+    {
+     "libelle": "Vitesse",
+     "cellules": [
+      "1 kt",
+      "1,852 km/h",
+      "kt → km/h : × 2 − 15 % ; kt ÷ 60 = NM/min"
+     ]
+    },
+    {
+     "libelle": "Hauteur",
+     "cellules": [
+      "1 ft",
+      "0,3048 m",
+      "ft → m : × 3 ÷ 10 ; m → ft : × 3 + 10 %"
+     ]
+    },
+    {
+     "libelle": "Vitesse verticale",
+     "cellules": [
+      "1 000 ft/min",
+      "5,08 m/s",
+      "ft/min → m/s : ÷ 200"
+     ]
+    },
+    {
+     "libelle": "Niveau de vol",
+     "cellules": [
+      "FL 100",
+      "10 000 ft calé sur 1013",
+      "FL → m : × 30"
+     ]
+    },
+    {
+     "libelle": "Pression",
+     "cellules": [
+      "1 inHg",
+      "33,86 hPa",
+      "29,92 inHg = 1013 hPa"
+     ]
+    }
+   ],
+   "sources": [
+    "ep-nist-sp811-b8",
+    "ep-sera-france-2026"
+   ]
+  },
+  {
+   "type": "exemple",
+   "enonce": "Le Rafale vole à 450 kt. En km/h, et en NM par minute ?",
+   "etapes": [
+    {
+     "texte": "Double : 450 × 2.",
+     "resultat": "900"
+    },
+    {
+     "texte": "15 % de 450.",
+     "resultat": "67,5"
+    },
+    {
+     "texte": "900 − 67,5.",
+     "resultat": "≈ 833 km/h (exact : 833,4)"
+    },
+    {
+     "texte": "NM par minute : 450 ÷ 60.",
+     "resultat": "7,5 NM/min"
+    }
+   ],
+   "sources": [
+    "ep-nist-sp811-b8"
+   ]
+  },
+  {
+   "type": "piege",
+   "texte": "Le piège n'est pas le calcul, c'est le **sens**. NM → km donne un nombre **plus grand** (× 1,85) ; km → NM un nombre **plus petit** (× 0,54). Avant de répondre, vérifie : le résultat doit-il grossir ou rapetisser ?"
+  },
+  {
+   "type": "check",
+   "item": "ua-kt-kmh"
+  },
+  {
+   "type": "check",
+   "item": "ua-err-nm"
+  },
+  {
+   "type": "check",
+   "item": "ua-fl-m"
+  },
+  {
+   "type": "cartes-memoire",
+   "cartes": [
+    {
+     "recto": "1 NM",
+     "verso": "1 852 m, 1 minute de latitude"
+    },
+    {
+     "recto": "1 kt",
+     "verso": "1 NM/h = 1,852 km/h ≈ 0,5 m/s"
+    },
+    {
+     "recto": "1 ft",
+     "verso": "0,3048 m (× 3 ÷ 10)"
+    },
+    {
+     "recto": "1 000 ft/min",
+     "verso": "≈ 5 m/s (÷ 200)"
+    },
+    {
+     "recto": "FL 350",
+     "verso": "35 000 ft ≈ 10 700 m"
+    },
+    {
+     "recto": "29,92 inHg",
+     "verso": "1013 hPa"
+    }
+   ]
+  },
+  {
+   "type": "texte",
+   "texte": "**Dans l'appli.** Chaque kt, NM, ft ou km/h affiché ailleurs se touche : la conversion et le calcul de tête s'ouvrent. Le générateur de conversions (Calcul) entraîne le même réflexe avec des valeurs neuves à chaque fois."
+  },
+  {
+   "type": "resume",
+   "points": [
+    "1 NM = 1 852 m ; 1 kt = 1 NM/h ; 1 ft = 0,3048 m.",
+    "NM ou kt → km ou km/h : × 2 − 15 %.",
+    "ft → m : × 3 ÷ 10 ; m → ft : × 3 + 10 %.",
+    "Vérifie toujours le sens : le résultat grossit-il ?"
+   ],
+   "sources": [
+    "ep-nist-sp811-b8"
+   ]
+  }
+ ],
+ "competences": [
+  "unites-aero"
+ ],
+ "verifie": {
+  "date": "2026-12-15",
+  "par": "fil Épreuves",
+  "pointsOuverts": [
+   "Programme officiel de maths non publié : conversions proposées comme entraînement à l'arithmétique (EOPN-001, 012)."
+  ]
+ }
+}

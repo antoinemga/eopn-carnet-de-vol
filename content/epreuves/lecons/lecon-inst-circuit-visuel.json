@@ -1,0 +1,125 @@
+{
+ "contenu": "eopn-contenu/1",
+ "id": "lecon-inst-circuit-visuel",
+ "titre": "Lire un tableau en une seconde : le circuit visuel",
+ "domaine": "instruments",
+ "eopn": [
+  "EOPN-010",
+  "EOPN-011"
+ ],
+ "niveau": 2,
+ "dureeMin": 7,
+ "objectifs": [
+  "Balayer les six cadrans dans un ordre fixe",
+  "Repérer ses propres erreurs de balayage",
+  "Préparer le cadran fantôme et l'attitude inverse"
+ ],
+ "prerequis": [],
+ "etapes": [
+  {
+   "type": "predis",
+   "question": "Les manuels de pilotage aux instruments disent qu'un pilote passe la plus grande part de son regard sur un seul cadran. Lequel ?",
+   "choix": [
+    "L'altimètre",
+    "L'horizon artificiel",
+    "L'anémomètre"
+   ],
+   "revelation": "**L'horizon artificiel** : 80 à 90 % du balayage dans le circuit en étoile. Le regard part de l'horizon, va vers un cadran, revient à l'horizon.",
+   "sources": [
+    "ep-cfinotebook-attitude"
+   ]
+  },
+  {
+   "type": "widget",
+   "widget": "planche",
+   "params": {
+    "alt": 6200,
+    "spd": 130,
+    "hdg": 310,
+    "vs": -500,
+    "bank": -15,
+    "pitch": -2
+   },
+   "consigne": "Fais le circuit en étoile, à voix basse : horizon → anémomètre → horizon → altimètre → horizon → cap → horizon → variomètre. Ce tableau : virage à gauche en descente de 500 ft/min, 130 kt, 6 200 ft, cap 310."
+  },
+  {
+   "type": "texte",
+   "texte": "**Commande et performance.** On règle deux choses : l'**attitude** (horizon) et la **puissance** (moteur). Les autres cadrans montrent le **résultat** : vitesse, altitude, vitesse verticale, cap, taux de virage. On règle, on vérifie, on corrige.\n\n**Primaire et secondaire.** Pour chaque objectif, un cadran dit le mieux s'il est tenu. En palier : altimètre pour le tangage, conservateur de cap pour l'inclinaison, anémomètre pour la puissance.",
+   "sources": [
+    "ep-cfinotebook-attitude"
+   ]
+  },
+  {
+   "type": "comparaison",
+   "titre": "Les trois erreurs de balayage",
+   "colonnes": [
+    "Ce qui se passe",
+    "Au cadran fantôme"
+   ],
+   "lignes": [
+    {
+     "libelle": "Fixation",
+     "cellules": [
+      "On fixe un cadran, on oublie les autres",
+      "On sait l'altitude, pas le cap"
+     ]
+    },
+    {
+     "libelle": "Omission",
+     "cellules": [
+      "On saute un cadran",
+      "Le variomètre n'est jamais lu"
+     ]
+    },
+    {
+     "libelle": "Insistance",
+     "cellules": [
+      "On regarde un ou deux cadrans plus que les autres",
+      "Les questions sur le reste échouent"
+     ]
+    }
+   ],
+   "sources": [
+    "ep-cfinotebook-attitude"
+   ]
+  },
+  {
+   "type": "check",
+   "item": "icv-radial"
+  },
+  {
+   "type": "check",
+   "item": "icv-foe"
+  },
+  {
+   "type": "check",
+   "item": "icv-primaire-palier"
+  },
+  {
+   "type": "texte",
+   "texte": "**À l'entraînement.** Le cadran fantôme (S'entraîner, Cockpit) éteint le tableau après 3 s puis jusqu'à 0,8 s : le circuit en étoile est la seule méthode qui tient à cette vitesse. Ce format est une **approximation d'entraînement** : le contenu exact du test CSSA n'est pas publié."
+  },
+  {
+   "type": "resume",
+   "points": [
+    "Circuit en étoile : tout part de l'horizon et y revient.",
+    "Attitude + puissance = commande ; le reste = performance.",
+    "Fixation, omission, insistance : les trois erreurs.",
+    "Palier : altimètre, cap, anémomètre sont primaires."
+   ],
+   "sources": [
+    "ep-cfinotebook-attitude"
+   ]
+  }
+ ],
+ "competences": [
+  "inst-circuit-visuel"
+ ],
+ "verifie": {
+  "date": "2026-12-15",
+  "par": "fil Épreuves",
+  "pointsOuverts": [
+   "Source secondaire (résumé du manuel FAA de vol aux instruments) : pas de document AAE public sur le circuit visuel."
+  ]
+ }
+}

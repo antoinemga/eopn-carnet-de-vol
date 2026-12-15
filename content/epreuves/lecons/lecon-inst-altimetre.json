@@ -1,0 +1,195 @@
+{
+ "contenu": "eopn-contenu/1",
+ "id": "lecon-inst-altimetre",
+ "titre": "L'altimètre : lire, caler, ne pas se faire piéger",
+ "domaine": "instruments",
+ "eopn": [
+  "EOPN-011",
+  "EOPN-020"
+ ],
+ "niveau": 2,
+ "dureeMin": 9,
+ "objectifs": [
+  "Lire un altimètre à trois aiguilles en 2 secondes",
+  "Choisir QNH, QFE ou 1013",
+  "Savoir dans quel sens joue une erreur de pression ou de température"
+ ],
+ "prerequis": [
+  "lecon-inst-anemobaro"
+ ],
+ "etapes": [
+  {
+   "type": "predis",
+   "question": "Petite aiguille large entre 4 et 5, grande sur 5, fine à triangle presque sur 0. Quelle altitude ?",
+   "choix": [
+    "5 400 ft",
+    "4 500 ft",
+    "45 000 ft"
+   ],
+   "revelation": "**4 500 ft.** La petite large donne les milliers (4 et quelque), la grande les centaines (5), la fine à triangle les dizaines de milliers (0). 4 500 ft ≈ 1 370 m.",
+   "sources": [
+    "ep-faa-phak-ch8"
+   ]
+  },
+  {
+   "type": "widget",
+   "widget": "planche",
+   "params": {
+    "alt": 14820,
+    "spd": 180,
+    "hdg": 270,
+    "vs": 0,
+    "bank": 0,
+    "pitch": 0
+   },
+   "consigne": "Lis l'altimètre de ce tableau : petite large d'abord, grande ensuite, fine à triangle pour les dizaines de milliers. Réponse : 14 820 ft (fine à triangle à mi-chemin entre 1 et 2, petite large presque sur 5, grande juste après 8)."
+  },
+  {
+   "type": "texte",
+   "texte": "**Comment il marche.** Des capsules vidées d'air se dilatent quand la pression baisse. En atmosphère type, près du sol, **1 hPa de moins ≈ 27 ft de plus** (8 m) ; on arrondit souvent à 30 ft. La règle américaine dit 1 pouce de mercure ≈ 1 000 ft (1 pouce = 33,86 hPa).",
+   "sources": [
+    "ep-faa-phak-ch8",
+    "ep-wikipedia-en-isa"
+   ]
+  },
+  {
+   "type": "comparaison",
+   "titre": "Trois calages, trois réponses",
+   "colonnes": [
+    "QNH",
+    "QFE",
+    "1013"
+   ],
+   "lignes": [
+    {
+     "libelle": "Pression calée",
+     "cellules": [
+      "Ramenée au niveau de la mer",
+      "Celle du terrain",
+      "Standard : 1 013,2 hPa"
+     ]
+    },
+    {
+     "libelle": "L'altimètre donne",
+     "cellules": [
+      "L'altitude au-dessus de la mer",
+      "La hauteur au-dessus du terrain",
+      "Le niveau de vol"
+     ]
+    },
+    {
+     "libelle": "Posé sur un terrain à 500 ft",
+     "cellules": [
+      "500 ft",
+      "0 ft",
+      "Dépend de la pression du jour"
+     ]
+    },
+    {
+     "libelle": "Quand",
+     "cellules": [
+      "À l'altitude de transition ou au-dessous",
+      "Tour de piste, selon les usages",
+      "Au-dessus de l'altitude de transition"
+     ]
+    }
+   ],
+   "sources": [
+    "ep-sera-france-2026"
+   ]
+  },
+  {
+   "type": "exemple",
+   "enonce": "Tu tiens 3 000 ft calé sur 1020 hPa et tu entres dans une zone où le QNH est 1005 hPa, sans recaler. Où es-tu vraiment ?",
+   "etapes": [
+    {
+     "texte": "Écart de pression : 1020 − 1005.",
+     "resultat": "15 hPa"
+    },
+    {
+     "texte": "En pieds : 15 × 27.",
+     "resultat": "≈ 400 ft"
+    },
+    {
+     "texte": "Sens : de haute vers basse pression, l'altimètre surestime.",
+     "resultat": "tu es plus bas"
+    },
+    {
+     "texte": "Altitude réelle : 3 000 − 400.",
+     "resultat": "≈ 2 600 ft"
+    }
+   ],
+   "sources": [
+    "ep-faa-phak-ch8",
+    "ep-wikipedia-en-isa"
+   ]
+  },
+  {
+   "type": "piege",
+   "texte": "Deux phrases à savoir par cœur, dans le même sens : **« de haute vers basse pression, gare en bas »** et **« du chaud vers le froid, gare en bas »**. Le calage corrige la pression, jamais la température.",
+   "sources": [
+    "ep-faa-phak-ch8"
+   ]
+  },
+  {
+   "type": "check",
+   "item": "ial-trois-aiguilles"
+  },
+  {
+   "type": "check",
+   "item": "ial-calcul-haute-basse"
+  },
+  {
+   "type": "check",
+   "item": "ial-chaud-froid"
+  },
+  {
+   "type": "cartes-memoire",
+   "cartes": [
+    {
+     "recto": "1 hPa",
+     "verso": "≈ 27 ft près du sol (30 de tête)"
+    },
+    {
+     "recto": "QNH",
+     "verso": "Altitude au-dessus de la mer"
+    },
+    {
+     "recto": "QFE",
+     "verso": "Hauteur au-dessus du terrain (0 posé)"
+    },
+    {
+     "recto": "1013",
+     "verso": "Niveau de vol : FL 100 = 10 000 ft"
+    },
+    {
+     "recto": "Atmosphère type au sol",
+     "verso": "15 °C, 1 013,25 hPa, − 2 °C par 1 000 ft"
+    }
+   ]
+  },
+  {
+   "type": "resume",
+   "points": [
+    "Petite large = milliers, grande = centaines, fine à triangle = dizaines de milliers.",
+    "QNH → altitude ; QFE → hauteur ; 1013 → niveau de vol.",
+    "1 hPa ≈ 27 ft près du sol.",
+    "Haute → basse pression, ou chaud → froid : l'avion est plus bas qu'affiché."
+   ],
+   "sources": [
+    "ep-faa-phak-ch8",
+    "ep-sera-france-2026"
+   ]
+  }
+ ],
+ "competences": [
+  "inst-altimetrie"
+ ],
+ "verifie": {
+  "date": "2026-12-15",
+  "par": "fil Épreuves",
+  "pointsOuverts": [
+   "Valeur de l'altitude de transition en France non citée : elle varie selon les régions (cartes du SIA)."
+  ]
+ }
+}

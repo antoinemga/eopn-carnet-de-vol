@@ -1,0 +1,598 @@
+{
+ "contenu": "eopn-contenu/1",
+ "competences": [
+  {
+   "id": "unites-aero",
+   "nom": "Unités de l'aviation",
+   "domaine": "maths",
+   "eopn": [
+    "EOPN-001",
+    "EOPN-012"
+   ],
+   "description": "NM, kt, ft, FL, ft/min, hPa, Mach : définitions exactes et conversions de tête, avec l'ordre de grandeur juste."
+  },
+  {
+   "id": "calcul-aero",
+   "nom": "Calcul de tête du pilote",
+   "domaine": "maths",
+   "eopn": [
+    "EOPN-012"
+   ],
+   "description": "Règle du 60, pente de 3°, taux standard, vitesse vraie, recalage altimétrique, température standard : calculer vite et assez juste."
+  }
+ ],
+ "items": [
+  {
+   "id": "ua-nm-pourquoi",
+   "format": "qcm",
+   "competence": "unites-aero",
+   "eopn": [
+    "EOPN-001",
+    "EOPN-012"
+   ],
+   "niveau": 1,
+   "enonce": "Pourquoi le mille nautique vaut-il 1 852 m ?",
+   "explication": "1 NM = 1 852 m (valeur exacte, définition internationale). 60 NM = 1° de latitude : on mesure les distances sur l'échelle des latitudes d'une carte.",
+   "tempsCible": 15,
+   "pieges": [
+    "mile-nautique-terrestre"
+   ],
+   "sources": [
+    "ep-nist-sp811-b8"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "secondaire"
+   },
+   "termes": [
+    "noeud"
+   ],
+   "choix": [
+    {
+     "texte": "C'est un choix arbitraire de l'OTAN",
+     "juste": false,
+     "pourquoi": "Il vient de la géographie : 60 NM font 1° de latitude."
+    },
+    {
+     "texte": "C'est 6 000 pieds exactement",
+     "juste": false,
+     "pourquoi": "6 000 ft = 1 829 m : proche, mais faux."
+    },
+    {
+     "texte": "C'est la longueur d'une minute d'arc de latitude",
+     "juste": true
+    },
+    {
+     "texte": "C'est 1 000 pas romains",
+     "juste": false,
+     "pourquoi": "C'est le mille terrestre (statute mile, 1 609 m).",
+     "piege": "mile-nautique-terrestre"
+    }
+   ]
+  },
+  {
+   "id": "ua-assoc",
+   "format": "association",
+   "competence": "unites-aero",
+   "eopn": [
+    "EOPN-001",
+    "EOPN-012"
+   ],
+   "niveau": 1,
+   "enonce": "Relie chaque unité à sa valeur exacte.",
+   "explication": "Toutes exactes par définition : 1 ft = 0,3048 m ; 1 ft/min = 0,00508 m/s.",
+   "tempsCible": 30,
+   "pieges": [],
+   "sources": [
+    "ep-nist-sp811-b8"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "secondaire"
+   },
+   "paires": [
+    [
+     "1 NM",
+     "1 852 m"
+    ],
+    [
+     "1 ft",
+     "0,3048 m"
+    ],
+    [
+     "1 kt",
+     "1,852 km/h"
+    ],
+    [
+     "1 000 ft/min",
+     "5,08 m/s"
+    ]
+   ]
+  },
+  {
+   "id": "ua-kt-kmh",
+   "format": "nombre",
+   "competence": "unites-aero",
+   "eopn": [
+    "EOPN-001",
+    "EOPN-012"
+   ],
+   "niveau": 1,
+   "enonce": "Convertis 250 kt en km/h (de tête : × 2, puis − 15 %).",
+   "explication": "250 × 2 = 500 ; 15 % de 250 = 37,5 ; 500 − 37,5 ≈ 463 km/h. Exact : 250 × 1,852 = 463 km/h.",
+   "tempsCible": 25,
+   "pieges": [],
+   "sources": [
+    "ep-nist-sp811-b8"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "secondaire"
+   },
+   "reponse": 463,
+   "tolerance": 8,
+   "unite": "km/h"
+  },
+  {
+   "id": "ua-ft-m",
+   "format": "nombre",
+   "competence": "unites-aero",
+   "eopn": [
+    "EOPN-001",
+    "EOPN-012"
+   ],
+   "niveau": 1,
+   "enonce": "Convertis 35 000 ft en mètres (de tête : × 3, ÷ 10).",
+   "explication": "35 000 × 3 ÷ 10 = 10 500 m ; exact : 35 000 × 0,3048 = 10 668 m. La règle donne 1,6 % de moins.",
+   "tempsCible": 25,
+   "pieges": [
+    "ft-m-inverse"
+   ],
+   "sources": [
+    "ep-nist-sp811-b8"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "secondaire"
+   },
+   "reponse": 10668,
+   "tolerance": 200,
+   "unite": "m"
+  },
+  {
+   "id": "ua-km-nm",
+   "format": "nombre",
+   "competence": "unites-aero",
+   "eopn": [
+    "EOPN-001",
+    "EOPN-012"
+   ],
+   "niveau": 2,
+   "enonce": "Paris – Marseille : environ 660 km à vol d'oiseau. Combien de NM ?",
+   "explication": "660 ÷ 2 = 330 ; + 8 % (26) ≈ 356 NM. Exact : 660 ÷ 1,852 = 356 NM.",
+   "tempsCible": 30,
+   "pieges": [
+    "sens-conversion"
+   ],
+   "sources": [
+    "ep-nist-sp811-b8"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "secondaire"
+   },
+   "reponse": 356,
+   "tolerance": 10,
+   "unite": "NM"
+  },
+  {
+   "id": "ua-m-ft",
+   "format": "nombre",
+   "competence": "unites-aero",
+   "eopn": [
+    "EOPN-001",
+    "EOPN-012"
+   ],
+   "niveau": 2,
+   "enonce": "Une piste de 2 400 m. Combien de pieds (de tête : × 3, + 10 %) ?",
+   "explication": "2 400 × 3 = 7 200 ; + 10 % = 7 920 ft. Exact : 2 400 ÷ 0,3048 = 7 874 ft.",
+   "tempsCible": 30,
+   "pieges": [
+    "ft-m-inverse"
+   ],
+   "sources": [
+    "ep-nist-sp811-b8"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "secondaire"
+   },
+   "reponse": 7874,
+   "tolerance": 150,
+   "unite": "ft"
+  },
+  {
+   "id": "ua-ftmin-ms",
+   "format": "nombre",
+   "competence": "unites-aero",
+   "eopn": [
+    "EOPN-001",
+    "EOPN-012"
+   ],
+   "niveau": 2,
+   "enonce": "Un variomètre affiche 1 500 ft/min. Combien de m/s (de tête : ÷ 200) ?",
+   "explication": "1 500 ÷ 200 = 7,5 m/s. Exact : 1 500 × 0,00508 = 7,62 m/s.",
+   "tempsCible": 25,
+   "pieges": [],
+   "sources": [
+    "ep-nist-sp811-b8"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "secondaire"
+   },
+   "reponse": 7.6,
+   "tolerance": 0.3,
+   "unite": "m/s"
+  },
+  {
+   "id": "ua-fl-m",
+   "format": "nombre",
+   "competence": "unites-aero",
+   "eopn": [
+    "EOPN-001",
+    "EOPN-012"
+   ],
+   "niveau": 2,
+   "enonce": "FL 350 : combien de mètres, à 100 m près ?",
+   "explication": "FL 350 = 35 000 ft (altimètre sur 1013). × 0,3048 = 10 668 m ; de tête × 30 = 10 500 m.",
+   "tempsCible": 25,
+   "pieges": [
+    "fl-centaines"
+   ],
+   "sources": [
+    "ep-nist-sp811-b8",
+    "ep-sera-france-2026"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "officiel"
+   },
+   "reponse": 10668,
+   "tolerance": 100,
+   "unite": "m"
+  },
+  {
+   "id": "ua-kt-nmmin",
+   "format": "nombre",
+   "competence": "unites-aero",
+   "eopn": [
+    "EOPN-012"
+   ],
+   "niveau": 1,
+   "enonce": "À 420 kt, combien de NM parcourt-on en une minute ?",
+   "explication": "1 kt = 1 NM par heure. 420 ÷ 60 = 7 NM par minute.",
+   "tempsCible": 15,
+   "pieges": [],
+   "reponse": 7,
+   "tolerance": 0,
+   "unite": "NM"
+  },
+  {
+   "id": "ua-inhg",
+   "format": "qcm",
+   "competence": "unites-aero",
+   "eopn": [
+    "EOPN-001",
+    "EOPN-012"
+   ],
+   "niveau": 3,
+   "enonce": "Un altimètre américain affiche 29,92 en pouces de mercure. À combien d'hPa cela correspond-il ?",
+   "explication": "1 pouce de mercure = 33,86 hPa. 29,92 inHg = 1013 hPa : c'est le calage standard, la référence des niveaux de vol.",
+   "tempsCible": 25,
+   "pieges": [
+    "unites-pression"
+   ],
+   "sources": [
+    "ep-nist-sp811-b8",
+    "ep-wikipedia-en-isa"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "secondaire"
+   },
+   "choix": [
+    {
+     "texte": "2 992 hPa",
+     "juste": false,
+     "pourquoi": "Ce n'est pas une virgule déplacée : 1 pouce = 33,86 hPa."
+    },
+    {
+     "texte": "992 hPa",
+     "juste": false,
+     "pourquoi": "Calcul à refaire : 29,92 × 33,86 ≈ 1013."
+    },
+    {
+     "texte": "760 hPa",
+     "juste": false,
+     "pourquoi": "760 mm de mercure, pas des hPa.",
+     "piege": "unites-pression"
+    },
+    {
+     "texte": "1013 hPa",
+     "juste": true
+    }
+   ]
+  },
+  {
+   "id": "ua-err-nm",
+   "format": "erreur",
+   "competence": "unites-aero",
+   "eopn": [
+    "EOPN-001",
+    "EOPN-012"
+   ],
+   "niveau": 2,
+   "enonce": "Trouve l'étape fausse : « 120 NM en km. »",
+   "explication": "NM → km : on double puis on RETIRE 15 % (× 1,85). 120 × 1,852 = 222 km.",
+   "tempsCible": 30,
+   "pieges": [
+    "sens-conversion"
+   ],
+   "sources": [
+    "ep-nist-sp811-b8"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "secondaire"
+   },
+   "segments": [
+    "120 × 2 = 240",
+    "15 % de 120 = 18",
+    "240 + 18 = 258 km"
+   ],
+   "fautif": 2,
+   "correction": "240 − 18 = 222 km"
+  },
+  {
+   "id": "ua-err-ft",
+   "format": "erreur",
+   "competence": "unites-aero",
+   "eopn": [
+    "EOPN-001",
+    "EOPN-012"
+   ],
+   "niveau": 2,
+   "enonce": "Trouve l'étape fausse : « 1 500 m en pieds. »",
+   "explication": "m → ft : × 3 puis on AJOUTE 10 % (× 3,3). Exact : 1 500 ÷ 0,3048 = 4 921 ft.",
+   "tempsCible": 30,
+   "pieges": [
+    "sens-conversion"
+   ],
+   "sources": [
+    "ep-nist-sp811-b8"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "secondaire"
+   },
+   "segments": [
+    "1 500 × 3 = 4 500",
+    "10 % de 4 500 = 450",
+    "4 500 − 450 = 4 050 ft"
+   ],
+   "fautif": 2,
+   "correction": "4 500 + 450 = 4 950 ft"
+  },
+  {
+   "id": "ca-regle-60",
+   "format": "nombre",
+   "competence": "calcul-aero",
+   "eopn": [
+    "EOPN-012"
+   ],
+   "niveau": 2,
+   "enonce": "Après 60 NM, tu es à 4 NM à droite de ta route. De combien de degrés as-tu dévié (règle du 60) ?",
+   "explication": "Règle du 60 : à 60 NM, 1 NM d'écart = 1°. 4 NM à 60 NM → 4°. Exact : arctan(4/60) = 3,8°.",
+   "tempsCible": 25,
+   "pieges": [
+    "regle-60"
+   ],
+   "reponse": 4,
+   "tolerance": 0,
+   "unite": "°"
+  },
+  {
+   "id": "ca-regle-60-b",
+   "format": "nombre",
+   "competence": "calcul-aero",
+   "eopn": [
+    "EOPN-012"
+   ],
+   "niveau": 3,
+   "enonce": "Après 30 NM, tu es à 2 NM à gauche de ta route. Combien de degrés d'écart (règle du 60) ?",
+   "explication": "Écart en degrés = écart en NM × 60 ÷ distance parcourue = 2 × 60 ÷ 30 = 4°.",
+   "tempsCible": 30,
+   "pieges": [
+    "regle-60"
+   ],
+   "reponse": 4,
+   "tolerance": 0,
+   "unite": "°"
+  },
+  {
+   "id": "ca-pente-3",
+   "format": "nombre",
+   "competence": "calcul-aero",
+   "eopn": [
+    "EOPN-012"
+   ],
+   "niveau": 2,
+   "enonce": "Une pente de 3° descend d'environ combien de pieds par NM (à 20 ft près) ?",
+   "explication": "tan 3° × 6 076 ft (1 NM) = 318 ft par NM ; de tête : 300 ft/NM.",
+   "tempsCible": 25,
+   "pieges": [],
+   "reponse": 318,
+   "tolerance": 20,
+   "unite": "ft/NM"
+  },
+  {
+   "id": "ca-vz-3",
+   "format": "nombre",
+   "competence": "calcul-aero",
+   "eopn": [
+    "EOPN-012"
+   ],
+   "niveau": 3,
+   "enonce": "Approche sur une pente de 3° à 120 kt de vitesse sol. Quel taux de descente, en ft/min (règle : vitesse sol × 5) ?",
+   "explication": "120 × 5 = 600 ft/min. Exact : 120 ÷ 60 = 2 NM/min × 318 ft = 636 ft/min. La règle sous-estime de 6 %.",
+   "tempsCible": 25,
+   "pieges": [],
+   "reponse": 600,
+   "tolerance": 40,
+   "unite": "ft/min"
+  },
+  {
+   "id": "ca-temps",
+   "format": "nombre",
+   "competence": "calcul-aero",
+   "eopn": [
+    "EOPN-012"
+   ],
+   "niveau": 1,
+   "enonce": "135 NM à 270 kt de vitesse sol. Combien de minutes ?",
+   "explication": "270 kt = 4,5 NM par minute. 135 ÷ 4,5 = 30 min.",
+   "tempsCible": 25,
+   "pieges": [],
+   "reponse": 30,
+   "tolerance": 0,
+   "unite": "min"
+  },
+  {
+   "id": "ca-carburant",
+   "format": "nombre",
+   "competence": "calcul-aero",
+   "eopn": [
+    "EOPN-012"
+   ],
+   "niveau": 2,
+   "enonce": "L'avion consomme 1 800 kg/h. Il reste 1 h 40 de vol. Combien de carburant faut-il, en kg ?",
+   "explication": "1 h 40 = 1 + 40/60 = 5/3 h. 1 800 × 5/3 = 3 000 kg.",
+   "tempsCible": 30,
+   "pieges": [
+    "minutes-decimales"
+   ],
+   "reponse": 3000,
+   "tolerance": 0,
+   "unite": "kg"
+  },
+  {
+   "id": "ca-isa-fl",
+   "format": "nombre",
+   "competence": "calcul-aero",
+   "eopn": [
+    "EOPN-012",
+    "EOPN-011"
+   ],
+   "niveau": 2,
+   "enonce": "Température standard (atmosphère type) au FL 100, en °C ?",
+   "explication": "15 °C au niveau de la mer, − 2 °C par 1 000 ft : 15 − 20 = − 5 °C (calcul exact : − 4,8 °C).",
+   "tempsCible": 25,
+   "pieges": [],
+   "sources": [
+    "ep-wikipedia-en-isa"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "secondaire"
+   },
+   "reponse": -5,
+   "tolerance": 1,
+   "unite": "°C"
+  },
+  {
+   "id": "ca-isa-fl250",
+   "format": "nombre",
+   "competence": "calcul-aero",
+   "eopn": [
+    "EOPN-012",
+    "EOPN-011"
+   ],
+   "niveau": 3,
+   "enonce": "Température standard au FL 250, en °C (règle des − 2 °C par 1 000 ft) ?",
+   "explication": "15 − 25 × 2 = − 35 °C (exact : − 34,5 °C).",
+   "tempsCible": 25,
+   "pieges": [],
+   "sources": [
+    "ep-wikipedia-en-isa"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "secondaire"
+   },
+   "reponse": -35,
+   "tolerance": 1,
+   "unite": "°C"
+  },
+  {
+   "id": "ca-std-360",
+   "format": "nombre",
+   "competence": "calcul-aero",
+   "eopn": [
+    "EOPN-012",
+    "EOPN-011"
+   ],
+   "niveau": 1,
+   "enonce": "Combien de secondes pour un tour complet au taux standard ?",
+   "explication": "360° ÷ 3° par seconde = 120 s = 2 minutes.",
+   "tempsCible": 10,
+   "pieges": [],
+   "sources": [
+    "ep-faa-phak-ch8"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "secondaire"
+   },
+   "reponse": 120,
+   "tolerance": 0,
+   "unite": "s"
+  },
+  {
+   "id": "ca-vent-60",
+   "format": "nombre",
+   "competence": "calcul-aero",
+   "eopn": [
+    "EOPN-012"
+   ],
+   "niveau": 4,
+   "enonce": "Vent de 20 kt à 30° de l'axe de piste. Composante de travers (règle : 30° → la moitié) ?",
+   "explication": "sin 30° = 0,5 : 20 × 0,5 = 10 kt. Autres repères de tête : 45° → 0,7 ; 60° → 0,9 ; 90° → tout.",
+   "tempsCible": 25,
+   "pieges": [
+    "sinus-cosinus"
+   ],
+   "reponse": 10,
+   "tolerance": 0,
+   "unite": "kt"
+  },
+  {
+   "id": "ca-vent-60b",
+   "format": "nombre",
+   "competence": "calcul-aero",
+   "eopn": [
+    "EOPN-012"
+   ],
+   "niveau": 4,
+   "enonce": "Vent de 30 kt à 60° de l'axe. Composante de travers (règle : 60° → 0,9) ?",
+   "explication": "sin 60° = 0,87 : 30 × 0,87 = 26 kt (de tête 30 × 0,9 = 27).",
+   "tempsCible": 25,
+   "pieges": [
+    "sinus-cosinus"
+   ],
+   "reponse": 26,
+   "tolerance": 1,
+   "unite": "kt"
+  }
+ ]
+}

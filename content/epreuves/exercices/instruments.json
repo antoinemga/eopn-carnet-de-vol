@@ -1,0 +1,1857 @@
+{
+ "contenu": "eopn-contenu/1",
+ "competences": [
+  {
+   "id": "inst-anemobaro",
+   "nom": "Pitot et statique : principe et pannes",
+   "domaine": "instruments",
+   "eopn": [
+    "EOPN-011",
+    "EOPN-020"
+   ],
+   "description": "Ce que mesurent l'anémomètre, l'altimètre et le variomètre, d'où vient leur pression, et ce qu'ils affichent quand une prise se bouche."
+  },
+  {
+   "id": "inst-altimetrie",
+   "nom": "Altimètre, calages et niveaux de vol",
+   "domaine": "instruments",
+   "eopn": [
+    "EOPN-011",
+    "EOPN-020"
+   ],
+   "description": "Lire les trois aiguilles, choisir le calage (QNH, QFE, 1013), corriger une erreur de pression ou de température."
+  },
+  {
+   "id": "inst-vitesses",
+   "nom": "Vitesse indiquée, vraie, sol et Mach",
+   "domaine": "instruments",
+   "eopn": [
+    "EOPN-011",
+    "EOPN-020"
+   ],
+   "description": "Passer d'une vitesse à l'autre, lire les arcs de l'anémomètre, savoir ce qui change avec l'altitude et le vent."
+  },
+  {
+   "id": "inst-gyroscopes",
+   "nom": "Gyroscopes : horizon, cap, virage",
+   "domaine": "instruments",
+   "eopn": [
+    "EOPN-010",
+    "EOPN-011"
+   ],
+   "description": "Rigidité et précession, horizon artificiel, conservateur de cap, indicateur de virage et bille, panne de dépression."
+  },
+  {
+   "id": "inst-compas",
+   "nom": "Compas magnétique et ses erreurs",
+   "domaine": "instruments",
+   "eopn": [
+    "EOPN-011",
+    "EOPN-020"
+   ],
+   "description": "Variation, déviation, erreurs en virage et en accélération : quand le compas ment et comment le corriger."
+  },
+  {
+   "id": "inst-circuit-visuel",
+   "nom": "Circuit visuel et lecture d'un tableau",
+   "domaine": "instruments",
+   "eopn": [
+    "EOPN-010",
+    "EOPN-011"
+   ],
+   "description": "Où regarder, dans quel ordre, et les trois erreurs de balayage (fixation, omission, insistance)."
+  }
+ ],
+ "items": [
+  {
+   "id": "ia-pitot-mesure",
+   "format": "qcm",
+   "competence": "inst-anemobaro",
+   "eopn": [
+    "EOPN-011",
+    "EOPN-020"
+   ],
+   "niveau": 1,
+   "enonce": "Que reçoit le tube de Pitot ?",
+   "explication": "Pitot = pression totale (dynamique + statique). L'anémomètre affiche la différence totale − statique, la pression dynamique.",
+   "tempsCible": 15,
+   "pieges": [
+    "pitot-statique-inverses",
+    "vitesse-sol-air"
+   ],
+   "sources": [
+    "ep-faa-phak-ch8"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "secondaire"
+   },
+   "termes": [
+    "tube-de-pitot",
+    "pression-dynamique"
+   ],
+   "choix": [
+    {
+     "texte": "La pression statique seule",
+     "juste": false,
+     "pourquoi": "C'est le rôle de la prise statique, sur le flanc.",
+     "piege": "pitot-statique-inverses"
+    },
+    {
+     "texte": "La vitesse sol",
+     "juste": false,
+     "pourquoi": "Aucun instrument anémobarométrique ne connaît le vent : le Pitot sent l'air, pas le sol.",
+     "piege": "vitesse-sol-air"
+    },
+    {
+     "texte": "La pression totale : l'air qui s'écrase dans le tube, plus la pression statique",
+     "juste": true
+    },
+    {
+     "texte": "La température de l'air",
+     "juste": false,
+     "pourquoi": "Le Pitot mesure une pression, pas une température."
+    }
+   ]
+  },
+  {
+   "id": "ia-qui-statique",
+   "format": "multi",
+   "competence": "inst-anemobaro",
+   "eopn": [
+    "EOPN-011",
+    "EOPN-020"
+   ],
+   "niveau": 1,
+   "enonce": "Quels cadrans sont branchés sur la prise statique ?",
+   "explication": "Trois cadrans sur la statique (anémomètre, altimètre, variomètre), un seul sur le Pitot (l'anémomètre). Les trois autres du tableau sont gyroscopiques.",
+   "tempsCible": 25,
+   "pieges": [],
+   "sources": [
+    "ep-faa-phak-ch8"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "secondaire"
+   },
+   "termes": [
+    "prise-statique"
+   ],
+   "choix": [
+    {
+     "texte": "Altimètre",
+     "juste": true,
+     "pourquoi": "Il ne reçoit que la statique."
+    },
+    {
+     "texte": "Anémomètre",
+     "juste": true,
+     "pourquoi": "Il compare la totale à la statique."
+    },
+    {
+     "texte": "Variomètre",
+     "juste": true,
+     "pourquoi": "Il mesure la vitesse à laquelle la statique change."
+    },
+    {
+     "texte": "Horizon artificiel",
+     "juste": false,
+     "pourquoi": "Gyroscopique : il ne reçoit aucune pression d'air extérieur."
+    },
+    {
+     "texte": "Conservateur de cap",
+     "juste": false,
+     "pourquoi": "Gyroscopique, comme l'horizon."
+    }
+   ]
+  },
+  {
+   "id": "ia-pitot-bouche-purge-libre",
+   "format": "qcm",
+   "competence": "inst-anemobaro",
+   "eopn": [
+    "EOPN-011",
+    "EOPN-020"
+   ],
+   "niveau": 2,
+   "enonce": "Le tube de Pitot se bouche (givre), le trou de purge reste libre. Que fait l'anémomètre ?",
+   "explication": "Purge libre : l'air du tube s'échappe, la pression dans le tube retombe à la statique, la différence devient nulle : l'aiguille tombe à 0.",
+   "tempsCible": 20,
+   "pieges": [
+    "pannes-confondues"
+   ],
+   "sources": [
+    "ep-faa-phak-ch8"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "secondaire"
+   },
+   "choix": [
+    {
+     "texte": "Il descend jusqu'à zéro",
+     "juste": true
+    },
+    {
+     "texte": "Il se fige sur la dernière vitesse",
+     "juste": false,
+     "pourquoi": "C'est le cas Pitot ET purge bouchés : la pression reste piégée.",
+     "piege": "pannes-confondues"
+    },
+    {
+     "texte": "Il affiche une vitesse trop forte",
+     "juste": false,
+     "pourquoi": "Rien ne pousse l'aiguille vers le haut : la pression du tube s'échappe."
+    },
+    {
+     "texte": "Il monte quand l'avion monte",
+     "juste": false,
+     "pourquoi": "Aussi le cas Pitot et purge bouchés.",
+     "piege": "pannes-confondues"
+    }
+   ]
+  },
+  {
+   "id": "ia-pitot-purge-bouches-montee",
+   "format": "qcm",
+   "competence": "inst-anemobaro",
+   "eopn": [
+    "EOPN-011",
+    "EOPN-020"
+   ],
+   "niveau": 3,
+   "enonce": "Pitot et trou de purge sont bouchés. L'avion monte à vitesse constante. Que fait l'anémomètre ?",
+   "explication": "La pression totale est piégée. En montée, la statique baisse, donc la différence totale − statique grandit : l'anémomètre se comporte comme un altimètre. Danger : croire qu'on accélère et réduire, jusqu'au décrochage.",
+   "tempsCible": 30,
+   "pieges": [
+    "sens-montee",
+    "pannes-confondues"
+   ],
+   "attention": "L'anémomètre devient un altimètre : il monte en montée, il descend en descente.",
+   "sources": [
+    "ep-faa-phak-ch8"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "secondaire"
+   },
+   "choix": [
+    {
+     "texte": "Il indique une vitesse qui diminue",
+     "juste": false,
+     "pourquoi": "La statique baisse en montée alors que la totale reste piégée : l'écart grandit, pas l'inverse.",
+     "piege": "sens-montee"
+    },
+    {
+     "texte": "Il tombe à zéro",
+     "juste": false,
+     "pourquoi": "C'est le cas purge libre.",
+     "piege": "pannes-confondues"
+    },
+    {
+     "texte": "Il reste figé",
+     "juste": false,
+     "pourquoi": "Il ne réagit plus aux changements de vitesse, mais il réagit encore à l'altitude par la statique.",
+     "piege": "pannes-confondues"
+    },
+    {
+     "texte": "Il indique une vitesse qui augmente",
+     "juste": true
+    }
+   ]
+  },
+  {
+   "id": "ia-statique-bouchee-alti",
+   "format": "qcm",
+   "competence": "inst-anemobaro",
+   "eopn": [
+    "EOPN-011",
+    "EOPN-020"
+   ],
+   "niveau": 2,
+   "enonce": "La prise statique se bouche en croisière. Que fait l'altimètre ?",
+   "explication": "Statique bouchée : altimètre figé, variomètre bloqué sur 0, anémomètre faux (trop faible au-dessus de l'altitude du blocage, trop fort au-dessous).",
+   "tempsCible": 20,
+   "pieges": [
+    "pitot-statique-inverses"
+   ],
+   "sources": [
+    "ep-faa-phak-ch8"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "secondaire"
+   },
+   "choix": [
+    {
+     "texte": "Il reste figé sur l'altitude du blocage",
+     "juste": true
+    },
+    {
+     "texte": "Il tombe à zéro",
+     "juste": false,
+     "pourquoi": "Il garde la pression piégée, donc la dernière altitude."
+    },
+    {
+     "texte": "Il suit l'altitude avec du retard",
+     "juste": false,
+     "pourquoi": "C'est le comportement normal du variomètre, pas une panne d'altimètre."
+    },
+    {
+     "texte": "Il affiche la vitesse",
+     "juste": false,
+     "pourquoi": "Il ne reçoit pas la pression totale.",
+     "piege": "pitot-statique-inverses"
+    }
+   ]
+  },
+  {
+   "id": "ia-statique-bouchee-anemo",
+   "format": "qcm",
+   "competence": "inst-anemobaro",
+   "eopn": [
+    "EOPN-011",
+    "EOPN-020"
+   ],
+   "niveau": 3,
+   "enonce": "Prise statique bouchée à 4 000 ft. L'avion descend vers 2 000 ft. Que fait l'anémomètre ?",
+   "explication": "La statique piégée est celle de 4 000 ft, plus faible que la vraie statique à 2 000 ft. La soustraction totale − statique piégée donne trop : l'anémomètre surestime. Au-dessus de l'altitude du blocage, il sous-estime.",
+   "tempsCible": 35,
+   "pieges": [
+    "sens-montee",
+    "pannes-confondues"
+   ],
+   "sources": [
+    "ep-faa-phak-ch8"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "secondaire"
+   },
+   "choix": [
+    {
+     "texte": "Il affiche moins que la vitesse réelle",
+     "juste": false,
+     "pourquoi": "C'est au-dessus de l'altitude du blocage qu'il affiche trop peu.",
+     "piege": "sens-montee"
+    },
+    {
+     "texte": "Il tombe à zéro",
+     "juste": false,
+     "pourquoi": "C'est le cas Pitot bouché avec purge libre.",
+     "piege": "pannes-confondues"
+    },
+    {
+     "texte": "Il affiche plus que la vitesse réelle",
+     "juste": true
+    },
+    {
+     "texte": "Il affiche juste",
+     "juste": false,
+     "pourquoi": "La statique piégée fausse la soustraction totale − statique."
+    }
+   ]
+  },
+  {
+   "id": "ia-statique-vario",
+   "format": "vrai-faux",
+   "competence": "inst-anemobaro",
+   "eopn": [
+    "EOPN-011",
+    "EOPN-020"
+   ],
+   "niveau": 2,
+   "enonce": "Avec la prise statique bouchée, le variomètre continue d'indiquer les montées et les descentes.",
+   "explication": "Le variomètre mesure la variation de la statique. Statique figée = aucune variation = aiguille sur 0, même si l'avion monte.",
+   "tempsCible": 15,
+   "pieges": [],
+   "sources": [
+    "ep-faa-phak-ch8"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "secondaire"
+   },
+   "reponse": false,
+   "justification": "Faux : il reçoit la même pression piégée des deux côtés, il reste sur 0."
+  },
+  {
+   "id": "ia-secours",
+   "format": "qcm",
+   "competence": "inst-anemobaro",
+   "eopn": [
+    "EOPN-011",
+    "EOPN-020"
+   ],
+   "niveau": 3,
+   "enonce": "On passe sur la source statique de secours, dans la cabine (pression un peu plus basse que dehors). Que montre l'altimètre ?",
+   "explication": "Cabine plus basse en pression : l'altimètre lit un peu haut, l'anémomètre un peu fort, le variomètre marque une montée passagère puis revient. Le manuel de vol de l'avion donne l'écart.",
+   "tempsCible": 30,
+   "pieges": [
+    "sens-pression"
+   ],
+   "sources": [
+    "ep-faa-phak-ch8"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "secondaire"
+   },
+   "choix": [
+    {
+     "texte": "Zéro",
+     "juste": false,
+     "pourquoi": "Il reçoit toujours une pression, juste un peu plus basse."
+    },
+    {
+     "texte": "Un peu trop bas",
+     "juste": false,
+     "pourquoi": "Pression plus basse = altitude plus haute pour l'altimètre.",
+     "piege": "sens-pression"
+    },
+    {
+     "texte": "Un peu trop haut",
+     "juste": true
+    },
+    {
+     "texte": "Exactement juste",
+     "juste": false,
+     "pourquoi": "La cabine n'a pas la pression de l'air immobile extérieur : l'écart existe, le manuel de vol le chiffre."
+    }
+   ]
+  },
+  {
+   "id": "ia-assoc-pannes",
+   "format": "association",
+   "competence": "inst-anemobaro",
+   "eopn": [
+    "EOPN-011",
+    "EOPN-020"
+   ],
+   "niveau": 3,
+   "enonce": "Relie chaque symptôme à sa panne.",
+   "explication": "Méthode : quels cadrans sont faux ? Un seul (l'anémomètre) → le Pitot. Les trois → la statique.",
+   "tempsCible": 45,
+   "pieges": [],
+   "sources": [
+    "ep-faa-phak-ch8"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "secondaire"
+   },
+   "paires": [
+    [
+     "Anémomètre qui tombe à 0, altimètre normal",
+     "Pitot bouché, purge libre"
+    ],
+    [
+     "Anémomètre qui monte en montée",
+     "Pitot et purge bouchés"
+    ],
+    [
+     "Altimètre figé, variomètre sur 0",
+     "Prise statique bouchée"
+    ],
+    [
+     "Altimètre un peu haut juste après un changement de source",
+     "Source statique de secours en cabine"
+    ]
+   ]
+  },
+  {
+   "id": "ial-trois-aiguilles",
+   "format": "qcm",
+   "competence": "inst-altimetrie",
+   "eopn": [
+    "EOPN-011"
+   ],
+   "niveau": 1,
+   "enonce": "Sur un altimètre à trois aiguilles, la petite aiguille large est entre 7 et 8, la grande sur 2, la fine à triangle entre 0 et 1. Quelle altitude ?",
+   "explication": "Petite large = milliers (7), grande = centaines (2), fine à triangle = dizaines de milliers (0). 7 200 ft ≈ 2 200 m.",
+   "tempsCible": 15,
+   "pieges": [
+    "inversion-aiguilles",
+    "dizaines-de-milliers"
+   ],
+   "attention": "Lis la petite d'abord, la grande ensuite.",
+   "sources": [
+    "ep-faa-phak-ch8"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "secondaire"
+   },
+   "choix": [
+    {
+     "texte": "7 200 ft",
+     "juste": true
+    },
+    {
+     "texte": "72 000 ft",
+     "juste": false,
+     "pourquoi": "La fine à triangle n'a pas atteint 1 : pas de dizaine de milliers.",
+     "piege": "dizaines-de-milliers"
+    },
+    {
+     "texte": "2 700 ft",
+     "juste": false,
+     "pourquoi": "Tu as inversé les aiguilles : la grande donne les centaines, pas les milliers.",
+     "piege": "inversion-aiguilles"
+    },
+    {
+     "texte": "17 200 ft",
+     "juste": false,
+     "pourquoi": "La fine à triangle entre 0 et 1 veut dire moins de 10 000 ft.",
+     "piege": "dizaines-de-milliers"
+    }
+   ]
+  },
+  {
+   "id": "ial-hpa-ft",
+   "format": "qcm",
+   "competence": "inst-altimetrie",
+   "eopn": [
+    "EOPN-011",
+    "EOPN-020"
+   ],
+   "niveau": 1,
+   "enonce": "Près du sol, 1 hPa d'écart de pression correspond à environ…",
+   "explication": "En atmosphère type, la pression baisse d'environ 1 hPa tous les 27 ft (8,3 m) près du sol. Les Américains disent 1 pouce de mercure ≈ 1 000 ft ; 1 pouce = 33,86 hPa.",
+   "tempsCible": 15,
+   "pieges": [
+    "pouce-hpa"
+   ],
+   "sources": [
+    "ep-wikipedia-en-isa",
+    "ep-faa-phak-ch8"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "secondaire"
+   },
+   "choix": [
+    {
+     "texte": "1 000 ft",
+     "juste": false,
+     "pourquoi": "C'est la règle américaine pour 1 pouce de mercure (≈ 34 hPa), pas pour 1 hPa.",
+     "piege": "pouce-hpa"
+    },
+    {
+     "texte": "27 ft (8 m), arrondis souvent à 30 ft",
+     "juste": true
+    },
+    {
+     "texte": "100 ft",
+     "juste": false,
+     "pourquoi": "Trois à quatre fois trop."
+    },
+    {
+     "texte": "1 ft",
+     "juste": false,
+     "pourquoi": "Bien trop peu : il faut environ 36 hPa pour 1 000 ft près du sol."
+    }
+   ]
+  },
+  {
+   "id": "ial-calages",
+   "format": "association",
+   "competence": "inst-altimetrie",
+   "eopn": [
+    "EOPN-011",
+    "EOPN-020"
+   ],
+   "niveau": 2,
+   "enonce": "Relie chaque calage à ce que l'altimètre affiche.",
+   "explication": "QNH = pression ramenée au niveau de la mer ; QFE = pression du terrain ; 1013,2 hPa = pression de référence des niveaux de vol (règlement SERA).",
+   "tempsCible": 30,
+   "pieges": [],
+   "sources": [
+    "ep-sera-france-2026"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "officiel"
+   },
+   "termes": [
+    "qnh",
+    "qfe",
+    "niveau-de-vol"
+   ],
+   "paires": [
+    [
+     "QNH",
+     "L'altitude au-dessus du niveau de la mer"
+    ],
+    [
+     "QFE",
+     "La hauteur au-dessus du terrain (0 une fois posé)"
+    ],
+    [
+     "1013 hPa",
+     "Le niveau de vol"
+    ]
+   ]
+  },
+  {
+   "id": "ial-fl",
+   "format": "qcm",
+   "competence": "inst-altimetrie",
+   "eopn": [
+    "EOPN-011",
+    "EOPN-020"
+   ],
+   "niveau": 1,
+   "enonce": "Que veut dire « FL 95 » ?",
+   "explication": "FL = flight level, en centaines de pieds, sur le calage standard 1013,2 hPa. FL 95 ≈ 2 900 m.",
+   "tempsCible": 15,
+   "pieges": [
+    "fl-centaines",
+    "fl-metres"
+   ],
+   "sources": [
+    "ep-sera-france-2026"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "officiel"
+   },
+   "termes": [
+    "niveau-de-vol"
+   ],
+   "choix": [
+    {
+     "texte": "9 500 m",
+     "juste": false,
+     "pourquoi": "Les niveaux de vol sont en pieds.",
+     "piege": "fl-metres"
+    },
+    {
+     "texte": "9 500 ft au-dessus du terrain",
+     "juste": false,
+     "pourquoi": "Le niveau de vol se lit calé sur 1013, il ne dit rien du terrain."
+    },
+    {
+     "texte": "9 500 ft, altimètre calé sur 1013 hPa",
+     "juste": true
+    },
+    {
+     "texte": "95 000 ft",
+     "juste": false,
+     "pourquoi": "Le niveau de vol se compte en centaines de pieds : 95 × 100.",
+     "piege": "fl-centaines"
+    }
+   ]
+  },
+  {
+   "id": "ial-haute-basse",
+   "format": "qcm",
+   "competence": "inst-altimetrie",
+   "eopn": [
+    "EOPN-011",
+    "EOPN-020"
+   ],
+   "niveau": 2,
+   "enonce": "Tu voles d'une zone de haute pression vers une zone de basse pression sans recaler l'altimètre. Que se passe-t-il ?",
+   "explication": "« De haut vers bas, gare en bas » (from high to low, look out below). Le calage d'origine est trop haut pour la nouvelle zone : l'altimètre surestime.",
+   "tempsCible": 25,
+   "pieges": [
+    "sens-pression"
+   ],
+   "attention": "Haute → basse pression : danger, le relief est plus près.",
+   "sources": [
+    "ep-faa-phak-ch8"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "secondaire"
+   },
+   "choix": [
+    {
+     "texte": "Seul le variomètre est faux",
+     "juste": false,
+     "pourquoi": "Le variomètre ne dépend pas du calage."
+    },
+    {
+     "texte": "L'altimètre affiche trop : tu es plus bas que tu ne crois",
+     "juste": true
+    },
+    {
+     "texte": "L'altimètre affiche trop peu : tu es plus haut que tu ne crois",
+     "juste": false,
+     "pourquoi": "C'est l'inverse : en suivant l'altimètre, tu descends avec les surfaces de pression.",
+     "piege": "sens-pression"
+    },
+    {
+     "texte": "Rien, l'altimètre se recale tout seul",
+     "juste": false,
+     "pourquoi": "Un altimètre mécanique ne se recale jamais seul."
+    }
+   ]
+  },
+  {
+   "id": "ial-chaud-froid",
+   "format": "qcm",
+   "competence": "inst-altimetrie",
+   "eopn": [
+    "EOPN-011",
+    "EOPN-020"
+   ],
+   "niveau": 3,
+   "enonce": "Par un air beaucoup plus froid que l'atmosphère type, à calage juste, l'altimètre…",
+   "explication": "« Du chaud vers le froid, gare en bas » (from hot to cold, look out below). Le calage ne corrige pas une température non standard.",
+   "tempsCible": 25,
+   "pieges": [
+    "sens-pression",
+    "calage-temperature"
+   ],
+   "attention": "Le calage corrige la pression, jamais la température.",
+   "sources": [
+    "ep-faa-phak-ch8"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "secondaire"
+   },
+   "choix": [
+    {
+     "texte": "Reste juste, le calage corrige tout",
+     "juste": false,
+     "pourquoi": "Le calage corrige la pression, pas la température.",
+     "piege": "calage-temperature"
+    },
+    {
+     "texte": "Affiche moins que l'altitude réelle",
+     "juste": false,
+     "pourquoi": "L'air froid est plus dense : les surfaces de pression sont plus serrées, l'avion est plus bas qu'affiché.",
+     "piege": "sens-pression"
+    },
+    {
+     "texte": "Affiche plus que l'altitude réelle : l'avion est plus bas",
+     "juste": true
+    },
+    {
+     "texte": "Se bloque",
+     "juste": false,
+     "pourquoi": "Il fonctionne, il se trompe seulement."
+    }
+   ]
+  },
+  {
+   "id": "ial-calcul-haute-basse",
+   "format": "nombre",
+   "competence": "inst-altimetrie",
+   "eopn": [
+    "EOPN-012",
+    "EOPN-011"
+   ],
+   "niveau": 3,
+   "enonce": "Tu tiens 3 000 ft à l'altimètre, calé sur 1020 hPa. La région où tu arrives a un QNH de 1005 hPa et tu n'as pas recalé. Ton altitude réelle, à 100 ft près ?",
+   "explication": "Écart : 1020 − 1005 = 15 hPa × 27 ft ≈ 400 ft. L'altimètre surestime (haute → basse) : 3 000 − 400 ≈ 2 600 ft (2 550 ft avec la règle des 30 ft).",
+   "tempsCible": 45,
+   "pieges": [
+    "sens-pression"
+   ],
+   "sources": [
+    "ep-wikipedia-en-isa",
+    "ep-faa-phak-ch8"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "secondaire"
+   },
+   "reponse": 2600,
+   "tolerance": 100,
+   "unite": "ft"
+  },
+  {
+   "id": "ial-qfe",
+   "format": "nombre",
+   "competence": "inst-altimetrie",
+   "eopn": [
+    "EOPN-012",
+    "EOPN-011"
+   ],
+   "niveau": 3,
+   "enonce": "Terrain à 540 ft d'altitude, QNH 1015 hPa. Quel QFE, en hPa ?",
+   "explication": "Le terrain est 540 ft plus haut que la mer : 540 ÷ 27 = 20 hPa de moins. QFE ≈ 1015 − 20 = 995 hPa.",
+   "tempsCible": 40,
+   "pieges": [
+    "sens-pression"
+   ],
+   "sources": [
+    "ep-wikipedia-en-isa"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "secondaire"
+   },
+   "reponse": 995,
+   "tolerance": 2,
+   "unite": "hPa"
+  },
+  {
+   "id": "ial-sol-1013",
+   "format": "nombre",
+   "competence": "inst-altimetrie",
+   "eopn": [
+    "EOPN-012",
+    "EOPN-011"
+   ],
+   "niveau": 4,
+   "enonce": "Avion posé sur un terrain au niveau de la mer, QNH du jour 993 hPa. On cale l'altimètre sur 1013. Que lit-il, en ft (à 50 ft près) ?",
+   "explication": "1013 − 993 = 20 hPa × 27 ft ≈ 540 ft. Pression du jour plus basse que la référence : l'altimètre se croit plus haut.",
+   "tempsCible": 45,
+   "pieges": [
+    "sens-pression"
+   ],
+   "sources": [
+    "ep-wikipedia-en-isa"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "secondaire"
+   },
+   "reponse": 540,
+   "tolerance": 50,
+   "unite": "ft"
+  },
+  {
+   "id": "ial-transition",
+   "format": "vrai-faux",
+   "competence": "inst-altimetrie",
+   "eopn": [
+    "EOPN-011",
+    "EOPN-020"
+   ],
+   "niveau": 2,
+   "enonce": "Au-dessous de l'altitude de transition, on donne sa position verticale en niveau de vol.",
+   "explication": "Définitions du règlement SERA : altitude de transition = altitude à laquelle ou au-dessous de laquelle la position verticale est donnée par l'altitude ; niveau de transition = plus bas niveau de vol utilisable au-dessus.",
+   "tempsCible": 20,
+   "pieges": [],
+   "sources": [
+    "ep-sera-france-2026"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "officiel"
+   },
+   "termes": [
+    "altitude-de-transition"
+   ],
+   "reponse": false,
+   "justification": "Faux : à l'altitude de transition ou au-dessous, on vole en altitude (calage QNH) ; au-dessus, en niveau de vol."
+  },
+  {
+   "id": "ial-isa",
+   "format": "qcm",
+   "competence": "inst-altimetrie",
+   "eopn": [
+    "EOPN-011",
+    "EOPN-020"
+   ],
+   "niveau": 2,
+   "enonce": "En atmosphère type (OACI), au niveau de la mer…",
+   "explication": "Atmosphère type : 15 °C, 1013,25 hPa au niveau de la mer ; la température baisse de 6,5 °C par km (1,98 °C par 1 000 ft) jusqu'à 11 000 m, où il fait − 56,5 °C.",
+   "tempsCible": 15,
+   "pieges": [
+    "unites-pression"
+   ],
+   "sources": [
+    "ep-wikipedia-en-isa"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "secondaire"
+   },
+   "termes": [
+    "atmosphere-type"
+   ],
+   "choix": [
+    {
+     "texte": "15 °C et 760 hPa",
+     "juste": false,
+     "pourquoi": "760, ce sont des millimètres de mercure, pas des hPa.",
+     "piege": "unites-pression"
+    },
+    {
+     "texte": "0 °C et 1000 hPa",
+     "juste": false,
+     "pourquoi": "Valeurs rondes mais fausses."
+    },
+    {
+     "texte": "15 °C et 1013,25 hPa",
+     "juste": true
+    },
+    {
+     "texte": "20 °C et 1013 hPa",
+     "juste": false,
+     "pourquoi": "La température standard est 15 °C."
+    }
+   ]
+  },
+  {
+   "id": "iv-ordre-vitesses",
+   "format": "ordre",
+   "competence": "inst-vitesses",
+   "eopn": [
+    "EOPN-011",
+    "EOPN-020"
+   ],
+   "niveau": 2,
+   "enonce": "Range de la vitesse lue sur le cadran à la vitesse par rapport au sol.",
+   "explication": "IAS lue sur le cadran ; corrigée des erreurs d'installation → CAS ; corrigée de l'altitude et de la température → TAS ; corrigée du vent → GS.",
+   "tempsCible": 30,
+   "pieges": [],
+   "sources": [
+    "ep-faa-phak-ch8"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "secondaire"
+   },
+   "ordre": [
+    "Vitesse indiquée (IAS)",
+    "Vitesse corrigée (CAS)",
+    "Vitesse vraie (TAS)",
+    "Vitesse sol (GS)"
+   ]
+  },
+  {
+   "id": "iv-vent",
+   "format": "qcm",
+   "competence": "inst-vitesses",
+   "eopn": [
+    "EOPN-011",
+    "EOPN-020"
+   ],
+   "niveau": 1,
+   "enonce": "Un vent de face de 30 kt se lève, l'avion garde la même puissance et la même assiette. Que fait la vitesse indiquée ?",
+   "explication": "Un vent régulier déplace toute la masse d'air : l'avion y avance à la même vitesse air. Seule la vitesse sol change.",
+   "tempsCible": 20,
+   "pieges": [
+    "vitesse-sol-air"
+   ],
+   "sources": [
+    "ep-faa-phak-ch8"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "secondaire"
+   },
+   "choix": [
+    {
+     "texte": "Elle oscille sans fin",
+     "juste": false,
+     "pourquoi": "Un vent régulier ne fait pas osciller l'aiguille."
+    },
+    {
+     "texte": "Elle monte de 30 kt",
+     "juste": false,
+     "pourquoi": "Confusion vitesse air / vitesse sol.",
+     "piege": "vitesse-sol-air"
+    },
+    {
+     "texte": "Elle ne change pas",
+     "juste": true
+    },
+    {
+     "texte": "Elle baisse de 30 kt",
+     "juste": false,
+     "pourquoi": "C'est la vitesse sol qui baisse : l'anémomètre sent l'air, et l'avion avance dans la masse d'air.",
+     "piege": "vitesse-sol-air"
+    }
+   ]
+  },
+  {
+   "id": "iv-tas-regle",
+   "format": "nombre",
+   "competence": "inst-vitesses",
+   "eopn": [
+    "EOPN-012",
+    "EOPN-011"
+   ],
+   "niveau": 2,
+   "enonce": "Vitesse corrigée 150 kt à 10 000 ft. Avec la règle « + 2 % par 1 000 ft », quelle vitesse vraie ?",
+   "explication": "10 000 ft = 10 × 2 % = 20 %. 150 × 1,2 = 180 kt. Le calcul exact en atmosphère type donne 175 kt : la règle surestime un peu, assez pour le calcul de tête.",
+   "tempsCible": 30,
+   "pieges": [
+    "pourcentage-altitude"
+   ],
+   "sources": [
+    "ep-faa-phak-ch8",
+    "ep-wikipedia-en-isa"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "secondaire"
+   },
+   "reponse": 180,
+   "tolerance": 8,
+   "unite": "kt"
+  },
+  {
+   "id": "iv-tas-altitude",
+   "format": "qcm",
+   "competence": "inst-vitesses",
+   "eopn": [
+    "EOPN-011",
+    "EOPN-020"
+   ],
+   "niveau": 2,
+   "enonce": "À vitesse indiquée constante, l'avion monte. Sa vitesse vraie…",
+   "explication": "Moins d'air par mètre cube : pour la même pression dynamique, l'avion doit aller plus vite par rapport à l'air. D'où la règle de tête de + 2 % par 1 000 ft.",
+   "tempsCible": 20,
+   "pieges": [
+    "sens-montee",
+    "vitesse-sol-air"
+   ],
+   "sources": [
+    "ep-faa-phak-ch8"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "secondaire"
+   },
+   "choix": [
+    {
+     "texte": "Augmente",
+     "juste": true
+    },
+    {
+     "texte": "Diminue",
+     "juste": false,
+     "pourquoi": "L'air se raréfie : pour la même pression dynamique, il faut aller plus vite.",
+     "piege": "sens-montee"
+    },
+    {
+     "texte": "Dépend du vent",
+     "juste": false,
+     "pourquoi": "Le vent change la vitesse sol, pas la vitesse vraie.",
+     "piege": "vitesse-sol-air"
+    },
+    {
+     "texte": "Reste égale à l'indiquée",
+     "juste": false,
+     "pourquoi": "Égalité seulement au niveau de la mer en atmosphère type."
+    }
+   ]
+  },
+  {
+   "id": "iv-arcs",
+   "format": "association",
+   "competence": "inst-vitesses",
+   "eopn": [
+    "EOPN-011",
+    "EOPN-020"
+   ],
+   "niveau": 2,
+   "enonce": "Relie chaque marque de l'anémomètre à sa signification.",
+   "explication": "Bas de l'arc blanc = décrochage volets sortis (VS0) ; bas de l'arc vert = décrochage en lisse (VS1).",
+   "tempsCible": 35,
+   "pieges": [],
+   "sources": [
+    "ep-faa-phak-ch8"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "secondaire"
+   },
+   "termes": [
+    "vne"
+   ],
+   "paires": [
+    [
+     "Arc blanc",
+     "Plage d'utilisation des volets (de VS0 à VFE)"
+    ],
+    [
+     "Arc vert",
+     "Utilisation normale (de VS1 à VNO)"
+    ],
+    [
+     "Arc jaune",
+     "Prudence : air calme seulement"
+    ],
+    [
+     "Trait rouge",
+     "VNE, vitesse à ne jamais dépasser"
+    ]
+   ]
+  },
+  {
+   "id": "iv-vs0",
+   "format": "qcm",
+   "competence": "inst-vitesses",
+   "eopn": [
+    "EOPN-011",
+    "EOPN-020"
+   ],
+   "niveau": 3,
+   "enonce": "Que donne le bas de l'arc blanc de l'anémomètre ?",
+   "explication": "Arc blanc : de VS0 (bas) à VFE (haut). Arc vert : de VS1 à VNO.",
+   "tempsCible": 20,
+   "pieges": [
+    "arcs-confondus"
+   ],
+   "sources": [
+    "ep-faa-phak-ch8"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "secondaire"
+   },
+   "choix": [
+    {
+     "texte": "La vitesse de décrochage en lisse (VS1)",
+     "juste": false,
+     "pourquoi": "C'est le bas de l'arc vert.",
+     "piege": "arcs-confondus"
+    },
+    {
+     "texte": "La vitesse de manœuvre",
+     "juste": false,
+     "pourquoi": "Elle n'est pas marquée par un arc."
+    },
+    {
+     "texte": "La vitesse de décrochage volets et train sortis (VS0)",
+     "juste": true
+    },
+    {
+     "texte": "La vitesse maximale volets sortis (VFE)",
+     "juste": false,
+     "pourquoi": "C'est le haut de l'arc blanc.",
+     "piege": "arcs-confondus"
+    }
+   ]
+  },
+  {
+   "id": "iv-mach-froid",
+   "format": "qcm",
+   "competence": "inst-vitesses",
+   "eopn": [
+    "EOPN-011",
+    "EOPN-020"
+   ],
+   "niveau": 3,
+   "enonce": "À vitesse vraie égale, on passe d'un air à 15 °C à un air à − 56 °C. Le nombre de Mach…",
+   "explication": "Vitesse du son : 661 kt à 15 °C, 573 kt à − 56,5 °C (atmosphère type). Mach = vitesse vraie ÷ vitesse du son.",
+   "tempsCible": 25,
+   "pieges": [
+    "sens-mach"
+   ],
+   "sources": [
+    "ep-wikipedia-en-isa"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "secondaire"
+   },
+   "termes": [
+    "mach"
+   ],
+   "choix": [
+    {
+     "texte": "Augmente, car le son va moins vite dans l'air froid",
+     "juste": true
+    },
+    {
+     "texte": "Reste le même",
+     "juste": false,
+     "pourquoi": "Le Mach dépend de la température de l'air traversé."
+    },
+    {
+     "texte": "Dépend seulement de l'altitude",
+     "juste": false,
+     "pourquoi": "C'est la température, et non l'altitude elle-même, qui fixe la vitesse du son."
+    },
+    {
+     "texte": "Diminue",
+     "juste": false,
+     "pourquoi": "Le son est plus lent dans le froid : la même vitesse en représente une plus grande part.",
+     "piege": "sens-mach"
+    }
+   ]
+  },
+  {
+   "id": "iv-gs",
+   "format": "nombre",
+   "competence": "inst-vitesses",
+   "eopn": [
+    "EOPN-012"
+   ],
+   "niveau": 1,
+   "enonce": "Vitesse vraie 240 kt, vent de face 40 kt. Quelle vitesse sol ?",
+   "explication": "Vent de face : on soustrait. 240 − 40 = 200 kt, soit 200 ÷ 60 ≈ 3,3 NM par minute.",
+   "tempsCible": 15,
+   "pieges": [
+    "sens-vent"
+   ],
+   "reponse": 200,
+   "tolerance": 0,
+   "unite": "kt"
+  },
+  {
+   "id": "ig-rigidite",
+   "format": "qcm",
+   "competence": "inst-gyroscopes",
+   "eopn": [
+    "EOPN-010",
+    "EOPN-011"
+   ],
+   "niveau": 1,
+   "enonce": "Pourquoi l'horizon artificiel garde-t-il l'horizon quand l'avion bouge autour de lui ?",
+   "explication": "Rigidité gyroscopique : la toupie garde son plan de rotation quand on incline son support. La précession, elle, fait réagir une force 90° plus loin dans le sens de rotation.",
+   "tempsCible": 20,
+   "pieges": [
+    "compas-gyro",
+    "pitot-statique-inverses"
+   ],
+   "sources": [
+    "ep-faa-phak-ch8"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "secondaire"
+   },
+   "termes": [
+    "rigidite-gyroscopique"
+   ],
+   "choix": [
+    {
+     "texte": "Un aimant suit le champ terrestre",
+     "juste": false,
+     "pourquoi": "C'est le compas magnétique.",
+     "piege": "compas-gyro"
+    },
+    {
+     "texte": "Une bille roule vers le bas",
+     "juste": false,
+     "pourquoi": "C'est la bille de l'indicateur de virage, qui ne donne pas l'horizon."
+    },
+    {
+     "texte": "Un gyroscope qui tourne vite garde sa direction dans l'espace (rigidité)",
+     "juste": true
+    },
+    {
+     "texte": "La pression statique le stabilise",
+     "juste": false,
+     "pourquoi": "L'horizon ne reçoit aucune pression d'air extérieur.",
+     "piege": "pitot-statique-inverses"
+    }
+   ]
+  },
+  {
+   "id": "ig-horizon-virage-droite",
+   "format": "qcm",
+   "competence": "inst-gyroscopes",
+   "eopn": [
+    "EOPN-010",
+    "EOPN-011"
+   ],
+   "niveau": 1,
+   "enonce": "L'avion s'incline à droite. Sur l'horizon artificiel, que voit-on bouger ?",
+   "explication": "Comme par le pare-brise : quand tu t'inclines à droite, l'horizon semble pencher à gauche. La maquette, fixée au boîtier, ne bouge jamais.",
+   "tempsCible": 15,
+   "pieges": [
+    "horizon-maquette",
+    "sens-horizon"
+   ],
+   "sources": [
+    "ep-faa-phak-ch8"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "secondaire"
+   },
+   "choix": [
+    {
+     "texte": "La ligne d'horizon, qui penche vers la gauche ; la maquette reste fixe",
+     "juste": true
+    },
+    {
+     "texte": "Rien tant que le virage n'est pas fini",
+     "juste": false,
+     "pourquoi": "L'horizon répond tout de suite."
+    },
+    {
+     "texte": "La ligne d'horizon, qui penche vers la droite",
+     "juste": false,
+     "pourquoi": "Elle penche du côté opposé au virage.",
+     "piege": "sens-horizon"
+    },
+    {
+     "texte": "La maquette qui penche à droite, l'horizon reste fixe",
+     "juste": false,
+     "pourquoi": "C'est l'inverse : la maquette est fixée à l'avion, comme toi.",
+     "piege": "horizon-maquette"
+    }
+   ]
+  },
+  {
+   "id": "ig-taux-standard-180",
+   "format": "nombre",
+   "competence": "inst-gyroscopes",
+   "eopn": [
+    "EOPN-012",
+    "EOPN-011"
+   ],
+   "niveau": 1,
+   "enonce": "Virage au taux standard de 090° à 270°. Combien de secondes ?",
+   "explication": "Taux standard : 3° par seconde. 180° ÷ 3 = 60 s. Un tour complet : 2 minutes.",
+   "tempsCible": 15,
+   "pieges": [
+    "taux-standard"
+   ],
+   "sources": [
+    "ep-faa-phak-ch8"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "secondaire"
+   },
+   "reponse": 60,
+   "tolerance": 0,
+   "unite": "s"
+  },
+  {
+   "id": "ig-inclinaison-std",
+   "format": "nombre",
+   "competence": "inst-gyroscopes",
+   "eopn": [
+    "EOPN-012",
+    "EOPN-011"
+   ],
+   "niveau": 3,
+   "enonce": "À 150 kt, quelle inclinaison faut-il, en ordre de grandeur, pour un virage au taux standard (règle : vitesse ÷ 10 + 7) ?",
+   "explication": "150 ÷ 10 + 7 = 22°. Le calcul exact (tan φ = taux × vitesse ÷ g) donne 22,4°. La règle est bonne de 100 à 200 kt, moins au-delà.",
+   "tempsCible": 25,
+   "pieges": [
+    "taux-inclinaison"
+   ],
+   "reponse": 22,
+   "tolerance": 2,
+   "unite": "°"
+  },
+  {
+   "id": "ig-bille-glissade",
+   "format": "qcm",
+   "competence": "inst-gyroscopes",
+   "eopn": [
+    "EOPN-010",
+    "EOPN-011"
+   ],
+   "niveau": 2,
+   "enonce": "En virage à gauche, la bille part vers la gauche (l'intérieur du virage). Que se passe-t-il ?",
+   "explication": "Glissade : taux trop faible pour l'inclinaison, bille à l'intérieur. Dérapage : taux trop fort, bille à l'extérieur. « Le pied chasse la bille » : pied du côté de la bille.",
+   "tempsCible": 25,
+   "pieges": [
+    "glissade-derapage",
+    "pied-bille"
+   ],
+   "sources": [
+    "ep-faa-phak-ch8"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "secondaire"
+   },
+   "termes": [
+    "bille"
+   ],
+   "choix": [
+    {
+     "texte": "L'avion glisse : trop d'inclinaison pour son taux de virage",
+     "juste": true
+    },
+    {
+     "texte": "Le virage est parfaitement symétrique",
+     "juste": false,
+     "pourquoi": "Bille centrée seulement."
+    },
+    {
+     "texte": "L'avion dérape : trop de taux pour son inclinaison",
+     "juste": false,
+     "pourquoi": "Le dérapage envoie la bille vers l'extérieur.",
+     "piege": "glissade-derapage"
+    },
+    {
+     "texte": "Il faut appuyer sur le palonnier droit",
+     "juste": false,
+     "pourquoi": "On appuie du côté de la bille : à gauche.",
+     "piege": "pied-bille"
+    }
+   ]
+  },
+  {
+   "id": "ig-coordinateur-roulis",
+   "format": "qcm",
+   "competence": "inst-gyroscopes",
+   "eopn": [
+    "EOPN-010",
+    "EOPN-011"
+   ],
+   "niveau": 3,
+   "enonce": "Pourquoi l'indicateur de virage moderne (turn coordinator) bouge-t-il dès qu'on met du roulis, avant que l'avion ne tourne ?",
+   "explication": "Monté incliné, il réagit d'abord au roulis, puis, le roulis stabilisé, au taux de virage. L'ancien indicateur « aiguille et bille » ne montre que le taux de virage.",
+   "tempsCible": 30,
+   "pieges": [
+    "taux-inclinaison",
+    "pitot-statique-inverses"
+   ],
+   "sources": [
+    "ep-faa-phak-ch8"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "secondaire"
+   },
+   "choix": [
+    {
+     "texte": "Il mesure l'inclinaison",
+     "juste": false,
+     "pourquoi": "Il mesure des vitesses de rotation, pas un angle.",
+     "piege": "taux-inclinaison"
+    },
+    {
+     "texte": "Il est relié à l'horizon artificiel",
+     "juste": false,
+     "pourquoi": "Il a son propre gyroscope."
+    },
+    {
+     "texte": "Son gyroscope est incliné : il sent aussi la vitesse de roulis",
+     "juste": true
+    },
+    {
+     "texte": "Il reçoit la pression du Pitot",
+     "juste": false,
+     "pourquoi": "Instrument gyroscopique, pas anémobarométrique.",
+     "piege": "pitot-statique-inverses"
+    }
+   ]
+  },
+  {
+   "id": "ig-conservateur-derive",
+   "format": "qcm",
+   "competence": "inst-gyroscopes",
+   "eopn": [
+    "EOPN-011",
+    "EOPN-020"
+   ],
+   "niveau": 2,
+   "enonce": "Pourquoi recale-t-on le conservateur de cap sur le compas toutes les 15 minutes environ ?",
+   "explication": "Le recalage se fait en ligne droite, en palier, à vitesse stable : le compas n'est lisible que là.",
+   "tempsCible": 20,
+   "pieges": [
+    "compas-gyro"
+   ],
+   "sources": [
+    "ep-faa-phak-ch8"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "secondaire"
+   },
+   "termes": [
+    "precession"
+   ],
+   "choix": [
+    {
+     "texte": "Pour corriger le vent",
+     "juste": false,
+     "pourquoi": "Le cap n'a rien à voir avec le vent."
+    },
+    {
+     "texte": "Il dérive : frottements (précession) et rotation de la Terre, jusqu'à 15° par heure",
+     "juste": true
+    },
+    {
+     "texte": "Parce que la batterie faiblit",
+     "juste": false,
+     "pourquoi": "Il dérive même bien alimenté."
+    },
+    {
+     "texte": "Parce que le compas dérive",
+     "juste": false,
+     "pourquoi": "Le compas cherche seul le nord magnétique ; c'est le gyroscope qui dérive.",
+     "piege": "compas-gyro"
+    }
+   ]
+  },
+  {
+   "id": "ig-panne-depression",
+   "format": "qcm",
+   "competence": "inst-gyroscopes",
+   "eopn": [
+    "EOPN-010",
+    "EOPN-011"
+   ],
+   "niveau": 3,
+   "enonce": "Sur un avion léger, la dépression (vide) qui entraîne l'horizon et le conservateur de cap baisse. Quel cadran devient ta référence de roulis ?",
+   "explication": "Sur les avions qui mélangent les sources, l'indicateur de virage est souvent électrique : il survit à la panne de dépression. Le compas et l'indicateur de virage tiennent l'avion droit.",
+   "tempsCible": 30,
+   "pieges": [
+    "fixation"
+   ],
+   "sources": [
+    "ep-faa-phak-ch8"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "secondaire"
+   },
+   "choix": [
+    {
+     "texte": "L'indicateur de virage, alimenté électriquement",
+     "juste": true
+    },
+    {
+     "texte": "L'altimètre",
+     "juste": false,
+     "pourquoi": "Il ne dit rien du roulis."
+    },
+    {
+     "texte": "L'horizon artificiel, il reste fiable un moment",
+     "juste": false,
+     "pourquoi": "Faible dépression = horizon et conservateur peu fiables : c'est le piège.",
+     "piege": "fixation"
+    },
+    {
+     "texte": "Le variomètre",
+     "juste": false,
+     "pourquoi": "Il ne dit rien du roulis."
+    }
+   ]
+  },
+  {
+   "id": "icp-erreurs",
+   "format": "association",
+   "competence": "inst-compas",
+   "eopn": [
+    "EOPN-011",
+    "EOPN-020"
+   ],
+   "niveau": 2,
+   "enonce": "Relie chaque mot à sa définition.",
+   "explication": "La variation dépend du lieu, la déviation dépend du cap de l'avion (on la mesure en « compensant » le compas).",
+   "tempsCible": 30,
+   "pieges": [],
+   "sources": [
+    "ep-faa-phak-ch8"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "secondaire"
+   },
+   "termes": [
+    "variation-magnetique",
+    "deviation-compas"
+   ],
+   "paires": [
+    [
+     "Variation",
+     "Écart entre le nord géographique et le nord magnétique"
+    ],
+    [
+     "Déviation",
+     "Écart dû au magnétisme de l'avion lui-même"
+    ],
+    [
+     "Inclinaison magnétique",
+     "Les lignes de champ plongent vers le sol près des pôles"
+    ]
+   ]
+  },
+  {
+   "id": "icp-ands",
+   "format": "qcm",
+   "competence": "inst-compas",
+   "eopn": [
+    "EOPN-011",
+    "EOPN-020"
+   ],
+   "niveau": 3,
+   "enonce": "Hémisphère Nord, cap à l'est. L'avion accélère. Le compas…",
+   "explication": "Mnémonique américain ANDS : Acceleration North, Deceleration South. Erreur maximale sur les caps est et ouest.",
+   "tempsCible": 25,
+   "pieges": [
+    "ands"
+   ],
+   "sources": [
+    "ep-faa-phak-ch8"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "secondaire"
+   },
+   "choix": [
+    {
+     "texte": "Ne bouge pas",
+     "juste": false,
+     "pourquoi": "Sur les caps est et ouest, c'est là que l'erreur est la plus forte."
+    },
+    {
+     "texte": "Indique un virage vers le nord",
+     "juste": true
+    },
+    {
+     "texte": "Se bloque",
+     "juste": false,
+     "pourquoi": "Il oscille, il ne se bloque pas."
+    },
+    {
+     "texte": "Indique un virage vers le sud",
+     "juste": false,
+     "pourquoi": "C'est en décélération : ANDS, Accélération Nord, Décélération Sud.",
+     "piege": "ands"
+    }
+   ]
+  },
+  {
+   "id": "icp-virage-nord",
+   "format": "nombre",
+   "competence": "inst-compas",
+   "eopn": [
+    "EOPN-012",
+    "EOPN-011"
+   ],
+   "niveau": 4,
+   "enonce": "Latitude 46° N (centre de la France). En virage vers le nord, de combien de degrés avant le cap faut-il arrêter le virage sur le compas (règle : 15° + la moitié de la latitude) ?",
+   "explication": "15 + 46 ÷ 2 = 15 + 23 = 38°. Vers le sud, on dépasse au contraire le cap d'autant.",
+   "tempsCible": 30,
+   "pieges": [
+    "nord-sud"
+   ],
+   "sources": [
+    "ep-faa-phak-ch8"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "secondaire"
+   },
+   "reponse": 38,
+   "tolerance": 1,
+   "unite": "°"
+  },
+  {
+   "id": "icp-lisible-virage",
+   "format": "vrai-faux",
+   "competence": "inst-compas",
+   "eopn": [
+    "EOPN-011",
+    "EOPN-020"
+   ],
+   "niveau": 2,
+   "enonce": "Le compas magnétique est fiable pendant un virage, c'est pourquoi on l'utilise pour arrêter les virages au bon cap.",
+   "explication": "Au-delà d'environ 18° d'inclinaison, la carte du compas penche et devient fantaisiste.",
+   "tempsCible": 15,
+   "pieges": [],
+   "sources": [
+    "ep-faa-phak-ch8"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "secondaire"
+   },
+   "reponse": false,
+   "justification": "Faux : en virage et en accélération, il se trompe. On l'utilise en ligne droite et à vitesse stable, pour recaler le conservateur de cap."
+  },
+  {
+   "id": "icv-radial",
+   "format": "qcm",
+   "competence": "inst-circuit-visuel",
+   "eopn": [
+    "EOPN-010",
+    "EOPN-011"
+   ],
+   "niveau": 1,
+   "enonce": "Dans le circuit visuel en étoile (radial), d'où part et où revient le regard ?",
+   "explication": "Le regard part de l'horizon, va vers un cadran, revient à l'horizon. Les manuels de pilotage parlent de 80 à 90 % du temps sur l'horizon.",
+   "tempsCible": 20,
+   "pieges": [
+    "centre-circuit"
+   ],
+   "sources": [
+    "ep-cfinotebook-attitude"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "secondaire"
+   },
+   "choix": [
+    {
+     "texte": "De l'anémomètre",
+     "juste": false,
+     "pourquoi": "L'anémomètre est une branche de l'étoile, pas son centre.",
+     "piege": "centre-circuit"
+    },
+    {
+     "texte": "De l'horizon artificiel, toujours",
+     "juste": true
+    },
+    {
+     "texte": "De chaque cadran à tour de rôle, sans centre",
+     "juste": false,
+     "pourquoi": "C'est le circuit rectangulaire, qui donne le même poids à tous."
+    },
+    {
+     "texte": "De l'altimètre",
+     "juste": false,
+     "pourquoi": "Une branche aussi.",
+     "piege": "centre-circuit"
+    }
+   ]
+  },
+  {
+   "id": "icv-foe",
+   "format": "association",
+   "competence": "inst-circuit-visuel",
+   "eopn": [
+    "EOPN-010",
+    "EOPN-011"
+   ],
+   "niveau": 2,
+   "enonce": "Relie chaque erreur de circuit visuel à sa description.",
+   "explication": "Trois erreurs à surveiller en lecture rapide aussi : au cadran fantôme, la fixation sur l'altimètre fait rater le cap.",
+   "tempsCible": 30,
+   "pieges": [],
+   "sources": [
+    "ep-cfinotebook-attitude"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "secondaire"
+   },
+   "paires": [
+    [
+     "Fixation",
+     "Fixer un cadran et oublier les autres"
+    ],
+    [
+     "Omission",
+     "Sauter un cadran dans le circuit"
+    ],
+    [
+     "Insistance",
+     "Regarder un ou deux cadrans plus que les autres"
+    ]
+   ]
+  },
+  {
+   "id": "icv-controle-perf",
+   "format": "multi",
+   "competence": "inst-circuit-visuel",
+   "eopn": [
+    "EOPN-010",
+    "EOPN-011"
+   ],
+   "niveau": 3,
+   "enonce": "Méthode « commande et performance » : lesquels sont des instruments de performance (ils montrent le résultat) ?",
+   "explication": "On règle attitude (horizon) et puissance (moteur), puis on vérifie l'effet sur les instruments de performance, et on corrige.",
+   "tempsCible": 30,
+   "pieges": [],
+   "sources": [
+    "ep-cfinotebook-attitude"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "secondaire"
+   },
+   "choix": [
+    {
+     "texte": "Altimètre",
+     "juste": true,
+     "pourquoi": "Montre le résultat."
+    },
+    {
+     "texte": "Indicateur de puissance moteur",
+     "juste": false,
+     "pourquoi": "Instrument de commande : on règle la puissance dessus."
+    },
+    {
+     "texte": "Horizon artificiel",
+     "juste": false,
+     "pourquoi": "Instrument de commande : on règle l'attitude dessus."
+    },
+    {
+     "texte": "Variomètre",
+     "juste": true,
+     "pourquoi": "Montre le résultat."
+    },
+    {
+     "texte": "Anémomètre",
+     "juste": true,
+     "pourquoi": "Montre le résultat."
+    }
+   ]
+  },
+  {
+   "id": "icv-primaire-palier",
+   "format": "qcm",
+   "competence": "inst-circuit-visuel",
+   "eopn": [
+    "EOPN-010",
+    "EOPN-011"
+   ],
+   "niveau": 3,
+   "enonce": "En palier rectiligne, quel instrument est primaire pour le tangage (méthode « primaire et secondaire ») ?",
+   "explication": "Primaire = celui qui dit le mieux si l'objectif est tenu. Palier : altimètre pour le tangage, conservateur de cap pour l'inclinaison, anémomètre pour la puissance.",
+   "tempsCible": 25,
+   "pieges": [
+    "commande-primaire"
+   ],
+   "sources": [
+    "ep-cfinotebook-attitude"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "secondaire"
+   },
+   "choix": [
+    {
+     "texte": "Le conservateur de cap",
+     "juste": false,
+     "pourquoi": "Primaire pour l'inclinaison en ligne droite, pas pour le tangage."
+    },
+    {
+     "texte": "L'altimètre",
+     "juste": true
+    },
+    {
+     "texte": "L'horizon artificiel",
+     "juste": false,
+     "pourquoi": "Il commande, mais c'est l'altimètre qui dit si l'objectif « altitude constante » est tenu.",
+     "piege": "commande-primaire"
+    },
+    {
+     "texte": "Le variomètre",
+     "juste": false,
+     "pourquoi": "Il aide (secondaire), mais en retard de quelques secondes."
+    }
+   ]
+  },
+  {
+   "id": "icv-vario-retard",
+   "format": "vrai-faux",
+   "competence": "inst-circuit-visuel",
+   "eopn": [
+    "EOPN-010",
+    "EOPN-011"
+   ],
+   "niveau": 2,
+   "enonce": "Le variomètre affiche le taux de montée stabilisé dès que l'assiette change.",
+   "explication": "En palier, on tient l'assiette sur l'horizon au lieu de courir après l'aiguille du variomètre.",
+   "tempsCible": 15,
+   "pieges": [],
+   "sources": [
+    "ep-faa-phak-ch8"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "secondaire"
+   },
+   "reponse": false,
+   "justification": "Faux : il donne tout de suite la tendance mais met 6 à 9 secondes à se stabiliser."
+  }
+ ]
+}

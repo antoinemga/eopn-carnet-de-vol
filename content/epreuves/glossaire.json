@@ -1,0 +1,137 @@
+{
+ "contenu": "eopn-contenu/1",
+ "termes": [
+  {
+   "id": "tube-de-pitot",
+   "terme": "Tube de Pitot",
+   "definition": "Tube tourné vers l'avant qui reçoit la pression totale de l'air qui s'écrase dedans. Il ne sert qu'à l'anémomètre.",
+   "utile": "Bouché par le givre, il fausse la vitesse : c'est pour cela qu'il est réchauffé.",
+   "sources": [
+    "ep-faa-phak-ch8"
+   ]
+  },
+  {
+   "id": "prise-statique",
+   "terme": "Prise statique",
+   "definition": "Petit orifice sur le flanc du fuselage qui mesure la pression de l'air immobile. Elle alimente l'anémomètre, l'altimètre et le variomètre.",
+   "sources": [
+    "ep-faa-phak-ch8"
+   ]
+  },
+  {
+   "id": "pression-dynamique",
+   "terme": "Pression dynamique",
+   "definition": "Pression totale moins pression statique : ce que mesure l'anémomètre. Elle croît comme le carré de la vitesse.",
+   "sources": [
+    "ep-faa-phak-ch8"
+   ]
+  },
+  {
+   "id": "qnh",
+   "terme": "QNH",
+   "definition": "Pression ramenée au niveau de la mer. Calé au QNH, l'altimètre donne l'altitude au-dessus de la mer.",
+   "sources": [
+    "ep-sera-france-2026"
+   ]
+  },
+  {
+   "id": "qfe",
+   "terme": "QFE",
+   "definition": "Pression au niveau du terrain. Calé au QFE, l'altimètre affiche 0 posé et donne la hauteur au-dessus du terrain.",
+   "sources": [
+    "ep-sera-france-2026"
+   ]
+  },
+  {
+   "id": "niveau-de-vol",
+   "terme": "Niveau de vol (FL)",
+   "definition": "Surface de pression constante liée à 1 013,2 hPa, comptée en centaines de pieds : FL 100 = 10 000 ft, altimètre calé sur 1013.",
+   "utile": "Tous les avions en croisière calent la même référence : leurs écarts verticaux restent justes, quelle que soit la météo.",
+   "sources": [
+    "ep-sera-france-2026"
+   ]
+  },
+  {
+   "id": "altitude-de-transition",
+   "terme": "Altitude de transition",
+   "definition": "Altitude à laquelle ou au-dessous de laquelle on donne sa position verticale en altitude (calage QNH). Au-dessus, on passe en niveau de vol.",
+   "sources": [
+    "ep-sera-france-2026"
+   ]
+  },
+  {
+   "id": "atmosphere-type",
+   "terme": "Atmosphère type (OACI)",
+   "definition": "Atmosphère moyenne de référence : 15 °C et 1 013,25 hPa au niveau de la mer, température qui baisse de 6,5 °C par km jusqu'à 11 000 m (− 56,5 °C).",
+   "utile": "Les instruments sont étalonnés sur elle : tout écart de température ou de pression crée une erreur.",
+   "sources": [
+    "ep-wikipedia-en-isa"
+   ]
+  },
+  {
+   "id": "vitesse-vraie",
+   "terme": "Vitesse vraie (TAS)",
+   "definition": "Vitesse de l'avion par rapport à l'air. Elle dépasse la vitesse indiquée en altitude, d'environ 2 % par 1 000 ft.",
+   "sources": [
+    "ep-faa-phak-ch8"
+   ]
+  },
+  {
+   "id": "vne",
+   "terme": "VNE",
+   "definition": "Velocity never exceed : vitesse à ne jamais dépasser, marquée par le trait rouge de l'anémomètre.",
+   "sources": [
+    "ep-faa-phak-ch8"
+   ]
+  },
+  {
+   "id": "taux-standard",
+   "terme": "Taux standard",
+   "definition": "Virage à 3° par seconde : un tour complet en 2 minutes. Repère L et R de l'indicateur de virage.",
+   "sources": [
+    "ep-faa-phak-ch8"
+   ]
+  },
+  {
+   "id": "bille",
+   "terme": "Bille",
+   "definition": "Niveau à bille sous l'indicateur de virage. Centrée : vol symétrique ; à l'intérieur du virage : glissade ; à l'extérieur : dérapage.",
+   "utile": "« Le pied chasse la bille » : on appuie sur le palonnier du côté de la bille.",
+   "sources": [
+    "ep-faa-phak-ch8"
+   ]
+  },
+  {
+   "id": "rigidite-gyroscopique",
+   "terme": "Rigidité gyroscopique",
+   "definition": "Une toupie qui tourne vite garde la direction de son axe dans l'espace : l'horizon artificiel et le conservateur de cap s'en servent.",
+   "sources": [
+    "ep-faa-phak-ch8"
+   ]
+  },
+  {
+   "id": "precession",
+   "terme": "Précession",
+   "definition": "Une force appliquée à un gyroscope agit 90° plus loin dans le sens de rotation. Les frottements font ainsi dériver le conservateur de cap.",
+   "sources": [
+    "ep-faa-phak-ch8"
+   ]
+  },
+  {
+   "id": "variation-magnetique",
+   "terme": "Variation (déclinaison)",
+   "definition": "Angle entre le nord géographique et le nord magnétique. Elle dépend du lieu.",
+   "sources": [
+    "ep-faa-phak-ch8"
+   ]
+  },
+  {
+   "id": "deviation-compas",
+   "terme": "Déviation",
+   "definition": "Erreur du compas due au magnétisme de l'avion lui-même ; elle change avec le cap.",
+   "sources": [
+    "ep-faa-phak-ch8"
+   ]
+  }
+ ]
+}
