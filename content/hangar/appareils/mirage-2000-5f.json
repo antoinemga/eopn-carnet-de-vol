@@ -331,8 +331,8 @@
   {
    "id": "radome",
    "nom": "Radôme",
-   "x": 0.09,
-   "y": 0.66,
+   "x": 0.08,
+   "y": 0.7,
    "court": "Il abrite le radar RDY.",
    "explication": "Le radar RDY a remplacé le RDI du 2000C et suit plusieurs cibles à la fois.",
    "termes": [],
@@ -341,10 +341,10 @@
    ],
    "essentiel": true,
    "cadre": {
-    "x": 0.0,
-    "y": 0.5,
-    "l": 0.24,
-    "h": 0.3
+    "x": 0.02,
+    "y": 0.6,
+    "l": 0.13,
+    "h": 0.2
    },
    "famille": "capteurs"
   },
@@ -352,7 +352,7 @@
    "id": "perche",
    "nom": "Perche de ravitaillement",
    "x": 0.15,
-   "y": 0.515,
+   "y": 0.52,
    "court": "Pour faire le plein en vol.",
    "explication": "Perche fixe devant le cockpit, comme sur le 2000D.",
    "termes": [
@@ -361,11 +361,12 @@
    "sources": [
     "hg-dassault-mirage-2000"
    ],
+   "essentiel": true,
    "cadre": {
-    "x": 0.08,
-    "y": 0.42,
-    "l": 0.16,
-    "h": 0.2
+    "x": 0.1,
+    "y": 0.46,
+    "l": 0.1,
+    "h": 0.12
    },
    "famille": "ravitaillement"
   },
@@ -373,7 +374,7 @@
    "id": "verriere",
    "nom": "Verrière monoplace",
    "x": 0.27,
-   "y": 0.5,
+   "y": 0.53,
    "court": "Une seule place.",
    "explication": "Cockpit à cinq écrans et commandes [[hotas|HOTAS]].",
    "termes": [
@@ -382,20 +383,19 @@
    "sources": [
     "hg-aae-mirage-2000-5f"
    ],
-   "essentiel": true,
    "cadre": {
-    "x": 0.16,
-    "y": 0.4,
-    "l": 0.22,
-    "h": 0.22
+    "x": 0.18,
+    "y": 0.45,
+    "l": 0.17,
+    "h": 0.15
    },
    "famille": "cabine"
   },
   {
    "id": "souris",
    "nom": "Entrée d'air à souris mobile",
-   "x": 0.302,
-   "y": 0.625,
+   "x": 0.32,
+   "y": 0.66,
    "court": "Souris mobile : Mach 2,2.",
    "explication": "Dans l'[[entree-d-air|entrée d'air]], la [[souris]] avance ou recule pour placer les [[onde-de-choc|ondes de choc]] : c'est elle qui permet Mach 2,2.",
    "termes": [
@@ -408,18 +408,18 @@
    ],
    "essentiel": true,
    "cadre": {
-    "x": 0.22,
-    "y": 0.48,
-    "l": 0.2,
-    "h": 0.3
+    "x": 0.3,
+    "y": 0.6,
+    "l": 0.05,
+    "h": 0.1
    },
    "famille": "motorisation"
   },
   {
    "id": "aile",
    "nom": "Aile delta",
-   "x": 0.66,
-   "y": 0.69,
+   "x": 0.55,
+   "y": 0.77,
    "court": "Delta pur.",
    "explication": "[[aile-delta|Aile delta]] sans plan canard, signature de la famille Mirage.",
    "termes": [
@@ -430,18 +430,18 @@
    ],
    "essentiel": true,
    "cadre": {
-    "x": 0.38,
-    "y": 0.58,
-    "l": 0.52,
-    "h": 0.2
+    "x": 0.33,
+    "y": 0.7,
+    "l": 0.53,
+    "h": 0.12
    },
    "famille": "voilure"
   },
   {
    "id": "emport",
    "nom": "Charges sous le fuselage",
-   "x": 0.5,
-   "y": 0.79,
+   "x": 0.52,
+   "y": 0.9,
    "court": "Réservoir ou missiles.",
    "explication": "9 [[point-d-emport|points d'emport]] : réservoirs et [[mica|MICA]].",
    "termes": [
@@ -452,17 +452,17 @@
     "hg-aae-mirage-2000-5f"
    ],
    "cadre": {
-    "x": 0.26,
-    "y": 0.68,
-    "l": 0.34,
-    "h": 0.2
+    "x": 0.37,
+    "y": 0.84,
+    "l": 0.42,
+    "h": 0.16
    },
    "famille": "emports"
   },
   {
    "id": "derive",
    "nom": "Dérive",
-   "x": 0.87,
+   "x": 0.9,
    "y": 0.3,
    "court": "Dérive unique.",
    "explication": "Pas de plan horizontal arrière. La cigogne peinte rappelle l'escadron « Cigognes ».",
@@ -470,19 +470,20 @@
    "sources": [
     "hg-aae-mirage-2000-5f"
    ],
+   "essentiel": true,
    "cadre": {
-    "x": 0.66,
-    "y": 0.04,
-    "l": 0.3,
-    "h": 0.46
+    "x": 0.8,
+    "y": 0.0,
+    "l": 0.2,
+    "h": 0.5
    },
    "famille": "voilure"
   },
   {
    "id": "tuyere",
    "nom": "Tuyère du M53-P2",
-   "x": 0.945,
-   "y": 0.58,
+   "x": 0.97,
+   "y": 0.66,
    "court": "Un seul réacteur.",
    "explication": "Un seul réacteur, le Safran M53-P2, avec [[postcombustion]] : la tuyère, au bout du fuselage, s'ouvre ou se resserre selon le régime.",
    "termes": [
@@ -493,10 +494,10 @@
    ],
    "essentiel": true,
    "cadre": {
-    "x": 0.82,
-    "y": 0.44,
-    "l": 0.18,
-    "h": 0.28
+    "x": 0.94,
+    "y": 0.52,
+    "l": 0.06,
+    "h": 0.25
    },
    "famille": "motorisation"
   }
@@ -510,14 +511,14 @@
   }
  ],
  "photo": {
-  "fichier": "assets/vues/mirage-2000-5f/profil.webp",
-  "alt": "Mirage 2000-5F gris au parking, vu exactement de profil, nez à gauche : perche de ravitaillement, verrière, entrée d'air protégée par une housse rouge, grand réservoir sous le fuselage, cigogne sur la dérive.",
-  "legende": "Mirage 2000-5F n° 77 (code 2-AX) au parking, 25 mai 2019. Recadré.",
-  "auteur": "Alan Wilson",
-  "licence": "CC BY-SA 2.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Dassault_Mirage_2000-5F_%E2%80%9877_2-AX%E2%80%99_(49518655467).jpg",
-  "largeur": 2400,
-  "hauteur": 960
+  "fichier": "assets/vues/mirage-2000-5f/plan.png",
+  "alt": "Dessin au trait d'un Mirage 2000 monoplace vu de profil, nez à gauche : perche, verrière, souris devant l'entrée d'air, aile delta vue par la tranche, réservoir sous le fuselage, dérive, tuyère.",
+  "legende": "Profil du Mirage 2000C (titre de l'auteur) : le 2000-5F est la version modernisée de ce monoplace, de silhouette très proche. Dessin simplifié converti en trait pour l'appli (couleurs retirées) ; ce n'est pas un plan coté, les proportions sont approchées.",
+  "auteur": "Six Plus by Libé",
+  "licence": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:MIRAGE_2000-C_-_illustration.svg",
+  "largeur": 3759,
+  "hauteur": 1198
  },
  "photos": [],
  "verifie": {
@@ -532,6 +533,197 @@
   ]
  },
  "vues": [
+  {
+   "id": "plan",
+   "type": "profil",
+   "titre": "Profil dessiné",
+   "image": {
+    "fichier": "assets/vues/mirage-2000-5f/plan.png",
+    "alt": "Dessin au trait d'un Mirage 2000 monoplace vu de profil, nez à gauche : perche, verrière, souris devant l'entrée d'air, aile delta vue par la tranche, réservoir sous le fuselage, dérive, tuyère.",
+    "legende": "Profil du Mirage 2000C (titre de l'auteur) : le 2000-5F est la version modernisée de ce monoplace, de silhouette très proche. Dessin simplifié converti en trait pour l'appli (couleurs retirées) ; ce n'est pas un plan coté, les proportions sont approchées.",
+    "auteur": "Six Plus by Libé",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:MIRAGE_2000-C_-_illustration.svg",
+    "largeur": 3759,
+    "hauteur": 1198
+   },
+   "detoure": true,
+   "reperes": [
+    {
+     "id": "radome",
+     "nom": "Radôme",
+     "x": 0.08,
+     "y": 0.7,
+     "court": "Il abrite le radar RDY.",
+     "explication": "Le radar RDY a remplacé le RDI du 2000C et suit plusieurs cibles à la fois.",
+     "termes": [],
+     "sources": [
+      "hg-aae-mirage-2000-5f"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.02,
+      "y": 0.6,
+      "l": 0.13,
+      "h": 0.2
+     },
+     "famille": "capteurs"
+    },
+    {
+     "id": "perche",
+     "nom": "Perche de ravitaillement",
+     "x": 0.15,
+     "y": 0.52,
+     "court": "Pour faire le plein en vol.",
+     "explication": "Perche fixe devant le cockpit, comme sur le 2000D.",
+     "termes": [
+      "ravitaillement-en-vol"
+     ],
+     "sources": [
+      "hg-dassault-mirage-2000"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.1,
+      "y": 0.46,
+      "l": 0.1,
+      "h": 0.12
+     },
+     "famille": "ravitaillement"
+    },
+    {
+     "id": "verriere",
+     "nom": "Verrière monoplace",
+     "x": 0.27,
+     "y": 0.53,
+     "court": "Une seule place.",
+     "explication": "Cockpit à cinq écrans et commandes [[hotas|HOTAS]].",
+     "termes": [
+      "hotas"
+     ],
+     "sources": [
+      "hg-aae-mirage-2000-5f"
+     ],
+     "cadre": {
+      "x": 0.18,
+      "y": 0.45,
+      "l": 0.17,
+      "h": 0.15
+     },
+     "famille": "cabine"
+    },
+    {
+     "id": "souris",
+     "nom": "Entrée d'air à souris mobile",
+     "x": 0.32,
+     "y": 0.66,
+     "court": "Souris mobile : Mach 2,2.",
+     "explication": "Dans l'[[entree-d-air|entrée d'air]], la [[souris]] avance ou recule pour placer les [[onde-de-choc|ondes de choc]] : c'est elle qui permet Mach 2,2.",
+     "termes": [
+      "souris",
+      "onde-de-choc"
+     ],
+     "sources": [
+      "hg-wiki-souris",
+      "hg-aviatechno-m2000"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.3,
+      "y": 0.6,
+      "l": 0.05,
+      "h": 0.1
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "aile",
+     "nom": "Aile delta",
+     "x": 0.55,
+     "y": 0.77,
+     "court": "Delta pur.",
+     "explication": "[[aile-delta|Aile delta]] sans plan canard, signature de la famille Mirage.",
+     "termes": [
+      "aile-delta"
+     ],
+     "sources": [
+      "hg-aviatechno-m2000"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.33,
+      "y": 0.7,
+      "l": 0.53,
+      "h": 0.12
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "emport",
+     "nom": "Charges sous le fuselage",
+     "x": 0.52,
+     "y": 0.9,
+     "court": "Réservoir ou missiles.",
+     "explication": "9 [[point-d-emport|points d'emport]] : réservoirs et [[mica|MICA]].",
+     "termes": [
+      "point-d-emport",
+      "mica"
+     ],
+     "sources": [
+      "hg-aae-mirage-2000-5f"
+     ],
+     "cadre": {
+      "x": 0.37,
+      "y": 0.84,
+      "l": 0.42,
+      "h": 0.16
+     },
+     "famille": "emports"
+    },
+    {
+     "id": "derive",
+     "nom": "Dérive",
+     "x": 0.9,
+     "y": 0.3,
+     "court": "Dérive unique.",
+     "explication": "Pas de plan horizontal arrière. La cigogne peinte rappelle l'escadron « Cigognes ».",
+     "termes": [],
+     "sources": [
+      "hg-aae-mirage-2000-5f"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.8,
+      "y": 0.0,
+      "l": 0.2,
+      "h": 0.5
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "tuyere",
+     "nom": "Tuyère du M53-P2",
+     "x": 0.97,
+     "y": 0.66,
+     "court": "Un seul réacteur.",
+     "explication": "Un seul réacteur, le Safran M53-P2, avec [[postcombustion]] : la tuyère, au bout du fuselage, s'ouvre ou se resserre selon le régime.",
+     "termes": [
+      "postcombustion"
+     ],
+     "sources": [
+      "hg-aae-mirage-2000-5f"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.94,
+      "y": 0.52,
+      "l": 0.06,
+      "h": 0.25
+     },
+     "famille": "motorisation"
+    }
+   ]
+  },
   {
    "id": "profil",
    "type": "profil",

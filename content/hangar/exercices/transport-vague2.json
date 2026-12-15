@@ -13,11 +13,11 @@
       "fichier": "assets/vues/a400m-atlas/silhouette.png",
       "alt": "Silhouette du A400M Atlas, de profil.",
       "legende": "Silhouette tirée de la photo de profil.",
-      "auteur": "Jonathan Payne",
-      "licence": "CC BY-SA 2.0",
-      "url": "https://commons.wikimedia.org/wiki/File:F-RBAF_ATLAS_French_Air_Force_(34314279852).jpg",
+      "auteur": "Six Plus by Libé",
+      "licence": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:A400M_ATLAS_-_illustration.svg",
       "largeur": 1600,
-      "hauteur": 491
+      "hauteur": 498
      },
      "silhouette": true
     }
@@ -195,14 +195,14 @@
    "media": [
     {
      "image": {
-      "fichier": "assets/vues/a400m-atlas/profil.webp",
-      "alt": "A400M Atlas gris de l'armée de l'Air au roulage, vu de profil, nez à gauche : aile haute, quatre turbopropulseurs, dérive en T portant le drapeau tricolore.",
-      "legende": "A400M Atlas F-RBAF au roulage à Prestwick (Écosse), 5 mai 2017. Recadré.",
-      "auteur": "Jonathan Payne",
-      "licence": "CC BY-SA 2.0",
-      "url": "https://commons.wikimedia.org/wiki/File:F-RBAF_ATLAS_French_Air_Force_(34314279852).jpg",
-      "largeur": 1843,
-      "hauteur": 678
+      "fichier": "assets/vues/a400m-atlas/plan.png",
+      "alt": "Dessin au trait d'un A400M vu de profil, nez à gauche : perche au-dessus du cockpit, hélices, aile haute, carénage du train sous le fuselage, rampe arrière relevée, empennage en T.",
+      "legende": "Profil de l'A400M Atlas de l'armée de l'Air (titre de l'auteur). Dessin simplifié converti en trait pour l'appli (couleurs retirées) ; ce n'est pas un plan coté, les proportions sont approchées. Les hélices sont représentées de façon schématique.",
+      "auteur": "Six Plus by Libé",
+      "licence": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:A400M_ATLAS_-_illustration.svg",
+      "largeur": 3724,
+      "hauteur": 1159
      },
      "appareil": "a400m-atlas"
     }
@@ -222,8 +222,8 @@
    "tempsCible": 8,
    "enonce": "Touche la perche qui permet à l'A400M d'être ravitaillé en vol.",
    "cible": {
-    "x": 0.055,
-    "y": 0.565,
+    "x": 0.04,
+    "y": 0.65,
     "rayon": 0.06
    },
    "repere": "perche",
@@ -241,14 +241,14 @@
    "media": [
     {
      "image": {
-      "fichier": "assets/vues/a400m-atlas/profil.webp",
-      "alt": "A400M Atlas gris de l'armée de l'Air au roulage, vu de profil, nez à gauche : aile haute, quatre turbopropulseurs, dérive en T portant le drapeau tricolore.",
-      "legende": "A400M Atlas F-RBAF au roulage à Prestwick (Écosse), 5 mai 2017. Recadré.",
-      "auteur": "Jonathan Payne",
-      "licence": "CC BY-SA 2.0",
-      "url": "https://commons.wikimedia.org/wiki/File:F-RBAF_ATLAS_French_Air_Force_(34314279852).jpg",
-      "largeur": 1843,
-      "hauteur": 678
+      "fichier": "assets/vues/a400m-atlas/plan.png",
+      "alt": "Dessin au trait d'un A400M vu de profil, nez à gauche : perche au-dessus du cockpit, hélices, aile haute, carénage du train sous le fuselage, rampe arrière relevée, empennage en T.",
+      "legende": "Profil de l'A400M Atlas de l'armée de l'Air (titre de l'auteur). Dessin simplifié converti en trait pour l'appli (couleurs retirées) ; ce n'est pas un plan coté, les proportions sont approchées. Les hélices sont représentées de façon schématique.",
+      "auteur": "Six Plus by Libé",
+      "licence": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:A400M_ATLAS_-_illustration.svg",
+      "largeur": 3724,
+      "hauteur": 1159
      },
      "appareil": "a400m-atlas"
     }
@@ -267,8 +267,8 @@
    "tempsCible": 8,
    "enonce": "Touche l'empennage en T.",
    "cible": {
-    "x": 0.8,
-    "y": 0.19,
+    "x": 0.88,
+    "y": 0.3,
     "rayon": 0.06
    },
    "repere": "empennage",
@@ -333,14 +333,14 @@
    "media": [
     {
      "image": {
-      "fichier": "assets/vues/cn-235/profil.webp",
-      "alt": "CN-235 gris de l'armée de l'Air en approche, vu de profil, nez à droite, train sorti : aile haute, nacelle du turbopropulseur, empennage à dérive haute et plan horizontal bas.",
-      "legende": "CASA CN-235-300M n° 200 (code 64-HH) en approche à Berlin-Schönefeld, 3 octobre 2026. Recadré.",
-      "auteur": "André Gerwing",
-      "licence": "CC BY-SA 4.0",
-      "url": "https://commons.wikimedia.org/wiki/File:CASA_CN-235-300M_(c-n_200,_64-HH)_2026-10-03_Andre_Gerwing_Collection_ID_031238.jpg",
-      "largeur": 2400,
-      "hauteur": 1078
+      "fichier": "assets/vues/cn-235/plan.png",
+      "alt": "Plan technique en trait d'un CN-235 vu de profil, nez à gauche : cockpit, hélice, aile haute avec son carénage, carénage du train, porte latérale arrière, fuselage relevé vers la rampe, dérive.",
+      "legende": "Plan deux vues « EADS CASA CN-235 » (avion de démonstration du constructeur, inscriptions retirées) : vue de profil extraite et convertie en trait. Échelle contrôlée : 21,40 m de long et environ 8,1 m de haut pour 8,17 m.",
+      "auteur": "Sorruno",
+      "licence": "CC BY-SA 3.0 + GFDL",
+      "url": "https://commons.wikimedia.org/wiki/File:EADS_CASA_CN-235.svg",
+      "largeur": 1843,
+      "hauteur": 698
      },
      "appareil": "cn-235"
     }
@@ -359,8 +359,8 @@
    "tempsCible": 8,
    "enonce": "Touche la porte latérale par laquelle sautent les parachutistes.",
    "cible": {
-    "x": 0.445,
-    "y": 0.6,
+    "x": 0.55,
+    "y": 0.77,
     "rayon": 0.06
    },
    "repere": "porte-para",

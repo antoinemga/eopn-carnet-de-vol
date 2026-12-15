@@ -387,8 +387,8 @@
   {
    "id": "cockpit",
    "nom": "Poste de pilotage",
-   "x": 0.07,
-   "y": 0.6,
+   "x": 0.06,
+   "y": 0.71,
    "court": "Deux pilotes.",
    "explication": "Deux pilotes à l'avant ; le chef de soute travaille en soute.",
    "termes": [
@@ -400,17 +400,17 @@
    "essentiel": true,
    "cadre": {
     "x": 0.02,
-    "y": 0.5,
-    "l": 0.14,
-    "h": 0.2
+    "y": 0.64,
+    "l": 0.1,
+    "h": 0.14
    },
    "famille": "cabine"
   },
   {
    "id": "perche",
    "nom": "Perche de ravitaillement",
-   "x": 0.055,
-   "y": 0.565,
+   "x": 0.04,
+   "y": 0.65,
    "court": "Pour être ravitaillé en vol.",
    "explication": "Perche fixe au-dessus du cockpit : l'A400M est un receveur à perche, ravitaillé au panier d'un ravitailleur comme le Phénix.",
    "termes": [
@@ -422,39 +422,17 @@
    ],
    "cadre": {
     "x": 0.0,
-    "y": 0.5,
-    "l": 0.14,
-    "h": 0.1
+    "y": 0.61,
+    "l": 0.08,
+    "h": 0.07
    },
    "famille": "ravitaillement"
   },
   {
-   "id": "rampe",
-   "nom": "Rampe arrière",
-   "x": 0.74,
-   "y": 0.66,
-   "court": "Chargement et largage.",
-   "explication": "La [[rampe-cargo|rampe]] s'abaisse au sol pour charger des véhicules et s'ouvre en vol pour les [[largage|largages]].",
-   "termes": [
-    "rampe-cargo",
-    "largage"
-   ],
-   "sources": [
-    "hg-airbus-a400m-brochure",
-    "hg-sirpa-a400m-2019"
-   ],
-   "cadre": {
-    "x": 0.6,
-    "y": 0.58,
-    "l": 0.28,
-    "h": 0.16
-   }
-  },
-  {
    "id": "moteurs",
    "nom": "Turbopropulseurs TP400-D6",
-   "x": 0.34,
-   "y": 0.67,
+   "x": 0.27,
+   "y": 0.75,
    "court": "4 × environ 11 000 shp.",
    "explication": "Quatre [[turbopropulseur|turbopropulseurs]] TP400-D6 à trois arbres, hélice de 5,3 m de diamètre.",
    "termes": [
@@ -467,18 +445,18 @@
    ],
    "essentiel": true,
    "cadre": {
-    "x": 0.26,
-    "y": 0.5,
+    "x": 0.22,
+    "y": 0.52,
     "l": 0.2,
-    "h": 0.28
+    "h": 0.46
    },
    "famille": "motorisation"
   },
   {
    "id": "aile",
    "nom": "Aile haute",
-   "x": 0.5,
-   "y": 0.56,
+   "x": 0.38,
+   "y": 0.66,
    "court": "Fixée sur le dessus du fuselage.",
    "explication": "Une [[aile-haute|aile haute]], comme sur le C-130 et le CN-235.",
    "termes": [
@@ -489,18 +467,18 @@
    ],
    "essentiel": true,
    "cadre": {
-    "x": 0.24,
-    "y": 0.48,
-    "l": 0.5,
-    "h": 0.18
+    "x": 0.22,
+    "y": 0.6,
+    "l": 0.28,
+    "h": 0.1
    },
    "famille": "voilure"
   },
   {
    "id": "train",
    "nom": "Train principal",
-   "x": 0.42,
-   "y": 0.84,
+   "x": 0.4,
+   "y": 0.88,
    "court": "Conçu pour les pistes sommaires.",
    "explication": "Il permet de poser 25 t sur une piste d'herbe ou de sable de 750 m (Airbus).",
    "termes": [
@@ -511,17 +489,39 @@
    ],
    "essentiel": true,
    "cadre": {
-    "x": 0.28,
+    "x": 0.26,
+    "y": 0.82,
+    "l": 0.26,
+    "h": 0.14
+   }
+  },
+  {
+   "id": "rampe",
+   "nom": "Rampe arrière",
+   "x": 0.68,
+   "y": 0.86,
+   "court": "Chargement et largage.",
+   "explication": "La [[rampe-cargo|rampe]] s'abaisse au sol pour charger des véhicules et s'ouvre en vol pour les [[largage|largages]].",
+   "termes": [
+    "rampe-cargo",
+    "largage"
+   ],
+   "sources": [
+    "hg-airbus-a400m-brochure",
+    "hg-sirpa-a400m-2019"
+   ],
+   "cadre": {
+    "x": 0.58,
     "y": 0.76,
-    "l": 0.28,
-    "h": 0.2
+    "l": 0.2,
+    "h": 0.16
    }
   },
   {
    "id": "empennage",
    "nom": "Empennage en T",
-   "x": 0.8,
-   "y": 0.19,
+   "x": 0.88,
+   "y": 0.3,
    "court": "Plan horizontal en haut de la dérive.",
    "explication": "Le plan horizontal est fixé en haut de la dérive : c'est un [[empennage-en-t|empennage en T]], contrairement au C-130.",
    "termes": [
@@ -532,10 +532,10 @@
    ],
    "essentiel": true,
    "cadre": {
-    "x": 0.64,
-    "y": 0.04,
-    "l": 0.36,
-    "h": 0.5
+    "x": 0.7,
+    "y": 0.0,
+    "l": 0.3,
+    "h": 0.62
    },
    "famille": "voilure"
   }
@@ -555,14 +555,14 @@
   }
  ],
  "photo": {
-  "fichier": "assets/vues/a400m-atlas/profil.webp",
-  "alt": "A400M Atlas gris de l'armée de l'Air au roulage, vu de profil, nez à gauche : aile haute, quatre turbopropulseurs, dérive en T portant le drapeau tricolore.",
-  "legende": "A400M Atlas F-RBAF au roulage à Prestwick (Écosse), 5 mai 2017. Recadré.",
-  "auteur": "Jonathan Payne",
-  "licence": "CC BY-SA 2.0",
-  "url": "https://commons.wikimedia.org/wiki/File:F-RBAF_ATLAS_French_Air_Force_(34314279852).jpg",
-  "largeur": 1843,
-  "hauteur": 678
+  "fichier": "assets/vues/a400m-atlas/plan.png",
+  "alt": "Dessin au trait d'un A400M vu de profil, nez à gauche : perche au-dessus du cockpit, hélices, aile haute, carénage du train sous le fuselage, rampe arrière relevée, empennage en T.",
+  "legende": "Profil de l'A400M Atlas de l'armée de l'Air (titre de l'auteur). Dessin simplifié converti en trait pour l'appli (couleurs retirées) ; ce n'est pas un plan coté, les proportions sont approchées. Les hélices sont représentées de façon schématique.",
+  "auteur": "Six Plus by Libé",
+  "licence": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:A400M_ATLAS_-_illustration.svg",
+  "largeur": 3724,
+  "hauteur": 1159
  },
  "photos": [],
  "verifie": {
@@ -577,6 +577,179 @@
   ]
  },
  "vues": [
+  {
+   "id": "plan",
+   "type": "profil",
+   "titre": "Profil dessiné",
+   "image": {
+    "fichier": "assets/vues/a400m-atlas/plan.png",
+    "alt": "Dessin au trait d'un A400M vu de profil, nez à gauche : perche au-dessus du cockpit, hélices, aile haute, carénage du train sous le fuselage, rampe arrière relevée, empennage en T.",
+    "legende": "Profil de l'A400M Atlas de l'armée de l'Air (titre de l'auteur). Dessin simplifié converti en trait pour l'appli (couleurs retirées) ; ce n'est pas un plan coté, les proportions sont approchées. Les hélices sont représentées de façon schématique.",
+    "auteur": "Six Plus by Libé",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:A400M_ATLAS_-_illustration.svg",
+    "largeur": 3724,
+    "hauteur": 1159
+   },
+   "detoure": true,
+   "reperes": [
+    {
+     "id": "cockpit",
+     "nom": "Poste de pilotage",
+     "x": 0.06,
+     "y": 0.71,
+     "court": "Deux pilotes.",
+     "explication": "Deux pilotes à l'avant ; le chef de soute travaille en soute.",
+     "termes": [
+      "chef-de-soute"
+     ],
+     "sources": [
+      "hg-sirpa-a400m-2019"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.02,
+      "y": 0.64,
+      "l": 0.1,
+      "h": 0.14
+     },
+     "famille": "cabine"
+    },
+    {
+     "id": "perche",
+     "nom": "Perche de ravitaillement",
+     "x": 0.04,
+     "y": 0.65,
+     "court": "Pour être ravitaillé en vol.",
+     "explication": "Perche fixe au-dessus du cockpit : l'A400M est un receveur à perche, ravitaillé au panier d'un ravitailleur comme le Phénix.",
+     "termes": [
+      "ravitaillement-en-vol",
+      "tuyau-panier"
+     ],
+     "sources": [
+      "hg-airbus-mrtt-2025"
+     ],
+     "cadre": {
+      "x": 0.0,
+      "y": 0.61,
+      "l": 0.08,
+      "h": 0.07
+     },
+     "famille": "ravitaillement"
+    },
+    {
+     "id": "moteurs",
+     "nom": "Turbopropulseurs TP400-D6",
+     "x": 0.27,
+     "y": 0.75,
+     "court": "4 × environ 11 000 shp.",
+     "explication": "Quatre [[turbopropulseur|turbopropulseurs]] TP400-D6 à trois arbres, hélice de 5,3 m de diamètre.",
+     "termes": [
+      "turbopropulseur",
+      "puissance-shp"
+     ],
+     "sources": [
+      "hg-airbus-a400m-brochure",
+      "hg-mtu-tp400"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.22,
+      "y": 0.52,
+      "l": 0.2,
+      "h": 0.46
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "aile",
+     "nom": "Aile haute",
+     "x": 0.38,
+     "y": 0.66,
+     "court": "Fixée sur le dessus du fuselage.",
+     "explication": "Une [[aile-haute|aile haute]], comme sur le C-130 et le CN-235.",
+     "termes": [
+      "aile-haute"
+     ],
+     "sources": [
+      "hg-airbus-a400m-brochure"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.22,
+      "y": 0.6,
+      "l": 0.28,
+      "h": 0.1
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "train",
+     "nom": "Train principal",
+     "x": 0.4,
+     "y": 0.88,
+     "court": "Conçu pour les pistes sommaires.",
+     "explication": "Il permet de poser 25 t sur une piste d'herbe ou de sable de 750 m (Airbus).",
+     "termes": [
+      "piste-sommaire"
+     ],
+     "sources": [
+      "hg-airbus-a400m-brochure"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.26,
+      "y": 0.82,
+      "l": 0.26,
+      "h": 0.14
+     }
+    },
+    {
+     "id": "rampe",
+     "nom": "Rampe arrière",
+     "x": 0.68,
+     "y": 0.86,
+     "court": "Chargement et largage.",
+     "explication": "La [[rampe-cargo|rampe]] s'abaisse au sol pour charger des véhicules et s'ouvre en vol pour les [[largage|largages]].",
+     "termes": [
+      "rampe-cargo",
+      "largage"
+     ],
+     "sources": [
+      "hg-airbus-a400m-brochure",
+      "hg-sirpa-a400m-2019"
+     ],
+     "cadre": {
+      "x": 0.58,
+      "y": 0.76,
+      "l": 0.2,
+      "h": 0.16
+     }
+    },
+    {
+     "id": "empennage",
+     "nom": "Empennage en T",
+     "x": 0.88,
+     "y": 0.3,
+     "court": "Plan horizontal en haut de la dérive.",
+     "explication": "Le plan horizontal est fixé en haut de la dérive : c'est un [[empennage-en-t|empennage en T]], contrairement au C-130.",
+     "termes": [
+      "empennage-en-t"
+     ],
+     "sources": [
+      "hg-airbus-a400m-brochure"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.7,
+      "y": 0.0,
+      "l": 0.3,
+      "h": 0.62
+     },
+     "famille": "voilure"
+    }
+   ]
+  },
   {
    "id": "profil",
    "type": "profil",

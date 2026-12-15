@@ -118,21 +118,21 @@
   {
    "type": "image",
    "image": {
-    "fichier": "assets/vues/mirage-2000d/profil.webp",
-    "alt": "Mirage 2000D vert et gris au roulage, vu exactement de profil, nez à droite : deux membres d'équipage sous la verrière, perche de ravitaillement, réservoir et charges sous le fuselage.",
-    "legende": "Mirage 2000D n° 683 (code 3-IV) au roulage, 20 mai 2016. Recadré.",
-    "auteur": "Alan Wilson",
-    "licence": "CC BY-SA 2.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Dassault_Mirage_2000D_%E2%80%98683_-_3-IV%E2%80%99_(31657111401).jpg",
-    "largeur": 2400,
-    "hauteur": 912
+    "fichier": "assets/vues/mirage-2000d/plan.png",
+    "alt": "Dessin au trait d'un Mirage 2000D biplace vu de profil, nez à gauche : perche, longue verrière à deux places, souris devant l'entrée d'air, aile delta vue par la tranche, réservoir sous le fuselage, dérive, tuyère.",
+    "legende": "Profil du Mirage 2000D (titre de l'auteur). Dessin simplifié converti en trait pour l'appli (couleurs retirées) ; ce n'est pas un plan coté, les proportions sont approchées.",
+    "auteur": "Six Plus by Libé",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:MIRAGE_2000-D_-_illustration.svg",
+    "largeur": 3748,
+    "hauteur": 1176
    },
    "reperes": [
     {
      "id": "aile",
      "nom": "Aile delta",
-     "x": 0.4,
-     "y": 0.7,
+     "x": 0.6,
+     "y": 0.73,
      "court": "Delta pur, sans canard.",
      "explication": "Toute la famille Mirage 2000 a une [[aile-delta|aile delta]] sans plan canard : c'est ce qui la distingue du Rafale au premier coup d'œil.",
      "termes": [
@@ -142,18 +142,18 @@
       "hg-aviatechno-m2000"
      ],
      "cadre": {
-      "x": 0.16,
-      "y": 0.6,
-      "l": 0.54,
-      "h": 0.16
+      "x": 0.36,
+      "y": 0.66,
+      "l": 0.55,
+      "h": 0.12
      },
      "famille": "voilure"
     },
     {
      "id": "tuyere",
      "nom": "Tuyère du M53-P2",
-     "x": 0.07,
-     "y": 0.6,
+     "x": 0.97,
+     "y": 0.65,
      "court": "Un seul réacteur, 9,7 t avec PC.",
      "explication": "Un seul réacteur M53-P2, 9,7 t de poussée avec [[postcombustion]].",
      "termes": [
@@ -162,11 +162,10 @@
      "sources": [
       "hg-aae-mirage-2000d"
      ],
-     "essentiel": true,
      "cadre": {
-      "x": 0.03,
-      "y": 0.46,
-      "l": 0.14,
+      "x": 0.94,
+      "y": 0.52,
+      "l": 0.06,
       "h": 0.26
      },
      "famille": "motorisation"
@@ -174,8 +173,8 @@
     {
      "id": "verriere",
      "nom": "Verrière biplace",
-     "x": 0.69,
-     "y": 0.46,
+     "x": 0.35,
+     "y": 0.47,
      "court": "Pilote devant, NOSA derrière.",
      "explication": "Deux places en tandem : le [[nosa|navigateur officier systèmes d'armes]] gère nacelle, navigation et armement.",
      "termes": [
@@ -186,10 +185,10 @@
      ],
      "essentiel": true,
      "cadre": {
-      "x": 0.56,
-      "y": 0.36,
-      "l": 0.26,
-      "h": 0.22
+      "x": 0.18,
+      "y": 0.39,
+      "l": 0.29,
+      "h": 0.16
      },
      "famille": "cabine"
     }
