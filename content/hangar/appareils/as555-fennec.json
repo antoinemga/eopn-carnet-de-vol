@@ -355,6 +355,52 @@
   }
  ],
  "anecdotes": [],
+ "entretien": [
+  {
+   "texte": "Hélicoptère léger biturbine : il tient l'alerte de police du ciel à basse vitesse, en complément des chasseurs, et fait du sauvetage.",
+   "type": "role",
+   "statut": "officiel",
+   "sources": [
+    "hg-an-helicopteres-2020"
+   ]
+  },
+  {
+   "texte": "En 2020, les Fennec tenaient l'alerte depuis Villacoublay, Orange, Bordeaux et Saint-Dizier.",
+   "type": "unites",
+   "statut": "officiel",
+   "sources": [
+    "hg-an-helicopteres-2020"
+   ],
+   "date": "2020-07-15"
+  },
+  {
+   "texte": "40 Fennec au 31 décembre 2025, en service depuis 1990.",
+   "type": "chiffre",
+   "statut": "officiel",
+   "sources": [
+    "hg-chiffres-cles-2026",
+    "hg-aae-cieh341-fennec"
+   ],
+   "date": "2025-12-31"
+  },
+  {
+   "texte": "Il se pose sur des patins et pèse au plus 2,54 t, plus de quatre fois moins qu'un Caracal (11 t).",
+   "type": "chiffre",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cieh341-fennec",
+    "hg-sirpa-caracal-2019"
+   ]
+  },
+  {
+   "texte": "Le Guépard (H160M) doit le remplacer : 40 pour l'armée de l'Air et de l'Espace, premières livraisons prévues en 2027.",
+   "type": "actualite",
+   "statut": "officiel",
+   "sources": [
+    "hg-minarm-hil-lpm"
+   ]
+  }
+ ],
  "photo": {
   "fichier": "assets/vues/as555-fennec/plan.png",
   "alt": "Dessin au trait d'un Fennec vu de profil, nez à gauche : rotor bipale, cockpit très vitré, porte, sortie du moteur sur le toit, poutre de queue, patins.",

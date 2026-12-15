@@ -9,11 +9,13 @@
  "enService": true,
  "service": {
   "depuis": {
-   "valeur": null,
+   "valeur": 1982,
    "precision": "exacte",
-   "statut": "incertain",
-   "sources": [],
-   "note": "Choisi en septembre 1980, livraisons achevées fin 1983 (source secondaire) ; année de la première livraison non trouvée."
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-xingu"
+   ],
+   "note": "« Mise en service : 25 mai 1982 » selon la plaquette de l'armée de l'Air ; Embraer date l'arrivée du premier Xingu à Avord au 29 mars 1983. Écart non résolu."
   },
   "effectif": {
    "valeur": 22,
@@ -39,8 +41,9 @@
   "longueur": {
    "valeur": 12.25,
    "precision": "exacte",
-   "statut": "secondaire",
+   "statut": "officiel",
    "sources": [
+    "hg-aae-cp-xingu",
     "hg-wiki-xingu-en"
    ],
    "unite": "m",
@@ -49,38 +52,41 @@
   "envergure": {
    "valeur": 14.05,
    "precision": "exacte",
-   "statut": "secondaire",
+   "statut": "officiel",
    "sources": [
+    "hg-aae-cp-xingu",
     "hg-wiki-xingu-en"
    ],
    "unite": "m",
    "libelle": "Envergure"
   },
   "hauteur": {
-   "valeur": 4.84,
+   "valeur": 4.74,
    "precision": "exacte",
-   "statut": "secondaire",
+   "statut": "officiel",
    "sources": [
-    "hg-wiki-xingu-en"
+    "hg-aae-cp-xingu"
    ],
    "unite": "m",
+   "note": "Wikipédia donne 4,84 m.",
    "libelle": "Hauteur"
   },
   "masseVide": {
-   "valeur": 3710,
+   "valeur": 3476,
    "precision": "exacte",
-   "statut": "secondaire",
+   "statut": "officiel",
    "sources": [
-    "hg-wiki-xingu-en"
+    "hg-aae-cp-xingu"
    ],
    "unite": "kg",
-   "libelle": "Masse à vide"
+   "libelle": "Masse à vide équipée"
   },
   "masseMax": {
    "valeur": 5670,
    "precision": "exacte",
-   "statut": "secondaire",
+   "statut": "officiel",
    "sources": [
+    "hg-aae-cp-xingu",
     "hg-wiki-xingu-en"
    ],
    "unite": "kg",
@@ -98,64 +104,95 @@
    "libelle": "Nombre de moteurs"
   },
   "puissanceUnitaire": {
-   "valeur": 559,
+   "valeur": "680 ch",
    "precision": "exacte",
-   "statut": "secondaire",
+   "statut": "officiel",
    "sources": [
-    "hg-wiki-xingu-en"
+    "hg-aae-cp-xingu"
    ],
-   "unite": "kW",
+   "note": "Plaquette : 2 × 680 ch, PT6. Wikipédia : 559 kW (750 shp) pour la version PT6A-135.",
    "libelle": "Puissance par moteur"
   },
-  "vitesseMax": {
-   "valeur": 467,
-   "precision": "exacte",
-   "statut": "secondaire",
-   "sources": [
-    "hg-wiki-xingu-en"
-   ],
-   "unite": "km/h",
-   "libelle": "Vitesse maximale"
-  },
   "vitesseCroisiere": {
-   "valeur": 380,
+   "valeur": 450,
    "precision": "exacte",
-   "statut": "secondaire",
+   "statut": "officiel",
    "sources": [
-    "hg-wiki-xingu-en"
+    "hg-aae-cp-xingu"
    ],
    "unite": "km/h",
    "libelle": "Vitesse de croisière"
   },
   "distanceFranchissable": {
-   "valeur": 1230,
+   "valeur": 2350,
    "precision": "exacte",
-   "statut": "secondaire",
+   "statut": "officiel",
    "sources": [
-    "hg-wiki-xingu-en"
+    "hg-aae-cp-xingu"
    ],
    "unite": "km",
-   "libelle": "Distance franchissable"
+   "libelle": "Distance franchissable maximale"
   },
   "plafond": {
-   "valeur": 8500,
+   "valeur": 7900,
    "precision": "exacte",
-   "statut": "secondaire",
+   "statut": "officiel",
    "sources": [
-    "hg-wiki-xingu-en"
+    "hg-aae-cp-xingu"
    ],
    "unite": "m",
-   "libelle": "Plafond"
+   "libelle": "Plafond opérationnel"
   },
   "passagers": {
-   "valeur": 9,
-   "precision": "jusqua",
-   "statut": "secondaire",
+   "valeur": 7,
+   "precision": "exacte",
+   "statut": "officiel",
    "sources": [
-    "hg-wiki-xingu-en"
+    "hg-aae-cp-xingu"
    ],
    "unite": "personnes",
+   "note": "Wikipédia : 9 passagers.",
    "libelle": "Passagers"
+  },
+  "charge": {
+   "valeur": 1477,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-xingu"
+   ],
+   "unite": "kg",
+   "libelle": "Charge marchande maximale"
+  },
+  "roulageDecollage": {
+   "valeur": 865,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-xingu"
+   ],
+   "unite": "m",
+   "libelle": "Roulement au décollage"
+  },
+  "roulageAtterrissage": {
+   "valeur": 850,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-xingu"
+   ],
+   "unite": "m",
+   "libelle": "Roulement à l'atterrissage"
+  },
+  "equipage": {
+   "valeur": 2,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-xingu"
+   ],
+   "unite": "personnes",
+   "libelle": "Équipage"
   }
  },
  "sections": [
@@ -192,6 +229,33 @@
      ]
     }
    ]
+  },
+  {
+   "titre": "Trente ans d'école à Avord",
+   "blocs": [
+    {
+     "texte": "Le premier Xingu est arrivé à Avord le 29 mars 1983 pour remplacer le Dassault Flamant ; les premiers pilotes formés dessus ont été brevetés en 1984. En 2014, 43 Xingu avaient servi à l'école, 33 volaient encore, avec plus de 330 000 heures de vol et plus de 1 900 élèves français, plus des pilotes de Belgique, du Burkina Faso, du Cameroun, du Gabon, du Luxembourg et de Madagascar (Embraer).",
+     "termes": [],
+     "sources": [
+      "hg-embraer-xingu-2014"
+     ]
+    },
+    {
+     "texte": "Son nom vient du Xingu, affluent de l'Amazone. La plaquette de l'armée de l'Air le présente pour la liaison et l'entraînement, avec un radar météo, des récepteurs VOR-ILS, un Tacan et un radioaltimètre : de quoi apprendre le vol aux instruments d'un avion de transport.",
+     "termes": [],
+     "sources": [
+      "hg-aae-cp-xingu"
+     ]
+    },
+    {
+     "texte": "Une modernisation d'avionique lancée en 2012 devait le prolonger jusqu'en 2025 (Embraer, 2014). En juin 2025, la DGA a lancé un appel d'offres pour le remplacer (source secondaire).",
+     "termes": [],
+     "sources": [
+      "hg-embraer-xingu-2014",
+      "hg-zonemilitaire-xingu-2025"
+     ]
+    }
+   ]
   }
  ],
  "differences": [
@@ -205,6 +269,17 @@
     "hg-wiki-xingu-en",
     "hg-pilatus-pc21-brochure",
     "hg-aae-chiffres-2025"
+   ]
+  },
+  {
+   "avec": "pc-21",
+   "sujet": "Deux écoles, deux métiers",
+   "ici": "Bimoteur à turbopropulseurs, cabine passagers, vol aux instruments : il forme les pilotes de transport à Avord.",
+   "laBas": "Monomoteur de voltige au cockpit de chasseur : il forme les pilotes de chasse à Cognac.",
+   "pourquoi": "Après le tronc commun, les élèves sont orientés chasse ou transport ; chaque filière a son avion école.",
+   "sources": [
+    "hg-aae-chiffres-2025",
+    "hg-sirpa-pc21-2019"
    ]
   }
  ],
@@ -313,6 +388,55 @@
   }
  ],
  "anecdotes": [],
+ "entretien": [
+  {
+   "texte": "Bimoteur école : à Avord, il forme les pilotes de l'aviation de transport de l'armée de l'Air et de l'Espace.",
+   "type": "role",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-chiffres-2025",
+    "hg-aae-cp-xingu"
+   ],
+   "date": "2025-01-01"
+  },
+  {
+   "texte": "École de l'aviation de transport 319 Capitaine Jean Dartigues, base aérienne 702 d'Avord.",
+   "type": "unites",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-chiffres-2025"
+   ],
+   "date": "2025-01-01"
+  },
+  {
+   "texte": "22 Xingu au 31 décembre 2025 ; deux turbopropulseurs PT6 de 680 ch, croisière à 450 km/h.",
+   "type": "chiffre",
+   "statut": "officiel",
+   "sources": [
+    "hg-chiffres-cles-2026",
+    "hg-aae-cp-xingu"
+   ],
+   "date": "2025-12-31"
+  },
+  {
+   "texte": "Arrivé à Avord en mars 1983 pour remplacer le Flamant ; en 30 ans, plus de 330 000 heures de vol et 1 900 élèves français formés.",
+   "type": "histoire",
+   "statut": "constructeur",
+   "sources": [
+    "hg-embraer-xingu-2014"
+   ],
+   "date": "2014-07-16"
+  },
+  {
+   "texte": "Son remplacement est lancé : la DGA a ouvert un appel d'offres en juin 2025.",
+   "type": "actualite",
+   "statut": "secondaire",
+   "sources": [
+    "hg-zonemilitaire-xingu-2025"
+   ],
+   "date": "2025-06-21"
+  }
+ ],
  "photo": {
   "fichier": "assets/vues/emb-121-xingu/profil.webp",
   "alt": "Xingu gris clair de l'armée de l'Air au parking, vu de trois quarts avant, nez à droite : hélices, cockpit, hublots, empennage en T.",
@@ -325,10 +449,10 @@
  },
  "photos": [],
  "verifie": {
-  "date": "2026-12-11",
+  "date": "2026-12-15",
   "par": "fil Hangar",
   "pointsOuverts": [
-   "Caractéristiques de Wikipédia (secondaire) ; pas de fiche officielle trouvée.",
+   "Date de mise en service : 25 mai 1982 (plaquette) ou mars 1983 (Embraer) ; plaquette non datée.",
    "Aucun plan en trait sous licence libre trouvé sur Wikimedia Commons (15/12/2026) : photo plein cadre seulement."
   ]
  },

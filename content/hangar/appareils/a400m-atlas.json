@@ -554,6 +554,54 @@
    ]
   }
  ],
+ "entretien": [
+  {
+   "texte": "Avion de transport tactique à allonge stratégique : il traverse un continent puis se pose sur une piste sommaire de terre ou de sable.",
+   "type": "role",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-a400m-2019",
+    "hg-airbus-a400m-brochure"
+   ]
+  },
+  {
+   "texte": "Base aérienne 123 d'Orléans-Bricy : escadrons de transport 1/61 Touraine, 4/61 Béarn et 3/61 Poitou.",
+   "type": "unites",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-chiffres-2025"
+   ],
+   "date": "2025-01-01"
+  },
+  {
+   "texte": "24 A400M au 31 décembre 2025 ; un seul emporte autant que deux C-130 ou quatre Transall, et largue jusqu'à 116 parachutistes.",
+   "type": "chiffre",
+   "statut": "officiel",
+   "sources": [
+    "hg-chiffres-cles-2026",
+    "hg-sirpa-a400m-2019"
+   ],
+   "date": "2025-12-31"
+  },
+  {
+   "texte": "En avril 2026, le chef d'état-major de l'armée de l'Air et de l'Espace a annoncé une flotte de 41 A400M en 2030.",
+   "type": "actualite",
+   "statut": "officiel",
+   "sources": [
+    "hg-an-cemaae-2026"
+   ],
+   "date": "2026-04-14"
+  },
+  {
+   "texte": "En juin 2026, la France a lancé un système de mission en soute (capteur optronique, drones largués, coordination des forces) ; premier avion équipé en 2027.",
+   "type": "actualite",
+   "statut": "constructeur",
+   "sources": [
+    "hg-airbus-a400m-pms-2026"
+   ],
+   "date": "2026-06-16"
+  }
+ ],
  "photo": {
   "fichier": "assets/vues/a400m-atlas/plan.png",
   "alt": "Dessin au trait d'un A400M vu de profil, nez à gauche : perche au-dessus du cockpit, hélices, aile haute, carénage du train sous le fuselage, rampe arrière relevée, empennage en T.",

@@ -443,6 +443,55 @@
    ]
   }
  ],
+ "entretien": [
+  {
+   "texte": "Petit bimoteur de transport tactique : liaisons outre-mer, largage de parachutistes, pistes courtes.",
+   "type": "role",
+   "statut": "secondaire",
+   "sources": [
+    "hg-aae-chiffres-2025",
+    "hg-blm-cn235"
+   ]
+  },
+  {
+   "texte": "Escadrons de transport 1/62 Vercors et 3/62 Ventoux à Évreux, et escadrons outre-mer : La Réunion, Nouvelle-Calédonie, Guyane, Polynésie, Djibouti.",
+   "type": "unites",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-chiffres-2025"
+   ],
+   "date": "2025-01-01"
+  },
+  {
+   "texte": "27 CN-235 au 31 décembre 2025 : 19 de la version -200 et 8 de la version -300.",
+   "type": "chiffre",
+   "statut": "secondaire",
+   "sources": [
+    "hg-chiffres-cles-2026",
+    "hg-flightglobal-cn235-2023"
+   ],
+   "date": "2025-12-31"
+  },
+  {
+   "texte": "Une rénovation d'avionique est prévue pour une remise en service en 2027 ; le chef d'état-major évoque un CN-235 en service jusque vers 2035.",
+   "type": "actualite",
+   "statut": "secondaire",
+   "sources": [
+    "hg-flightglobal-cn235-2023",
+    "hg-an-cemaae-2026"
+   ],
+   "date": "2026-04-14"
+  },
+  {
+   "texte": "Le capitaine Florent Oddon, double champion du monde de voltige en 2022 et 2024, est pilote de CN-235 à l'escadron 3/62 Ventoux.",
+   "type": "histoire",
+   "statut": "officiel",
+   "sources": [
+    "hg-minarm-voltige-2024"
+   ],
+   "date": "2024-08-29"
+  }
+ ],
  "photo": {
   "fichier": "assets/vues/cn-235/plan.png",
   "alt": "Plan technique en trait d'un CN-235 vu de profil, nez à gauche : cockpit, hélice, aile haute avec son carénage, carénage du train, porte latérale arrière, fuselage relevé vers la rampe, dérive.",

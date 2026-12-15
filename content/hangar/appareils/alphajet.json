@@ -376,6 +376,46 @@
   }
  ],
  "anecdotes": [],
+ "entretien": [
+  {
+   "texte": "Biréacteur d'entraînement franco-allemand, aujourd'hui avion de la Patrouille de France.",
+   "type": "role",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-eac-alphajet",
+    "hg-aae-chiffres-2025"
+   ],
+   "date": "2025-01-01"
+  },
+  {
+   "texte": "Au 1er janvier 2025 : Patrouille de France à Salon-de-Provence et escadron de chasse 3/8 Côte-d'Or à Cazaux.",
+   "type": "unites",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-chiffres-2025"
+   ],
+   "date": "2025-01-01"
+  },
+  {
+   "texte": "42 Alphajet au 31 décembre 2025 ; Mach 0,85 avec deux réacteurs Larzac de 1 320 daN.",
+   "type": "chiffre",
+   "statut": "officiel",
+   "sources": [
+    "hg-chiffres-cles-2026",
+    "hg-aae-eac-alphajet"
+   ],
+   "date": "2025-12-31"
+  },
+  {
+   "texte": "Premier vol le 26 octobre 1973, mise en service le 30 janvier 1979 ; il a formé les pilotes de chasse à Tours jusqu'en 2020.",
+   "type": "histoire",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-eac-alphajet",
+    "hg-minarm-eac-cognac-2020"
+   ]
+  }
+ ],
  "photo": {
   "fichier": "assets/vues/alphajet/plan.png",
   "alt": "Plan technique en trait d'un Alphajet vu de profil, nez à gauche : double verrière en gradins, entrée d'air sur le flanc, aile haute en flèche, tuyère, empennage ; roues dessinées sous l'avion.",

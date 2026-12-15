@@ -721,6 +721,52 @@
    ]
   }
  ],
+ "entretien": [
+  {
+   "texte": "Biplace : un pilote devant, un navigateur officier systèmes d'armes derrière, avec la même cellule, les mêmes moteurs, le même canon et le même système d'armes que le monoplace.",
+   "type": "role",
+   "statut": "constructeur",
+   "sources": [
+    "hg-dassault-rafale-concevoir",
+    "hg-dassault-rafale-adapter"
+   ]
+  },
+  {
+   "texte": "Selon Dassault, ce qui le distingue surtout du C est sa capacité d'avion de formation : l'escadron de transformation Rafale est le 3/4 Aquitaine, à Saint-Dizier.",
+   "type": "unites",
+   "statut": "officiel",
+   "sources": [
+    "hg-dassault-rafale-concevoir",
+    "hg-aae-chiffres-2025"
+   ],
+   "date": "2025-01-01"
+  },
+  {
+   "texte": "Mêmes performances que le C : Mach 1,8, plafond de 50 000 ft, facteur de charge de −3,2 g à +9 g.",
+   "type": "chiffre",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-rafale-f4"
+   ]
+  },
+  {
+   "texte": "Pour 2025, la synthèse de l'armée de l'Air et de l'Espace annonçait la livraison de 6 Rafale B et de 8 Rafale C.",
+   "type": "actualite",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-chiffres-2025"
+   ],
+   "date": "2025-01-01"
+  },
+  {
+   "texte": "Le premier standard de l'armée de l'Air, le F2, est entré en service en 2006 ; le F1 de 2004 n'équipait que la Marine.",
+   "type": "histoire",
+   "statut": "constructeur",
+   "sources": [
+    "hg-dassault-dp-2023"
+   ]
+  }
+ ],
  "photo": {
   "fichier": "assets/vues/rafale-b/profil.png",
   "alt": "Plan technique en trait d'un Rafale B biplace vu de profil, nez à gauche : perche, double verrière, plan canard, entrée d'air, dérive, tuyère ; roues dessinées sous l'avion.",

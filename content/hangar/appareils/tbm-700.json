@@ -292,6 +292,54 @@
   }
  ],
  "anecdotes": [],
+ "entretien": [
+  {
+   "texte": "Monomoteur rapide à turbopropulseur, pour les liaisons et le transport de personnel.",
+   "type": "role",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-chiffres-2025",
+    "hg-ain-tbm-2021"
+   ],
+   "date": "2025-01-01"
+  },
+  {
+   "texte": "Escadrons de transport 41 Verdun (Villacoublay) et 43 Médoc (Bordeaux), et escadron de chasse et d'expérimentation 1/30 Côte d'Argent (Mont-de-Marsan).",
+   "type": "unites",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-chiffres-2025"
+   ],
+   "date": "2025-01-01"
+  },
+  {
+   "texte": "16 TBM 700 dans l'armée de l'Air et de l'Espace au 1er janvier 2025 ; les armées françaises en comptaient 26 en 2021, dont 3 TBM 700B à large porte.",
+   "type": "chiffre",
+   "statut": "secondaire",
+   "sources": [
+    "hg-aae-chiffres-2025",
+    "hg-ain-tbm-2021"
+   ],
+   "date": "2025-01-01"
+  },
+  {
+   "texte": "L'aviation légère de l'armée de Terre a commandé des TBM 700A en 1992, livrés de 1995 à 1999 ; les TBM 700B à large porte ont suivi en 2000.",
+   "type": "histoire",
+   "statut": "constructeur",
+   "sources": [
+    "hg-daher-alat-2024"
+   ]
+  },
+  {
+   "texte": "En 2021, le ministère a prolongé de 7 ans le contrat de soutien de Daher pour ses TBM.",
+   "type": "actualite",
+   "statut": "secondaire",
+   "sources": [
+    "hg-ain-tbm-2021"
+   ],
+   "date": "2021-09-15"
+  }
+ ],
  "photo": {
   "fichier": "assets/vues/tbm-700/profil.webp",
   "alt": "TBM 700 blanc de l'armée de l'Air au roulage, vu de profil, nez à gauche : hélice, cockpit, porte arrière, aile basse, train sorti.",

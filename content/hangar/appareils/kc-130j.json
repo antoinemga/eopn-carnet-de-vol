@@ -304,6 +304,53 @@
   }
  ],
  "anecdotes": [],
+ "entretien": [
+  {
+   "texte": "Version ravitailleuse du Super Hercules : avec ses deux nacelles, il ravitaille en vol des hélicoptères comme le Caracal, trop lents pour suivre le Phénix.",
+   "type": "role",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-c130j-2021",
+    "hg-janes-kc130j-2020"
+   ]
+  },
+  {
+   "texte": "Escadron binational franco-allemand Rhin-Rhein, base aérienne 105 d'Évreux, avec les C-130J-30.",
+   "type": "unites",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-chiffres-2025",
+    "hg-bundeswehr-rhin-rhein"
+   ],
+   "date": "2025-01-01"
+  },
+  {
+   "texte": "2 KC-130J français au 31 décembre 2025 ; fuselage court de 29,8 m, il reste un avion de transport de 92 passagers.",
+   "type": "chiffre",
+   "statut": "officiel",
+   "sources": [
+    "hg-chiffres-cles-2026",
+    "hg-sirpa-c130j-2021"
+   ],
+   "date": "2025-12-31"
+  },
+  {
+   "texte": "Il sait aussi avitailler au sol : livrer son carburant à d'autres appareils sur un terrain isolé.",
+   "type": "role",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-c130j-2021"
+   ]
+  },
+  {
+   "texte": "Premier KC-130J français livré fin 2019, le second début 2020.",
+   "type": "histoire",
+   "statut": "secondaire",
+   "sources": [
+    "hg-janes-kc130j-2020"
+   ]
+  }
+ ],
  "photo": {
   "fichier": "assets/vues/kc-130j/profil.png",
   "alt": "Plan technique en trait d'un KC-130J Hercules vu de profil, nez à gauche : cockpit, aile haute, carénage de train, rampe arrière, grande dérive.",

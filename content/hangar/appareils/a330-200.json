@@ -9,18 +9,25 @@
  "enService": true,
  "service": {
   "depuis": {
-   "valeur": null,
+   "valeur": 2010,
    "precision": "exacte",
-   "statut": "incertain",
-   "sources": [],
-   "note": "Date de mise en service non trouvée dans les sources consultées (photo de 2010)."
+   "statut": "officiel",
+   "sources": [
+    "hg-an-qe-93266",
+    "hg-an-qe-34947"
+   ],
+   "note": "Acquis en 2010 pour remplacer deux A319 (réponses du ministère à l'Assemblée nationale, 2011 et 2021)."
   },
   "effectif": {
-   "valeur": null,
+   "valeur": 1,
    "precision": "exacte",
-   "statut": "incertain",
-   "sources": [],
-   "note": "Compté parmi les 7 avions gouvernementaux au 31/12/2025 (Chiffres clés). La synthèse 2025 cite aussi des A330 « ATS » de transport, dont un en cours de transformation en MRTT en 2025 ; son tableau est illisible sur le nombre."
+   "statut": "officiel",
+   "sources": [
+    "hg-an-qe-34947"
+   ],
+   "unite": "unités",
+   "date": "2019-12-31",
+   "note": "1 A330 de transport gouvernemental en 2019. D'autres A330-200 (« ATS ») ont servi au transport et sont convertis en Phénix (synthèse 2025)."
   },
   "unites": [
    "et-60"
@@ -105,6 +112,28 @@
    "unite": "personnes",
    "note": "220 à 260 en configuration type, 406 au maximum ; la version gouvernementale est aménagée autrement.",
    "libelle": "Sièges (version standard)"
+  },
+  "autonomieFrance": {
+   "valeur": 12000,
+   "precision": "environ",
+   "statut": "officiel",
+   "sources": [
+    "hg-an-qe-93266"
+   ],
+   "unite": "km",
+   "note": "Contre près de 8 000 km pour l'A319 remplacé (ministère, 2011). Airbus annonce 15 094 km pour la version actuelle.",
+   "libelle": "Autonomie sans escale (avion français)"
+  },
+  "coutHoraire": {
+   "valeur": 22791,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-an-qe-34947"
+   ],
+   "date": "2019-12-31",
+   "note": "En euros.",
+   "libelle": "Coût horaire moyen (2019)"
   }
  },
  "sections": [
@@ -130,6 +159,32 @@
      ],
      "sources": [
       "hg-aae-chiffres-2025"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Pourquoi un A330",
+   "blocs": [
+    {
+     "texte": "Le ministère de la Défense expliquait en 2011 que l'A330 remplaçait deux A319 vieillissants, avec une autonomie d'environ 12 000 km sans escale contre près de 8 000 km. Achat et aménagement : 156 M€ HT ; la vente des deux A319 réduisait le coût global de 60 M€.",
+     "termes": [],
+     "sources": [
+      "hg-an-qe-93266"
+     ]
+    },
+    {
+     "texte": "Son stationnement sur la base aérienne 105 d'Évreux était justifié, selon le ministère, par l'économie et la sécurité ; les seules dépenses liées à son arrivée étaient la rénovation d'un bâtiment de soutien et des caméras de surveillance.",
+     "termes": [],
+     "sources": [
+      "hg-an-qe-93266"
+     ]
+    },
+    {
+     "texte": "En 2019, une heure de vol d'A330 coûtait en moyenne 22 791 €, contre 5 228 € pour un Falcon 7X et 3 813 € pour un Super Puma (réponse du ministère à l'Assemblée nationale).",
+     "termes": [],
+     "sources": [
+      "hg-an-qe-34947"
      ]
     }
    ]
@@ -230,6 +285,45 @@
   }
  ],
  "anecdotes": [],
+ "entretien": [
+  {
+   "texte": "Long-courrier des voyages officiels des hautes autorités de l'État, mis en œuvre par l'escadron de transport 60.",
+   "type": "role",
+   "statut": "officiel",
+   "sources": [
+    "hg-an-qe-93266",
+    "hg-aae-chiffres-2025"
+   ],
+   "date": "2025-01-01"
+  },
+  {
+   "texte": "Acquis en 2010 pour remplacer deux A319 : 156 M€ HT d'achat et d'aménagement, facture réduite de 60 M€ par la vente des deux A319.",
+   "type": "histoire",
+   "statut": "officiel",
+   "sources": [
+    "hg-an-qe-93266",
+    "hg-an-qe-34947"
+   ]
+  },
+  {
+   "texte": "Environ 12 000 km sans escale, contre près de 8 000 km pour l'A319 qu'il remplace (ministère, 2011).",
+   "type": "chiffre",
+   "statut": "officiel",
+   "sources": [
+    "hg-an-qe-93266"
+   ],
+   "date": "2011-10-25"
+  },
+  {
+   "texte": "Coût horaire moyen en 2019 : 22 791 €, le plus élevé des appareils de l'ET 60.",
+   "type": "chiffre",
+   "statut": "officiel",
+   "sources": [
+    "hg-an-qe-34947"
+   ],
+   "date": "2019-12-31"
+  }
+ ],
  "photo": {
   "fichier": "assets/vues/a330-200/profil.webp",
   "alt": "A330-200 blanc aux couleurs de la République française au roulage, vu de profil, nez à droite, réacteur sous l'aile, dérive tricolore.",
@@ -242,11 +336,11 @@
  },
  "photos": [],
  "verifie": {
-  "date": "2026-12-11",
+  "date": "2026-12-15",
   "par": "fil Hangar",
   "pointsOuverts": [
-   "Aucune fiche officielle trouvée : nombre d'A330 gouvernementaux et « ATS », date de mise en service et aménagement à sourcer.",
    "Chiffres Airbus de la version actuelle, pas forcément ceux de l'avion français.",
+   "Effectif et rattachement actuels (Évreux ou Villacoublay) à reconfirmer : la réponse de 2011 le stationnait à Évreux, la synthèse 2025 le range à l'ET 60.",
    "Un plan trois vues libre de l'A330-200 existe sur Commons (« Airbus A330-200 v1.0 »), mais seulement en 1 280 px pour quatre vues : trop petit, non retenu."
   ]
  },

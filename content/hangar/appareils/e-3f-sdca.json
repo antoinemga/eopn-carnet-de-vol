@@ -9,11 +9,13 @@
  "enService": true,
  "service": {
   "depuis": {
-   "valeur": null,
+   "valeur": 1991,
    "precision": "exacte",
-   "statut": "incertain",
-   "sources": [],
-   "note": "Livrés à l'armée de l'Air « au début des années 1990 » (fiche du ministère, 2019) ; année exacte non trouvée."
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-e3f"
+   ],
+   "note": "« Date de mise en service AA : 1991 » (plaquette de la 36e escadre) ; la fiche de 2019 dit « au début des années 1990 »."
   },
   "retrait": {
    "valeur": 2035,
@@ -366,7 +368,62 @@
    "famille": "cabine"
   }
  ],
- "anecdotes": [],
+ "anecdotes": [
+  {
+   "texte": "Au début des années 1990, la plaquette de la 36e escadre comptait 17 membres d'équipage, dont 9 contrôleurs ou opérateurs ; après la modernisation de 2015, la fiche de 2019 en compte 18, dont 14 pour la mission.",
+   "sources": [
+    "hg-aae-cp-e3f",
+    "hg-sirpa-e3f-2019"
+   ]
+  }
+ ],
+ "entretien": [
+  {
+   "texte": "Avion radar et poste de commandement volant : son radar porte à plus de 400 km, il contrôle les chasseurs, les ravitaillements et le sauvetage au combat.",
+   "type": "role",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-e3f-2019"
+   ]
+  },
+  {
+   "texte": "Escadron de détection et de contrôle aéroportés 36 Berry, base aérienne 702 d'Avord.",
+   "type": "unites",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-chiffres-2025"
+   ],
+   "date": "2025-01-01"
+  },
+  {
+   "texte": "4 E-3F ; 18 personnes à bord, dont 14 pour la mission ; 10 h de vol, 18 h avec ravitaillement en vol.",
+   "type": "chiffre",
+   "statut": "officiel",
+   "sources": [
+    "hg-chiffres-cles-2026",
+    "hg-sirpa-e3f-2019"
+   ],
+   "date": "2025-12-31"
+  },
+  {
+   "texte": "Mis en service dans l'armée de l'Air en 1991, il a été le premier avion français équipé de la liaison 16.",
+   "type": "histoire",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-e3f",
+    "hg-sirpa-e3f-2019"
+   ]
+  },
+  {
+   "texte": "Son successeur est le GlobalEye suédois de Saab : commande ferme le 30 décembre 2025, retrait de l'E-3F d'ici 2035.",
+   "type": "actualite",
+   "statut": "secondaire",
+   "sources": [
+    "hg-ifri-aew-2026"
+   ],
+   "date": "2026-10-28"
+  }
+ ],
  "photo": {
   "fichier": "assets/vues/e-3f-sdca/plan.png",
   "alt": "Dessin au trait d'un E-3F vu de profil, nez à gauche : rotodome sur son mât au-dessus du fuselage, réacteurs sous l'aile, grande dérive.",
@@ -379,7 +436,7 @@
  },
  "photos": [],
  "verifie": {
-  "date": "2026-12-11",
+  "date": "2026-12-15",
   "par": "fil Hangar",
   "pointsOuverts": [
    "Fiche officielle de 2019 : modernisations après 2019 et calendrier du GlobalEye d'après l'Ifri (secondaire).",
