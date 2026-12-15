@@ -171,24 +171,30 @@
  ],
  "reperes": [
   {
-   "id": "aile",
-   "nom": "Aile haute",
-   "x": 0.64,
-   "y": 0.15,
-   "court": "19,81 m d’envergure.",
-   "explication": "Une [[aile-haute|aile haute]] qui porte les deux moteurs.",
-   "termes": [
-    "aile-haute"
-   ],
+   "id": "cockpit",
+   "nom": "Poste de pilotage",
+   "x": 0.18,
+   "y": 0.55,
+   "court": "1 ou 2 pilotes.",
+   "explication": "Un ou deux pilotes.",
+   "termes": [],
    "sources": [
     "hg-wiki-dhc6-en"
-   ]
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.12,
+    "y": 0.45,
+    "l": 0.12,
+    "h": 0.2
+   },
+   "famille": "cabine"
   },
   {
    "id": "moteur",
    "nom": "Turbopropulseur PT6A-27",
-   "x": 0.76,
-   "y": 0.4,
+   "x": 0.3,
+   "y": 0.5,
    "court": "460 kW.",
    "explication": "Deux [[turbopropulseur|turbopropulseurs]] PT6A-27 de 460 kW (620 shp).",
    "termes": [
@@ -196,43 +202,75 @@
    ],
    "sources": [
     "hg-wiki-dhc6-en"
-   ]
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.2,
+    "y": 0.3,
+    "l": 0.26,
+    "h": 0.32
+   },
+   "famille": "motorisation"
   },
   {
-   "id": "train",
-   "nom": "Train fixe",
-   "x": 0.61,
-   "y": 0.78,
-   "court": "Ne rentre pas.",
-   "explication": "Le train reste sorti en vol : il ne rentre pas.",
-   "termes": [],
+   "id": "aile",
+   "nom": "Aile haute",
+   "x": 0.4,
+   "y": 0.43,
+   "court": "19,81 m d’envergure.",
+   "explication": "Une [[aile-haute|aile haute]] qui porte les deux moteurs.",
+   "termes": [
+    "aile-haute"
+   ],
    "sources": [
     "hg-wiki-dhc6-en"
-   ]
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.24,
+    "y": 0.37,
+    "l": 0.24,
+    "h": 0.1
+   },
+   "famille": "voilure"
   },
   {
    "id": "porte",
    "nom": "Porte cabine",
-   "x": 0.49,
-   "y": 0.62,
+   "x": 0.52,
+   "y": 0.67,
    "court": "Jusqu’à 20 sièges.",
    "explication": "Cabine aménageable jusqu'à 20 sièges (série 100).",
    "termes": [],
    "sources": [
     "hg-wiki-dhc6-en"
-   ]
+   ],
+   "cadre": {
+    "x": 0.46,
+    "y": 0.52,
+    "l": 0.1,
+    "h": 0.28
+   },
+   "famille": "cabine"
   },
   {
-   "id": "cockpit",
-   "nom": "Poste de pilotage",
-   "x": 0.83,
-   "y": 0.55,
-   "court": "1 ou 2 pilotes.",
-   "explication": "Un ou deux pilotes.",
+   "id": "train",
+   "nom": "Train fixe",
+   "x": 0.4,
+   "y": 0.9,
+   "court": "Ne rentre pas.",
+   "explication": "Le train reste sorti en vol : il ne rentre pas.",
    "termes": [],
    "sources": [
     "hg-wiki-dhc6-en"
-   ]
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.36,
+    "y": 0.8,
+    "l": 0.08,
+    "h": 0.2
+   }
   }
  ],
  "anecdotes": [
@@ -244,14 +282,14 @@
   }
  ],
  "photo": {
-  "fichier": "assets/appareils/dhc-6-twin-otter.webp",
-  "alt": "Twin Otter blanc de l'armée de l'Air en vol, train fixe, vu de profil, nez à droite, détouré.",
-  "legende": "Twin Otter F-RACE (n° de série 300) de l'armée de l'Air à Luxembourg-Findel, mai 2011. Détourage pour l'appli.",
-  "auteur": "Peter Bakema",
-  "licence": "GFDL 1.2",
-  "url": "https://commons.wikimedia.org/wiki/File:De_Havilland_Canada_DHC-6-300_Twin_Otter,_France_-_Air_Force_JP7122660.jpg",
-  "largeur": 1199,
-  "hauteur": 511
+  "fichier": "assets/vues/dhc-6-twin-otter/plan.png",
+  "alt": "Plan en trait épais d'un Twin Otter vu de profil, nez à gauche : aile haute haubanée, moteur et hélice, porte cargo, train fixe, grande dérive.",
+  "legende": "Plan trois vues de l'UV-18A (Twin Otter série 300 de l'armée américaine), manuel FM 44-80 de reconnaissance d'aéronefs : vue de profil extraite. Échelle contrôlée sur 15,77 m de long.",
+  "auteur": "Armée américaine (FM 44-80)",
+  "licence": "Domaine public (armée américaine)",
+  "url": "https://commons.wikimedia.org/wiki/File:De_Havilland_Canada_UV-18A_Twin_Otter_3-view_line_drawing.png",
+  "largeur": 1699,
+  "hauteur": 603
  },
  "photos": [],
  "verifie": {
@@ -261,5 +299,409 @@
    "Caractéristiques de Wikipédia (secondaire), en partie données pour la série 100 ; pas de fiche officielle trouvée.",
    "Repères placés à la main : à contrôler visuellement."
   ]
- }
+ },
+ "vues": [
+  {
+   "id": "plan",
+   "type": "profil",
+   "titre": "Plan de profil",
+   "image": {
+    "fichier": "assets/vues/dhc-6-twin-otter/plan.png",
+    "alt": "Plan en trait épais d'un Twin Otter vu de profil, nez à gauche : aile haute haubanée, moteur et hélice, porte cargo, train fixe, grande dérive.",
+    "legende": "Plan trois vues de l'UV-18A (Twin Otter série 300 de l'armée américaine), manuel FM 44-80 de reconnaissance d'aéronefs : vue de profil extraite. Échelle contrôlée sur 15,77 m de long.",
+    "auteur": "Armée américaine (FM 44-80)",
+    "licence": "Domaine public (armée américaine)",
+    "url": "https://commons.wikimedia.org/wiki/File:De_Havilland_Canada_UV-18A_Twin_Otter_3-view_line_drawing.png",
+    "largeur": 1699,
+    "hauteur": 603
+   },
+   "detoure": true,
+   "reperes": [
+    {
+     "id": "cockpit",
+     "nom": "Poste de pilotage",
+     "x": 0.18,
+     "y": 0.55,
+     "court": "1 ou 2 pilotes.",
+     "explication": "Un ou deux pilotes.",
+     "termes": [],
+     "sources": [
+      "hg-wiki-dhc6-en"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.12,
+      "y": 0.45,
+      "l": 0.12,
+      "h": 0.2
+     },
+     "famille": "cabine"
+    },
+    {
+     "id": "moteur",
+     "nom": "Turbopropulseur PT6A-27",
+     "x": 0.3,
+     "y": 0.5,
+     "court": "460 kW.",
+     "explication": "Deux [[turbopropulseur|turbopropulseurs]] PT6A-27 de 460 kW (620 shp).",
+     "termes": [
+      "turbopropulseur"
+     ],
+     "sources": [
+      "hg-wiki-dhc6-en"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.2,
+      "y": 0.3,
+      "l": 0.26,
+      "h": 0.32
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "aile",
+     "nom": "Aile haute",
+     "x": 0.4,
+     "y": 0.43,
+     "court": "19,81 m d’envergure.",
+     "explication": "Une [[aile-haute|aile haute]] qui porte les deux moteurs.",
+     "termes": [
+      "aile-haute"
+     ],
+     "sources": [
+      "hg-wiki-dhc6-en"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.24,
+      "y": 0.37,
+      "l": 0.24,
+      "h": 0.1
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "porte",
+     "nom": "Porte cabine",
+     "x": 0.52,
+     "y": 0.67,
+     "court": "Jusqu’à 20 sièges.",
+     "explication": "Cabine aménageable jusqu'à 20 sièges (série 100).",
+     "termes": [],
+     "sources": [
+      "hg-wiki-dhc6-en"
+     ],
+     "cadre": {
+      "x": 0.46,
+      "y": 0.52,
+      "l": 0.1,
+      "h": 0.28
+     },
+     "famille": "cabine"
+    },
+    {
+     "id": "train",
+     "nom": "Train fixe",
+     "x": 0.4,
+     "y": 0.9,
+     "court": "Ne rentre pas.",
+     "explication": "Le train reste sorti en vol : il ne rentre pas.",
+     "termes": [],
+     "sources": [
+      "hg-wiki-dhc6-en"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.36,
+      "y": 0.8,
+      "l": 0.08,
+      "h": 0.2
+     }
+    }
+   ],
+   "echelle": 107.7
+  },
+  {
+   "id": "plan-dessus",
+   "type": "dessus",
+   "titre": "Plan vu de dessus",
+   "image": {
+    "fichier": "assets/vues/dhc-6-twin-otter/plan-dessus.png",
+    "alt": "Plan en trait épais d'un Twin Otter vu de dessus, nez en haut : aile droite de grande envergure, deux moteurs, empennage horizontal.",
+    "legende": "Plan trois vues de l'UV-18A, manuel FM 44-80 : vue de dessus extraite. Échelle contrôlée : 19,81 m d'envergure et 15,85 m de long mesurés pour 15,77 m.",
+    "auteur": "Armée américaine (FM 44-80)",
+    "licence": "Domaine public (armée américaine)",
+    "url": "https://commons.wikimedia.org/wiki/File:De_Havilland_Canada_UV-18A_Twin_Otter_3-view_line_drawing.png",
+    "largeur": 2108,
+    "hauteur": 1686
+   },
+   "detoure": true,
+   "reperes": [
+    {
+     "id": "aile",
+     "nom": "Aile haute",
+     "x": 0.12,
+     "y": 0.42,
+     "court": "19,81 m d’envergure.",
+     "explication": "Une [[aile-haute|aile haute]] qui porte les deux moteurs.",
+     "termes": [
+      "aile-haute"
+     ],
+     "sources": [
+      "hg-wiki-dhc6-en"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.0,
+      "y": 0.32,
+      "l": 0.45,
+      "h": 0.16
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "moteur",
+     "nom": "Turbopropulseur PT6A-27",
+     "x": 0.36,
+     "y": 0.33,
+     "court": "460 kW.",
+     "explication": "Deux [[turbopropulseur|turbopropulseurs]] PT6A-27 de 460 kW (620 shp).",
+     "termes": [
+      "turbopropulseur"
+     ],
+     "sources": [
+      "hg-wiki-dhc6-en"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.3,
+      "y": 0.2,
+      "l": 0.1,
+      "h": 0.22
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "cockpit",
+     "nom": "Poste de pilotage",
+     "x": 0.5,
+     "y": 0.14,
+     "court": "1 ou 2 pilotes.",
+     "explication": "Un ou deux pilotes.",
+     "termes": [],
+     "sources": [
+      "hg-wiki-dhc6-en"
+     ],
+     "cadre": {
+      "x": 0.44,
+      "y": 0.08,
+      "l": 0.12,
+      "h": 0.12
+     },
+     "famille": "cabine"
+    }
+   ],
+   "echelle": 106.4
+  },
+  {
+   "id": "plan-face",
+   "type": "avant",
+   "titre": "Plan de face",
+   "image": {
+    "fichier": "assets/vues/dhc-6-twin-otter/plan-face.png",
+    "alt": "Plan en trait épais d'un Twin Otter vu de face : aile haute, deux hélices, train fixe à jambes écartées.",
+    "legende": "Plan trois vues de l'UV-18A, manuel FM 44-80 : vue de face extraite.",
+    "auteur": "Armée américaine (FM 44-80)",
+    "licence": "Domaine public (armée américaine)",
+    "url": "https://commons.wikimedia.org/wiki/File:De_Havilland_Canada_UV-18A_Twin_Otter_3-view_line_drawing.png",
+    "largeur": 2112,
+    "hauteur": 598
+   },
+   "detoure": true,
+   "reperes": [
+    {
+     "id": "moteur",
+     "nom": "Turbopropulseur PT6A-27",
+     "x": 0.38,
+     "y": 0.55,
+     "court": "460 kW.",
+     "explication": "Deux [[turbopropulseur|turbopropulseurs]] PT6A-27 de 460 kW (620 shp).",
+     "termes": [
+      "turbopropulseur"
+     ],
+     "sources": [
+      "hg-wiki-dhc6-en"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.3,
+      "y": 0.42,
+      "l": 0.16,
+      "h": 0.32
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "aile",
+     "nom": "Aile haute",
+     "x": 0.15,
+     "y": 0.47,
+     "court": "19,81 m d’envergure.",
+     "explication": "Une [[aile-haute|aile haute]] qui porte les deux moteurs.",
+     "termes": [
+      "aile-haute"
+     ],
+     "sources": [
+      "hg-wiki-dhc6-en"
+     ],
+     "cadre": {
+      "x": 0.0,
+      "y": 0.4,
+      "l": 0.3,
+      "h": 0.12
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "train",
+     "nom": "Train fixe",
+     "x": 0.6,
+     "y": 0.9,
+     "court": "Ne rentre pas.",
+     "explication": "Le train reste sorti en vol : il ne rentre pas.",
+     "termes": [],
+     "sources": [
+      "hg-wiki-dhc6-en"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.38,
+      "y": 0.82,
+      "l": 0.24,
+      "h": 0.18
+     }
+    }
+   ]
+  },
+  {
+   "id": "photo",
+   "type": "vol",
+   "titre": "En vol",
+   "image": {
+    "fichier": "assets/vues/dhc-6-twin-otter/photo.webp",
+    "alt": "Twin Otter blanc F-RACE de l'armée de l'Air en vol, vu de profil légèrement de dessous, nez à droite, train fixe, aile haute.",
+    "legende": "Twin Otter F-RACE (n° de série 300) de l'armée de l'Air à Luxembourg-Findel, mai 2011. Recadré.",
+    "auteur": "Peter Bakema",
+    "licence": "GFDL 1.2",
+    "url": "https://commons.wikimedia.org/wiki/File:De_Havilland_Canada_DHC-6-300_Twin_Otter,_France_-_Air_Force_JP7122660.jpg",
+    "largeur": 2400,
+    "hauteur": 1216
+   },
+   "detoure": false,
+   "reperes": [
+    {
+     "id": "aile",
+     "nom": "Aile haute",
+     "x": 0.62,
+     "y": 0.29,
+     "court": "19,81 m d’envergure.",
+     "explication": "Une [[aile-haute|aile haute]] qui porte les deux moteurs.",
+     "termes": [
+      "aile-haute"
+     ],
+     "sources": [
+      "hg-wiki-dhc6-en"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.54,
+      "y": 0.05,
+      "l": 0.16,
+      "h": 0.48
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "moteur",
+     "nom": "Turbopropulseur PT6A-27",
+     "x": 0.7,
+     "y": 0.45,
+     "court": "460 kW.",
+     "explication": "Deux [[turbopropulseur|turbopropulseurs]] PT6A-27 de 460 kW (620 shp).",
+     "termes": [
+      "turbopropulseur"
+     ],
+     "sources": [
+      "hg-wiki-dhc6-en"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.58,
+      "y": 0.37,
+      "l": 0.21,
+      "h": 0.15
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "train",
+     "nom": "Train fixe",
+     "x": 0.59,
+     "y": 0.8,
+     "court": "Ne rentre pas.",
+     "explication": "Le train reste sorti en vol : il ne rentre pas.",
+     "termes": [],
+     "sources": [
+      "hg-wiki-dhc6-en"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.55,
+      "y": 0.68,
+      "l": 0.33,
+      "h": 0.24
+     }
+    },
+    {
+     "id": "porte",
+     "nom": "Porte cabine",
+     "x": 0.48,
+     "y": 0.62,
+     "court": "Jusqu’à 20 sièges.",
+     "explication": "Cabine aménageable jusqu'à 20 sièges (série 100).",
+     "termes": [],
+     "sources": [
+      "hg-wiki-dhc6-en"
+     ],
+     "cadre": {
+      "x": 0.45,
+      "y": 0.52,
+      "l": 0.06,
+      "h": 0.2
+     },
+     "famille": "cabine"
+    },
+    {
+     "id": "cockpit",
+     "nom": "Poste de pilotage",
+     "x": 0.8,
+     "y": 0.58,
+     "court": "1 ou 2 pilotes.",
+     "explication": "Un ou deux pilotes.",
+     "termes": [],
+     "sources": [
+      "hg-wiki-dhc6-en"
+     ],
+     "cadre": {
+      "x": 0.77,
+      "y": 0.5,
+      "l": 0.07,
+      "h": 0.18
+     },
+     "famille": "cabine"
+    }
+   ]
+  }
+ ]
 }

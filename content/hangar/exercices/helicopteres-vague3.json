@@ -10,14 +10,14 @@
    "media": [
     {
      "image": {
-      "fichier": "assets/appareils/as555-fennec.webp",
-      "alt": "Fennec gris de l'armée de l'Air en vol, vu de profil, nez à droite, porte latérale ouverte, détouré.",
-      "legende": "Fennec de l'armée de l'Air au défilé du 14 juillet 2018, Paris (titré « H125M Fennec » par son auteur). Détourage pour l'appli.",
-      "auteur": "Eric Salard",
-      "licence": "CC BY-SA 2.0",
-      "url": "https://commons.wikimedia.org/wiki/File:H125M_FENNEC_ARMEE_DE_L%27AIR_14_JUILLET_2018_(41597647770).jpg",
-      "largeur": 1078,
-      "hauteur": 553
+      "fichier": "assets/vues/as555-fennec/silhouette.png",
+      "alt": "Silhouette du Fennec, de profil.",
+      "legende": "Silhouette tirée de la photo de profil.",
+      "auteur": "Six Plus by Libé",
+      "licence": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Aérospatiale_AS550_Fennec_-_illustration.svg",
+      "largeur": 1600,
+      "hauteur": 516
      },
      "silhouette": true
     }
@@ -73,14 +73,14 @@
    "media": [
     {
      "image": {
-      "fichier": "assets/appareils/h225m-caracal.webp",
-      "alt": "Caracal gris de l'armée de l'Air en vol, vu de trois quarts, nez à droite, perche de ravitaillement visible, détouré.",
-      "legende": "Caracal (n° de série 2802, code SK, titré « EC-725 » par son auteur) à la base aérienne 701 de Salon-de-Provence, mai 2013. Détourage pour l'appli.",
-      "auteur": "Laurent Errera",
-      "licence": "CC BY-SA 2.0",
-      "url": "https://commons.wikimedia.org/wiki/File:Eurocopter_EC-725_Caracal_Arm%C3%A9e_de_lAir_(FAF)_SK_-_MSN_2802_(9690095936).jpg",
-      "largeur": 1205,
-      "hauteur": 518
+      "fichier": "assets/vues/h225m-caracal/silhouette.png",
+      "alt": "Silhouette du Caracal, de profil.",
+      "legende": "Silhouette tirée de la photo de profil.",
+      "auteur": "Six Plus by Libé",
+      "licence": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Eurocopter_EC725_Caracal_-_illustration.svg",
+      "largeur": 1600,
+      "hauteur": 427
      },
      "silhouette": true
     }
@@ -181,14 +181,14 @@
    "media": [
     {
      "image": {
-      "fichier": "assets/appareils/h225m-caracal.webp",
-      "alt": "Caracal gris de l'armée de l'Air en vol, vu de trois quarts, nez à droite, perche de ravitaillement visible, détouré.",
-      "legende": "Caracal (n° de série 2802, code SK, titré « EC-725 » par son auteur) à la base aérienne 701 de Salon-de-Provence, mai 2013. Détourage pour l'appli.",
-      "auteur": "Laurent Errera",
-      "licence": "CC BY-SA 2.0",
-      "url": "https://commons.wikimedia.org/wiki/File:Eurocopter_EC-725_Caracal_Arm%C3%A9e_de_lAir_(FAF)_SK_-_MSN_2802_(9690095936).jpg",
-      "largeur": 1205,
-      "hauteur": 518
+      "fichier": "assets/vues/h225m-caracal/plan.png",
+      "alt": "Dessin au trait d'un Caracal vu de profil, nez à gauche : perche de ravitaillement le long du nez, rotor à cinq pales, moteurs sur le toit, vitres de cabine, carénage de train, dérive et rotor anticouple.",
+      "legende": "Profil du Caracal de l'armée de l'Air (titre de l'auteur). Dessin simplifié converti en trait pour l'appli (couleurs retirées) ; ce n'est pas un plan coté, les proportions sont approchées.",
+      "auteur": "Six Plus by Libé",
+      "licence": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Eurocopter_EC725_Caracal_-_illustration.svg",
+      "largeur": 3477,
+      "hauteur": 927
      },
      "appareil": "h225m-caracal"
     }
@@ -208,8 +208,8 @@
    "tempsCible": 8,
    "enonce": "Touche la perche qui permet au Caracal de voler plus de 10 heures.",
    "cible": {
-    "x": 0.9,
-    "y": 0.74,
+    "x": 0.08,
+    "y": 0.82,
     "rayon": 0.06
    },
    "repere": "perche",
@@ -227,14 +227,14 @@
    "media": [
     {
      "image": {
-      "fichier": "assets/appareils/h225m-caracal.webp",
-      "alt": "Caracal gris de l'armée de l'Air en vol, vu de trois quarts, nez à droite, perche de ravitaillement visible, détouré.",
-      "legende": "Caracal (n° de série 2802, code SK, titré « EC-725 » par son auteur) à la base aérienne 701 de Salon-de-Provence, mai 2013. Détourage pour l'appli.",
-      "auteur": "Laurent Errera",
-      "licence": "CC BY-SA 2.0",
-      "url": "https://commons.wikimedia.org/wiki/File:Eurocopter_EC-725_Caracal_Arm%C3%A9e_de_lAir_(FAF)_SK_-_MSN_2802_(9690095936).jpg",
-      "largeur": 1205,
-      "hauteur": 518
+      "fichier": "assets/vues/h225m-caracal/plan.png",
+      "alt": "Dessin au trait d'un Caracal vu de profil, nez à gauche : perche de ravitaillement le long du nez, rotor à cinq pales, moteurs sur le toit, vitres de cabine, carénage de train, dérive et rotor anticouple.",
+      "legende": "Profil du Caracal de l'armée de l'Air (titre de l'auteur). Dessin simplifié converti en trait pour l'appli (couleurs retirées) ; ce n'est pas un plan coté, les proportions sont approchées.",
+      "auteur": "Six Plus by Libé",
+      "licence": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Eurocopter_EC725_Caracal_-_illustration.svg",
+      "largeur": 3477,
+      "hauteur": 927
      },
      "appareil": "h225m-caracal"
     }
@@ -253,8 +253,8 @@
    "tempsCible": 8,
    "enonce": "Touche le rotor qui empêche le fuselage de tourner sur lui-même.",
    "cible": {
-    "x": 0.09,
-    "y": 0.48,
+    "x": 0.92,
+    "y": 0.28,
     "rayon": 0.06
    },
    "repere": "anticouple",
@@ -272,14 +272,14 @@
    "media": [
     {
      "image": {
-      "fichier": "assets/appareils/as555-fennec.webp",
-      "alt": "Fennec gris de l'armée de l'Air en vol, vu de profil, nez à droite, porte latérale ouverte, détouré.",
-      "legende": "Fennec de l'armée de l'Air au défilé du 14 juillet 2018, Paris (titré « H125M Fennec » par son auteur). Détourage pour l'appli.",
-      "auteur": "Eric Salard",
-      "licence": "CC BY-SA 2.0",
-      "url": "https://commons.wikimedia.org/wiki/File:H125M_FENNEC_ARMEE_DE_L%27AIR_14_JUILLET_2018_(41597647770).jpg",
-      "largeur": 1078,
-      "hauteur": 553
+      "fichier": "assets/vues/as555-fennec/plan.png",
+      "alt": "Dessin au trait d'un Fennec vu de profil, nez à gauche : rotor bipale, cockpit très vitré, porte, sortie du moteur sur le toit, poutre de queue, patins.",
+      "legende": "Profil d'un Fennec de l'armée de l'Air, titré « H125M Fennec » par l'auteur (désignation actuelle de la famille ; le Fennec de l'AAE est la version biturbine AS555AN). Dessin simplifié converti en trait pour l'appli (couleurs retirées) ; ce n'est pas un plan coté, les proportions sont approchées.",
+      "auteur": "Six Plus by Libé",
+      "licence": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Aérospatiale_AS550_Fennec_-_illustration.svg",
+      "largeur": 3540,
+      "hauteur": 1141
      },
      "appareil": "as555-fennec"
     }
@@ -296,8 +296,8 @@
    "tempsCible": 8,
    "enonce": "Touche ce qui remplace les roues sur le Fennec.",
    "cible": {
-    "x": 0.6,
-    "y": 0.95,
+    "x": 0.25,
+    "y": 0.94,
     "rayon": 0.06
    },
    "repere": "patins",
@@ -315,14 +315,14 @@
    "media": [
     {
      "image": {
-      "fichier": "assets/appareils/as555-fennec.webp",
-      "alt": "Fennec gris de l'armée de l'Air en vol, vu de profil, nez à droite, porte latérale ouverte, détouré.",
-      "legende": "Fennec de l'armée de l'Air au défilé du 14 juillet 2018, Paris (titré « H125M Fennec » par son auteur). Détourage pour l'appli.",
-      "auteur": "Eric Salard",
-      "licence": "CC BY-SA 2.0",
-      "url": "https://commons.wikimedia.org/wiki/File:H125M_FENNEC_ARMEE_DE_L%27AIR_14_JUILLET_2018_(41597647770).jpg",
-      "largeur": 1078,
-      "hauteur": 553
+      "fichier": "assets/vues/as555-fennec/plan.png",
+      "alt": "Dessin au trait d'un Fennec vu de profil, nez à gauche : rotor bipale, cockpit très vitré, porte, sortie du moteur sur le toit, poutre de queue, patins.",
+      "legende": "Profil d'un Fennec de l'armée de l'Air, titré « H125M Fennec » par l'auteur (désignation actuelle de la famille ; le Fennec de l'AAE est la version biturbine AS555AN). Dessin simplifié converti en trait pour l'appli (couleurs retirées) ; ce n'est pas un plan coté, les proportions sont approchées.",
+      "auteur": "Six Plus by Libé",
+      "licence": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Aérospatiale_AS550_Fennec_-_illustration.svg",
+      "largeur": 3540,
+      "hauteur": 1141
      },
      "appareil": "as555-fennec"
     }
@@ -341,8 +341,8 @@
    "tempsCible": 8,
    "enonce": "Touche l'endroit où sont logés les deux turbomoteurs.",
    "cible": {
-    "x": 0.52,
-    "y": 0.5,
+    "x": 0.47,
+    "y": 0.3,
     "rayon": 0.06
    },
    "repere": "moteurs",
@@ -360,14 +360,14 @@
    "media": [
     {
      "image": {
-      "fichier": "assets/appareils/sa330-puma.webp",
-      "alt": "Puma gris de l'armée de l'Air en vol stationnaire, vu de profil, nez à droite, un nageur sauveteur sautant de la porte latérale, détouré.",
-      "legende": "Puma de l'armée de l'Air (code AM) à l'entraînement au sauvetage en mer au large de Djibouti, 13 août 2018. Détourage pour l'appli.",
-      "auteur": "Senior Airman Haley D. Phillips, US Air Force",
-      "licence": "Domaine public (armée américaine)",
-      "url": "https://commons.wikimedia.org/wiki/File:82nd_ERQS,_French_Armed_Forces_perform_rescue_dive_training_(180813-F-MQ811-0684).jpg",
-      "largeur": 1155,
-      "hauteur": 405
+      "fichier": "assets/vues/sa330-puma/plan.png",
+      "alt": "Plan technique en trait d'un Puma vu de profil, nez à gauche : rotor à quatre pales, moteurs sur le toit, cockpit vitré, porte coulissante, carénage de train, poutre de queue et rotor anticouple.",
+      "legende": "Plan trois vues « SA330 Puma » : vue de profil extraite et convertie en trait. Pas d'échelle indiquée : le rotor dépasse du fuselage, la largeur du dessin n'est pas la longueur de l'appareil.",
+      "auteur": "Jetijones",
+      "licence": "CC BY 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Aérospatiale_SA_330_Puma_Drawing.svg",
+      "largeur": 2640,
+      "hauteur": 736
      },
      "appareil": "sa330-puma"
     }
@@ -386,8 +386,8 @@
    "tempsCible": 8,
    "enonce": "Touche la porte par laquelle le nageur sauveteur saute à l'eau.",
    "cible": {
-    "x": 0.61,
-    "y": 0.75,
+    "x": 0.4,
+    "y": 0.6,
     "rayon": 0.06
    },
    "repere": "porte",
@@ -405,14 +405,14 @@
    "media": [
     {
      "image": {
-      "fichier": "assets/appareils/as332-super-puma.webp",
-      "alt": "Super Puma gris de l'armée de l'Air au roulage, vu de profil, nez à gauche, détouré.",
-      "legende": "Super Puma F-RAFY (code FY) de l'armée de l'Air, octobre 2013. Détourage pour l'appli.",
-      "auteur": "Mark Harkin",
-      "licence": "CC BY 2.0",
-      "url": "https://commons.wikimedia.org/wiki/File:F-RAFY_(2233-FY)_Eurocopter_AS332_Super_Puma_French_Air_Force_(10297148166).jpg",
-      "largeur": 896,
-      "hauteur": 297
+      "fichier": "assets/vues/as332-super-puma/plan.png",
+      "alt": "Plan technique en trait d'un Super Puma vu de profil, nez à gauche : rotor principal à quatre pales, moteurs sur le toit, cockpit vitré, porte coulissante, roues, poutre de queue et rotor anticouple.",
+      "legende": "Plan trois vues « AS 332 Super Puma » : vue de profil extraite et convertie en trait. Pas d'échelle indiquée : le rotor dépasse du fuselage, la largeur du dessin n'est pas la longueur de l'appareil.",
+      "auteur": "Jetijones",
+      "licence": "CC BY 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Eurocopter_AS332_Super_Puma_Line_Drawing.svg",
+      "largeur": 2506,
+      "hauteur": 683
      },
      "appareil": "as332-super-puma"
     }
@@ -431,8 +431,8 @@
    "tempsCible": 8,
    "enonce": "Touche l'entrée d'air des turbomoteurs Makila.",
    "cible": {
-    "x": 0.34,
-    "y": 0.4,
+    "x": 0.4,
+    "y": 0.37,
     "rayon": 0.06
    },
    "repere": "moteurs",

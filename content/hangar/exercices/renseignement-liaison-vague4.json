@@ -10,14 +10,14 @@
    "media": [
     {
      "image": {
-      "fichier": "assets/appareils/e-3f-sdca.webp",
-      "alt": "E-3F gris de l'armée de l'Air au sol, vu de profil, nez à droite, rotodome au-dessus du fuselage, détouré.",
-      "legende": "E-3F n° 201 (code 36-CA) de l'escadron 1/36, Fairford (Royaume-Uni), 20 juillet 2025. Détourage pour l'appli.",
-      "auteur": "Colin Cooke",
+      "fichier": "assets/vues/e-3f-sdca/silhouette.png",
+      "alt": "Silhouette du E-3F, de profil.",
+      "legende": "Silhouette tirée de la photo de profil.",
+      "auteur": "Six Plus by Libé",
       "licence": "CC BY-SA 4.0",
-      "url": "https://commons.wikimedia.org/wiki/File:201_36-CA_Boeing_E-3F_French_Air_Force_EDCA01.036_SAL58_RAF_Fairford_20.7.25_(55039726644).jpg",
-      "largeur": 1246,
-      "hauteur": 339
+      "url": "https://commons.wikimedia.org/wiki/File:E-3_FAWACKS_-_illustration.svg",
+      "largeur": 1600,
+      "hauteur": 423
      },
      "silhouette": true
     }
@@ -183,14 +183,14 @@
    "media": [
     {
      "image": {
-      "fichier": "assets/appareils/e-3f-sdca.webp",
-      "alt": "E-3F gris de l'armée de l'Air au sol, vu de profil, nez à droite, rotodome au-dessus du fuselage, détouré.",
-      "legende": "E-3F n° 201 (code 36-CA) de l'escadron 1/36, Fairford (Royaume-Uni), 20 juillet 2025. Détourage pour l'appli.",
-      "auteur": "Colin Cooke",
+      "fichier": "assets/vues/e-3f-sdca/plan.png",
+      "alt": "Dessin au trait d'un E-3F vu de profil, nez à gauche : rotodome sur son mât au-dessus du fuselage, réacteurs sous l'aile, grande dérive.",
+      "legende": "Profil de l'E-3F de l'armée de l'Air (titre de l'auteur : « E-3 FAWACKS »). Dessin simplifié converti en trait pour l'appli (couleurs retirées) ; ce n'est pas un plan coté, les proportions sont approchées.",
+      "auteur": "Six Plus by Libé",
       "licence": "CC BY-SA 4.0",
-      "url": "https://commons.wikimedia.org/wiki/File:201_36-CA_Boeing_E-3F_French_Air_Force_EDCA01.036_SAL58_RAF_Fairford_20.7.25_(55039726644).jpg",
-      "largeur": 1246,
-      "hauteur": 339
+      "url": "https://commons.wikimedia.org/wiki/File:E-3_FAWACKS_-_illustration.svg",
+      "largeur": 3760,
+      "hauteur": 995
      },
      "appareil": "e-3f-sdca"
     }
@@ -209,7 +209,7 @@
    "tempsCible": 8,
    "enonce": "Touche l'endroit où se trouve l'antenne du radar.",
    "cible": {
-    "x": 0.4,
+    "x": 0.65,
     "y": 0.2,
     "rayon": 0.06
    },
@@ -228,14 +228,14 @@
    "media": [
     {
      "image": {
-      "fichier": "assets/appareils/e-3f-sdca.webp",
-      "alt": "E-3F gris de l'armée de l'Air au sol, vu de profil, nez à droite, rotodome au-dessus du fuselage, détouré.",
-      "legende": "E-3F n° 201 (code 36-CA) de l'escadron 1/36, Fairford (Royaume-Uni), 20 juillet 2025. Détourage pour l'appli.",
-      "auteur": "Colin Cooke",
+      "fichier": "assets/vues/e-3f-sdca/plan.png",
+      "alt": "Dessin au trait d'un E-3F vu de profil, nez à gauche : rotodome sur son mât au-dessus du fuselage, réacteurs sous l'aile, grande dérive.",
+      "legende": "Profil de l'E-3F de l'armée de l'Air (titre de l'auteur : « E-3 FAWACKS »). Dessin simplifié converti en trait pour l'appli (couleurs retirées) ; ce n'est pas un plan coté, les proportions sont approchées.",
+      "auteur": "Six Plus by Libé",
       "licence": "CC BY-SA 4.0",
-      "url": "https://commons.wikimedia.org/wiki/File:201_36-CA_Boeing_E-3F_French_Air_Force_EDCA01.036_SAL58_RAF_Fairford_20.7.25_(55039726644).jpg",
-      "largeur": 1246,
-      "hauteur": 339
+      "url": "https://commons.wikimedia.org/wiki/File:E-3_FAWACKS_-_illustration.svg",
+      "largeur": 3760,
+      "hauteur": 995
      },
      "appareil": "e-3f-sdca"
     }
@@ -254,8 +254,8 @@
    "tempsCible": 8,
    "enonce": "Touche la partie de l'avion où travaillent les 14 membres d'équipage de mission.",
    "cible": {
-    "x": 0.72,
-    "y": 0.62,
+    "x": 0.3,
+    "y": 0.7,
     "rayon": 0.06
    },
    "repere": "cabine",
@@ -362,14 +362,14 @@
    "media": [
     {
      "image": {
-      "fichier": "assets/appareils/dhc-6-twin-otter.webp",
-      "alt": "Twin Otter blanc de l'armée de l'Air en vol, train fixe, vu de profil, nez à droite, détouré.",
-      "legende": "Twin Otter F-RACE (n° de série 300) de l'armée de l'Air à Luxembourg-Findel, mai 2011. Détourage pour l'appli.",
-      "auteur": "Peter Bakema",
-      "licence": "GFDL 1.2",
-      "url": "https://commons.wikimedia.org/wiki/File:De_Havilland_Canada_DHC-6-300_Twin_Otter,_France_-_Air_Force_JP7122660.jpg",
-      "largeur": 1199,
-      "hauteur": 511
+      "fichier": "assets/vues/dhc-6-twin-otter/plan.png",
+      "alt": "Plan en trait épais d'un Twin Otter vu de profil, nez à gauche : aile haute haubanée, moteur et hélice, porte cargo, train fixe, grande dérive.",
+      "legende": "Plan trois vues de l'UV-18A (Twin Otter série 300 de l'armée américaine), manuel FM 44-80 de reconnaissance d'aéronefs : vue de profil extraite. Échelle contrôlée sur 15,77 m de long.",
+      "auteur": "Armée américaine (FM 44-80)",
+      "licence": "Domaine public (armée américaine)",
+      "url": "https://commons.wikimedia.org/wiki/File:De_Havilland_Canada_UV-18A_Twin_Otter_3-view_line_drawing.png",
+      "largeur": 1699,
+      "hauteur": 603
      },
      "appareil": "dhc-6-twin-otter"
     }
@@ -386,8 +386,8 @@
    "tempsCible": 8,
    "enonce": "Touche le train qui ne rentre pas en vol.",
    "cible": {
-    "x": 0.61,
-    "y": 0.78,
+    "x": 0.4,
+    "y": 0.9,
     "rayon": 0.06
    },
    "repere": "train",

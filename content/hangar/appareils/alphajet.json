@@ -254,8 +254,8 @@
   {
    "id": "cockpit",
    "nom": "Cockpit en tandem",
-   "x": 0.24,
-   "y": 0.55,
+   "x": 0.25,
+   "y": 0.5,
    "court": "2 places.",
    "explication": "Deux places [[places-en-tandem|en tandem]], l'une derrière l'autre.",
    "termes": [
@@ -263,13 +263,21 @@
    ],
    "sources": [
     "hg-aae-eac-alphajet"
-   ]
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.12,
+    "y": 0.38,
+    "l": 0.32,
+    "h": 0.22
+   },
+   "famille": "cabine"
   },
   {
    "id": "entree-air",
    "nom": "Entrée d'air",
    "x": 0.34,
-   "y": 0.66,
+   "y": 0.68,
    "court": "Une de chaque côté.",
    "explication": "Chaque réacteur Larzac a son entrée d'air, sur le flanc, sous l'aile.",
    "termes": [
@@ -277,25 +285,41 @@
    ],
    "sources": [
     "hg-aae-eac-alphajet"
-   ]
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.3,
+    "y": 0.58,
+    "l": 0.1,
+    "h": 0.22
+   },
+   "famille": "motorisation"
   },
   {
    "id": "aile",
    "nom": "Aile en flèche",
-   "x": 0.5,
-   "y": 0.56,
+   "x": 0.55,
+   "y": 0.58,
    "court": "9,16 m d’envergure.",
    "explication": "Aile haute en flèche de 9,16 m d'envergure.",
    "termes": [],
    "sources": [
     "hg-aae-eac-alphajet"
-   ]
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.37,
+    "y": 0.46,
+    "l": 0.33,
+    "h": 0.18
+   },
+   "famille": "voilure"
   },
   {
    "id": "tuyere",
    "nom": "Tuyère",
    "x": 0.72,
-   "y": 0.72,
+   "y": 0.7,
    "court": "Larzac 04, 1 320 daN.",
    "explication": "Sortie d'un des deux réacteurs Larzac 04 : 1 320 daN de [[poussee|poussée]] chacun.",
    "termes": [
@@ -303,43 +327,64 @@
    ],
    "sources": [
     "hg-aae-eac-alphajet"
-   ]
+   ],
+   "cadre": {
+    "x": 0.66,
+    "y": 0.6,
+    "l": 0.08,
+    "h": 0.16
+   },
+   "famille": "motorisation"
   },
   {
    "id": "train",
    "nom": "Train principal",
-   "x": 0.5,
+   "x": 0.53,
    "y": 0.9,
    "court": "Roulage 490 m au décollage.",
    "explication": "490 m de roulage au décollage, 610 m à l'atterrissage.",
    "termes": [],
    "sources": [
     "hg-aae-eac-alphajet"
-   ]
+   ],
+   "cadre": {
+    "x": 0.48,
+    "y": 0.82,
+    "l": 0.1,
+    "h": 0.18
+   }
   },
   {
    "id": "derive",
    "nom": "Dérive",
-   "x": 0.9,
-   "y": 0.25,
+   "x": 0.88,
+   "y": 0.3,
    "court": "Ici en livrée spéciale.",
    "explication": "Dérive en décoration spéciale (photo de juin 2017).",
    "termes": [],
    "sources": [
     "hg-aae-eac-alphajet"
-   ]
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.78,
+    "y": 0.0,
+    "l": 0.22,
+    "h": 0.55
+   },
+   "famille": "voilure"
   }
  ],
  "anecdotes": [],
  "photo": {
-  "fichier": "assets/appareils/alphajet.webp",
-  "alt": "Alphajet de la Patrouille de France en livrée bleu, blanc, rouge étoilée, au sol, vu de profil, nez à gauche, détouré.",
-  "legende": "Alphajet E F-TENA de la Patrouille de France en décoration spéciale, 24 juin 2017. Détourage pour l'appli.",
-  "auteur": "Anna Zvereva",
-  "licence": "CC BY-SA 2.0",
-  "url": "https://commons.wikimedia.org/wiki/File:French_Air_Force,_F-TENA,_Dassault-Dornier_Alpha_Jet_E_(34870333953).jpg",
-  "largeur": 1164,
-  "hauteur": 422
+  "fichier": "assets/vues/alphajet/plan.png",
+  "alt": "Plan technique en trait d'un Alphajet vu de profil, nez à gauche : double verrière en gradins, entrée d'air sur le flanc, aile haute en flèche, tuyère, empennage ; roues dessinées sous l'avion.",
+  "legende": "Plan trois vues « Dassault-Dornier Alpha Jet 3-view line drawing » : vue de profil extraite. Échelle contrôlée : 11,85 m de long et 4,18 m de haut mesurés pour 4,19 m.",
+  "auteur": "Kaboldy",
+  "licence": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Dassault-Dornier_Alpha_Jet_3-view_line_drawing.svg",
+  "largeur": 2709,
+  "hauteur": 956
  },
  "photos": [],
  "verifie": {
@@ -350,5 +395,454 @@
    "Répartition actuelle des 42 Alphajet entre unités non publiée dans les sources consultées.",
    "Repères placés à la main : à contrôler visuellement."
   ]
- }
+ },
+ "vues": [
+  {
+   "id": "plan",
+   "type": "profil",
+   "titre": "Plan de profil",
+   "image": {
+    "fichier": "assets/vues/alphajet/plan.png",
+    "alt": "Plan technique en trait d'un Alphajet vu de profil, nez à gauche : double verrière en gradins, entrée d'air sur le flanc, aile haute en flèche, tuyère, empennage ; roues dessinées sous l'avion.",
+    "legende": "Plan trois vues « Dassault-Dornier Alpha Jet 3-view line drawing » : vue de profil extraite. Échelle contrôlée : 11,85 m de long et 4,18 m de haut mesurés pour 4,19 m.",
+    "auteur": "Kaboldy",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Dassault-Dornier_Alpha_Jet_3-view_line_drawing.svg",
+    "largeur": 2709,
+    "hauteur": 956
+   },
+   "detoure": true,
+   "reperes": [
+    {
+     "id": "cockpit",
+     "nom": "Cockpit en tandem",
+     "x": 0.25,
+     "y": 0.5,
+     "court": "2 places.",
+     "explication": "Deux places [[places-en-tandem|en tandem]], l'une derrière l'autre.",
+     "termes": [
+      "places-en-tandem"
+     ],
+     "sources": [
+      "hg-aae-eac-alphajet"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.12,
+      "y": 0.38,
+      "l": 0.32,
+      "h": 0.22
+     },
+     "famille": "cabine"
+    },
+    {
+     "id": "entree-air",
+     "nom": "Entrée d'air",
+     "x": 0.34,
+     "y": 0.68,
+     "court": "Une de chaque côté.",
+     "explication": "Chaque réacteur Larzac a son entrée d'air, sur le flanc, sous l'aile.",
+     "termes": [
+      "entree-d-air"
+     ],
+     "sources": [
+      "hg-aae-eac-alphajet"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.3,
+      "y": 0.58,
+      "l": 0.1,
+      "h": 0.22
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "aile",
+     "nom": "Aile en flèche",
+     "x": 0.55,
+     "y": 0.58,
+     "court": "9,16 m d’envergure.",
+     "explication": "Aile haute en flèche de 9,16 m d'envergure.",
+     "termes": [],
+     "sources": [
+      "hg-aae-eac-alphajet"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.37,
+      "y": 0.46,
+      "l": 0.33,
+      "h": 0.18
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "tuyere",
+     "nom": "Tuyère",
+     "x": 0.72,
+     "y": 0.7,
+     "court": "Larzac 04, 1 320 daN.",
+     "explication": "Sortie d'un des deux réacteurs Larzac 04 : 1 320 daN de [[poussee|poussée]] chacun.",
+     "termes": [
+      "poussee"
+     ],
+     "sources": [
+      "hg-aae-eac-alphajet"
+     ],
+     "cadre": {
+      "x": 0.66,
+      "y": 0.6,
+      "l": 0.08,
+      "h": 0.16
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "train",
+     "nom": "Train principal",
+     "x": 0.53,
+     "y": 0.9,
+     "court": "Roulage 490 m au décollage.",
+     "explication": "490 m de roulage au décollage, 610 m à l'atterrissage.",
+     "termes": [],
+     "sources": [
+      "hg-aae-eac-alphajet"
+     ],
+     "cadre": {
+      "x": 0.48,
+      "y": 0.82,
+      "l": 0.1,
+      "h": 0.18
+     }
+    },
+    {
+     "id": "derive",
+     "nom": "Dérive",
+     "x": 0.88,
+     "y": 0.3,
+     "court": "Ici en livrée spéciale.",
+     "explication": "Dérive en décoration spéciale (photo de juin 2017).",
+     "termes": [],
+     "sources": [
+      "hg-aae-eac-alphajet"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.78,
+      "y": 0.0,
+      "l": 0.22,
+      "h": 0.55
+     },
+     "famille": "voilure"
+    }
+   ],
+   "echelle": 228.6
+  },
+  {
+   "id": "plan-dessus",
+   "type": "dessus",
+   "titre": "Plan vu de dessus",
+   "image": {
+    "fichier": "assets/vues/alphajet/plan-dessus.png",
+    "alt": "Plan technique en trait d'un Alphajet vu de dessus, nez en haut : deux places en tandem, aile en flèche, deux moteurs de part et d'autre du fuselage, empennage en flèche.",
+    "legende": "Plan trois vues « Dassault-Dornier Alpha Jet 3-view line drawing » : vue de dessus extraite, tournée nez en haut. Échelle contrôlée : 9,16 m d'envergure et 12,1 m de long mesurés pour 11,85 m.",
+    "auteur": "Kaboldy",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Dassault-Dornier_Alpha_Jet_3-view_line_drawing.svg",
+    "largeur": 2049,
+    "hauteur": 2708
+   },
+   "detoure": true,
+   "reperes": [
+    {
+     "id": "cockpit",
+     "nom": "Cockpit en tandem",
+     "x": 0.5,
+     "y": 0.27,
+     "court": "2 places.",
+     "explication": "Deux places [[places-en-tandem|en tandem]], l'une derrière l'autre.",
+     "termes": [
+      "places-en-tandem"
+     ],
+     "sources": [
+      "hg-aae-eac-alphajet"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.44,
+      "y": 0.18,
+      "l": 0.12,
+      "h": 0.24
+     },
+     "famille": "cabine"
+    },
+    {
+     "id": "aile",
+     "nom": "Aile en flèche",
+     "x": 0.2,
+     "y": 0.58,
+     "court": "9,16 m d’envergure.",
+     "explication": "Aile haute en flèche de 9,16 m d'envergure.",
+     "termes": [],
+     "sources": [
+      "hg-aae-eac-alphajet"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.0,
+      "y": 0.38,
+      "l": 0.42,
+      "h": 0.32
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "entree-air",
+     "nom": "Entrée d'air",
+     "x": 0.41,
+     "y": 0.37,
+     "court": "Une de chaque côté.",
+     "explication": "Chaque réacteur Larzac a son entrée d'air, sur le flanc, sous l'aile.",
+     "termes": [
+      "entree-d-air"
+     ],
+     "sources": [
+      "hg-aae-eac-alphajet"
+     ],
+     "cadre": {
+      "x": 0.38,
+      "y": 0.32,
+      "l": 0.06,
+      "h": 0.1
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "tuyere",
+     "nom": "Tuyère",
+     "x": 0.43,
+     "y": 0.69,
+     "court": "Larzac 04, 1 320 daN.",
+     "explication": "Sortie d'un des deux réacteurs Larzac 04 : 1 320 daN de [[poussee|poussée]] chacun.",
+     "termes": [
+      "poussee"
+     ],
+     "sources": [
+      "hg-aae-eac-alphajet"
+     ],
+     "cadre": {
+      "x": 0.4,
+      "y": 0.62,
+      "l": 0.2,
+      "h": 0.1
+     },
+     "famille": "motorisation"
+    }
+   ],
+   "echelle": 223.7
+  },
+  {
+   "id": "plan-face",
+   "type": "avant",
+   "titre": "Plan de face",
+   "image": {
+    "fichier": "assets/vues/alphajet/plan-face.png",
+    "alt": "Plan technique en trait d'un Alphajet vu de face : dérive, verrière, aile haute à dièdre négatif, deux entrées d'air de part et d'autre du fuselage.",
+    "legende": "Plan trois vues « Dassault-Dornier Alpha Jet 3-view line drawing » : vue de face extraite et redressée (dessinée couchée sur l'original).",
+    "auteur": "Kaboldy",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Dassault-Dornier_Alpha_Jet_3-view_line_drawing.svg",
+    "largeur": 2049,
+    "hauteur": 783
+   },
+   "detoure": true,
+   "reperes": [
+    {
+     "id": "cockpit",
+     "nom": "Cockpit en tandem",
+     "x": 0.5,
+     "y": 0.6,
+     "court": "2 places.",
+     "explication": "Deux places [[places-en-tandem|en tandem]], l'une derrière l'autre.",
+     "termes": [
+      "places-en-tandem"
+     ],
+     "sources": [
+      "hg-aae-eac-alphajet"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.45,
+      "y": 0.5,
+      "l": 0.1,
+      "h": 0.18
+     },
+     "famille": "cabine"
+    },
+    {
+     "id": "entree-air",
+     "nom": "Entrée d'air",
+     "x": 0.42,
+     "y": 0.88,
+     "court": "Une de chaque côté.",
+     "explication": "Chaque réacteur Larzac a son entrée d'air, sur le flanc, sous l'aile.",
+     "termes": [
+      "entree-d-air"
+     ],
+     "sources": [
+      "hg-aae-eac-alphajet"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.39,
+      "y": 0.78,
+      "l": 0.06,
+      "h": 0.2
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "aile",
+     "nom": "Aile en flèche",
+     "x": 0.2,
+     "y": 0.68,
+     "court": "9,16 m d’envergure.",
+     "explication": "Aile haute en flèche de 9,16 m d'envergure.",
+     "termes": [],
+     "sources": [
+      "hg-aae-eac-alphajet"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.0,
+      "y": 0.6,
+      "l": 0.45,
+      "h": 0.15
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "derive",
+     "nom": "Dérive",
+     "x": 0.5,
+     "y": 0.25,
+     "court": "Ici en livrée spéciale.",
+     "explication": "Dérive en décoration spéciale (photo de juin 2017).",
+     "termes": [],
+     "sources": [
+      "hg-aae-eac-alphajet"
+     ],
+     "cadre": {
+      "x": 0.46,
+      "y": 0.0,
+      "l": 0.08,
+      "h": 0.48
+     },
+     "famille": "voilure"
+    }
+   ]
+  },
+  {
+   "id": "face",
+   "type": "avant",
+   "titre": "De face, au parking",
+   "image": {
+    "fichier": "assets/vues/alphajet/face.webp",
+    "alt": "Alphajet de face au parking, de nuit, éclairé par des projecteurs : verrière à deux places, deux entrées d'air de part et d'autre du nez, aile haute à dièdre négatif, train tricycle.",
+    "legende": "Alphajet titré « French Air Force Alpha Jet » par son auteur, au parking à Barcelone avant une présentation pour les fêtes de la Mercè, 29 septembre 2006. Recadré.",
+    "auteur": "David (Flickr)",
+    "licence": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:French_Air_Force_Alpha_Jet.jpg",
+    "largeur": 2400,
+    "hauteur": 1312
+   },
+   "detoure": false,
+   "reperes": [
+    {
+     "id": "cockpit",
+     "nom": "Cockpit en tandem",
+     "x": 0.5,
+     "y": 0.21,
+     "court": "2 places.",
+     "explication": "Deux places [[places-en-tandem|en tandem]], l'une derrière l'autre.",
+     "termes": [
+      "places-en-tandem"
+     ],
+     "sources": [
+      "hg-aae-eac-alphajet"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.42,
+      "y": 0.05,
+      "l": 0.17,
+      "h": 0.3
+     },
+     "famille": "cabine"
+    },
+    {
+     "id": "entree-air",
+     "nom": "Entrée d'air",
+     "x": 0.37,
+     "y": 0.6,
+     "court": "Une de chaque côté.",
+     "explication": "Chaque réacteur Larzac a son entrée d'air, sur le flanc, sous l'aile.",
+     "termes": [
+      "entree-d-air"
+     ],
+     "sources": [
+      "hg-aae-eac-alphajet"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.32,
+      "y": 0.42,
+      "l": 0.11,
+      "h": 0.34
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "aile",
+     "nom": "Aile en flèche",
+     "x": 0.2,
+     "y": 0.41,
+     "court": "9,16 m d’envergure.",
+     "explication": "Aile haute en flèche de 9,16 m d'envergure.",
+     "termes": [],
+     "sources": [
+      "hg-aae-eac-alphajet"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.0,
+      "y": 0.3,
+      "l": 0.42,
+      "h": 0.22
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "train",
+     "nom": "Train principal",
+     "x": 0.48,
+     "y": 0.84,
+     "court": "Roulage 490 m au décollage.",
+     "explication": "490 m de roulage au décollage, 610 m à l'atterrissage.",
+     "termes": [],
+     "sources": [
+      "hg-aae-eac-alphajet"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.25,
+      "y": 0.68,
+      "l": 0.5,
+      "h": 0.32
+     }
+    }
+   ]
+  }
+ ]
 }

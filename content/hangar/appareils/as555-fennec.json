@@ -253,8 +253,8 @@
   {
    "id": "rotor",
    "nom": "Rotor principal",
-   "x": 0.56,
-   "y": 0.42,
+   "x": 0.3,
+   "y": 0.1,
    "court": "Diamètre 10,69 m.",
    "explication": "Le rotor principal porte l'hélicoptère et le fait avancer en s'inclinant (pas [[collectif-cyclique|collectif et cyclique]]).",
    "termes": [
@@ -263,27 +263,21 @@
    "sources": [
     "hg-flugzeuginfo-as555",
     "hg-faa-hfh-ch2"
-   ]
-  },
-  {
-   "id": "anticouple",
-   "nom": "Rotor anticouple",
-   "x": 0.07,
-   "y": 0.72,
-   "court": "Contre le couple du rotor.",
-   "explication": "Le petit rotor de queue empêche le fuselage de tourner sur lui-même : c'est le [[rotor-anticouple|rotor anticouple]], commandé aux palonniers.",
-   "termes": [
-    "rotor-anticouple"
    ],
-   "sources": [
-    "hg-faa-hfh-ch2"
-   ]
+   "essentiel": true,
+   "cadre": {
+    "x": 0.08,
+    "y": 0.0,
+    "l": 0.68,
+    "h": 0.14
+   },
+   "famille": "voilure"
   },
   {
    "id": "moteurs",
    "nom": "Capot des moteurs",
-   "x": 0.52,
-   "y": 0.5,
+   "x": 0.47,
+   "y": 0.3,
    "court": "2 × TM 319, 485 ch.",
    "explication": "Deux [[turbomoteur|turbomoteurs]] Turboméca TM 319 de 485 ch chacun, logés derrière le rotor.",
    "termes": [
@@ -291,55 +285,85 @@
    ],
    "sources": [
     "hg-aae-cieh341-fennec"
-   ]
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.4,
+    "y": 0.22,
+    "l": 0.12,
+    "h": 0.14
+   },
+   "famille": "motorisation"
   },
   {
    "id": "cockpit",
    "nom": "Poste de pilotage",
-   "x": 0.71,
-   "y": 0.58,
+   "x": 0.1,
+   "y": 0.5,
    "court": "Vol aux instruments à deux pilotes.",
    "explication": "Planche de bord double pour le vol aux instruments (IFR), de jour et de nuit.",
    "termes": [],
    "sources": [
     "hg-aae-cieh341-fennec"
-   ]
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.0,
+    "y": 0.33,
+    "l": 0.16,
+    "h": 0.34
+   },
+   "famille": "cabine"
   },
   {
    "id": "porte",
    "nom": "Porte latérale",
-   "x": 0.59,
-   "y": 0.62,
+   "x": 0.2,
+   "y": 0.5,
    "court": "Ici ouverte, un équipier à bord.",
    "explication": "Porte latérale ouverte pendant le défilé du 14 juillet 2018, un membre d'équipage assis à bord.",
    "termes": [],
    "sources": [
     "hg-aae-cieh341-fennec"
-   ]
+   ],
+   "cadre": {
+    "x": 0.07,
+    "y": 0.35,
+    "l": 0.19,
+    "h": 0.36
+   },
+   "famille": "cabine"
   },
   {
    "id": "patins",
    "nom": "Patins",
-   "x": 0.6,
-   "y": 0.95,
+   "x": 0.25,
+   "y": 0.94,
    "court": "Pas de roues.",
    "explication": "Le Fennec repose sur des patins, comme la plupart des hélicoptères légers.",
    "termes": [],
    "sources": [
     "hg-aae-cieh341-fennec"
-   ]
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.1,
+    "y": 0.84,
+    "l": 0.29,
+    "h": 0.16
+   }
   }
  ],
  "anecdotes": [],
  "photo": {
-  "fichier": "assets/appareils/as555-fennec.webp",
-  "alt": "Fennec gris de l'armée de l'Air en vol, vu de profil, nez à droite, porte latérale ouverte, détouré.",
-  "legende": "Fennec de l'armée de l'Air au défilé du 14 juillet 2018, Paris (titré « H125M Fennec » par son auteur). Détourage pour l'appli.",
-  "auteur": "Eric Salard",
-  "licence": "CC BY-SA 2.0",
-  "url": "https://commons.wikimedia.org/wiki/File:H125M_FENNEC_ARMEE_DE_L%27AIR_14_JUILLET_2018_(41597647770).jpg",
-  "largeur": 1078,
-  "hauteur": 553
+  "fichier": "assets/vues/as555-fennec/plan.png",
+  "alt": "Dessin au trait d'un Fennec vu de profil, nez à gauche : rotor bipale, cockpit très vitré, porte, sortie du moteur sur le toit, poutre de queue, patins.",
+  "legende": "Profil d'un Fennec de l'armée de l'Air, titré « H125M Fennec » par l'auteur (désignation actuelle de la famille ; le Fennec de l'AAE est la version biturbine AS555AN). Dessin simplifié converti en trait pour l'appli (couleurs retirées) ; ce n'est pas un plan coté, les proportions sont approchées.",
+  "auteur": "Six Plus by Libé",
+  "licence": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Aérospatiale_AS550_Fennec_-_illustration.svg",
+  "largeur": 3540,
+  "hauteur": 1141
  },
  "photos": [],
  "verifie": {
@@ -351,5 +375,270 @@
    "Moteur : TM 319 de 485 ch (CIEH) ou Arrius 1A de 340 kW (source secondaire) ; à recouper.",
    "Repères placés à la main : à contrôler visuellement."
   ]
- }
+ },
+ "vues": [
+  {
+   "id": "plan",
+   "type": "profil",
+   "titre": "Profil dessiné",
+   "image": {
+    "fichier": "assets/vues/as555-fennec/plan.png",
+    "alt": "Dessin au trait d'un Fennec vu de profil, nez à gauche : rotor bipale, cockpit très vitré, porte, sortie du moteur sur le toit, poutre de queue, patins.",
+    "legende": "Profil d'un Fennec de l'armée de l'Air, titré « H125M Fennec » par l'auteur (désignation actuelle de la famille ; le Fennec de l'AAE est la version biturbine AS555AN). Dessin simplifié converti en trait pour l'appli (couleurs retirées) ; ce n'est pas un plan coté, les proportions sont approchées.",
+    "auteur": "Six Plus by Libé",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Aérospatiale_AS550_Fennec_-_illustration.svg",
+    "largeur": 3540,
+    "hauteur": 1141
+   },
+   "detoure": true,
+   "reperes": [
+    {
+     "id": "rotor",
+     "nom": "Rotor principal",
+     "x": 0.3,
+     "y": 0.1,
+     "court": "Diamètre 10,69 m.",
+     "explication": "Le rotor principal porte l'hélicoptère et le fait avancer en s'inclinant (pas [[collectif-cyclique|collectif et cyclique]]).",
+     "termes": [
+      "collectif-cyclique"
+     ],
+     "sources": [
+      "hg-flugzeuginfo-as555",
+      "hg-faa-hfh-ch2"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.08,
+      "y": 0.0,
+      "l": 0.68,
+      "h": 0.14
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "moteurs",
+     "nom": "Capot des moteurs",
+     "x": 0.47,
+     "y": 0.3,
+     "court": "2 × TM 319, 485 ch.",
+     "explication": "Deux [[turbomoteur|turbomoteurs]] Turboméca TM 319 de 485 ch chacun, logés derrière le rotor.",
+     "termes": [
+      "turbomoteur"
+     ],
+     "sources": [
+      "hg-aae-cieh341-fennec"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.4,
+      "y": 0.22,
+      "l": 0.12,
+      "h": 0.14
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "cockpit",
+     "nom": "Poste de pilotage",
+     "x": 0.1,
+     "y": 0.5,
+     "court": "Vol aux instruments à deux pilotes.",
+     "explication": "Planche de bord double pour le vol aux instruments (IFR), de jour et de nuit.",
+     "termes": [],
+     "sources": [
+      "hg-aae-cieh341-fennec"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.0,
+      "y": 0.33,
+      "l": 0.16,
+      "h": 0.34
+     },
+     "famille": "cabine"
+    },
+    {
+     "id": "porte",
+     "nom": "Porte latérale",
+     "x": 0.2,
+     "y": 0.5,
+     "court": "Ici ouverte, un équipier à bord.",
+     "explication": "Porte latérale ouverte pendant le défilé du 14 juillet 2018, un membre d'équipage assis à bord.",
+     "termes": [],
+     "sources": [
+      "hg-aae-cieh341-fennec"
+     ],
+     "cadre": {
+      "x": 0.07,
+      "y": 0.35,
+      "l": 0.19,
+      "h": 0.36
+     },
+     "famille": "cabine"
+    },
+    {
+     "id": "patins",
+     "nom": "Patins",
+     "x": 0.25,
+     "y": 0.94,
+     "court": "Pas de roues.",
+     "explication": "Le Fennec repose sur des patins, comme la plupart des hélicoptères légers.",
+     "termes": [],
+     "sources": [
+      "hg-aae-cieh341-fennec"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.1,
+      "y": 0.84,
+      "l": 0.29,
+      "h": 0.16
+     }
+    }
+   ]
+  },
+  {
+   "id": "photo",
+   "type": "vol",
+   "titre": "En vol",
+   "image": {
+    "fichier": "assets/vues/as555-fennec/photo.webp",
+    "alt": "Fennec gris foncé de l'armée de l'Air en vol, vu de profil légèrement de dessous, nez à droite, rotor bipale, patins, inscription « Armée de l'Air » sur la poutre.",
+    "legende": "Fennec AS555AN (code UZ) de l'armée de l'Air à l'aéroport de Caen-Carpiquet, 6 juin 2009. Recadré.",
+    "auteur": "Laurent Errera",
+    "licence": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:A%C3%A9rospatiale_AS555AN_F%C3%A9nnec_Arm%C3%A9e_de_lAir_UZ_-_MSN_5390_(8234557425).jpg",
+    "largeur": 1651,
+    "hauteur": 832
+   },
+   "detoure": false,
+   "reperes": [
+    {
+     "id": "rotor",
+     "nom": "Rotor principal",
+     "x": 0.6,
+     "y": 0.35,
+     "court": "Diamètre 10,69 m.",
+     "explication": "Le rotor principal porte l'hélicoptère et le fait avancer en s'inclinant (pas [[collectif-cyclique|collectif et cyclique]]).",
+     "termes": [
+      "collectif-cyclique"
+     ],
+     "sources": [
+      "hg-flugzeuginfo-as555",
+      "hg-faa-hfh-ch2"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.22,
+      "y": 0.1,
+      "l": 0.72,
+      "h": 0.38
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "anticouple",
+     "nom": "Rotor anticouple",
+     "x": 0.12,
+     "y": 0.45,
+     "court": "Contre le couple du rotor.",
+     "explication": "Le petit rotor de queue empêche le fuselage de tourner sur lui-même : c'est le [[rotor-anticouple|rotor anticouple]], commandé aux palonniers.",
+     "termes": [
+      "rotor-anticouple"
+     ],
+     "sources": [
+      "hg-faa-hfh-ch2"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.06,
+      "y": 0.3,
+      "l": 0.15,
+      "h": 0.3
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "moteurs",
+     "nom": "Capot des moteurs",
+     "x": 0.47,
+     "y": 0.48,
+     "court": "2 × TM 319, 485 ch.",
+     "explication": "Deux [[turbomoteur|turbomoteurs]] Turboméca TM 319 de 485 ch chacun, logés derrière le rotor.",
+     "termes": [
+      "turbomoteur"
+     ],
+     "sources": [
+      "hg-aae-cieh341-fennec"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.43,
+      "y": 0.38,
+      "l": 0.2,
+      "h": 0.18
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "cockpit",
+     "nom": "Poste de pilotage",
+     "x": 0.74,
+     "y": 0.57,
+     "court": "Vol aux instruments à deux pilotes.",
+     "explication": "Planche de bord double pour le vol aux instruments (IFR), de jour et de nuit.",
+     "termes": [],
+     "sources": [
+      "hg-aae-cieh341-fennec"
+     ],
+     "cadre": {
+      "x": 0.7,
+      "y": 0.47,
+      "l": 0.14,
+      "h": 0.2
+     },
+     "famille": "cabine"
+    },
+    {
+     "id": "porte",
+     "nom": "Porte latérale",
+     "x": 0.66,
+     "y": 0.58,
+     "court": "Ici ouverte, un équipier à bord.",
+     "explication": "Porte latérale ouverte pendant le défilé du 14 juillet 2018, un membre d'équipage assis à bord.",
+     "termes": [],
+     "sources": [
+      "hg-aae-cieh341-fennec"
+     ],
+     "cadre": {
+      "x": 0.62,
+      "y": 0.47,
+      "l": 0.1,
+      "h": 0.25
+     },
+     "famille": "cabine"
+    },
+    {
+     "id": "patins",
+     "nom": "Patins",
+     "x": 0.63,
+     "y": 0.83,
+     "court": "Pas de roues.",
+     "explication": "Le Fennec repose sur des patins, comme la plupart des hélicoptères légers.",
+     "termes": [],
+     "sources": [
+      "hg-aae-cieh341-fennec"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.48,
+      "y": 0.74,
+      "l": 0.35,
+      "h": 0.14
+     }
+    }
+   ]
+  }
+ ]
 }
