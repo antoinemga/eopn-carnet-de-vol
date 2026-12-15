@@ -110,7 +110,7 @@ export function ItemView({ item, seed, head, onAnswer, onNext, nextLabel }: Prop
         </div>
       )}
       <h2 className="serif run-q">
-        <RichText text={item.enonce} />
+        <RichText text={item.enonce} mesures={false} />
       </h2>
 
       {item.format !== 'reperer' && item.media.length > 0 && (
@@ -396,7 +396,7 @@ function Trous({ texte, trous, out, finish }: { texte: string; trous: { acceptee
       <p className="trous-text">
         {parts.map((p, k) => {
           const m = p.match(/^\{\{(\d+)\}\}$/);
-          if (!m) return <RichText key={k} text={p} />;
+          if (!m) return <RichText key={k} text={p} mesures={false} />;
           const i = +m[1] - 1;
           const st = out ? (okAt(i) ? ' ok' : ' bad') : '';
           const t = trous[i];
@@ -665,7 +665,7 @@ function Lecture({ texte, questions, rng, out, finish }: { texte: string; questi
   return (
     <div className="lecture">
       <div className="lecture-text panel">
-        <RichText text={texte} />
+        <RichText text={texte} mesures={false} />
       </div>
       {!out && (
         <div className="lecture-q">
@@ -673,7 +673,7 @@ function Lecture({ texte, questions, rng, out, finish }: { texte: string; questi
             QUESTION {k + 1}/{questions.length}
           </span>
           <p className="lecture-enonce">
-            <RichText text={q.enonce} />
+            <RichText text={q.enonce} mesures={false} />
           </p>
           <Choices choices={opts} answer={answer} chosen={chosen} onPick={pick} mono={false} />
           {chosen && (

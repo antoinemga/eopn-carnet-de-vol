@@ -1,4 +1,7 @@
 import { useCallback, useEffect, useRef, useState, type KeyboardEvent, type PointerEvent } from 'react';
+import { Grandeur } from '../components/Grandeur';
+import { RichText } from '../components/RichText';
+import { FICHES, SOURCE_FICHES } from '../instruments/fiches';
 import { SkillChips, SkillTable } from '../components/Skills';
 import { useCarnet } from '../engine/carnet';
 import { INST_ALL } from '../engine/mission';
@@ -6,7 +9,6 @@ import { INST_SKILLS, fmtAlt, pad3, turnRate, type FlightState, type InstSkill }
 import type { GaugeKind } from '../instruments/Gauge';
 import { INFO } from '../instruments/geometry';
 import { Panel } from '../instruments/Panel';
-import { fmtNum } from '../lib/day';
 import { Shell, SectionHead } from '../shell/Shell';
 import { Icon, ICON_PATHS } from '../shell/icons';
 import { FreeRun } from './FreeRun';
@@ -152,11 +154,15 @@ function Explorer() {
         <dl className="readout mono" aria-live="off">
           <div>
             <dt>ALTITUDE</dt>
-            <dd>{fmtAlt(Math.round(sim.alt / 10) * 10)}</dd>
+            <dd>
+              <Grandeur v={Math.round(sim.alt / 10) * 10} u="ft">{fmtAlt(Math.round(sim.alt / 10) * 10)}</Grandeur>
+            </dd>
           </div>
           <div>
             <dt>VITESSE</dt>
-            <dd>{Math.round(sim.spd)} kt</dd>
+            <dd>
+              <Grandeur v={Math.round(sim.spd)} u="kt" />
+            </dd>
           </div>
           <div>
             <dt>CAP</dt>
@@ -164,7 +170,10 @@ function Explorer() {
           </div>
           <div>
             <dt>VARIO</dt>
-            <dd>{sim.vs >= 0 ? '+' : '−'}{fmtNum(Math.abs(Math.round(sim.vs / 10) * 10))} ft/min</dd>
+            <dd>
+              {sim.vs >= 0 ? '+' : '−'}
+              <Grandeur v={Math.abs(Math.round(sim.vs / 10) * 10)} u="ft/min" />
+            </dd>
           </div>
           <div>
             <dt>INCLINAISON</dt>
@@ -233,19 +242,41 @@ function Explorer() {
           </div>
         </div>
 
-        <div className="panel info-box rise d2" key={sel}>
-          <span className="mono accent info-kick">TOUCHE UN CADRAN POUR L’EXPLIQUER</span>
-          <span className="serif info-h">{info.name}</span>
-          <p className="info-text">{info.text}</p>
-          <p className="info-tip">{info.tip}</p>
-          {sel === 'tc' && (
-            <p className="info-tip mono">
-              À {Math.round(sim.spd)} kt, le virage standard demande environ {stdBank}° d’inclinaison.
-            </p>
-          )}
-        </div>
+        <FicheCadran key={sel} sel={sel} name={info.name} tip={info.tip} sim={sim} stdBank={stdBank} />
         <p className="sim-note">Simulation simplifiée, pensée pour apprendre à lire les cadrans : elle ne reproduit pas les performances d’un avion précis.</p>
       </aside>
+    </div>
+  );
+}
+
+/** La fiche du cadran touché : lecture en direct de la simulation, puis principe, lecture, pièges et pannes. */
+function FicheCadran({ sel, name, tip, sim, stdBank }: { sel: string; name: string; tip: string; sim: FlightState; stdBank: number }) {
+  const f = FICHES[sel];
+  const [k, setK] = useState(0);
+  if (!f) return null;
+  const sec = f.sections[Math.min(k, f.sections.length - 1)];
+  return (
+    <div className="panel info-box fc rise d2">
+      <span className="mono accent info-kick">TOUCHE UN CADRAN POUR L’EXPLIQUER</span>
+      <span className="serif info-h">{name}</span>
+      <p className="info-text fc-role">{f.role}</p>
+      <p className="fc-direct" aria-live="off">
+        <span className="mono">EN DIRECT</span>
+        {f.direct(sim)}
+        {sel === 'tc' && ` À ${Math.round(sim.spd)} kt, le taux standard demande environ ${stdBank}° d’inclinaison.`}
+      </p>
+      <div className="fc-tabs" role="tablist" aria-label={`En savoir plus : ${name}`}>
+        {f.sections.map((x, i) => (
+          <button key={x.titre} type="button" role="tab" aria-selected={i === k} className={`fc-tab${i === k ? ' on' : ''}`} onClick={() => setK(i)}>
+            {x.titre}
+          </button>
+        ))}
+      </div>
+      <p className="info-text fc-text" role="tabpanel">
+        <RichText text={sec.texte} />
+      </p>
+      <p className="info-tip">{tip}</p>
+      <p className="fc-src mono">{SOURCE_FICHES}</p>
     </div>
   );
 }

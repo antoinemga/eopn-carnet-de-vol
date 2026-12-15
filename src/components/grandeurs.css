@@ -1,0 +1,41 @@
+/* Valeurs avec unité d'aviation : conversion en regard, convention au toucher. Préfixe grd-. */
+.grd { white-space: normal; }
+.grd-b, .grd-c { white-space: nowrap; }
+.grd-b {
+  display: inline; padding: 0; border: 0; background: none; color: inherit; font: inherit; letter-spacing: inherit; cursor: help;
+  border-bottom: 1px dotted var(--accent); text-decoration: none;
+}
+.grd-b:hover, .grd-b[aria-expanded='true'] { color: var(--accent); }
+.grd-b:focus-visible { outline: 1px solid var(--accent); outline-offset: 2px; }
+.grd-c {
+  margin-left: .45em; font-family: var(--mono); font-size: .78em; letter-spacing: .02em; color: var(--muted); font-weight: 400; font-style: normal;
+}
+.grd-pop {
+  position: fixed; z-index: 1000; width: min(320px, calc(100vw - 16px)); box-sizing: border-box;
+  padding: 14px 16px 12px; background: var(--bg); background-image: linear-gradient(var(--panel), var(--panel)); color: var(--text);
+  border: 1px solid var(--rule2); border-top: 2px solid var(--accent); border-radius: 4px;
+  box-shadow: 0 18px 40px -12px rgba(0, 0, 0, .45);
+  font-family: var(--sans); font-size: 13.5px; line-height: 1.45; white-space: normal; text-align: left;
+  animation: grd-in .16s var(--ease, ease-out) both;
+}
+.grd-pop.haut { border-top: 1px solid var(--rule2); border-bottom: 2px solid var(--accent); }
+@keyframes grd-in { from { opacity: 0; transform: translateY(-4px); } }
+.grd-pop p { margin: 6px 0 0; }
+.grd-k { display: block; font-size: 10px; letter-spacing: .14em; color: var(--accent); }
+.grd-def { color: var(--text); }
+.grd-ici, .grd-tete { color: var(--lead); }
+.grd-ici .mono, .grd-tete .mono { margin-right: 6px; font-size: 9.5px; letter-spacing: .14em; color: var(--muted); }
+.grd-tete { padding: 6px 8px; border-left: 2px solid var(--accent); background: var(--accent-soft); }
+.grd-regle { color: var(--lead); font-size: 12.5px; }
+.grd-pq { color: var(--muted); font-size: 12.5px; }
+
+.grd-memo { margin: 0; display: grid; gap: 0; }
+.grd-memo-l { display: grid; grid-template-columns: 150px 1fr; gap: 14px; padding: 12px 0; border-bottom: 1px solid var(--rule); }
+.grd-memo-l:last-child { border-bottom: 0; }
+.grd-memo dt { display: flex; flex-direction: column; gap: 2px; }
+.grd-memo-abr { font-size: 26px; line-height: 1; color: var(--accent); font-style: italic; }
+.grd-memo-nom { font-size: 9.5px; letter-spacing: .1em; color: var(--muted); text-transform: uppercase; }
+.grd-memo dd { margin: 0; font-size: 13.5px; line-height: 1.45; }
+.grd-memo dd p { margin: 0 0 4px; }
+@media (max-width: 640px) { .grd-memo-l { grid-template-columns: 1fr; gap: 6px; } }
+@media (prefers-reduced-motion: reduce) { .grd-pop { animation: none; } }

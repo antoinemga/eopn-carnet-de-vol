@@ -29,10 +29,11 @@
 }
 @media (max-width: 820px) {
   .page { padding: 14px 14px 28px; }
-  .launch-grid { grid-template-columns: 1fr; }
+  .launch-grid { grid-template-columns: minmax(0, 1fr); }
   .launch-h { font-size: 34px; }
   .launch-row .btn { flex: 1; }
   .seg { width: 100%; }
-  .seg .duree-b { flex: 1; }
+  .seg .duree-b { flex: 1; min-width: 0; padding: 0 6px; }
+  .seg .duree-b span { letter-spacing: .06em; }
   .methods { grid-template-columns: 1fr; }
 }

@@ -4,6 +4,7 @@ import { SkillChips, SkillTable } from '../components/Skills';
 import { useCarnet } from '../engine/carnet';
 import { CARTE_ALL, CARTE_SKILLS, nomBase, type CarteSkill } from '../gen/carte';
 import { BASES, type BaseAerienne } from '../geo/carte-data';
+import { Grandeur, MemoUnites } from '../components/Grandeur';
 import { KM_PAR_NM, distanceNm, rose, routeVraie } from '../geo/nav';
 import { fmtNum } from '../lib/day';
 import { UnitesListe, unitesDe } from '../components/Unites';
@@ -122,9 +123,13 @@ function Explorer() {
             ))}
           </ul>
         </div>
+        <div className="panel carte-unites rise d3">
+          <span className="mono accent info-kick">LES UNITÉS DE LA CARTE</span>
+          <p className="info-text">Touche une valeur soulignée en pointillé, partout dans l’appli, pour revoir sa conversion et le calcul de tête.</p>
+          <MemoUnites unites={['NM', 'kt', 'ft']} />
+        </div>
         <p className="sim-note">
           Numéros et noms : carte d’implantation officielle de l’armée de l’Air et de l’Espace (2021), recoupée en 2026. Positions : OurAirports, domaine public.
-          Les unités stationnées ne sont pas encore affichées : elles changent souvent et seront ajoutées après vérification sur une source officielle à jour.
         </p>
       </aside>
     </div>
@@ -184,7 +189,7 @@ function Fiche({ base }: { base: BaseAerienne }) {
             <li key={n.id}>
               <span>{nomBase(n)}</span>
               <span className="mono">
-                {fmtNum(Math.round(d))} NM · {cap3(routeVraie(base, n))}
+                <Grandeur v={Math.round(d)} u="NM" /> · {cap3(routeVraie(base, n))}
               </span>
             </li>
           );
@@ -211,7 +216,12 @@ function Mesure({ a, b, onSwap, onClear }: { a: BaseAerienne; b: BaseAerienne; o
       <div className="carte-big">
         <div>
           <span className="serif carte-big-v">{fmtNum(Math.round(nm))}</span>
-          <span className="cap muted">NM · {fmtNum(Math.round(nm * KM_PAR_NM))} km</span>
+          <span className="cap muted">
+            <Grandeur v={Math.round(nm)} u="NM" conv={false}>
+              NM
+            </Grandeur>{' '}
+            · {fmtNum(Math.round(nm * KM_PAR_NM))} km
+          </span>
         </div>
         <div>
           <span className="serif carte-big-v">{cap3(c)}</span>
@@ -224,16 +234,20 @@ function Mesure({ a, b, onSwap, onClear }: { a: BaseAerienne; b: BaseAerienne; o
           <dd>{cap3(back)}</dd>
         </div>
         <div>
-          <dt>À 300 KT</dt>
+          <dt>
+            À <Grandeur v={300} u="kt">300 KT</Grandeur>
+          </dt>
           <dd>{minutes(nm, 300)} min</dd>
         </div>
         <div>
-          <dt>À 450 KT</dt>
+          <dt>
+            À <Grandeur v={450} u="kt">450 KT</Grandeur>
+          </dt>
           <dd>{minutes(nm, 450)} min</dd>
         </div>
       </dl>
       <p className="info-tip">
-        Méthode : à 300 kt on parcourt 5 NM par minute, donc {fmtNum(Math.round(nm))} ÷ 5 ≈ {minutes(nm, 300)} min. Le retour diffère de l’aller ± 180° de
+        Méthode : à <Grandeur v={300} u="kt">300 kt</Grandeur> on parcourt 5 NM par minute (300 ÷ 60), donc {fmtNum(Math.round(nm))} ÷ 5 ≈ {minutes(nm, 300)} min. Le retour diffère de l’aller ± 180° de
         {Math.abs(((back - c + 540) % 360) - 180) >= 1 ? ' quelques degrés : sur une sphère, la route vraie tourne le long du grand cercle.' : ' moins d’un degré ici.'}
       </p>
       <p className="info-tip">
@@ -290,13 +304,15 @@ function Entrainer({ onRun }: { onRun: (r: { skills: CarteSkill[]; budget: numbe
           <h2 className="serif launch-h">Les repères</h2>
           <ol className="howto">
             <li>
-              <b>Distance :</b> 1 NM = 1,852 km. Pour passer des km aux NM, divise par 2 puis ajoute 8 % (×&nbsp;0,54). La barre d’échelle mesure 100 NM.
+              <b>Distance :</b> en NM, le mille nautique (nautical mile) : 1 NM = 1 852 m, une minute d’arc de latitude, donc 60 NM par degré. NM → km : double, puis
+              retire 15 % (× 1,85). km → NM : divise par 2, puis ajoute 8 % (× 0,54). La barre d’échelle mesure 100 NM, soit 185 km.
             </li>
             <li>
               <b>Route :</b> nord 000°, est 090°, sud 180°, ouest 270°. Situe d’abord le quadrant, puis affine. Le retour, c’est l’aller ± 180°.
             </li>
             <li>
-              <b>Temps :</b> la vitesse en nœuds divisée par 60 donne des NM par minute. À 360 kt, 6 NM par minute.
+              <b>Temps :</b> en kt, le nœud (knot) : 1 kt = 1 NM par heure = 1,852 km/h. La vitesse en kt divisée par 60 donne des NM par minute : à 360 kt (667 km/h),
+              6 NM par minute.
             </li>
             <li>
               <b>Carburant :</b> minutes de vol × consommation par minute. Vérifie l’ordre de grandeur avant de choisir.

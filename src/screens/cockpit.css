@@ -95,3 +95,14 @@
   .vue-switch button { flex: 1; padding: 8px 6px; }
   .hudv-wrap { padding: 12px 14px 30px; }
 }
+
+/* Fiche du cadran (préfixe fc-) */
+.fc-role { margin-top: 2px; }
+.fc-direct { margin: 4px 0 0; padding: 8px 10px; border-left: 2px solid var(--accent); background: var(--accent-soft); font-size: 13.5px; line-height: 1.45; color: var(--text); font-variant-numeric: tabular-nums; }
+.fc-direct .mono { display: block; margin-bottom: 2px; font-size: 9.5px; letter-spacing: .16em; color: var(--accent); }
+.fc-tabs { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+.fc-tab { padding: 5px 10px; border: 1px solid var(--rule2); border-radius: 999px; background: none; color: var(--muted); font: 500 12px/1.2 var(--sans); cursor: pointer; }
+.fc-tab:hover { color: var(--text); }
+.fc-tab.on { border-color: var(--accent); color: var(--text); background: var(--accent-soft); }
+.fc-text { min-height: 6.2em; }
+.fc-src { margin: 8px 0 0; font-size: 9.5px; line-height: 1.4; letter-spacing: .04em; color: var(--faint); }

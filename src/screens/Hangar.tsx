@@ -7,6 +7,8 @@ import { RichText } from '../components/RichText';
 import { SkillChips, SkillTable } from '../components/Skills';
 import { REGISTRE, imageUrl } from '../content/registry';
 import { VuesAppareil } from '../components/VuesAppareil';
+import { Grandeur } from '../components/Grandeur';
+import { convertir, type UniteAero } from '../lib/grandeurs';
 import type { TAppareil, TValeur } from '../content/schema';
 import { useCarnet } from '../engine/carnet';
 import { consumeParam } from '../lib/router';
@@ -313,6 +315,9 @@ function Fiche({ a, b, cmp, setCmp, others, onOpen }: { a: TAppareil; b?: TAppar
 const PREC: Record<string, string> = { exacte: '', environ: '≈ ', 'plus-de': '> ', 'moins-de': '< ', jusqua: 'jusqu’à ' };
 const ABR: Record<string, string> = { officiel: 'OFF.', constructeur: 'CONSTR.', secondaire: 'SECOND.', incertain: 'INCERT.' };
 
+/** Unités converties à l'affichage (la conversion en regard, la convention au toucher). */
+const AERO = new Set<string>(['NM', 'km', 'kt', 'km/h', 'ft', 'm', 'ft/min', 'Mach']);
+
 function fmt(v: TValeur | undefined, annee = false): string {
   if (!v || v.valeur === null) return '—';
   const n = typeof v.valeur === 'number' ? (annee ? String(v.valeur) : v.valeur.toLocaleString('fr-FR')) : v.valeur;
@@ -325,7 +330,16 @@ function Cell({ v, annee }: { v?: TValeur; annee?: boolean }) {
   const title = [v?.note, ...src.map((s) => `${s!.editeur} : ${s!.titre}`)].filter(Boolean).join('\n');
   return (
     <td className="mono" title={title}>
-      <span className="spec-v">{fmt(v, annee)}</span>
+      <span className="spec-v">
+        {v && typeof v.valeur === 'number' && !annee && v.unite && AERO.has(v.unite) && (v.unite === 'Mach' || convertir(v.valeur, v.unite as UniteAero)) ? (
+          <>
+            {PREC[v.precision ?? 'exacte'] ?? ''}
+            <Grandeur v={v.valeur} u={v.unite as UniteAero} />
+          </>
+        ) : (
+          fmt(v, annee)
+        )}
+      </span>
       {v && v.valeur !== null && <span className={`statut s-${v.statut}`}>{ABR[v.statut]}</span>}
     </td>
   );

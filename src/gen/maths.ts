@@ -185,7 +185,62 @@ const GEN: Record<MathSkill, Gen> = {
     };
   },
   conv(rng, e) {
-    const kind = rng.pick(e <= 2 ? ['minh', 'kmhms'] : ['minh', 'kmhms', 'nmkm', 'ftm']);
+    // Les unités de l'aviation dès le premier échelon : la conversion doit devenir un réflexe.
+    const kind = rng.pick(
+      e <= 1 ? ['nmkm', 'ktkmh', 'ftm', 'minh'] : e === 2 ? ['nmkm', 'ktkmh', 'ftm', 'kmnm', 'minh', 'kmhms'] : ['nmkm', 'ktkmh', 'ftm', 'kmnm', 'kmhkt', 'mft', 'minh', 'kmhms'],
+    );
+    if (kind === 'ktkmh') {
+      const kt = rng.pick(e <= 2 ? [100, 200, 300, 400, 500] : [150, 250, 350, 450, 550, 600]);
+      const kmh = Math.round(kt * 1.852);
+      const f = (n: number) => `${fr(n)} km/h`;
+      return {
+        prompt: `${kt} nœuds (kt), c'est environ combien de km/h ?`,
+        answer: kmh,
+        answerText: f(kmh),
+        tolerance: 1,
+        choices: qcm(rng, kmh, [Math.round(kt * 1.609), Math.round(kt * 1.5), Math.round(kt * 2.2)], f),
+        why: `1 kt = 1 NM par heure = 1,852 km/h. De tête : doubler, puis retirer 15 % : ${fr(kt * 2)} − ${frd(kt * 0.15)} ≈ ${frd(kt * 1.85)} km/h (exact : ${fr(kmh)}). Piège : × 1,609 est le mile terrestre (mph), pas le nœud.`,
+      };
+    }
+    if (kind === 'kmnm') {
+      const km = rng.pick(e <= 2 ? [100, 200, 400, 500, 1000] : [150, 300, 600, 800, 1200, 1500]);
+      const nm = Math.round(km / 1.852);
+      const f = (n: number) => `${fr(n)} NM`;
+      return {
+        prompt: `${fr(km)} km, c'est environ combien de nautiques (NM) ?`,
+        answer: nm,
+        answerText: f(nm),
+        tolerance: 1,
+        choices: qcm(rng, nm, [Math.round(km * 0.621), Math.round(km / 1.5), Math.round(km / 2.2)], f),
+        why: `1 NM = 1,852 km, donc 1 km = 0,54 NM. De tête : diviser par 2, puis ajouter 8 % : ${fr(km / 2)} + ${frd(km * 0.04)} ≈ ${frd(km * 0.54)} NM (exact : ${fr(nm)}). Piège : × 0,62 donne des miles terrestres.`,
+      };
+    }
+    if (kind === 'kmhkt') {
+      const kmh = rng.pick([400, 600, 800, 900, 1000, 1200, 1500]);
+      const kt = Math.round(kmh / 1.852);
+      const f = (n: number) => `${fr(n)} kt`;
+      return {
+        prompt: `${fr(kmh)} km/h, c'est environ combien de nœuds (kt) ?`,
+        answer: kt,
+        answerText: f(kt),
+        tolerance: 1,
+        choices: qcm(rng, kt, [Math.round(kmh * 0.621), Math.round(kmh / 3.6), Math.round(kmh / 1.5)], f),
+        why: `1 km/h = 0,54 kt. De tête : diviser par 2, puis ajouter 8 % : ${fr(kmh / 2)} + ${frd(kmh * 0.04)} ≈ ${frd(kmh * 0.54)} kt (exact : ${fr(kt)}). Pièges : ÷ 3,6 donne des m/s, × 0,62 des mph.`,
+      };
+    }
+    if (kind === 'mft') {
+      const m = rng.pick([300, 500, 1_000, 1_500, 2_000, 3_000, 6_000, 10_000]);
+      const ft = Math.round(m / 0.3048);
+      const f = (n: number) => `${fr(n)} ft`;
+      return {
+        prompt: `${fr(m)} m, c'est environ combien de pieds (ft) ?`,
+        answer: ft,
+        answerText: f(ft),
+        tolerance: Math.max(1, ft * 0.01),
+        choices: qcm(rng, ft, [Math.round(m * 3), Math.round(m * 2.5), Math.round(m * 3.6)], f),
+        why: `1 m = 3,28 ft. De tête : × 3, puis + 10 % : ${fr(m * 3)} + ${fr(m * 0.3)} ≈ ${fr(m * 3.3)} ft (exact : ${fr(ft)}). Piège : × 3 seul oublie 9 %.`,
+      };
+    }
     if (kind === 'minh') {
       const min = rng.pick(e <= 2 ? [15, 30, 45, 90, 75] : [12, 18, 36, 42, 54, 66, 96, 132]);
       const ans = min / 60;

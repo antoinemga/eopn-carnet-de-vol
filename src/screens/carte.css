@@ -59,3 +59,7 @@
   .carte-index ul { columns: 1; }
   .carte-dl dd { font-size: 13px; }
 }
+.carte-unites { padding: 16px 18px 8px; }
+.carte-unites .info-text { margin: 6px 0 2px; }
+.carte-unites .grd-memo-l { grid-template-columns: 1fr; gap: 4px; padding: 10px 0; }
+.carte-unites .grd-memo-abr { font-size: 22px; }

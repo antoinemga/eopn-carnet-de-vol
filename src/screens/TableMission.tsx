@@ -9,6 +9,7 @@ import { signal } from '../../design/stark/feedback';
 import { useReducedMotion } from '../../design/stark/motion';
 import { BASES, CARTE, FRANCE_PATH, VOISINS_PATH, type BaseAerienne } from '../geo/carte-data';
 import { KM_PAR_NM, distanceNm, rose, routeVraie } from '../geo/nav';
+import { Grandeur } from '../components/Grandeur';
 import './tablemission.css';
 
 const VB = { x: 20, y: 0, w: 1200, h: 1060 };
@@ -227,7 +228,12 @@ function Planifier({
         </div>
         <div>
           <span className="mono muted tm-cap">DISTANCE</span>
-          <span className="mono mdata-v">{Math.round(nav.nm)} NM</span>
+          <span className="mono mdata-v">
+            {Math.round(nav.nm)}{' '}
+            <Grandeur v={Math.round(nav.nm)} u="NM" conv={false}>
+              NM
+            </Grandeur>
+          </span>
           <span className="tm-small muted">{nf(Math.round(nav.km))} km · un trait tous les 50 NM</span>
         </div>
         <div>
@@ -239,7 +245,7 @@ function Planifier({
       <HoloRange id="m-v" label="Vitesse sol" min={180} max={540} step={60} value={vitesse} onChange={setVitesse} format={(v) => `${v} kt`} marks={[180, 360, 540]} />
       <p className="mrule">
         <b className="mono">
-          {vitesse} kt = {parMin} NM par minute.
+          <Grandeur v={vitesse} u="kt" /> = {parMin} NM par minute.
         </b>{' '}
         Le calcul de tête : {Math.round(nav.nm)} ÷ {parMin} ≈ {Math.round(min)} min. Divise la vitesse par 60, puis la distance par ce nombre.
       </p>

@@ -266,3 +266,8 @@
    ne chevauche plus le relevé du coin. */
 .prevol .prevol-sub { background: color-mix(in srgb, var(--bg) 82%, transparent); padding: 3px 8px; }
 @media (max-width: 899px) { .prevol .prevol-skip { bottom: 52px; } }
+
+/* Le réticule .lock-hover est réservé à la souris (voir design/stark) : sur écran tactile, son pseudo-élément agrandi
+   élargissait la page de quelques pixels et l'iPhone dézoomait. Garde-fou : rien ne déborde horizontalement de la planche. */
+@media (hover: none) { .lock-hover::after { display: none; } }
+.main { overflow-x: clip; }

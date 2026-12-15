@@ -241,7 +241,7 @@ function Predis({ e, onDone }: { e: Extract<TEtape, { type: 'predis' }>; onDone:
     <div className="predis">
       <span className="mono accent">PRÉDIS D’ABORD</span>
       <p className="lecon-q serif">
-        <RichText text={e.question} />
+        <RichText text={e.question} mesures={false} />
       </p>
       {!pris &&
         (e.choix ? (
@@ -289,13 +289,13 @@ function Exemple({ e, onDone }: { e: Extract<TEtape, { type: 'exemple' }>; onDon
     <div className="exemple">
       <span className="mono accent">EXEMPLE RÉSOLU</span>
       <p className="lecon-q serif">
-        <RichText text={e.enonce} />
+        <RichText text={e.enonce} mesures={false} />
       </p>
       <ol className="exemple-steps">
         {e.etapes.slice(0, n).map((s, i) => (
           <li key={i} className="pop">
             <span>
-              <RichText text={s.texte} />
+              <RichText text={s.texte} mesures={false} />
             </span>
             {s.resultat && <b className="mono accent">{s.resultat}</b>}
           </li>
@@ -315,7 +315,7 @@ function Widget({ e }: { e: Extract<TEtape, { type: 'widget' }> }) {
   return (
     <div className="lecon-widget">
       <p className="lecon-text">
-        <RichText text={e.consigne} />
+        <RichText text={e.consigne} mesures={false} />
       </p>
       {e.widget === 'planche' ? (
         <Panel st={{ alt: p.alt ?? 3500, spd: p.spd ?? 140, hdg: p.hdg ?? 0, vs: p.vs ?? 0, bank: p.bank ?? 0, pitch: p.pitch ?? 0 }} />
@@ -387,10 +387,10 @@ function Cartes({ e }: { e: Extract<TEtape, { type: 'cartes-memoire' }> }) {
         <button key={i} type="button" className={`carte-mem${flip.has(i) ? ' flip' : ''}`} onClick={() => setFlip((s) => new Set(s.has(i) ? [...s].filter((x) => x !== i) : [...s, i]))}>
           <span className="carte-mem-in">
             <span className="carte-mem-face">
-              <RichText text={c.recto} />
+              <RichText text={c.recto} mesures={false} />
             </span>
             <span className="carte-mem-face back">
-              <RichText text={c.verso} />
+              <RichText text={c.verso} mesures={false} />
             </span>
           </span>
         </button>
