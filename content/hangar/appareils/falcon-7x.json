@@ -212,20 +212,28 @@
   {
    "id": "reacteur-central",
    "nom": "Réacteur central",
-   "x": 0.32,
-   "y": 0.38,
+   "x": 0.31,
+   "y": 0.35,
    "court": "Entrée d’air à la base de la dérive.",
    "explication": "Le troisième réacteur PW307A est logé à l'arrière ; son entrée d'air s'ouvre à la base de la dérive.",
    "termes": [],
    "sources": [
     "hg-dassault-falcon-famille"
-   ]
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.21,
+    "y": 0.27,
+    "l": 0.18,
+    "h": 0.15
+   },
+   "famille": "motorisation"
   },
   {
    "id": "reacteurs-lateraux",
    "nom": "Réacteurs latéraux",
-   "x": 0.27,
-   "y": 0.6,
+   "x": 0.29,
+   "y": 0.51,
    "court": "2 réacteurs sur les flancs.",
    "explication": "Deux réacteurs PW307A de 28,49 kN fixés de part et d'autre du fuselage arrière.",
    "termes": [
@@ -233,43 +241,67 @@
    ],
    "sources": [
     "hg-dassault-falcon-famille"
-   ]
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.21,
+    "y": 0.42,
+    "l": 0.16,
+    "h": 0.16
+   },
+   "famille": "motorisation"
   },
   {
    "id": "cockpit",
    "nom": "Poste de pilotage",
-   "x": 0.88,
-   "y": 0.58,
+   "x": 0.86,
+   "y": 0.53,
    "court": "2 ou 3 navigants.",
    "explication": "2 ou 3 membres d'équipage selon Dassault.",
    "termes": [],
    "sources": [
     "hg-dassault-falcon-famille"
-   ]
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.83,
+    "y": 0.45,
+    "l": 0.08,
+    "h": 0.12
+   },
+   "famille": "cabine"
   },
   {
    "id": "cabine",
    "nom": "Cabine",
    "x": 0.58,
-   "y": 0.62,
+   "y": 0.56,
    "court": "11,91 m de long.",
    "explication": "Cabine de 11,91 m, pour 8 à 19 passagers.",
    "termes": [],
    "sources": [
     "hg-dassault-falcon-famille"
-   ]
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.42,
+    "y": 0.46,
+    "l": 0.32,
+    "h": 0.18
+   },
+   "famille": "cabine"
   }
  ],
  "anecdotes": [],
  "photo": {
-  "fichier": "assets/appareils/falcon-7x.webp",
-  "alt": "Falcon 7X blanc aux couleurs de la République française au sol, vu de profil, nez à droite, détouré.",
-  "legende": "Falcon 7X n° 68 de l'armée de l'Air à Lisbonne, novembre 2010. Détourage pour l'appli.",
+  "fichier": "assets/vues/falcon-7x/profil.webp",
+  "alt": "Falcon 7X blanc aux couleurs de la République française au roulage, vu de profil, nez à droite : trois réacteurs à l'arrière dont un à la base de la dérive.",
+  "legende": "Falcon 7X n° 68 de l'armée de l'Air à Lisbonne, novembre 2010. Recadré.",
   "auteur": "Pedro Aragão",
   "licence": "CC BY-SA 3.0",
   "url": "https://commons.wikimedia.org/wiki/File:Dassault_Falcon_7X,_France_-_Air_Force_JP7004045.jpg",
-  "largeur": 1215,
-  "hauteur": 398
+  "largeur": 2400,
+  "hauteur": 912
  },
  "photos": [],
  "verifie": {
@@ -277,7 +309,109 @@
   "par": "fil Hangar",
   "pointsOuverts": [
    "Nombre de Falcon 7X et date d'entrée en service : à trouver dans une source officielle.",
-   "Repères placés à la main : à contrôler visuellement."
+   "Aucun plan en trait sous licence libre trouvé sur Wikimedia Commons (15/12/2026) : photo plein cadre seulement."
   ]
- }
+ },
+ "vues": [
+  {
+   "id": "profil",
+   "type": "profil",
+   "titre": "Profil",
+   "image": {
+    "fichier": "assets/vues/falcon-7x/profil.webp",
+    "alt": "Falcon 7X blanc aux couleurs de la République française au roulage, vu de profil, nez à droite : trois réacteurs à l'arrière dont un à la base de la dérive.",
+    "legende": "Falcon 7X n° 68 de l'armée de l'Air à Lisbonne, novembre 2010. Recadré.",
+    "auteur": "Pedro Aragão",
+    "licence": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Dassault_Falcon_7X,_France_-_Air_Force_JP7004045.jpg",
+    "largeur": 2400,
+    "hauteur": 912
+   },
+   "detoure": false,
+   "reperes": [
+    {
+     "id": "reacteur-central",
+     "nom": "Réacteur central",
+     "x": 0.31,
+     "y": 0.35,
+     "court": "Entrée d’air à la base de la dérive.",
+     "explication": "Le troisième réacteur PW307A est logé à l'arrière ; son entrée d'air s'ouvre à la base de la dérive.",
+     "termes": [],
+     "sources": [
+      "hg-dassault-falcon-famille"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.21,
+      "y": 0.27,
+      "l": 0.18,
+      "h": 0.15
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "reacteurs-lateraux",
+     "nom": "Réacteurs latéraux",
+     "x": 0.29,
+     "y": 0.51,
+     "court": "2 réacteurs sur les flancs.",
+     "explication": "Deux réacteurs PW307A de 28,49 kN fixés de part et d'autre du fuselage arrière.",
+     "termes": [
+      "poussee"
+     ],
+     "sources": [
+      "hg-dassault-falcon-famille"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.21,
+      "y": 0.42,
+      "l": 0.16,
+      "h": 0.16
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "cockpit",
+     "nom": "Poste de pilotage",
+     "x": 0.86,
+     "y": 0.53,
+     "court": "2 ou 3 navigants.",
+     "explication": "2 ou 3 membres d'équipage selon Dassault.",
+     "termes": [],
+     "sources": [
+      "hg-dassault-falcon-famille"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.83,
+      "y": 0.45,
+      "l": 0.08,
+      "h": 0.12
+     },
+     "famille": "cabine"
+    },
+    {
+     "id": "cabine",
+     "nom": "Cabine",
+     "x": 0.58,
+     "y": 0.56,
+     "court": "11,91 m de long.",
+     "explication": "Cabine de 11,91 m, pour 8 à 19 passagers.",
+     "termes": [],
+     "sources": [
+      "hg-dassault-falcon-famille"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.42,
+      "y": 0.46,
+      "l": 0.32,
+      "h": 0.18
+     },
+     "famille": "cabine"
+    }
+   ]
+  }
+ ]
 }

@@ -152,62 +152,93 @@
   {
    "id": "reacteur",
    "nom": "Réacteur",
-   "x": 0.65,
-   "y": 0.82,
+   "x": 0.63,
+   "y": 0.75,
    "court": "Biréacteur.",
    "explication": "Un des deux réacteurs sous les ailes.",
    "termes": [],
    "sources": [
     "hg-airbus-a330-200"
-   ]
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.57,
+    "y": 0.63,
+    "l": 0.12,
+    "h": 0.2
+   },
+   "famille": "motorisation"
   },
   {
    "id": "cockpit",
    "nom": "Poste de pilotage",
-   "x": 0.96,
-   "y": 0.66,
+   "x": 0.94,
+   "y": 0.62,
    "court": "Avion de ligne.",
    "explication": "Poste de pilotage d'avion de ligne A330.",
    "termes": [],
    "sources": [
     "hg-airbus-a330-200"
-   ]
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.9,
+    "y": 0.53,
+    "l": 0.08,
+    "h": 0.15
+   },
+   "famille": "cabine"
   },
   {
    "id": "derive",
    "nom": "Dérive",
    "x": 0.12,
-   "y": 0.3,
+   "y": 0.29,
    "court": "Aux couleurs nationales.",
    "explication": "Dérive peinte aux couleurs bleu, blanc, rouge, avec l'inscription « République française » sur le fuselage.",
    "termes": [],
    "sources": [
     "hg-airbus-a330-200"
-   ]
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.02,
+    "y": 0.02,
+    "l": 0.22,
+    "h": 0.5
+   },
+   "famille": "voilure"
   },
   {
    "id": "train",
    "nom": "Train principal",
-   "x": 0.52,
-   "y": 0.93,
+   "x": 0.51,
+   "y": 0.85,
    "court": "Sous l’aile.",
    "explication": "Train principal à boggies sous l'emplanture des ailes.",
    "termes": [],
    "sources": [
     "hg-airbus-a330-200"
-   ]
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.46,
+    "y": 0.75,
+    "l": 0.4,
+    "h": 0.2
+   }
   }
  ],
  "anecdotes": [],
  "photo": {
-  "fichier": "assets/appareils/a330-200.webp",
-  "alt": "Airbus A330-200 blanc aux couleurs de la République française au roulage, vu de profil, nez à droite, détouré.",
-  "legende": "A330-200 n° de série 240 de l'armée de l'Air à Lisbonne, novembre 2010. Détourage pour l'appli.",
+  "fichier": "assets/vues/a330-200/profil.webp",
+  "alt": "A330-200 blanc aux couleurs de la République française au roulage, vu de profil, nez à droite, réacteur sous l'aile, dérive tricolore.",
+  "legende": "A330-200 n° de série 240 de l'armée de l'Air à Lisbonne, novembre 2010. Recadré.",
   "auteur": "Pedro Aragão",
   "licence": "CC BY-SA 3.0",
   "url": "https://commons.wikimedia.org/wiki/File:Airbus_A330-223,_France_-_Air_Force_JP7019568.jpg",
-  "largeur": 1262,
-  "hauteur": 379
+  "largeur": 2400,
+  "hauteur": 832
  },
  "photos": [],
  "verifie": {
@@ -216,7 +247,106 @@
   "pointsOuverts": [
    "Aucune fiche officielle trouvée : nombre d'A330 gouvernementaux et « ATS », date de mise en service et aménagement à sourcer.",
    "Chiffres Airbus de la version actuelle, pas forcément ceux de l'avion français.",
-   "Repères placés à la main : à contrôler visuellement."
+   "Un plan trois vues libre de l'A330-200 existe sur Commons (« Airbus A330-200 v1.0 »), mais seulement en 1 280 px pour quatre vues : trop petit, non retenu."
   ]
- }
+ },
+ "vues": [
+  {
+   "id": "profil",
+   "type": "profil",
+   "titre": "Profil",
+   "image": {
+    "fichier": "assets/vues/a330-200/profil.webp",
+    "alt": "A330-200 blanc aux couleurs de la République française au roulage, vu de profil, nez à droite, réacteur sous l'aile, dérive tricolore.",
+    "legende": "A330-200 n° de série 240 de l'armée de l'Air à Lisbonne, novembre 2010. Recadré.",
+    "auteur": "Pedro Aragão",
+    "licence": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Airbus_A330-223,_France_-_Air_Force_JP7019568.jpg",
+    "largeur": 2400,
+    "hauteur": 832
+   },
+   "detoure": false,
+   "reperes": [
+    {
+     "id": "reacteur",
+     "nom": "Réacteur",
+     "x": 0.63,
+     "y": 0.75,
+     "court": "Biréacteur.",
+     "explication": "Un des deux réacteurs sous les ailes.",
+     "termes": [],
+     "sources": [
+      "hg-airbus-a330-200"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.57,
+      "y": 0.63,
+      "l": 0.12,
+      "h": 0.2
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "cockpit",
+     "nom": "Poste de pilotage",
+     "x": 0.94,
+     "y": 0.62,
+     "court": "Avion de ligne.",
+     "explication": "Poste de pilotage d'avion de ligne A330.",
+     "termes": [],
+     "sources": [
+      "hg-airbus-a330-200"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.9,
+      "y": 0.53,
+      "l": 0.08,
+      "h": 0.15
+     },
+     "famille": "cabine"
+    },
+    {
+     "id": "derive",
+     "nom": "Dérive",
+     "x": 0.12,
+     "y": 0.29,
+     "court": "Aux couleurs nationales.",
+     "explication": "Dérive peinte aux couleurs bleu, blanc, rouge, avec l'inscription « République française » sur le fuselage.",
+     "termes": [],
+     "sources": [
+      "hg-airbus-a330-200"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.02,
+      "y": 0.02,
+      "l": 0.22,
+      "h": 0.5
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "train",
+     "nom": "Train principal",
+     "x": 0.51,
+     "y": 0.85,
+     "court": "Sous l’aile.",
+     "explication": "Train principal à boggies sous l'emplanture des ailes.",
+     "termes": [],
+     "sources": [
+      "hg-airbus-a330-200"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.46,
+      "y": 0.75,
+      "l": 0.4,
+      "h": 0.2
+     }
+    }
+   ]
+  }
+ ]
 }

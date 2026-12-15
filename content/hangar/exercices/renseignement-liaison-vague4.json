@@ -72,14 +72,14 @@
    "media": [
     {
      "image": {
-      "fichier": "assets/appareils/falcon-7x.webp",
-      "alt": "Falcon 7X blanc aux couleurs de la République française au sol, vu de profil, nez à droite, détouré.",
-      "legende": "Falcon 7X n° 68 de l'armée de l'Air à Lisbonne, novembre 2010. Détourage pour l'appli.",
+      "fichier": "assets/vues/falcon-7x/profil.webp",
+      "alt": "Falcon 7X blanc aux couleurs de la République française au roulage, vu de profil, nez à droite : trois réacteurs à l'arrière dont un à la base de la dérive.",
+      "legende": "Falcon 7X n° 68 de l'armée de l'Air à Lisbonne, novembre 2010. Recadré.",
       "auteur": "Pedro Aragão",
       "licence": "CC BY-SA 3.0",
       "url": "https://commons.wikimedia.org/wiki/File:Dassault_Falcon_7X,_France_-_Air_Force_JP7004045.jpg",
-      "largeur": 1215,
-      "hauteur": 398
+      "largeur": 2400,
+      "hauteur": 912
      }
     }
    ],
@@ -273,14 +273,14 @@
    "media": [
     {
      "image": {
-      "fichier": "assets/appareils/mq-9-reaper.webp",
-      "alt": "Drone MQ-9 Reaper de l'US Air Force en vol, train sorti, vu de trois quarts avant, détouré.",
-      "legende": "MQ-9 Reaper de l'US Air Force en approche, Afghanistan, décembre 2007 : même modèle que les Reaper français, mais aucune photo libre d'un Reaper français n'a été trouvée. Détourage pour l'appli.",
+      "fichier": "assets/vues/mq-9-reaper/profil.webp",
+      "alt": "Drone MQ-9 Reaper de l'US Air Force en approche, vu de trois quarts avant, train sorti : boule optronique sous le nez, bombe et missiles sous l'aile, empennage en V, hélice propulsive à l'arrière.",
+      "legende": "MQ-9 Reaper de l'US Air Force en approche, Afghanistan, décembre 2007 : même modèle que les Reaper français, mais aucune photo libre d'un Reaper français n'a été trouvée. Recadré.",
       "auteur": "Staff Sgt. Brian Ferguson, US Air Force",
       "licence": "Domaine public (armée américaine)",
       "url": "https://commons.wikimedia.org/wiki/File:MQ-9_Reaper_in_flight_(2007).jpg",
-      "largeur": 1280,
-      "hauteur": 488
+      "largeur": 1920,
+      "hauteur": 823
      },
      "appareil": "mq-9-reaper"
     }
@@ -300,8 +300,8 @@
    "tempsCible": 8,
    "enonce": "Touche la boule optronique.",
    "cible": {
-    "x": 0.57,
-    "y": 0.58,
+    "x": 0.59,
+    "y": 0.55,
     "rayon": 0.06
    },
    "repere": "boule",
@@ -319,14 +319,14 @@
    "media": [
     {
      "image": {
-      "fichier": "assets/appareils/falcon-7x.webp",
-      "alt": "Falcon 7X blanc aux couleurs de la République française au sol, vu de profil, nez à droite, détouré.",
-      "legende": "Falcon 7X n° 68 de l'armée de l'Air à Lisbonne, novembre 2010. Détourage pour l'appli.",
+      "fichier": "assets/vues/falcon-7x/profil.webp",
+      "alt": "Falcon 7X blanc aux couleurs de la République française au roulage, vu de profil, nez à droite : trois réacteurs à l'arrière dont un à la base de la dérive.",
+      "legende": "Falcon 7X n° 68 de l'armée de l'Air à Lisbonne, novembre 2010. Recadré.",
       "auteur": "Pedro Aragão",
       "licence": "CC BY-SA 3.0",
       "url": "https://commons.wikimedia.org/wiki/File:Dassault_Falcon_7X,_France_-_Air_Force_JP7004045.jpg",
-      "largeur": 1215,
-      "hauteur": 398
+      "largeur": 2400,
+      "hauteur": 912
      },
      "appareil": "falcon-7x"
     }
@@ -343,8 +343,8 @@
    "tempsCible": 8,
    "enonce": "Touche l'entrée d'air du troisième réacteur.",
    "cible": {
-    "x": 0.32,
-    "y": 0.38,
+    "x": 0.31,
+    "y": 0.35,
     "rayon": 0.06
    },
    "repere": "reacteur-central",
@@ -405,14 +405,14 @@
    "media": [
     {
      "image": {
-      "fichier": "assets/appareils/tbm-700.webp",
-      "alt": "TBM 700 blanc de l'armée de l'Air au roulage, vu de profil, nez à gauche, détouré.",
-      "legende": "TBM 700 (code XI) à la base aérienne 118 de Mont-de-Marsan, 2012. Détourage pour l'appli.",
+      "fichier": "assets/vues/tbm-700/profil.webp",
+      "alt": "TBM 700 blanc de l'armée de l'Air au roulage, vu de profil, nez à gauche : hélice, cockpit, porte arrière, aile basse, train sorti.",
+      "legende": "TBM 700 (code XI) à la base aérienne 118 de Mont-de-Marsan, 2012. Recadré.",
       "auteur": "happy days photos and art",
       "licence": "CC BY 2.0",
       "url": "https://commons.wikimedia.org/wiki/File:Socata_TBM_700_French_Air_Force_(7177613331).jpg",
-      "largeur": 1251,
-      "hauteur": 469
+      "largeur": 2400,
+      "hauteur": 1024
      },
      "appareil": "tbm-700"
     }
@@ -431,7 +431,7 @@
    "tempsCible": 8,
    "enonce": "Touche ce qui transforme la puissance du turbopropulseur en traction.",
    "cible": {
-    "x": 0.04,
+    "x": 0.06,
     "y": 0.62,
     "rayon": 0.06
    },

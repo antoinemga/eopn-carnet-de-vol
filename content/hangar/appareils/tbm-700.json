@@ -194,7 +194,7 @@
   {
    "id": "helice",
    "nom": "Hélice",
-   "x": 0.04,
+   "x": 0.06,
    "y": 0.62,
    "court": "PT6A-64, 552 kW.",
    "explication": "Hélice entraînée par un [[turbopropulseur]] Pratt & Whitney Canada PT6A-64.",
@@ -203,67 +203,104 @@
    ],
    "sources": [
     "hg-flugzeuginfo-tbm700"
-   ]
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.0,
+    "y": 0.35,
+    "l": 0.11,
+    "h": 0.55
+   },
+   "famille": "motorisation"
   },
   {
    "id": "cockpit",
    "nom": "Poste de pilotage",
-   "x": 0.37,
+   "x": 0.36,
    "y": 0.5,
    "court": "1 ou 2 pilotes.",
    "explication": "Un ou deux pilotes.",
    "termes": [],
    "sources": [
     "hg-flugzeuginfo-tbm700"
-   ]
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.27,
+    "y": 0.4,
+    "l": 0.15,
+    "h": 0.2
+   },
+   "famille": "cabine"
   },
   {
    "id": "porte",
    "nom": "Porte cabine",
-   "x": 0.53,
-   "y": 0.55,
+   "x": 0.54,
+   "y": 0.48,
    "court": "5 ou 6 passagers.",
    "explication": "Cabine pour 5 ou 6 passagers.",
    "termes": [],
    "sources": [
     "hg-flugzeuginfo-tbm700"
-   ]
+   ],
+   "cadre": {
+    "x": 0.5,
+    "y": 0.38,
+    "l": 0.08,
+    "h": 0.26
+   },
+   "famille": "cabine"
   },
   {
    "id": "aile",
    "nom": "Aile basse",
-   "x": 0.62,
-   "y": 0.72,
+   "x": 0.55,
+   "y": 0.66,
    "court": "12,86 m d’envergure.",
    "explication": "Aile basse de 12,86 m d'envergure.",
    "termes": [],
    "sources": [
     "hg-flugzeuginfo-tbm700"
-   ]
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.37,
+    "y": 0.56,
+    "l": 0.45,
+    "h": 0.14
+   },
+   "famille": "voilure"
   },
   {
    "id": "train",
    "nom": "Train rentrant",
-   "x": 0.5,
-   "y": 0.93,
+   "x": 0.33,
+   "y": 0.86,
    "court": "Ici sorti.",
    "explication": "Train d'atterrissage, sorti au roulage.",
    "termes": [],
    "sources": [
     "hg-flugzeuginfo-tbm700"
-   ]
+   ],
+   "cadre": {
+    "x": 0.14,
+    "y": 0.74,
+    "l": 0.4,
+    "h": 0.2
+   }
   }
  ],
  "anecdotes": [],
  "photo": {
-  "fichier": "assets/appareils/tbm-700.webp",
-  "alt": "TBM 700 blanc de l'armée de l'Air au roulage, vu de profil, nez à gauche, détouré.",
-  "legende": "TBM 700 (code XI) à la base aérienne 118 de Mont-de-Marsan, 2012. Détourage pour l'appli.",
+  "fichier": "assets/vues/tbm-700/profil.webp",
+  "alt": "TBM 700 blanc de l'armée de l'Air au roulage, vu de profil, nez à gauche : hélice, cockpit, porte arrière, aile basse, train sorti.",
+  "legende": "TBM 700 (code XI) à la base aérienne 118 de Mont-de-Marsan, 2012. Recadré.",
   "auteur": "happy days photos and art",
   "licence": "CC BY 2.0",
   "url": "https://commons.wikimedia.org/wiki/File:Socata_TBM_700_French_Air_Force_(7177613331).jpg",
-  "largeur": 1251,
-  "hauteur": 469
+  "largeur": 2400,
+  "hauteur": 1024
  },
  "photos": [],
  "verifie": {
@@ -271,7 +308,126 @@
   "par": "fil Hangar",
   "pointsOuverts": [
    "Caractéristiques d'une source secondaire ; pas de fiche officielle trouvée.",
-   "Repères placés à la main : à contrôler visuellement."
+   "Aucun plan en trait sous licence libre trouvé sur Wikimedia Commons (15/12/2026) : photo plein cadre seulement."
   ]
- }
+ },
+ "vues": [
+  {
+   "id": "profil",
+   "type": "profil",
+   "titre": "Profil",
+   "image": {
+    "fichier": "assets/vues/tbm-700/profil.webp",
+    "alt": "TBM 700 blanc de l'armée de l'Air au roulage, vu de profil, nez à gauche : hélice, cockpit, porte arrière, aile basse, train sorti.",
+    "legende": "TBM 700 (code XI) à la base aérienne 118 de Mont-de-Marsan, 2012. Recadré.",
+    "auteur": "happy days photos and art",
+    "licence": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Socata_TBM_700_French_Air_Force_(7177613331).jpg",
+    "largeur": 2400,
+    "hauteur": 1024
+   },
+   "detoure": false,
+   "reperes": [
+    {
+     "id": "helice",
+     "nom": "Hélice",
+     "x": 0.06,
+     "y": 0.62,
+     "court": "PT6A-64, 552 kW.",
+     "explication": "Hélice entraînée par un [[turbopropulseur]] Pratt & Whitney Canada PT6A-64.",
+     "termes": [
+      "turbopropulseur"
+     ],
+     "sources": [
+      "hg-flugzeuginfo-tbm700"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.0,
+      "y": 0.35,
+      "l": 0.11,
+      "h": 0.55
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "cockpit",
+     "nom": "Poste de pilotage",
+     "x": 0.36,
+     "y": 0.5,
+     "court": "1 ou 2 pilotes.",
+     "explication": "Un ou deux pilotes.",
+     "termes": [],
+     "sources": [
+      "hg-flugzeuginfo-tbm700"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.27,
+      "y": 0.4,
+      "l": 0.15,
+      "h": 0.2
+     },
+     "famille": "cabine"
+    },
+    {
+     "id": "porte",
+     "nom": "Porte cabine",
+     "x": 0.54,
+     "y": 0.48,
+     "court": "5 ou 6 passagers.",
+     "explication": "Cabine pour 5 ou 6 passagers.",
+     "termes": [],
+     "sources": [
+      "hg-flugzeuginfo-tbm700"
+     ],
+     "cadre": {
+      "x": 0.5,
+      "y": 0.38,
+      "l": 0.08,
+      "h": 0.26
+     },
+     "famille": "cabine"
+    },
+    {
+     "id": "aile",
+     "nom": "Aile basse",
+     "x": 0.55,
+     "y": 0.66,
+     "court": "12,86 m d’envergure.",
+     "explication": "Aile basse de 12,86 m d'envergure.",
+     "termes": [],
+     "sources": [
+      "hg-flugzeuginfo-tbm700"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.37,
+      "y": 0.56,
+      "l": 0.45,
+      "h": 0.14
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "train",
+     "nom": "Train rentrant",
+     "x": 0.33,
+     "y": 0.86,
+     "court": "Ici sorti.",
+     "explication": "Train d'atterrissage, sorti au roulage.",
+     "termes": [],
+     "sources": [
+      "hg-flugzeuginfo-tbm700"
+     ],
+     "cadre": {
+      "x": 0.14,
+      "y": 0.74,
+      "l": 0.4,
+      "h": 0.2
+     }
+    }
+   ]
+  }
+ ]
 }
