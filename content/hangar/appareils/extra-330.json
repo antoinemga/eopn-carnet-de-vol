@@ -522,6 +522,222 @@
      "famille": "voilure"
     }
    ]
+  },
+  {
+   "id": "face",
+   "type": "avant",
+   "titre": "De face",
+   "image": {
+    "fichier": "assets/vues/extra-330/face.webp",
+    "alt": "Extra 330SC de l'équipe de voltige au roulage, vu exactement de face : hélice tripale en mouvement, aile basse droite, palettes suspendues sous les ailes, train fixe aux jambes en arc.",
+    "legende": "Extra 330SC F-TGCJ de l'équipe de voltige au meeting de Sarlat-Domme (Dordogne), 6 août 2023. Recadré.",
+    "auteur": "Cjp24",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:F-TGCJ_(02).jpg",
+    "largeur": 2400,
+    "hauteur": 844
+   },
+   "detoure": false,
+   "reperes": [
+    {
+     "id": "helice",
+     "nom": "Hélice tripale",
+     "x": 0.5,
+     "y": 0.41,
+     "court": "Lycoming, 315 ch.",
+     "explication": "Hélice à trois pales, entraînée par un moteur à pistons Lycoming AEIO-580 de 315 ch.",
+     "termes": [],
+     "sources": [
+      "hg-extra-330sc"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.375,
+      "y": 0.13,
+      "l": 0.25,
+      "h": 0.58
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "aile",
+     "nom": "Aile en carbone",
+     "x": 0.19,
+     "y": 0.53,
+     "court": "7,50 m d’envergure.",
+     "explication": "Aile basse en carbone de 7,50 m d'envergure.",
+     "termes": [],
+     "sources": [
+      "hg-extra-330sc"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.02,
+      "y": 0.47,
+      "l": 0.45,
+      "h": 0.11
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "palettes",
+     "nom": "Palettes d'aileron",
+     "x": 0.26,
+     "y": 0.62,
+     "court": "Assistance au roulis",
+     "explication": "Sous chaque aile pend une petite plaque montée sur un mât, en avant de la charnière de l'aileron : une palette. Quand l'aileron braque, l'air pousse la palette dans le même sens et aide le pilote : moins d'effort au manche pour des braquages amples et rapides, indispensables en voltige (AOPA, 2025).",
+     "termes": [],
+     "sources": [
+      "hg-aopa-spades-2025"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.24,
+      "y": 0.55,
+      "l": 0.05,
+      "h": 0.15
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "train-ressort",
+     "nom": "Train fixe à lame",
+     "x": 0.39,
+     "y": 0.84,
+     "court": "Lame en fibre de verre",
+     "explication": "Les jambes du train sont une seule lame souple en fibre de verre, qui amortit en fléchissant ; les roues sont carénées. Le train ne rentre pas : plus simple et plus léger pour un avion de voltige.",
+     "termes": [],
+     "sources": [
+      "hg-extra-330sc"
+     ],
+     "cadre": {
+      "x": 0.385,
+      "y": 0.66,
+      "l": 0.25,
+      "h": 0.25
+     }
+    }
+   ]
+  },
+  {
+   "id": "vol",
+   "type": "vol",
+   "titre": "En vol, fortement incliné",
+   "image": {
+    "fichier": "assets/vues/extra-330/vol.webp",
+    "alt": "Extra 330SC de l'équipe de voltige en vol, très incliné : on voit toute la forme des ailes rouge et blanc, les palettes sous les ailerons, la verrière bulle avec le pilote et l'empennage bleu.",
+    "legende": "Extra 330SC F-TGCJ (n° 05) de l'équipe de voltige en présentation, 9 juin 2019. Recadré.",
+    "auteur": "Alan Wilson",
+    "licence": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Extra_330SC_‘F-TGCJ_05’_(49799431952).jpg",
+    "largeur": 2400,
+    "hauteur": 2986
+   },
+   "detoure": false,
+   "reperes": [
+    {
+     "id": "helice",
+     "nom": "Hélice tripale",
+     "x": 0.92,
+     "y": 0.37,
+     "court": "Lycoming, 315 ch.",
+     "explication": "Hélice à trois pales, entraînée par un moteur à pistons Lycoming AEIO-580 de 315 ch.",
+     "termes": [],
+     "sources": [
+      "hg-extra-330sc"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.86,
+      "y": 0.3,
+      "l": 0.13,
+      "h": 0.2
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "palettes",
+     "nom": "Palettes d'aileron",
+     "x": 0.4,
+     "y": 0.08,
+     "court": "Assistance au roulis",
+     "explication": "Sous chaque aile pend une petite plaque montée sur un mât, en avant de la charnière de l'aileron : une palette. Quand l'aileron braque, l'air pousse la palette dans le même sens et aide le pilote : moins d'effort au manche pour des braquages amples et rapides, indispensables en voltige (AOPA, 2025).",
+     "termes": [],
+     "sources": [
+      "hg-aopa-spades-2025"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.33,
+      "y": 0.02,
+      "l": 0.31,
+      "h": 0.1
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "aile-carbone",
+     "nom": "Aile en carbone",
+     "x": 0.6,
+     "y": 0.26,
+     "court": "7,50 m, réservoir intégré",
+     "explication": "L'aile est un ensemble en fibre de carbone avec le réservoir de carburant intégré (Extra). Le pilote de voltige la charge jusqu'à ±10 g en catégorie voltige.",
+     "termes": [
+      "facteur-de-charge"
+     ],
+     "sources": [
+      "hg-extra-330sc"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.49,
+      "y": 0.03,
+      "l": 0.26,
+      "h": 0.42
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "verriere-bulle",
+     "nom": "Verrière bulle",
+     "x": 0.47,
+     "y": 0.53,
+     "court": "Un seul pilote",
+     "explication": "Monoplace sous une verrière bulle : le pilote voit presque tout autour de lui, indispensable pour garder ses repères au sol pendant une figure.",
+     "termes": [],
+     "sources": [
+      "hg-extra-330sc"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.4,
+      "y": 0.47,
+      "l": 0.15,
+      "h": 0.1
+     },
+     "famille": "cabine"
+    },
+    {
+     "id": "empennage-extra",
+     "nom": "Empennage",
+     "x": 0.14,
+     "y": 0.64,
+     "court": "Profondeur et direction",
+     "explication": "Le plan horizontal porte la gouverne de profondeur (tangage) et la dérive la gouverne de direction (lacet, au palonnier). Sur l'Extra, toute la structure est en composite de carbone.",
+     "termes": [],
+     "sources": [
+      "hg-extra-330sc",
+      "hg-faa-phak-ch6"
+     ],
+     "cadre": {
+      "x": 0.01,
+      "y": 0.47,
+      "l": 0.26,
+      "h": 0.35
+     },
+     "famille": "voilure"
+    }
+   ]
   }
  ]
 }

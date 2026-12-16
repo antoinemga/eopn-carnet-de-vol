@@ -74,11 +74,11 @@
       "fichier": "assets/vues/emb-121-xingu/silhouette.png",
       "alt": "Silhouette du Xingu, de profil.",
       "legende": "Silhouette tirée de la photo de profil.",
-      "auteur": "Alf van Beem",
-      "licence": "Domaine public (versé par l’auteur)",
-      "url": "https://commons.wikimedia.org/wiki/File:Embraer_EMB121_Xingu_YE078_pic1.jpg",
-      "largeur": 988,
-      "hauteur": 430
+      "auteur": "Riik@mctr",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Military_aircraft_at_Manchester_Airport_(22316086781).jpg",
+      "largeur": 1600,
+      "hauteur": 646
      },
      "silhouette": true
     }
@@ -271,13 +271,13 @@
     {
      "image": {
       "fichier": "assets/vues/emb-121-xingu/profil.webp",
-      "alt": "Xingu gris clair de l'armée de l'Air au parking, vu de trois quarts avant, nez à droite : hélices, cockpit, hublots, empennage en T.",
-      "legende": "Xingu n° 078 (code YE), Kleine-Brogel (Belgique), 8 septembre 2018. Recadré.",
-      "auteur": "Alf van Beem",
-      "licence": "Domaine public (versé par l’auteur)",
-      "url": "https://commons.wikimedia.org/wiki/File:Embraer_EMB121_Xingu_YE078_pic1.jpg",
-      "largeur": 2400,
-      "hauteur": 1100
+      "alt": "Xingu gris de l'armée de l'Air roulant sur une piste, vu de profil exact, nez à droite : hélice, cockpit, quatre hublots, aile basse, empennage en T, train sorti.",
+      "legende": "Xingu de l'armée de l'Air (code ZE), aéroport de Manchester (Royaume-Uni), 19 octobre 2015. Recadré.",
+      "auteur": "Riik@mctr",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Military_aircraft_at_Manchester_Airport_(22316086781).jpg",
+      "largeur": 1843,
+      "hauteur": 820
      },
      "appareil": "emb-121-xingu"
     }
@@ -296,8 +296,8 @@
    "tempsCible": 8,
    "enonce": "Touche le plan horizontal de l'empennage en T.",
    "cible": {
-    "x": 0.17,
-    "y": 0.15,
+    "x": 0.1,
+    "y": 0.12,
     "rayon": 0.06
    },
    "repere": "empennage",

@@ -44,7 +44,8 @@
    "statut": "officiel",
    "sources": [
     "hg-pilatus-pc21-brochure",
-    "hg-sirpa-pc21-2019"
+    "hg-sirpa-pc21-2019",
+    "hg-aae-eac-80ans-2024"
    ],
    "unite": "m",
    "libelle": "Envergure"
@@ -55,7 +56,8 @@
    "statut": "officiel",
    "sources": [
     "hg-pilatus-pc21-brochure",
-    "hg-sirpa-pc21-2019"
+    "hg-sirpa-pc21-2019",
+    "hg-aae-eac-80ans-2024"
    ],
    "unite": "m",
    "libelle": "Longueur du fuselage"
@@ -141,7 +143,8 @@
    "statut": "officiel",
    "sources": [
     "hg-pilatus-pc21-brochure",
-    "hg-sirpa-pc21-2019"
+    "hg-sirpa-pc21-2019",
+    "hg-aae-eac-80ans-2024"
    ],
    "libelle": "Facteur de charge"
   },
@@ -170,19 +173,22 @@
   "masseMaxFrance": {
    "valeur": 3100,
    "precision": "exacte",
-   "statut": "officiel",
+   "statut": "incertain",
    "sources": [
-    "hg-sirpa-pc21-2019"
+    "hg-sirpa-pc21-2019",
+    "hg-aae-eac-80ans-2024"
    ],
    "unite": "kg",
-   "libelle": "Masse maximale au décollage (fiche française)"
+   "libelle": "Masse maximale au décollage (fiche française)",
+   "note": "La plaquette des 80 ans de l'École de l'aviation de chasse (novembre 2024) écrit 3 600 kg : deux documents officiels divergent, valeur à confirmer."
   },
   "vmo": {
    "valeur": 689,
    "precision": "exacte",
    "statut": "officiel",
    "sources": [
-    "hg-sirpa-pc21-2019"
+    "hg-sirpa-pc21-2019",
+    "hg-aae-eac-80ans-2024"
    ],
    "unite": "km/h",
    "note": "370 kt, Mach 0,72 : limite à ne pas dépasser. La brochure Pilatus annonce 335 kt en palier à 10 000 ft : ce n'est pas la même grandeur.",
@@ -237,6 +243,46 @@
    ],
    "unite": "kt",
    "libelle": "Vitesse de décrochage (configuration atterrissage)"
+  },
+  "masseVide": {
+   "valeur": 2270,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-eac-80ans-2024"
+   ],
+   "unite": "kg",
+   "libelle": "Masse à vide"
+  },
+  "hauteur": {
+   "valeur": 3.75,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-pc21-2019",
+    "hg-aae-eac-80ans-2024"
+   ],
+   "unite": "m",
+   "libelle": "Hauteur"
+  },
+  "aerofreins": {
+   "valeur": "hydrauliques, tenus jusqu’à +8 g",
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-eac-80ans-2024"
+   ],
+   "note": "Ailes à profil haute vitesse avec ailerons et aérofreins hydrauliques supportant +8 g (EAC, 2024).",
+   "libelle": "Aérofreins"
+  },
+  "sieges": {
+   "valeur": "Martin-Baker Mk 16, zéro-zéro",
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-eac-80ans-2024"
+   ],
+   "libelle": "Sièges éjectables"
   }
  },
  "sections": [
@@ -535,7 +581,7 @@
   "par": "fil Hangar",
   "pointsOuverts": [
    "Identifiant de l'escadron d'instruction de Cognac à créer par le fil Épreuves.",
-   "Masse maximale : 3 100 kg (Sirpa, configuration française) contre 4 250 kg (brochure Pilatus) ; les deux sont affichées.",
+   "Masse maximale : 3 100 kg (Sirpa 2019) contre 3 600 kg (plaquette EAC 2024), deux documents officiels ; 4 250 kg (brochure Pilatus, masse maximale avec emports). Les trois sont affichées.",
    "Aucun plan en trait sous licence libre trouvé sur Wikimedia Commons (15/12/2026) : photo plein cadre seulement."
   ]
  },
@@ -657,6 +703,396 @@
       "y": 0.05,
       "l": 0.12,
       "h": 0.4
+     },
+     "famille": "voilure"
+    }
+   ]
+  },
+  {
+   "id": "sol",
+   "type": "trois-quarts",
+   "titre": "Au parking (trois quarts avant)",
+   "image": {
+    "fichier": "assets/vues/pc-21/sol.webp",
+    "alt": "PC-21 bleu de l'armée de l'Air au parking, vu de trois quarts avant gauche, nez à gauche : hélice à cinq pales, échappement protégé par un bouchon rouge, verrière ouverte d'une seule pièce, flammes rouges de sécurité.",
+    "legende": "PC-21 n° 13 (code 709-FO) au statique du NATO Tiger Meet 2019, Mont-de-Marsan, 18 mai 2019. Recadré.",
+    "auteur": "Dylan Agbagni",
+    "licence": "CC0 (domaine public)",
+    "url": "https://commons.wikimedia.org/wiki/File:Pilatus_PC-21_-_Armée_de_l'air_-_-_Nato_Tiger_Meet_2019_(40923987983).jpg",
+    "largeur": 2400,
+    "hauteur": 960
+   },
+   "detoure": false,
+   "reperes": [
+    {
+     "id": "helice",
+     "nom": "Hélice à 5 pales",
+     "x": 0.07,
+     "y": 0.53,
+     "court": "2,39 m de diamètre.",
+     "explication": "Hélice à cinq pales de 2,39 m, entraînée par un [[turbopropulseur]] PT6A-68B de 1 600 shp.",
+     "termes": [
+      "turbopropulseur"
+     ],
+     "sources": [
+      "hg-pilatus-pc21-brochure"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.03,
+      "y": 0.22,
+      "l": 0.16,
+      "h": 0.68
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "echappement",
+     "nom": "Échappement du turbopropulseur",
+     "x": 0.23,
+     "y": 0.53,
+     "court": "Gaz chauds sur les côtés",
+     "explication": "Le [[turbopropulseur]] PT6 rejette ses gaz par deux tuyères courtes, une de chaque côté du nez, juste derrière l'hélice (ici fermée par un bouchon rouge au parking). C'est un repère pour reconnaître un avion à turbine d'un avion à moteur à pistons.",
+     "termes": [
+      "turbopropulseur"
+     ],
+     "sources": [
+      "hg-sirpa-pc21-2019",
+      "hg-aae-eac-80ans-2024"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.19,
+      "y": 0.46,
+      "l": 0.09,
+      "h": 0.14
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "verriere",
+     "nom": "Verrière",
+     "x": 0.49,
+     "y": 0.29,
+     "court": "Résiste aux oiseaux",
+     "explication": "Une seule verrière couvre les deux places [[places-en-tandem|en tandem]]. Elle est conçue pour résister aux impacts d'oiseaux, un risque réel à basse altitude et à grande vitesse (fiche technique de l'École de l'aviation de chasse, 2024).",
+     "termes": [
+      "places-en-tandem"
+     ],
+     "sources": [
+      "hg-sirpa-pc21-2019",
+      "hg-aae-eac-80ans-2024"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.35,
+      "y": 0.18,
+      "l": 0.3,
+      "h": 0.2
+     },
+     "famille": "cabine"
+    },
+    {
+     "id": "derive",
+     "nom": "Dérive",
+     "x": 0.79,
+     "y": 0.2,
+     "court": "Stabilité de route.",
+     "explication": "La dérive empêche l'avion de déraper ; la gouverne de direction, à son bord arrière, se commande au palonnier.",
+     "termes": [],
+     "sources": [
+      "hg-pilatus-pc21-brochure"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.74,
+      "y": 0.06,
+      "l": 0.08,
+      "h": 0.34
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "aile-aerofreins",
+     "nom": "Aile haute vitesse",
+     "x": 0.8,
+     "y": 0.59,
+     "court": "Profil rapide, +8 g",
+     "explication": "L'aile a un profil « haute vitesse », avec ailerons et aérofreins hydrauliques, et supporte +8 g : de quoi reproduire la mécanique du combat aérien avec un avion à hélice (EAC, 2024).",
+     "termes": [
+      "facteur-de-charge"
+     ],
+     "sources": [
+      "hg-aae-eac-80ans-2024"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.45,
+      "y": 0.52,
+      "l": 0.5,
+      "h": 0.13
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "train-sol",
+     "nom": "Train d'atterrissage",
+     "x": 0.59,
+     "y": 0.82,
+     "court": "Tricycle rentrant",
+     "explication": "Train tricycle : une roue avant orientable et deux jambes principales, qui se rétractent en vol. Les cales rouges empêchent l'avion de rouler au parking.",
+     "termes": [],
+     "sources": [
+      "hg-pilatus-pc21-brochure"
+     ],
+     "cadre": {
+      "x": 0.25,
+      "y": 0.68,
+      "l": 0.38,
+      "h": 0.27
+     }
+    }
+   ]
+  },
+  {
+   "id": "patrouille",
+   "type": "vol",
+   "titre": "En patrouille",
+   "image": {
+    "fichier": "assets/vues/pc-21/patrouille.webp",
+    "alt": "Deux PC-21 bleus de l'armée de l'Air en vol serré, inclinés, vus de profil, nez à droite : on voit le dessus des ailes, les deux places sous la verrière et l'hélice qui tourne.",
+    "legende": "Deux PC-21 de l'équipe de présentation Mustang X-Ray (709-FI et 709-FD), 16 juillet 2022. Recadré.",
+    "auteur": "Airwolfhound",
+    "licence": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:PC21_Team_Mustang_(52298632823).jpg",
+    "largeur": 2400,
+    "hauteur": 1279
+   },
+   "detoure": false,
+   "reperes": [
+    {
+     "id": "helice",
+     "nom": "Hélice à 5 pales",
+     "x": 0.89,
+     "y": 0.24,
+     "court": "2,39 m de diamètre.",
+     "explication": "Hélice à cinq pales de 2,39 m, entraînée par un [[turbopropulseur]] PT6A-68B de 1 600 shp.",
+     "termes": [
+      "turbopropulseur"
+     ],
+     "sources": [
+      "hg-pilatus-pc21-brochure"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.8,
+      "y": 0.07,
+      "l": 0.1,
+      "h": 0.3
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "cockpit",
+     "nom": "Cockpit en tandem",
+     "x": 0.53,
+     "y": 0.16,
+     "court": "Élève et instructeur.",
+     "explication": "Deux places [[places-en-tandem|en tandem]] sous une verrière unique, avec écrans, [[viseur-tete-haute|viseur tête haute]] et [[siege-zero-zero|sièges éjectables zéro-zéro]].",
+     "termes": [
+      "places-en-tandem",
+      "viseur-tete-haute",
+      "siege-zero-zero"
+     ],
+     "sources": [
+      "hg-pilatus-pc21-brochure"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.41,
+      "y": 0.1,
+      "l": 0.24,
+      "h": 0.14
+     },
+     "famille": "cabine"
+    },
+    {
+     "id": "aile-dessus",
+     "nom": "Aile",
+     "x": 0.71,
+     "y": 0.17,
+     "court": "Aile basse, extrados visible",
+     "explication": "En virage, l'avion s'incline et montre le dessus de l'aile (l'extrados). Les ailerons, au bord arrière près des saumons, commandent le roulis : le PC-21 tourne sur lui-même à 200° par seconde.",
+     "termes": [],
+     "sources": [
+      "hg-pilatus-pc21-brochure",
+      "hg-faa-phak-ch6"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.58,
+      "y": 0.07,
+      "l": 0.2,
+      "h": 0.24
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "derive",
+     "nom": "Dérive",
+     "x": 0.14,
+     "y": 0.12,
+     "court": "Stabilité de route.",
+     "explication": "La dérive empêche l'avion de déraper ; la gouverne de direction, à son bord arrière, se commande au palonnier.",
+     "termes": [],
+     "sources": [
+      "hg-pilatus-pc21-brochure"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.08,
+      "y": 0.04,
+      "l": 0.12,
+      "h": 0.25
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "patrouille",
+     "nom": "Vol en patrouille",
+     "x": 0.6,
+     "y": 0.66,
+     "court": "Formation serrée",
+     "explication": "Deux avions à quelques mètres l'un de l'autre : l'ailier suit les mouvements du leader. Le vol en formation fait partie de la phase Basic sur PC-21, avec la gestion des pannes, la voltige, la navigation et le vol de nuit (Sirpa, 2019).",
+     "termes": [],
+     "sources": [
+      "hg-sirpa-pc21-2019"
+     ],
+     "cadre": {
+      "x": 0.18,
+      "y": 0.47,
+      "l": 0.8,
+      "h": 0.5
+     }
+    }
+   ]
+  },
+  {
+   "id": "dessous",
+   "type": "vol",
+   "titre": "Vu de dessous",
+   "image": {
+    "fichier": "assets/vues/pc-21/dessous.webp",
+    "alt": "PC-21 de l'armée de l'Air vu exactement de dessous, nez à droite : aile droite et trapézoïdale, cocardes sous les ailes, plan horizontal de queue, deux tuyères d'échappement courbes de part et d'autre du nez.",
+    "legende": "PC-21 de la patrouille Mustang X au meeting national de l'Air de Cognac, 21 mai 2022. Recadré sur un seul avion.",
+    "auteur": "Falcon® Photography",
+    "licence": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Patrouille_Mustang_X.jpg",
+    "largeur": 1459,
+    "hauteur": 1157
+   },
+   "detoure": false,
+   "reperes": [
+    {
+     "id": "helice",
+     "nom": "Hélice à 5 pales",
+     "x": 0.9,
+     "y": 0.45,
+     "court": "2,39 m de diamètre.",
+     "explication": "Hélice à cinq pales de 2,39 m, entraînée par un [[turbopropulseur]] PT6A-68B de 1 600 shp.",
+     "termes": [
+      "turbopropulseur"
+     ],
+     "sources": [
+      "hg-pilatus-pc21-brochure"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.86,
+      "y": 0.29,
+      "l": 0.1,
+      "h": 0.23
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "echappement",
+     "nom": "Échappement du turbopropulseur",
+     "x": 0.84,
+     "y": 0.36,
+     "court": "Gaz chauds sur les côtés",
+     "explication": "Le [[turbopropulseur]] PT6 rejette ses gaz par deux tuyères courtes, une de chaque côté du nez, juste derrière l'hélice (ici fermée par un bouchon rouge au parking). C'est un repère pour reconnaître un avion à turbine d'un avion à moteur à pistons.",
+     "termes": [
+      "turbopropulseur"
+     ],
+     "sources": [
+      "hg-sirpa-pc21-2019",
+      "hg-aae-eac-80ans-2024"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.81,
+      "y": 0.33,
+      "l": 0.07,
+      "h": 0.18
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "aile-plan",
+     "nom": "Forme de l’aile",
+     "x": 0.57,
+     "y": 0.17,
+     "court": "9,11 m, trapézoïdale",
+     "explication": "Vue de dessous, l'aile est trapézoïdale : large à l'emplanture, plus étroite au bout. 9,11 m d'envergure pour 11,22 m de long : l'avion est plus long que large, comme un avion de combat.",
+     "termes": [],
+     "sources": [
+      "hg-sirpa-pc21-2019",
+      "hg-aae-eac-80ans-2024"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.48,
+      "y": 0.0,
+      "l": 0.19,
+      "h": 0.9
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "train-rentre",
+     "nom": "Train rentré",
+     "x": 0.57,
+     "y": 0.38,
+     "court": "Roues dans l’aile",
+     "explication": "En vol, les roues du train principal se replient dans l'aile, près du fuselage : moins de traînée, donc plus de vitesse.",
+     "termes": [],
+     "sources": [
+      "hg-pilatus-pc21-brochure"
+     ],
+     "cadre": {
+      "x": 0.53,
+      "y": 0.33,
+      "l": 0.08,
+      "h": 0.2
+     }
+    },
+    {
+     "id": "empennage",
+     "nom": "Plan horizontal de queue",
+     "x": 0.11,
+     "y": 0.33,
+     "court": "Tangage",
+     "explication": "Le plan horizontal stabilise l'avion en tangage. La gouverne de profondeur, à son bord arrière, se commande en tirant ou poussant le manche : le nez monte ou descend.",
+     "termes": [],
+     "sources": [
+      "hg-faa-phak-ch6"
+     ],
+     "cadre": {
+      "x": 0.05,
+      "y": 0.27,
+      "l": 0.12,
+      "h": 0.42
      },
      "famille": "voilure"
     }

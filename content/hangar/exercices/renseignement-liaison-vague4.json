@@ -274,13 +274,13 @@
     {
      "image": {
       "fichier": "assets/vues/mq-9-reaper/profil.webp",
-      "alt": "Drone MQ-9 Reaper de l'US Air Force en approche, vu de trois quarts avant, train sorti : boule optronique sous le nez, bombe et missiles sous l'aile, empennage en V, hélice propulsive à l'arrière.",
-      "legende": "MQ-9 Reaper de l'US Air Force en approche, Afghanistan, décembre 2007 : même modèle que les Reaper français, mais aucune photo libre d'un Reaper français n'a été trouvée. Recadré.",
-      "auteur": "Staff Sgt. Brian Ferguson, US Air Force",
+      "alt": "Drone MQ-9 Reaper gris de l'US Air Force au parking, vu de profil exact, nez à droite : nez bombé, boule optronique sous le nez, aile longue vue par la tranche, train tricycle calé, empennage en V et hélice propulsive à l'arrière.",
+      "legende": "MQ-9 Reaper 16-307 de l'US Air Force, base des Marines de Kaneohe Bay (Hawaï), 6 juillet 2022 : même modèle que les Reaper français. Recadré.",
+      "auteur": "Airman 1st Class Ariel O'Shea, US Air Force",
       "licence": "Domaine public (armée américaine)",
-      "url": "https://commons.wikimedia.org/wiki/File:MQ-9_Reaper_in_flight_(2007).jpg",
-      "largeur": 1920,
-      "hauteur": 823
+      "url": "https://commons.wikimedia.org/wiki/File:General_Atomics_MQ-9_Reaper_lands_at_MCAS_Kaneohe_Bay,_Hawaii_(USA),_on_6_July_2022_(220706-F-IU083-1286).JPG",
+      "largeur": 2400,
+      "hauteur": 1033
      },
      "appareil": "mq-9-reaper"
     }
@@ -300,8 +300,8 @@
    "tempsCible": 8,
    "enonce": "Touche la boule optronique.",
    "cible": {
-    "x": 0.59,
-    "y": 0.55,
+    "x": 0.86,
+    "y": 0.72,
     "rayon": 0.06
    },
    "repere": "boule",
@@ -406,13 +406,13 @@
     {
      "image": {
       "fichier": "assets/vues/tbm-700/profil.webp",
-      "alt": "TBM 700 blanc de l'armée de l'Air au roulage, vu de profil, nez à gauche : hélice, cockpit, porte arrière, aile basse, train sorti.",
-      "legende": "TBM 700 (code XI) à la base aérienne 118 de Mont-de-Marsan, 2012. Recadré.",
-      "auteur": "happy days photos and art",
+      "alt": "TBM 700 blanc de l'armée de l'Air au roulage, vu de profil côté droit, nez à droite : hélice en mouvement, cockpit, hublots, aile basse, train sorti, dérive en flèche.",
+      "legende": "TBM 700 n° 131 (code XQ) de l'armée de l'Air, 17 juillet 2023. Recadré.",
+      "auteur": "Ronnie Macdonald",
       "licence": "CC BY 2.0",
-      "url": "https://commons.wikimedia.org/wiki/File:Socata_TBM_700_French_Air_Force_(7177613331).jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Socata_TBM_700_5D4_0805_(53075084637).jpg",
       "largeur": 2400,
-      "hauteur": 1024
+      "hauteur": 994
      },
      "appareil": "tbm-700"
     }
@@ -431,8 +431,8 @@
    "tempsCible": 8,
    "enonce": "Touche ce qui transforme la puissance du turbopropulseur en traction.",
    "cible": {
-    "x": 0.06,
-    "y": 0.62,
+    "x": 0.9,
+    "y": 0.645,
     "rayon": 0.06
    },
    "repere": "helice",
