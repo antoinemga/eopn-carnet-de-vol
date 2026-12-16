@@ -150,7 +150,7 @@ export function Calcul() {
               <section className="launch panel rise d1">
                 <span className="mono accent launch-eopn">EOPN-001 · TAMI-C, ARITHMÉTIQUE</span>
                 <h2 className="serif launch-h">Sprint de calcul</h2>
-                <p className="launch-p">Des calculs enchaînés contre la montre. Le niveau monte quand tu réussis vite, il redescend à la première erreur.</p>
+                <p className="launch-p">Calculs enchaînés contre la montre : le niveau suit ta vitesse et tes erreurs.</p>
                 <SkillChips options={MENTAL.map((s) => ({ id: s, name: SKILLS[s].name }))} value={sprintSkill} onChange={setSprintSkill} />
                 <div className="launch-row">
                   <Seg values={[60, 90, 120]} value={sprintSec} onChange={setSprintSec} unit="s" />
@@ -163,7 +163,7 @@ export function Calcul() {
               <section className="launch panel rise d2">
                 <span className="mono accent launch-eopn">EOPN-012 · CSSA, PROBLÈMES ARITHMÉTIQUES</span>
                 <h2 className="serif launch-h">Problèmes de vol</h2>
-                <p className="launch-p">Vitesse, carburant, conversions : des énoncés courts à quatre propositions, avec la méthode au corrigé.</p>
+                <p className="launch-p">Vitesse, carburant, conversions : quatre propositions, la méthode au corrigé.</p>
                 <SkillChips options={PROBLEMS.map((s) => ({ id: s, name: SKILLS[s].name }))} value={probSkill} onChange={setProbSkill} />
                 <div className="launch-row">
                   <Seg values={[4, 8, 12]} value={probN} onChange={setProbN} unit="énoncés" />
@@ -176,10 +176,7 @@ export function Calcul() {
               <section className="launch panel rise d3">
                 <span className="mono accent launch-eopn">EOPN-012 · CALCUL DE TÊTE DU PILOTE</span>
                 <h2 className="serif launch-h">Règles de tête en vol</h2>
-                <p className="launch-p">
-                  Règle du 60, plan à 3°, température standard, vent de travers, vitesse vraie, calage, virage : la règle de tête et la valeur exacte sont
-                  acceptées. Saisie au pavé, chrono cible, schéma tracé à la correction.
-                </p>
+                <p className="launch-p">Règle du 60, plan à 3°, ISA, vent, TAS : règle de tête ou valeur exacte, au pavé et au chrono.</p>
                 <div className="launch-row">
                   <button type="button" className="btn ghost" onClick={() => setLecon(TETE_LECON)}>
                     Revoir les règles

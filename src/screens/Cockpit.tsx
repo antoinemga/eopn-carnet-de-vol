@@ -324,10 +324,7 @@ function Entrainer({ onRun, onAttitude, onPilotage, onPannes, onBanque }: { onRu
         <section className="launch panel rise d1">
           <span className="mono accent launch-eopn">EOPN-010 · EOPN-011 · CSSA, LECTURE D’INSTRUMENTS</span>
           <h2 className="serif launch-h">Lecture rapide</h2>
-          <p className="launch-p">
-            Un cadran s’allume sur la planche : lis-le et choisis la bonne valeur. Le temps conseillé raccourcit à mesure que ton échelon monte, et les altitudes
-            grimpent jusqu’au niveau de croisière.
-          </p>
+          <p className="launch-p">Un cadran s’allume : lis-le vite. Le temps raccourcit à mesure que tu montes d’échelon.</p>
           <SkillChips options={INST_ALL.map((s) => ({ id: s, name: INST_SKILLS[s].name }))} value={skill} onChange={setSkill} />
           <div className="launch-row">
             <div className="duree seg" role="radiogroup" aria-label="Nombre de lectures">
@@ -347,10 +344,7 @@ function Entrainer({ onRun, onAttitude, onPilotage, onPannes, onBanque }: { onRu
         <section className="launch panel rise d2">
           <span className="mono accent launch-eopn">EOPN-010 · GÉNÉRATEUR · ÉCH. {Math.floor(etats.banque.skills[ATTITUDE_SKILL]?.echelon ?? 1)}</span>
           <h2 className="serif launch-h">Attitude inverse</h2>
-          <p className="launch-p">
-            Un Rafale B vu de l’extérieur, quatre tableaux de bord : un seul lui correspond. Inclinaison, puis assiette, cap et variomètre ; à l’échelon 5, une vue 3/4 arrière. Le piège
-            classique : l’horizon artificiel penche à l’inverse de l’avion.
-          </p>
+          <p className="launch-p">Un Rafale B vu de dehors, quatre tableaux de bord : un seul lui correspond. Piège : l’horizon penche à l’inverse.</p>
           <div className="launch-row">
             <button type="button" className="btn" onClick={onAttitude}>
               Lancer 10 avions
@@ -361,10 +355,7 @@ function Entrainer({ onRun, onAttitude, onPilotage, onPannes, onBanque }: { onRu
         <section className="launch panel rise d2">
           <span className="mono accent launch-eopn">EOPN-015 · EOPN-010 · GÉNÉRATEUR · ÉCH. {Math.floor(etats.banque.skills[PILOTAGE_SKILL]?.echelon ?? 1)}</span>
           <h2 className="serif launch-h">Pilotage tête haute</h2>
-          <p className="launch-p">
-            Quatre missions au collimateur : palier sous turbulence, virage au cap, mise en palier, couloir de portes en 3D, consignes combinées. Tu pilotes au vecteur
-            vitesse, la loi à appliquer est chiffrée au briefing et le débriefing rejoue ta trajectoire en montrant où il fallait anticiper.
-          </p>
+          <p className="launch-p">Quatre missions au vecteur vitesse : palier, virage, portes 3D. Le débriefing rejoue ta trajectoire.</p>
           <div className="launch-row">
             <button type="button" className="btn" onClick={onPilotage}>
               Lancer 4 missions
@@ -375,10 +366,7 @@ function Entrainer({ onRun, onAttitude, onPilotage, onPannes, onBanque }: { onRu
         <section className="launch panel rise d2">
           <span className="mono accent launch-eopn">EOPN-011 · GÉNÉRATEUR · ÉCH. {Math.floor(etats.banque.skills[PANNES_SKILL]?.echelon ?? 1)}</span>
           <h2 className="serif launch-h">Diagnostic de panne</h2>
-          <p className="launch-p">
-            Le tableau vit : montée, descente, palier. Une prise Pitot ou statique se bouche, la dépression faiblit, ou rien. Le tableau se fige : quelle panne ? La correction
-            rejoue le vol avec, sous chaque cadran faux, la valeur vraie et la valeur affichée.
-          </p>
+          <p className="launch-p">Le tableau vit, une prise se bouche, il se fige : quelle panne ? La correction rejoue le vol.</p>
           <div className="launch-row">
             <button type="button" className="btn" onClick={onPannes}>
               Lancer 8 vols

@@ -297,10 +297,7 @@ function Entrainer({ onRun }: { onRun: (r: { skills: CarteSkill[]; budget: numbe
         <section className="launch panel rise d1">
           <span className="mono accent launch-eopn">EOPN-001 · 012 · 019 · CULTURE DU TERRAIN ET CALCUL EN SITUATION</span>
           <h2 className="serif launch-h">Navigation</h2>
-          <p className="launch-p">
-            Place une base sans aide, reconnais-la parmi ses voisines, puis calcule distance, route et temps de vol entre deux terrains. Aux échelons hauts, les points des
-            bases disparaissent et les leurres se rapprochent.
-          </p>
+          <p className="launch-p">Place une base, reconnais-la, puis calcule distance, route et temps de vol entre deux terrains.</p>
           <SkillChips options={opts} value={skill} onChange={setSkill} />
           <div className="launch-row">
             <div className="duree seg" role="radiogroup" aria-label="Nombre de questions">

@@ -485,10 +485,7 @@ function Entrainer({ onRun }: { onRun: (c: string[]) => void }) {
         <section className="launch panel rise d1">
           <span className="mono accent launch-eopn">EOPN-020 · CULTURE AÉRONAUTIQUE · ENTRETIEN</span>
           <h2 className="serif launch-h">Le Hangar</h2>
-          <p className="launch-p">
-            Reconnaître un appareil sur un détail, situer ses éléments, retenir ses chiffres officiels, distinguer deux versions. Chaque réponse s’appuie sur une
-            fiche sourcée.
-          </p>
+          <p className="launch-p">Reconnaître un appareil sur un détail, retenir ses chiffres, distinguer deux versions. Tout est sourcé.</p>
           <SkillChips options={opts} value={skill} onChange={setSkill} />
           <div className="launch-row">
             <button type="button" className="btn" onClick={() => onRun(skill ? [skill] : opts.map((o) => o.id))}>
