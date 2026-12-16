@@ -1,0 +1,746 @@
+{
+ "contenu": "eopn-contenu/1",
+ "id": "mirage-iv-p",
+ "nom": "Dassault Mirage IV P",
+ "nomCourt": "Mirage IV P",
+ "famille": "combat",
+ "constructeur": "Avions Marcel Dassault-Breguet Aviation",
+ "pays": "France",
+ "enService": false,
+ "service": {
+  "depuis": {
+   "valeur": 1964,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-mirage-ivp"
+   ],
+   "note": "Mise en service le 17 février 1964 (Mirage IV A, plaquette) ; premier escadron déclaré opérationnel le 1er octobre 1964 (source secondaire). Version IV P en service à partir du 1er mai 1986 (source secondaire)."
+  },
+  "retrait": {
+   "valeur": 2005,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-wiki-mirage-iv-en"
+   ],
+   "note": "Fin de la mission de bombardement nucléaire le 31 juillet 1996, reprise par le Mirage 2000N ; derniers IV P, devenus avions de reconnaissance stratégique, retirés en 2005."
+  },
+  "effectif": {
+   "valeur": 62,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-wiki-mirage-iv-en"
+   ],
+   "unite": "unités",
+   "note": "Mirage IV A de série reçus par l'armée de l'Air de 1964 à 1968, sans compter 4 prototypes ; 18 d'entre eux ont été transformés en IV P (contrat de juillet 1984). Plus en service."
+  },
+  "unites": [],
+  "remarques": "Selon la plaquette d'époque, la 91e escadre de bombardement mettait en œuvre le Mirage IV P avec les escadrons 1/91 Gascogne (Mont-de-Marsan) et 2/91 Bretagne (Cazaux). Les derniers avions ont volé à l'escadron 1/91 Gascogne jusqu'en 2005 (source secondaire)."
+ },
+ "resume": "Le bombardier supersonique qui a porté la dissuasion nucléaire française de 1964 à 1996 : biplace à aile delta, Mach 2,2, ravitaillable en vol. Sa version IV P emportait le missile nucléaire ASMP ; elle a fini sa carrière en reconnaissance stratégique, en 2005.",
+ "roles": [
+  "Bombardement stratégique nucléaire (1964-1996)",
+  "Reconnaissance stratégique (1996-2005)"
+ ],
+ "specs": {
+  "envergure": {
+   "valeur": 11.84,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-mirage-ivp"
+   ],
+   "unite": "m",
+   "libelle": "Envergure"
+  },
+  "longueur": {
+   "valeur": 23.32,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-mirage-ivp"
+   ],
+   "unite": "m",
+   "libelle": "Longueur"
+  },
+  "hauteur": {
+   "valeur": 5.42,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-mirage-ivp"
+   ],
+   "unite": "m",
+   "libelle": "Hauteur"
+  },
+  "masseVide": {
+   "valeur": 15,
+   "precision": "environ",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-mirage-ivp"
+   ],
+   "unite": "t",
+   "note": "« 15 t » sur la plaquette. Masse maximale illisible sur la copie consultée : non reprise.",
+   "libelle": "Masse à vide équipé"
+  },
+  "moteurs": {
+   "valeur": 2,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-mirage-ivp"
+   ],
+   "unite": "unités",
+   "note": "Réacteurs SNECMA Atar 9K (la copie de la plaquette, peu lisible, porte « 9 K 14 » ; Wikipédia indique Atar 9K-50).",
+   "libelle": "Nombre de moteurs"
+  },
+  "pousseeSec": {
+   "valeur": 4.7,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-mirage-ivp"
+   ],
+   "unite": "t",
+   "libelle": "Poussée à sec par moteur"
+  },
+  "pousseeUnitaire": {
+   "valeur": 6.7,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-mirage-ivp"
+   ],
+   "unite": "t",
+   "libelle": "Poussée avec postcombustion par moteur"
+  },
+  "machMax": {
+   "valeur": 2.2,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-mirage-ivp"
+   ],
+   "unite": "Mach",
+   "libelle": "Vitesse maximale"
+  },
+  "plafond": {
+   "valeur": 55000,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-mirage-ivp"
+   ],
+   "unite": "ft",
+   "libelle": "Plafond opérationnel"
+  },
+  "rayonAction": {
+   "valeur": 4000,
+   "precision": "plus-de",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-mirage-ivp"
+   ],
+   "unite": "km",
+   "note": "« Supérieur à 4 000 km » (plaquette).",
+   "libelle": "Rayon d'action"
+  },
+  "ravitaillement": {
+   "valeur": "oui",
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-mirage-ivp",
+    "hg-wiki-mirage-iv-en"
+   ],
+   "note": "Perche fixe dans le nez (source secondaire).",
+   "libelle": "Ravitaillement en vol"
+  },
+  "armement": {
+   "valeur": "1 missile nucléaire ASMP",
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-mirage-ivp"
+   ],
+   "libelle": "Armement (IV P)"
+  },
+  "equipage": {
+   "valeur": 2,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-mirage-ivp"
+   ],
+   "unite": "personnes",
+   "note": "Un pilote et un navigateur.",
+   "libelle": "Équipage"
+  }
+ },
+ "sections": [
+  {
+   "titre": "Le premier vecteur de la dissuasion",
+   "blocs": [
+    {
+     "texte": "Premier vol du Mirage IV A le 17 juin 1959, mise en service dans l'armée de l'Air le 17 février 1964 (plaquette). Le premier escadron a été déclaré opérationnel le 1er octobre 1964 (source secondaire).",
+     "termes": [],
+     "sources": [
+      "hg-aae-cp-mirage-ivp",
+      "hg-wiki-mirage-iv-en"
+     ]
+    },
+    {
+     "texte": "Les premiers Mirage IV A emportaient une bombe nucléaire à chute libre (AN-11 puis AN-22) logée dans un creux sous le fuselage (source secondaire).",
+     "termes": [],
+     "sources": [
+      "hg-wiki-mirage-iv-en"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Voler loin, à deux",
+   "blocs": [
+    {
+     "texte": "Un pilote devant, un navigateur derrière. Avec sa perche de [[ravitaillement-en-vol|ravitaillement en vol]] dans le nez, son rayon d'action dépassait 4 000 km (plaquette).",
+     "termes": [
+      "ravitaillement-en-vol"
+     ],
+     "sources": [
+      "hg-aae-cp-mirage-ivp",
+      "hg-wiki-mirage-iv-en"
+     ]
+    },
+    {
+     "texte": "Les Mirage IV A volaient souvent par deux : l'un portait l'arme, l'autre des réservoirs et une nacelle de ravitaillement pour le ravitailler en route. La France avait aussi acheté des avions ravitailleurs C-135F (source secondaire).",
+     "termes": [
+      "nacelle-ravitaillement"
+     ],
+     "sources": [
+      "hg-wiki-mirage-iv-en"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Mach 2,2 et un record du monde",
+   "blocs": [
+    {
+     "texte": "Deux Atar 9K de 4,7 t de [[poussee|poussée]] à sec et 6,7 t avec [[postcombustion]], [[mach|Mach 2,2]], [[plafond]] opérationnel de 55 000 ft (plaquette).",
+     "termes": [
+      "poussee",
+      "postcombustion",
+      "mach",
+      "plafond"
+     ],
+     "sources": [
+      "hg-aae-cp-mirage-ivp"
+     ]
+    },
+    {
+     "texte": "Le 19 septembre 1960, le Mirage IV A 001 a battu le record du monde de vitesse sur 1 000 km en circuit fermé, à 1 821 km/h de moyenne (plaquette).",
+     "termes": [],
+     "sources": [
+      "hg-aae-cp-mirage-ivp"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Le IV P : ASMP, puis reconnaissance",
+   "blocs": [
+    {
+     "texte": "Un contrat de juillet 1984 a fait moderniser 18 Mirage IV A pour emporter le missile nucléaire ASMP : ce sont les IV P, en service à partir du 1er mai 1986 (source secondaire). La plaquette décrit un système de navigation et de bombardement à centrales à inertie et des contre-mesures électroniques.",
+     "termes": [],
+     "sources": [
+      "hg-wiki-mirage-iv-en",
+      "hg-aae-cp-mirage-ivp"
+     ]
+    },
+    {
+     "texte": "Le 31 juillet 1996, le Mirage IV P a laissé la mission nucléaire au Mirage 2000N ; il a continué en reconnaissance stratégique jusqu'en 2005 (source secondaire).",
+     "termes": [],
+     "sources": [
+      "hg-wiki-mirage-iv-en"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Décoller court grâce à des fusées",
+   "blocs": [
+    {
+     "texte": "Pour décoller lourd sur une piste plus courte, le Mirage IV pouvait porter 12 fusées à poudre sous l'aile : c'est le [[rato|décollage assisté par fusées]] (source secondaire). La deuxième photo en montre un, au meeting de Mont-de-Marsan en 1998.",
+     "termes": [
+      "rato"
+     ],
+     "sources": [
+      "hg-wiki-mirage-iv-en"
+     ]
+    }
+   ]
+  }
+ ],
+ "differences": [
+  {
+   "avec": "rafale-b",
+   "sujet": "L'avion de la dissuasion",
+   "ici": "Bombardier biplace, 1 missile ASMP (IV P), mission nucléaire jusqu’en 1996.",
+   "laBas": "Biplace omnirôle, porteur du missile ASMP-A en plus de toutes ses autres missions.",
+   "pourquoi": "Le Mirage IV ne faisait que la frappe stratégique et la reconnaissance ; le Rafale porte l'arme nucléaire aéroportée sans renoncer à ses autres missions.",
+   "sources": [
+    "hg-aae-cp-mirage-ivp",
+    "hg-wiki-mirage-iv-en",
+    "hg-dassault-rafale-adapter",
+    "hg-aae-dissuasion"
+   ]
+  }
+ ],
+ "reperes": [
+  {
+   "id": "perche",
+   "nom": "Perche de ravitaillement",
+   "x": 0.93,
+   "y": 0.52,
+   "court": "Dans le nez",
+   "explication": "Une perche fixe dans le nez : en la plantant dans le panier d'un ravitailleur, le Mirage IV allongeait son rayon d'action, déjà supérieur à 4 000 km (plaquette).",
+   "termes": [
+    "ravitaillement-en-vol"
+   ],
+   "sources": [
+    "hg-aae-cp-mirage-ivp",
+    "hg-wiki-mirage-iv-en"
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.86,
+    "y": 0.46,
+    "l": 0.12,
+    "h": 0.1
+   },
+   "famille": "ravitaillement"
+  },
+  {
+   "id": "equipage",
+   "nom": "Pilote et navigateur",
+   "x": 0.735,
+   "y": 0.41,
+   "court": "2 hommes en tandem",
+   "explication": "Un pilote à l'avant, sous la verrière ; un navigateur derrière lui, qui conduisait la navigation et le bombardement avec des centrales à inertie (plaquette).",
+   "termes": [
+    "places-en-tandem"
+   ],
+   "sources": [
+    "hg-aae-cp-mirage-ivp"
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.66,
+    "y": 0.35,
+    "l": 0.14,
+    "h": 0.12
+   },
+   "famille": "cabine"
+  },
+  {
+   "id": "entree-air",
+   "nom": "Entrée d'air",
+   "x": 0.625,
+   "y": 0.54,
+   "court": "Une par réacteur",
+   "explication": "Une entrée d'air de chaque côté du fuselage, une pour chacun des deux réacteurs Atar.",
+   "termes": [
+    "entree-d-air"
+   ],
+   "sources": [
+    "hg-aae-cp-mirage-ivp"
+   ],
+   "cadre": {
+    "x": 0.58,
+    "y": 0.45,
+    "l": 0.07,
+    "h": 0.17
+   },
+   "famille": "motorisation"
+  },
+  {
+   "id": "aile-delta",
+   "nom": "Aile delta",
+   "x": 0.45,
+   "y": 0.63,
+   "court": "Comme les autres Mirage",
+   "explication": "Une grande aile triangulaire, sans empennage horizontal : l'[[aile-delta|aile delta]] des Mirage, ici à l'échelle d'un bombardier de 23 m de long.",
+   "termes": [
+    "aile-delta"
+   ],
+   "sources": [
+    "hg-aae-cp-mirage-ivp"
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.15,
+    "y": 0.55,
+    "l": 0.55,
+    "h": 0.17
+   },
+   "famille": "voilure"
+  },
+  {
+   "id": "tuyeres",
+   "nom": "Deux tuyères",
+   "x": 0.07,
+   "y": 0.6,
+   "court": "2 × 6,7 t avec PC",
+   "explication": "Deux réacteurs Atar 9K : 4,7 t de poussée à sec et 6,7 t avec [[postcombustion]] chacun, assez pour Mach 2,2 (plaquette).",
+   "termes": [
+    "postcombustion",
+    "poussee"
+   ],
+   "sources": [
+    "hg-aae-cp-mirage-ivp"
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.04,
+    "y": 0.47,
+    "l": 0.08,
+    "h": 0.24
+   },
+   "famille": "motorisation"
+  },
+  {
+   "id": "train",
+   "nom": "Train principal à 4 roues",
+   "x": 0.36,
+   "y": 0.86,
+   "court": "Pour un avion lourd",
+   "explication": "Chaque jambe de train principal porte quatre roues (deux paires) pour répartir la masse d'un avion pesant 15 t à vide.",
+   "termes": [],
+   "sources": [
+    "hg-aae-cp-mirage-ivp"
+   ],
+   "cadre": {
+    "x": 0.29,
+    "y": 0.74,
+    "l": 0.14,
+    "h": 0.18
+   }
+  }
+ ],
+ "anecdotes": [],
+ "entretien": [
+  {
+   "texte": "Bombardier stratégique biplace, il a porté la dissuasion nucléaire aéroportée française de 1964 à 1996, puis il a servi en reconnaissance stratégique jusqu'en 2005.",
+   "type": "role",
+   "statut": "secondaire",
+   "sources": [
+    "hg-aae-cp-mirage-ivp",
+    "hg-wiki-mirage-iv-en"
+   ]
+  },
+  {
+   "texte": "Le 19 septembre 1960, le Mirage IV A 001 a battu le record du monde de vitesse sur 1 000 km en circuit fermé, à 1 821 km/h de moyenne.",
+   "type": "chiffre",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-mirage-ivp"
+   ]
+  },
+  {
+   "texte": "18 Mirage IV A ont été transformés en IV P pour emporter le missile nucléaire ASMP, en service à partir de 1986.",
+   "type": "histoire",
+   "statut": "secondaire",
+   "sources": [
+    "hg-wiki-mirage-iv-en"
+   ]
+  },
+  {
+   "texte": "Il était mis en œuvre par la 91e escadre de bombardement : escadrons 1/91 Gascogne à Mont-de-Marsan et 2/91 Bretagne à Cazaux (plaquette d'époque).",
+   "type": "unites",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-mirage-ivp"
+   ]
+  }
+ ],
+ "photo": {
+  "fichier": "assets/vues/mirage-iv-p/profil.webp",
+  "alt": "Mirage IV P camouflé gris et vert au roulage, vu de profil exact, nez à droite : longue perche dans le nez, verrière, entrée d'air sur le flanc, grande aile delta, train principal à quatre roues, dérive et deux tuyères à l'arrière.",
+  "legende": "Mirage IV P n° 61 (code CH) de l'escadron de reconnaissance stratégique 1/91 Gascogne, Mont-de-Marsan, 15 mai 2004, un an avant le retrait. Recadré.",
+  "auteur": "Jerry Gunner",
+  "licence": "CC BY 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:61_CH_AMD_Mirage_IVP_ERS_1_91_GASCOGNE_from_BA118_Mont_de_Marsan_(3114194268).jpg",
+  "largeur": 2400,
+  "hauteur": 713
+ },
+ "photos": [],
+ "verifie": {
+  "date": "2026-12-16",
+  "par": "fil Hangar",
+  "pointsOuverts": [
+   "Plaquette d'époque non datée : masse maximale illisible sur la copie, réacteur peu lisible (« 9 K 14 »).",
+   "Effectif reçu et dates de retrait d'après Wikipédia (secondaire) : à confirmer par une source officielle.",
+   "Aucun plan en trait libre du Mirage IV trouvé sur Commons (16/12/2026)."
+  ]
+ },
+ "vues": [
+  {
+   "id": "profil",
+   "type": "profil",
+   "titre": "Profil",
+   "image": {
+    "fichier": "assets/vues/mirage-iv-p/profil.webp",
+    "alt": "Mirage IV P camouflé gris et vert au roulage, vu de profil exact, nez à droite : longue perche dans le nez, verrière, entrée d'air sur le flanc, grande aile delta, train principal à quatre roues, dérive et deux tuyères à l'arrière.",
+    "legende": "Mirage IV P n° 61 (code CH) de l'escadron de reconnaissance stratégique 1/91 Gascogne, Mont-de-Marsan, 15 mai 2004, un an avant le retrait. Recadré.",
+    "auteur": "Jerry Gunner",
+    "licence": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:61_CH_AMD_Mirage_IVP_ERS_1_91_GASCOGNE_from_BA118_Mont_de_Marsan_(3114194268).jpg",
+    "largeur": 2400,
+    "hauteur": 713
+   },
+   "detoure": false,
+   "reperes": [
+    {
+     "id": "perche",
+     "nom": "Perche de ravitaillement",
+     "x": 0.93,
+     "y": 0.52,
+     "court": "Dans le nez",
+     "explication": "Une perche fixe dans le nez : en la plantant dans le panier d'un ravitailleur, le Mirage IV allongeait son rayon d'action, déjà supérieur à 4 000 km (plaquette).",
+     "termes": [
+      "ravitaillement-en-vol"
+     ],
+     "sources": [
+      "hg-aae-cp-mirage-ivp",
+      "hg-wiki-mirage-iv-en"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.86,
+      "y": 0.46,
+      "l": 0.12,
+      "h": 0.1
+     },
+     "famille": "ravitaillement"
+    },
+    {
+     "id": "equipage",
+     "nom": "Pilote et navigateur",
+     "x": 0.735,
+     "y": 0.41,
+     "court": "2 hommes en tandem",
+     "explication": "Un pilote à l'avant, sous la verrière ; un navigateur derrière lui, qui conduisait la navigation et le bombardement avec des centrales à inertie (plaquette).",
+     "termes": [
+      "places-en-tandem"
+     ],
+     "sources": [
+      "hg-aae-cp-mirage-ivp"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.66,
+      "y": 0.35,
+      "l": 0.14,
+      "h": 0.12
+     },
+     "famille": "cabine"
+    },
+    {
+     "id": "entree-air",
+     "nom": "Entrée d'air",
+     "x": 0.625,
+     "y": 0.54,
+     "court": "Une par réacteur",
+     "explication": "Une entrée d'air de chaque côté du fuselage, une pour chacun des deux réacteurs Atar.",
+     "termes": [
+      "entree-d-air"
+     ],
+     "sources": [
+      "hg-aae-cp-mirage-ivp"
+     ],
+     "cadre": {
+      "x": 0.58,
+      "y": 0.45,
+      "l": 0.07,
+      "h": 0.17
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "aile-delta",
+     "nom": "Aile delta",
+     "x": 0.45,
+     "y": 0.63,
+     "court": "Comme les autres Mirage",
+     "explication": "Une grande aile triangulaire, sans empennage horizontal : l'[[aile-delta|aile delta]] des Mirage, ici à l'échelle d'un bombardier de 23 m de long.",
+     "termes": [
+      "aile-delta"
+     ],
+     "sources": [
+      "hg-aae-cp-mirage-ivp"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.15,
+      "y": 0.55,
+      "l": 0.55,
+      "h": 0.17
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "tuyeres",
+     "nom": "Deux tuyères",
+     "x": 0.07,
+     "y": 0.6,
+     "court": "2 × 6,7 t avec PC",
+     "explication": "Deux réacteurs Atar 9K : 4,7 t de poussée à sec et 6,7 t avec [[postcombustion]] chacun, assez pour Mach 2,2 (plaquette).",
+     "termes": [
+      "postcombustion",
+      "poussee"
+     ],
+     "sources": [
+      "hg-aae-cp-mirage-ivp"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.04,
+      "y": 0.47,
+      "l": 0.08,
+      "h": 0.24
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "train",
+     "nom": "Train principal à 4 roues",
+     "x": 0.36,
+     "y": 0.86,
+     "court": "Pour un avion lourd",
+     "explication": "Chaque jambe de train principal porte quatre roues (deux paires) pour répartir la masse d'un avion pesant 15 t à vide.",
+     "termes": [],
+     "sources": [
+      "hg-aae-cp-mirage-ivp"
+     ],
+     "cadre": {
+      "x": 0.29,
+      "y": 0.74,
+      "l": 0.14,
+      "h": 0.18
+     }
+    }
+   ]
+  },
+  {
+   "id": "decollage",
+   "type": "vol",
+   "titre": "Décollage assisté par fusées",
+   "image": {
+    "fichier": "assets/vues/mirage-iv-p/decollage.webp",
+    "alt": "Mirage IV P camouflé en montée raide juste après le décollage, vu de dessous et de côté : train encore sorti, fusées allumées sous le fuselage, postcombustion, grande aile delta.",
+    "legende": "Mirage IV P n° 53 (code BZ) au décollage assisté par fusées pendant une présentation en vol, Mont-de-Marsan, 18 juillet 1998. Recadré.",
+    "auteur": "Rob Schleiffert",
+    "licence": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Mirage_IVP_(17017214482).jpg",
+    "largeur": 2400,
+    "hauteur": 1209
+   },
+   "detoure": false,
+   "reperes": [
+    {
+     "id": "fusees",
+     "nom": "Fusées de décollage",
+     "x": 0.64,
+     "y": 0.72,
+     "court": "12 fusées à poudre",
+     "explication": "Des fusées à poudre, accrochées sous l'avion, poussent pendant quelques secondes : le Mirage IV pouvait en porter 12 pour décoller lourd sur une piste plus courte. C'est le [[rato|décollage assisté par fusées]].",
+     "termes": [
+      "rato"
+     ],
+     "sources": [
+      "hg-wiki-mirage-iv-en"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.58,
+      "y": 0.63,
+      "l": 0.16,
+      "h": 0.19
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "tuyeres",
+     "nom": "Deux tuyères",
+     "x": 0.87,
+     "y": 0.85,
+     "court": "2 × 6,7 t avec PC",
+     "explication": "Deux réacteurs Atar 9K : 4,7 t de poussée à sec et 6,7 t avec [[postcombustion]] chacun, assez pour Mach 2,2 (plaquette).",
+     "termes": [
+      "postcombustion",
+      "poussee"
+     ],
+     "sources": [
+      "hg-aae-cp-mirage-ivp"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.81,
+      "y": 0.76,
+      "l": 0.1,
+      "h": 0.16
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "perche",
+     "nom": "Perche de ravitaillement",
+     "x": 0.06,
+     "y": 0.08,
+     "court": "Dans le nez",
+     "explication": "Une perche fixe dans le nez : en la plantant dans le panier d'un ravitailleur, le Mirage IV allongeait son rayon d'action, déjà supérieur à 4 000 km (plaquette).",
+     "termes": [
+      "ravitaillement-en-vol"
+     ],
+     "sources": [
+      "hg-aae-cp-mirage-ivp",
+      "hg-wiki-mirage-iv-en"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.01,
+      "y": 0.03,
+      "l": 0.12,
+      "h": 0.12
+     },
+     "famille": "ravitaillement"
+    },
+    {
+     "id": "aile-delta",
+     "nom": "Aile delta",
+     "x": 0.66,
+     "y": 0.56,
+     "court": "Comme les autres Mirage",
+     "explication": "Une grande aile triangulaire, sans empennage horizontal : l'[[aile-delta|aile delta]] des Mirage, ici à l'échelle d'un bombardier de 23 m de long.",
+     "termes": [
+      "aile-delta"
+     ],
+     "sources": [
+      "hg-aae-cp-mirage-ivp"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.5,
+      "y": 0.48,
+      "l": 0.3,
+      "h": 0.16
+     },
+     "famille": "voilure"
+    }
+   ]
+  }
+ ]
+}

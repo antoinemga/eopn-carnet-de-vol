@@ -707,6 +707,23 @@
     "hg-pilatus-pc21-brochure",
     "hg-aae-eac-alphajet"
    ]
+  },
+  {
+   "id": "rato",
+   "terme": "Décollage assisté par fusées (RATO)",
+   "definition": "Des fusées à poudre accrochées sous l'avion ajoutent leur poussée pendant quelques secondes au décollage, puis s'éteignent. L'avion lourd décolle ainsi sur une piste plus courte. Le Mirage IV pouvait en porter 12.",
+   "sources": [
+    "hg-wiki-mirage-iv-en"
+   ]
+  },
+  {
+   "id": "reconnaissance-aerienne",
+   "terme": "Reconnaissance aérienne",
+   "definition": "Mission qui consiste à aller photographier ou filmer une zone (objectifs, dégâts après une frappe, mouvements de troupes) et à rapporter les images au commandement. Le Mirage F1 CR avait une caméra sous le nez et un capteur infrarouge à la place d'un canon ; le Rafale emporte aujourd'hui ses capteurs en nacelle.",
+   "sources": [
+    "hg-aae-cp-mirage-f1cr",
+    "hg-wiki-mirage-f1-en"
+   ]
   }
  ]
 }
