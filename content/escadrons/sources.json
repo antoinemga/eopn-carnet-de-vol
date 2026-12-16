@@ -734,6 +734,715 @@
    "publie": null,
    "consulte": "2026-12-12",
    "note": "Source d'État étrangère : classée secondaire selon la règle du projet."
+  },
+  {
+   "id": "es-aae-page-m2000-5f",
+   "titre": "Mirage 2000-5F (fiche du site de l'AAE)",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace (fiche d'aéronef)",
+   "url": "https://www.defense.gouv.fr/air/nos-aeronefs/nos-avions/mirage-2000-5f",
+   "type": "primaire",
+   "publie": null,
+   "consulte": "2026-12-15",
+   "note": "Page non datée, lue le 15/12/2026 : groupe de chasse 01.002 « Cigognes », BA 116 Luxeuil, dernier escadron spécialisé dans la défense aérienne ; Mirage 2000-5F aussi à Djibouti."
+  },
+  {
+   "id": "es-aae-page-m2000d",
+   "titre": "Mirage 2000 D (fiche du site de l'AAE)",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace (fiche d'aéronef)",
+   "url": "https://www.defense.gouv.fr/air/nos-aeronefs/nos-avions/mirage-2000",
+   "type": "primaire",
+   "publie": null,
+   "consulte": "2026-12-15",
+   "note": "Page non datée (mentionne Barkhane, donc ancienne), lue le 15/12/2026 : 3e escadre de chasse, BA 133 Nancy ; photo d'un Mirage 2000D de l'escadron 3/3 « Ardennes »."
+  },
+  {
+   "id": "es-aae-page-caracal",
+   "titre": "H225M Caracal (fiche du site de l'AAE)",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace (fiche d'aéronef)",
+   "url": "https://www.defense.gouv.fr/air/nos-aeronefs/nos-helicopteres/caracal-h225-m",
+   "type": "primaire",
+   "publie": null,
+   "consulte": "2026-12-15",
+   "note": "Page non datée, lue le 15/12/2026 : EH 1/67 « Pyrénées », BA 120 Cazaux ; seule unité en Europe à ravitailler en vol un hélicoptère en opérations."
+  },
+  {
+   "id": "es-aae-page-reaper",
+   "titre": "MQ-9 Reaper (fiche du site de l'AAE)",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace (fiche d'aéronef)",
+   "url": "https://www.defense.gouv.fr/air/nos-aeronefs/nos-drones/mq-9-reaper",
+   "type": "primaire",
+   "publie": null,
+   "consulte": "2026-12-15",
+   "note": "Lue le 15/12/2026 : BA 709, 33e ESRA, notamment l'escadron de drones 1/33 « Belfort » ; standard Block 5 ER depuis le 19/12/2024."
+  },
+  {
+   "id": "es-aae-page-pc21",
+   "titre": "Pilatus PC-21 (fiche du site de l'AAE)",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace (fiche d'aéronef)",
+   "url": "https://www.defense.gouv.fr/air/nos-aeronefs/nos-avions/pilatus-pc-21",
+   "type": "primaire",
+   "publie": null,
+   "consulte": "2026-12-15",
+   "note": "Lue le 15/12/2026 : deux premiers PC-21 arrivés à la BA 709 de Cognac le 30/08/2018."
+  },
+  {
+   "id": "es-aae-ia-m2000d-2026",
+   "titre": "Intelligence artificielle embarquée : premier vol expérimental d'un Mirage 2000D",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace (actualités)",
+   "url": "https://www.defense.gouv.fr/air/actualites/intelligence-artificielle-embarquee-premier-vol-experimental-dun-mirage-2000d",
+   "type": "primaire",
+   "publie": "2026-12-11",
+   "consulte": "2026-12-15",
+   "note": "Vol du 08/12/2026, Mirage 2000D de l'ECE 1/30 « Côte d'Argent »."
+  },
+  {
+   "id": "es-aae-guepe-2026",
+   "titre": "Système GUEPE : « game changer » pour le renseignement électromagnétique",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace (actualités)",
+   "url": "https://www.defense.gouv.fr/air/actualites/systeme-guepe-game-changer-renseignement-electromagnetique",
+   "type": "primaire",
+   "publie": "2026-12-09",
+   "consulte": "2026-12-15",
+   "note": "Légende : Mirage 2000D de l'EC 3/11 « Corse »."
+  },
+  {
+   "id": "es-aae-anti-g-2026",
+   "titre": "S'entraîner aux manœuvres anti-g à Saint-Dizier",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace (actualités)",
+   "url": "https://www.defense.gouv.fr/air/actualites/sentrainer-aux-manoeuvres-anti-g-saint-dizier",
+   "type": "primaire",
+   "publie": "2026-12-10",
+   "consulte": "2026-12-15",
+   "note": "L'ETR 3/4 « Aquitaine » a été le premier doté du MAG Trainer."
+  },
+  {
+   "id": "es-aae-normandie-niemen-2026",
+   "titre": "Une délégation singapourienne en visite au sein de la base aérienne de Mont-de-Marsan",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace (actualités)",
+   "url": "https://www.defense.gouv.fr/air/actualites/delegation-singapourienne-visite-au-sein-base-aerienne-mont-marsan",
+   "type": "primaire",
+   "publie": "2026-11-29",
+   "consulte": "2026-12-15",
+   "note": "Régiment de chasse 02.030 « Normandie-Niémen », BA 118 ; présentation statique d'un Rafale."
+  },
+  {
+   "id": "es-aae-a400m-27e-2026",
+   "titre": "L'armée de l'Air et de l'Espace réceptionne son 27e A400M Atlas",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace (actualités)",
+   "url": "https://www.defense.gouv.fr/air/actualites/larmee-lair-lespace-receptionne-son-27e-a400m-atlas",
+   "type": "primaire",
+   "publie": "2026-11-22",
+   "consulte": "2026-12-15",
+   "note": "27e A400M réceptionné le 18/11/2026 à la BA 123, affecté à l'ET 4/61 « Béarn »."
+  },
+  {
+   "id": "es-aae-etr-etp-2026",
+   "titre": "Rafale et A330 MRTT Phénix : préparer ensemble les équipages de demain",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace (actualités)",
+   "url": "https://www.defense.gouv.fr/air/actualites/rafale-a330-mrtt-phenix-preparer-ensemble-equipages-demain",
+   "type": "primaire",
+   "publie": "2026-11-09",
+   "consulte": "2026-12-15",
+   "note": "ETR 3/4 « Aquitaine » (formation Rafale, Saint-Dizier) et ETP 3/31 « Landes » (formation A330 MRTT Phénix, Istres)."
+  },
+  {
+   "id": "es-aae-balbuzard-2026",
+   "titre": "« BALBUZARD 2026 » : rapidité de projection et interopérabilité",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace (actualités)",
+   "url": "https://www.defense.gouv.fr/air/actualites/balbuzard-2026-rapidite-projection-interoperabilite",
+   "type": "primaire",
+   "publie": "2026-11-06",
+   "consulte": "2026-12-15",
+   "note": "CN-235 et H225M Caracal de l'ET 68 « Antilles-Guyane », BA 367 Cayenne."
+  },
+  {
+   "id": "es-aae-pegase26-qatar-2026",
+   "titre": "PÉGASE 26 : au Qatar, une coopération aérienne renforcée autour du Rafale",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace (actualités)",
+   "url": "https://www.defense.gouv.fr/air/actualites/pegase-26-au-qatar-cooperation-aerienne-renforcee-autour-du-rafale",
+   "type": "primaire",
+   "publie": "2026-10-29",
+   "consulte": "2026-12-15",
+   "note": "Ravitaillement de deux Mirage 2000-5 et deux Mirage 2000D de l'EC 3/11 depuis Djibouti."
+  },
+  {
+   "id": "es-aae-m2000d-accident-2026",
+   "titre": "Décès de l'équipage d'un Mirage 2000D de l'armée de l'Air et de l'Espace",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace (actualités)",
+   "url": "https://www.defense.gouv.fr/air/actualites/deces-lequipage-dun-mirage-2000d-larmee-lair-lespace",
+   "type": "primaire",
+   "publie": "2026-10-21",
+   "consulte": "2026-12-15",
+   "note": "Mirage 2000D de l'EC 2/3 « Champagne », BA 133 ; formation au sein du 2/3 pour la qualification de pilote de combat opérationnel."
+  },
+  {
+   "id": "es-aae-pegase26-2026",
+   "titre": "PÉGASE 26 : les ailes françaises ont pris part au plus grand exercice aérien multinational d'Asie",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace (actualités)",
+   "url": "https://www.defense.gouv.fr/air/actualites/pegase-26-ailes-francaises-ont-pris-part-au-plus-grand-exercice-aerien-multinational-dasie",
+   "type": "primaire",
+   "publie": "2026-10-16",
+   "consulte": "2026-12-15",
+   "note": "Trois Rafale C et 55 aviateurs de l'EC 1/7 « Provence », BA 104 (Émirats arabes unis)."
+  },
+  {
+   "id": "es-aae-ba123-90ans-2026",
+   "titre": "BA 123 : 90 ans d'histoire, une base en transformation constante",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace (actualités)",
+   "url": "https://www.defense.gouv.fr/air/actualites/ba123-90-ans-dhistoire-base-transformation-constante",
+   "type": "primaire",
+   "publie": "2026-10-07",
+   "consulte": "2026-12-15",
+   "note": "La 61e escadre, créée en 1946, regroupe aujourd'hui les ET 1/61 « Touraine » et 4/61 « Béarn » ; le 3/61 « Poitou » est l'escadron des forces spéciales Air."
+  },
+  {
+   "id": "es-aae-gascogne-cvm-2026",
+   "titre": "70e anniversaire de la croix de la Valeur militaire",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace (actualités)",
+   "url": "https://www.defense.gouv.fr/air/actualites/70e-anniversaire-croix-valeur-militaire",
+   "type": "primaire",
+   "publie": "2026-10-05",
+   "consulte": "2026-12-15",
+   "note": "EC 1/4 « Gascogne », BA 113 ; première croix de la Valeur militaire de l'escadron pour Serval et Barkhane (2013-2016)."
+  },
+  {
+   "id": "es-aae-la-fayette-110-2026",
+   "titre": "L'escadron de chasse « La Fayette » fête 110 ans d'engagement",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace (actualités)",
+   "url": "https://www.defense.gouv.fr/air/actualites/lescadron-chasse-fayette-fete-110-ans-dengagement",
+   "type": "primaire",
+   "publie": "2026-04-15",
+   "consulte": "2026-12-15",
+   "note": "110e anniversaire célébré le 14/04/2026 à Saint-Dizier ; escadrille créée en 1916 par des volontaires américains."
+  },
+  {
+   "id": "es-aae-4e-corse-2026",
+   "titre": "Les Rafale de la 4e escadre de chasse s'entraînent en Corse",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace (actualités)",
+   "url": "https://www.defense.gouv.fr/air/actualites/rafale-4e-escadre-chasse-sentrainent-corse",
+   "type": "primaire",
+   "publie": "2026-04-09",
+   "consulte": "2026-12-15",
+   "note": "Cibles tractées par des Alphajet de l'escadron de chasse 3/8 « Côte d'Or », BA 120 Cazaux."
+  },
+  {
+   "id": "es-aae-reaper-hellfire-2026",
+   "titre": "L'armée de l'Air et de l'Espace réalise ses premiers tirs anti-drone, avec un missile Hellfire, depuis un MQ-9 Reaper",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace (actualités)",
+   "url": "https://www.defense.gouv.fr/air/actualites/larmee-lair-lespace-realise-ses-premiers-tirs-anti-drone-missile-hellfire-mq-9-reaper",
+   "type": "primaire",
+   "publie": "2026-04-08",
+   "consulte": "2026-12-15",
+   "note": "Tirs du 02/04/2026 sur le champ de tir de l'île du Levant."
+  },
+  {
+   "id": "es-aae-moyen-orient-2026",
+   "titre": "Faire face : une réalité depuis les premières heures du conflit au Moyen-Orient",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace (actualités)",
+   "url": "https://www.defense.gouv.fr/air/actualites/faire-face-realite-premieres-heures-du-conflit-au-moyen-orient",
+   "type": "primaire",
+   "publie": "2026-03-16",
+   "consulte": "2026-12-15",
+   "note": "Conflit commencé le 28/02/2026 ; Rafale de l'EC 1/7 « Provence » renforcés par des avions venus de métropole."
+  },
+  {
+   "id": "es-aae-ardennes-ader-2025",
+   "titre": "Au cœur du cockpit : la promotion ADER 2026 vit l'expérience « Ardennes »",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace (actualités)",
+   "url": "https://www.defense.gouv.fr/air/actualites/au-coeur-du-cockpit-promotion-ader-2026-vit-lexperience-ardennes",
+   "type": "primaire",
+   "publie": "2025-12-05",
+   "consulte": "2026-12-15",
+   "note": "EC 3/3 « Ardennes », BA 133 Nancy."
+  },
+  {
+   "id": "es-aae-solenzara-sar-2025",
+   "titre": "Recherche et sauvetage pour l'escadron d'hélicoptères 1/44 « Solenzara »",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace (actualités)",
+   "url": "https://www.defense.gouv.fr/air/actualites/recherche-sauvetage-lescadron-dhelicopteres-144-solenzara",
+   "type": "primaire",
+   "publie": "2025-12-04",
+   "consulte": "2026-12-15",
+   "note": "Puma d'alerte SAR 24 h sur 24 et 365 jours par an."
+  },
+  {
+   "id": "es-aae-edca-japon-2025",
+   "titre": "Coopération bilatérale franco-japonaise sur les capacités des AWACS",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace (actualités)",
+   "url": "https://www.defense.gouv.fr/air/actualites/cooperation-bilaterale-franco-japonaise-capacites-awacs",
+   "type": "primaire",
+   "publie": "2025-12-19",
+   "consulte": "2026-12-15",
+   "note": "Désignation officielle : 36e escadron de détection et de contrôle aéroportés (EDCA) « Berry », BA 702 Avord."
+  },
+  {
+   "id": "es-aae-poitou-80-2025",
+   "titre": "Le Twin Otter : polyvalence et discrétion au service des opérations spéciales",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace (actualités)",
+   "url": "https://www.defense.gouv.fr/air/actualites/twin-otter-polyvalence-discretion-au-service-operations-speciales",
+   "type": "primaire",
+   "publie": "2025-10-27",
+   "consulte": "2026-12-15",
+   "note": "Flotte du 3/61 « Poitou » : A400M, C-130, DHC-6 Twin Otter ; créé le 10/05/1945 à Lyon-Bron comme groupe de transport 4/15 « Poitou »."
+  },
+  {
+   "id": "es-aae-volfa-2025",
+   "titre": "« Volfa » 25 : la chasse dans le sang",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace (actualités)",
+   "url": "https://www.defense.gouv.fr/air/actualites/volfa-25-chasse-sang",
+   "type": "primaire",
+   "publie": "2025-10-14",
+   "consulte": "2026-12-15",
+   "note": "Navigateur sur Rafale B à l'EC 1/4 « Gascogne » (Saint-Dizier) ; pilote de Mirage 2000D à l'EC 1/3 « Navarre » (BA 133 Nancy)."
+  },
+  {
+   "id": "es-aae-parcours-nosa-2025",
+   "titre": "Dix questions au capitaine Justine, navigatrice officier systèmes d'armes sur Rafale",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace (actualités)",
+   "url": "https://www.defense.gouv.fr/air/actualites/dix-questions-au-capitaine-justine-navigatrice-officier-systemes-darmes-rafale",
+   "type": "primaire",
+   "publie": "2025-10-17",
+   "consulte": "2026-12-15",
+   "note": "Parcours : École de l'air et de l'espace, SR22 à Salon, PC-21 à Cognac, macaron, ETR sur Rafale."
+  },
+  {
+   "id": "es-aae-tir-corse-2025",
+   "titre": "Campagne de tir en Corse : le Rafale au cœur de l'entraînement opérationnel",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace (actualités)",
+   "url": "https://www.defense.gouv.fr/air/actualites/campagne-tir-corse-rafale-au-coeur-lentrainement-operationnel",
+   "type": "primaire",
+   "publie": "2025-09-24",
+   "consulte": "2026-12-15",
+   "note": "Trois Alphajet de l'escadron d'entraînement 3/8 « Côte d'Or » (BA 120) tractent les cibles."
+  },
+  {
+   "id": "es-aae-jep-2025",
+   "titre": "Journées européennes du patrimoine 2025 : l'armée de l'Air et de l'Espace vous dévoile ses secrets",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace (actualités)",
+   "url": "https://www.defense.gouv.fr/air/actualites/journees-europeennes-du-patrimoine-2025-larmee-lair-lespace-vous-devoile-ses-secrets-0",
+   "type": "primaire",
+   "publie": "2025-09-15",
+   "consulte": "2026-12-15",
+   "note": "Défense aérienne assurée à Luxeuil depuis 2011 par le groupe de chasse 01.002 « Cigognes » et ses Mirage 2000-5F."
+  },
+  {
+   "id": "es-aae-m2000d-djibouti-2025",
+   "titre": "Le Mirage 2000 D de retour à Djibouti",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace (actualités)",
+   "url": "https://www.defense.gouv.fr/air/actualites/mirage-2000-retour-djibouti",
+   "type": "primaire",
+   "publie": "2025-08-19",
+   "consulte": "2026-12-15",
+   "note": "Deux Mirage 2000D RMV rejoignent la BA 188, aux côtés des trois Mirage 2000-5F de l'EC 3/11 « Corse »."
+  },
+  {
+   "id": "es-aae-parcours-transport-2025",
+   "titre": "Portrait : rencontre avec le capitaine Jason, élève pilote de transport",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace (actualités)",
+   "url": "https://www.defense.gouv.fr/air/actualites/portait-rencontre-capitaine-jason-eleve-pilote-transport",
+   "type": "primaire",
+   "publie": "2025-08-11",
+   "consulte": "2026-12-15",
+   "note": "Parcours : formation initiale à Salon (théorie, planeur, Cirrus SR20), tronc commun sur Grob 120 à Cognac, puis École de l'aviation de transport à Avord sur Xingu, puis ET 1/61 « Touraine »."
+  },
+  {
+   "id": "es-aae-et68-chef-2025",
+   "titre": "Lieutenant-colonel Guillaume, chef de l'escadron de transport 68 « Antilles-Guyane »",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace (actualités)",
+   "url": "https://www.defense.gouv.fr/air/actualites/lieutenant-colonel-guillaume-chef-lescadron-transport-68-antilles-guyane",
+   "type": "primaire",
+   "publie": "2025-07-10",
+   "consulte": "2026-12-15",
+   "note": "L'ET 3/62 « Ventoux » a quitté Creil pour Évreux en juillet 2016."
+  },
+  {
+   "id": "es-aae-mustang-2025",
+   "titre": "Nouvelle saison, nouvelle équipe pour la patrouille Mustang X-Ray",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace (actualités)",
+   "url": "https://www.defense.gouv.fr/air/actualites/nouvelle-saison-nouvelle-equipe-patrouille-mustang-x-ray",
+   "type": "primaire",
+   "publie": "2025-07-08",
+   "consulte": "2026-12-15",
+   "note": "Escadron d'instruction en vol (EIV) 3/13 « Auvergne » de l'École de l'aviation de chasse ; démonstrations sur PC-21."
+  },
+  {
+   "id": "es-aae-14juillet-2025",
+   "titre": "14 juillet 2025 : l'événement bleu, blanc, rouge",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace (actualités)",
+   "url": "https://www.defense.gouv.fr/air/actualites/14-juillet-2025-levenement-bleu-blanc-rouge",
+   "type": "primaire",
+   "publie": "2025-07-16",
+   "consulte": "2026-12-15",
+   "note": "La 33e ESRA présente un ALSR Vador et un MQ-9 Reaper."
+  },
+  {
+   "id": "es-aae-macaronnage-cognac-2025",
+   "titre": "Cérémonie de macaronnage au musée d'Art et d'Histoire de Cognac",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace (actualités)",
+   "url": "https://www.defense.gouv.fr/air/actualites/ceremonie-macaronnage-au-musee-dart-dhistoire-cognac",
+   "type": "primaire",
+   "publie": "2025-06-26",
+   "consulte": "2026-12-15",
+   "note": "École de l'aviation de chasse (EAC) 315 « Christian Martell », à la BA 709 depuis 2020 ; macaron = insigne de pilote depuis 1916."
+  },
+  {
+   "id": "es-aae-a400m-pco-2025",
+   "titre": "Annonce officielle de la pleine capacité opérationnelle de l'A400M Atlas",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace (actualités)",
+   "url": "https://www.defense.gouv.fr/air/actualites/annonce-officielle-pleine-capacite-operationnelle-la400m-atlas",
+   "type": "primaire",
+   "publie": "2025-06-21",
+   "consulte": "2026-12-15",
+   "note": "PCO annoncée le 19/06/2025 au Bourget ; ravitaillement des Caracal de l'EH 1/67 par A400M opérationnel depuis 2024."
+  },
+  {
+   "id": "es-aae-pc7-mkx-2025",
+   "titre": "La livrée du PC-7 MKX a été dévoilée",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace (actualités)",
+   "url": "https://www.defense.gouv.fr/air/actualites/livree-du-pc-7-mkx-ete-devoilee",
+   "type": "primaire",
+   "publie": "2025-06-20",
+   "consulte": "2026-12-15",
+   "note": "Programme Mentor 2 : le PC-7 MKX, implanté à Salon, remplacera à terme les Grob 120A de Cognac et les Cirrus SR20 de Salon."
+  },
+  {
+   "id": "es-aae-orange-50ans-2025",
+   "titre": "Orange : 50 ans d'excellence pour les voilures tournantes",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace (actualités)",
+   "url": "https://www.defense.gouv.fr/air/actualites/orange-50-ans-dexcellence-voilures-tournantes",
+   "type": "primaire",
+   "publie": "2025-05-15",
+   "consulte": "2026-12-15",
+   "note": "CIEH 00.341 « Colonel Alexis Santini » et EH 01.065 « Alpilles », créés le 01/05/1975 ; le CIEH forme tous les pilotes d'hélicoptères de l'AAE."
+  },
+  {
+   "id": "es-aae-cigonex-2025",
+   "titre": "« CIGONEX » : l'envolée des cigognes",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace (actualités)",
+   "url": "https://www.defense.gouv.fr/air/actualites/cigonex-lenvolee-cigognes",
+   "type": "primaire",
+   "publie": "2025-04-25",
+   "consulte": "2026-12-15",
+   "note": "Six escadrilles « Cigognes » : SPA 3, SPA 73, SPA 103 (GC 1/2), SPA 67 (EC 2/3), SPA 26 (EC 1/5), SPA 167 (EC 2/4)."
+  },
+  {
+   "id": "es-aae-ramstein-2025",
+   "titre": "« Ramstein Flag » 2025 : synergie et fraternité dans les airs",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace (actualités)",
+   "url": "https://www.defense.gouv.fr/air/actualites/ramstein-flag-2025-synergie-fraternite-airs",
+   "type": "primaire",
+   "publie": "2025-04-17",
+   "consulte": "2026-12-15",
+   "note": "Cinq Rafale de l'escadron de chasse et d'expérimentation 01.030 « Côte d'Argent »."
+  },
+  {
+   "id": "es-aae-vendee-2025",
+   "titre": "Première mission d'évaluation des forces pour l'escadron de chasse 1/5 « Vendée »",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace (actualités)",
+   "url": "https://www.defense.gouv.fr/air/actualites/premiere-mission-devaluation-forces-lescadron-chasse-15-vendee",
+   "type": "primaire",
+   "publie": "2025-04-07",
+   "consulte": "2026-12-15"
+  },
+  {
+   "id": "es-aae-hermes-2025",
+   "titre": "Exercice « HERMES 25 » : opérations aéroportées dans un contexte de haute intensité",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace (actualités)",
+   "url": "https://www.defense.gouv.fr/air/actualites/exercice-hermes-25-operations-aeroportees-contexte-haute-intensite",
+   "type": "primaire",
+   "publie": "2025-04-11",
+   "consulte": "2026-12-15",
+   "note": "Deux Casa de l'ET 1/62 « Vercors » (BA 105 Évreux), avant le changement de code de 2026."
+  },
+  {
+   "id": "es-aae-sologne-avord-2025",
+   "titre": "Tournée mémorielle du C-135 à Avord : revenir à ses racines",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace (actualités)",
+   "url": "https://www.defense.gouv.fr/air/actualites/tournee-memorielle-du-c-135-avord-revenir-ses-racines",
+   "type": "primaire",
+   "publie": "2025-04-04",
+   "consulte": "2026-12-15",
+   "note": "L'ERV 4/31 « Sologne » a vu le jour à Avord le 15/04/1966."
+  },
+  {
+   "id": "es-aae-parcours-chasse-2025",
+   "titre": "Déploiement au Levant : premier vol opérationnel pour le capitaine Romain",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace (actualités)",
+   "url": "https://www.defense.gouv.fr/air/actualites/deploiement-au-levant-premier-vol-operationnel-capitaine-romain",
+   "type": "primaire",
+   "publie": "2025-02-14",
+   "consulte": "2026-12-15",
+   "note": "Tronc commun d'élève-pilote sur Grob 120 à Cognac, puis cursus chasse sur PC-21 à Cognac, puis EC 01.004 « Gascogne »."
+  },
+  {
+   "id": "es-aae-lorraine-2025",
+   "titre": "Lieutenant Julien : du rêve de gosse à la réalité opérationnelle",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace (actualités)",
+   "url": "https://www.defense.gouv.fr/air/actualites/lieutenant-julien-du-reve-gosse-realite-operationnelle",
+   "type": "primaire",
+   "publie": "2025-02-19",
+   "consulte": "2026-12-15",
+   "note": "Pilote de Rafale C (monoplace) à l'EC 3/30 « Lorraine », Mont-de-Marsan."
+  },
+  {
+   "id": "es-aae-medoc-80-2024",
+   "titre": "L'escadron de transport 43 « Médoc » : 80 ans d'histoire",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace (actualités)",
+   "url": "https://www.defense.gouv.fr/air/actualites/lescadron-transport-43-medoc-80-ans-dhistoire",
+   "type": "primaire",
+   "publie": "2024-12-13",
+   "consulte": "2026-12-15",
+   "note": "Né en 1944 ; nom « Médoc » reçu à Pauillac en 1974 ; TBM 700 ; aide au commandement et soutien logistique ; BA 106."
+  },
+  {
+   "id": "es-aae-parisis-60-2024",
+   "titre": "L'escadron d'hélicoptère « Parisis » a célébré son soixantième anniversaire",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace (actualités)",
+   "url": "https://www.defense.gouv.fr/air/actualites/lescadron-dhelicoptere-parisis-celebre-son-soixantieme-anniversaire",
+   "type": "primaire",
+   "publie": "2024-11-08",
+   "consulte": "2026-12-15",
+   "note": "Créé le 01/10/1964 à la BA 107 ; sûreté aérienne, recherche et sauvetage ; Fennec."
+  },
+  {
+   "id": "es-aae-bearn-80-2024",
+   "titre": "Journée de partage et de souvenirs pour les 80 ans de l'escadron de transport « Béarn »",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace (actualités)",
+   "url": "https://www.defense.gouv.fr/air/actualites/journee-partage-souvenirs-80-ans-lescadron-transport-bearn",
+   "type": "primaire",
+   "publie": "2024-11-10",
+   "consulte": "2026-12-15",
+   "note": "80 ans célébrés le 18/10/2024."
+  },
+  {
+   "id": "es-aae-eac-solenzara-2024",
+   "titre": "Solenzara : les futurs pilotes de chasse de l'armée de l'Air et de l'Espace s'entraînent dans le ciel corse",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace (actualités)",
+   "url": "https://www.defense.gouv.fr/air/actualites/solenzara-futurs-pilotes-chasse-larmee-lair-lespace-sentrainent-ciel-corse",
+   "type": "primaire",
+   "publie": "2024-10-16",
+   "consulte": "2026-12-15",
+   "note": "Cinq PC-21 de l'École d'aviation de chasse ; EIV 3/13 « Auvergne » à Cognac."
+  },
+  {
+   "id": "es-aae-mont-de-marsan-2024",
+   "titre": "Un passé au service de la France : la base landaise à l'honneur de ce 14 Juillet 2024",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace (actualités)",
+   "url": "https://www.defense.gouv.fr/air/actualites/passe-au-service-france-base-landaise-lhonneur-ce-14-juillet-2024",
+   "type": "primaire",
+   "publie": "2024-07-11",
+   "consulte": "2026-12-15",
+   "note": "En 2016, l'EC 3/30 s'installe à Mont-de-Marsan sur Rafale monoplace exclusivement."
+  },
+  {
+   "id": "es-aae-cognac-90-2024",
+   "titre": "La base aérienne de Cognac célèbre les 90 ans de l'AAE avec la ville de Cognac",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace (actualités)",
+   "url": "https://www.defense.gouv.fr/air/actualites/base-aerienne-cognac-celebre-90-ans-laae-ville-cognac",
+   "type": "primaire",
+   "publie": "2024-05-13",
+   "consulte": "2026-12-15",
+   "note": "L'escadrille 9/72 « Petit Prince » est au sein de l'escadron 2/12 « Picardie », qui forme l'ensemble du personnel navigant."
+  },
+  {
+   "id": "es-aae-athena-2024",
+   "titre": "« Athéna » 2024 : les forces spéciales de l'armée de l'Air et de l'Espace préparent leur projection",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace (actualités)",
+   "url": "https://www.defense.gouv.fr/air/actualites/athena-2024-forces-speciales-larmee-lair-lespace-preparent-leur-projection",
+   "type": "primaire",
+   "publie": "2024-05-16",
+   "consulte": "2026-12-15",
+   "note": "Coquille officielle : « escadron drones 2/33 « Belfort » » (Belfort est le 1/33, Savoie le 2/33)."
+  },
+  {
+   "id": "es-aae-3e-cazaux-2024",
+   "titre": "Délocalisation à Cazaux : « une manœuvre majeure pour la 3e escadre de chasse »",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace (actualités)",
+   "url": "https://www.defense.gouv.fr/air/actualites/delocalisation-cazaux-manoeuvre-majeure-3e-escadre-chasse",
+   "type": "primaire",
+   "publie": "2024-05-06",
+   "consulte": "2026-12-15",
+   "note": "Formation (instruction basique) au 2/3 « Champagne », entraînement tactique au 1/3 « Navarre » et au 3/3 « Ardennes »."
+  },
+  {
+   "id": "es-aae-reunion-2024",
+   "titre": "Visite du chef d'état-major de l'armée de l'Air et de l'Espace à La Réunion",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace (actualités)",
+   "url": "https://www.defense.gouv.fr/air/actualites/visite-du-chef-detat-major-larmee-lair-lespace-reunion",
+   "type": "primaire",
+   "publie": "2024-01-11",
+   "consulte": "2026-12-15",
+   "note": "L'ET 50 « Réunion » arme la BA 181, sur Casa CN-235."
+  },
+  {
+   "id": "es-aae-savoie-2024",
+   "titre": "Portrait du caporal Damien",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace (actualités)",
+   "url": "https://www.defense.gouv.fr/air/actualites/portrait-du-caporal-damien",
+   "type": "primaire",
+   "publie": "2024-01-12",
+   "consulte": "2026-12-15",
+   "note": "Escadron de drones (ED) 2/33 « Savoie » de la 33e ESRA."
+  },
+  {
+   "id": "es-aae-er-4-33-2023",
+   "titre": "Rencontre avec le commandant Édouard, chef de l'escadron de reconnaissance 4/33",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace (actualités)",
+   "url": "https://www.defense.gouv.fr/air/actualites/rencontre-commandant-edouard-chef-lescadron-reconnaissance-433",
+   "type": "primaire",
+   "publie": "2023-10-30",
+   "consulte": "2026-12-15",
+   "note": "L'ER 4/33 met en œuvre l'ALSR ; en 2022, l'escadron électronique aéroporté 01.054 « Dunkerque » volait aussi sur ALSR."
+  },
+  {
+   "id": "es-aae-medoc-jdc-2023",
+   "titre": "Journée Défense et Citoyenneté sur la BA 106",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace (actualités)",
+   "url": "https://www.defense.gouv.fr/air/actualites/journee-defense-citoyennete-ba-106",
+   "type": "primaire",
+   "publie": "2023-10-27",
+   "consulte": "2026-12-15",
+   "note": "TBM 700 de l'ET 43 « Médoc »."
+  },
+  {
+   "id": "es-aae-nancy-80-2023",
+   "titre": "80 ans des appellations d'escadrons de chasse de Nancy-Ochey",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace (actualités)",
+   "url": "https://www.defense.gouv.fr/air/actualites/80-ans-appellations-descadrons-chasse-nancy-ochey",
+   "type": "primaire",
+   "publie": "2023-10-16",
+   "consulte": "2026-12-15",
+   "note": "Les groupes de chasse sont baptisés « Navarre », « Champagne » et « Ardennes » en 1943."
+  },
+  {
+   "id": "es-aae-mouchotte-2023",
+   "titre": "80 ans de la disparition de René Mouchotte : le CEMAAE en déplacement à Londres",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace (actualités)",
+   "url": "https://www.defense.gouv.fr/air/actualites/80-ans-disparition-rene-mouchotte-cemaae-deplacement-londres",
+   "type": "primaire",
+   "publie": "2023-10-11",
+   "consulte": "2026-12-15",
+   "note": "L'ERVTS 01.031 « Bretagne » est dépositaire des traditions de la BR 129."
+  },
+  {
+   "id": "es-aae-mrtt-2023",
+   "titre": "L'armée de l'Air et de l'Espace reçoit un nouvel MRTT",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace (actualités)",
+   "url": "https://www.defense.gouv.fr/air/actualites/larmee-lair-lespace-recoit-nouvel-mrtt",
+   "type": "primaire",
+   "publie": "2023-10-02",
+   "consulte": "2026-12-15",
+   "note": "La 31e escadre intègre l'escadron « Esterel » et ses effectifs à Istres."
+  },
+  {
+   "id": "es-aae-cognac-2023",
+   "titre": "Cérémonie de prises de commandement et commémoration sur la base de Cognac",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace (actualités)",
+   "url": "https://www.defense.gouv.fr/air/actualites/ceremonie-prises-commandement-commemoration-base-cognac",
+   "type": "primaire",
+   "publie": "2023-09-14",
+   "consulte": "2026-12-15",
+   "note": "Escadrons 1/11 « Roussillon », 2/12 « Picardie », 1/13 « Artois » et 3/13 « Auvergne » ; PC-21 (combat) et Grob 120 (formation initiale) à la BA 709."
+  },
+  {
+   "id": "es-aae-turquie-2023",
+   "titre": "Séisme en Turquie : un A330 MRTT déploie des pompiers militaires",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace (actualités)",
+   "url": "https://www.defense.gouv.fr/air/actualites/seisme-turquie-a330-mrtt-deploie-pompiers-militaires",
+   "type": "primaire",
+   "publie": "2023-02-20",
+   "consulte": "2026-12-15",
+   "note": "Escadron de ravitaillement en vol et de transport stratégique (ERVTS) 1/31 « Bretagne », Istres."
+  },
+  {
+   "id": "es-aae-eac-pc21-2022",
+   "titre": "L'École de l'aviation de chasse « en transition » : deux nouveaux PC-21 à Cognac",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace (actualités)",
+   "url": "https://www.defense.gouv.fr/air/actualites/lecole-laviation-chasse-transition-deux-nouveaux-pc-21-a-cognac",
+   "type": "primaire",
+   "publie": "2022-12-14",
+   "consulte": "2026-12-15",
+   "note": "Formation des équipages de combat sur PC-21, héritière de la 8e escadre de chasse de Cazaux."
+  },
+  {
+   "id": "es-aae-eat-2026",
+   "titre": "Les nouveaux pilotes de transport reçoivent leurs ailes",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace (actualités)",
+   "url": "https://www.defense.gouv.fr/air/actualites/nouveaux-pilotes-transport-recoivent-leurs-ailes",
+   "type": "primaire",
+   "publie": "2026-10-18",
+   "consulte": "2026-12-15",
+   "note": "Groupement école 319 constitué en 1965, EAT créée en 1994, baptisée « Capitaine Jean Dartigues » en 2001 ; Xingu de la patrouille Kamomil."
+  },
+  {
+   "id": "es-aae-caracal-nc-2026",
+   "titre": "Nouvelle-Calédonie : deux Caracal modernisent les capacités de la base aérienne",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace (actualités)",
+   "url": "https://www.defense.gouv.fr/air/actualites/nouvelle-caledonie-deux-caracal-modernisent-capacites-base-aerienne",
+   "type": "primaire",
+   "publie": "2026-07-17",
+   "consulte": "2026-12-15",
+   "note": "L'ET 52 sera la 4e unité de l'AAE sur Caracal, après l'EH 1/67, l'ET 68 et l'ET 88 « Larzac » (Djibouti)."
+  },
+  {
+   "id": "es-aae-reaper-solenzara-2026",
+   "titre": "Drone MQ-9 Reaper : s'adapter aux réalités du terrain",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace (actualités)",
+   "url": "https://www.defense.gouv.fr/air/actualites/drone-mq-9-reaper-sadapter-aux-realites-du-terrain",
+   "type": "primaire",
+   "publie": "2026-06-15",
+   "consulte": "2026-12-15",
+   "note": "Plot Reaper inauguré le 10/06/2026 à la BA 126 de Solenzara ; Reaper mis en œuvre par la 33e ESRA depuis la BA 709."
+  },
+  {
+   "id": "es-aae-fennec-corse-2026",
+   "titre": "Délocalisation des hélicoptères Fennec en Corse",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace (actualités)",
+   "url": "https://www.defense.gouv.fr/air/actualites/delocalisation-helicopteres-fennec-corse",
+   "type": "primaire",
+   "publie": "2026-06-03",
+   "consulte": "2026-12-15",
+   "note": "EH 1/65 « Alpilles » (BA 115 Orange) et EH 3/67 « Parisis » (BA 107 Villacoublay)."
+  },
+  {
+   "id": "es-aae-ba928-2025",
+   "titre": "La Bretagne accueille sa première base aérienne",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace (actualités)",
+   "url": "https://www.defense.gouv.fr/air/actualites/bretagne-accueille-sa-premiere-base-aerienne",
+   "type": "primaire",
+   "publie": "2025-09-26",
+   "consulte": "2026-12-15",
+   "note": "Le détachement air 928 devient la base aérienne 928 le 25/09/2025."
+  },
+  {
+   "id": "es-aae-jodel-2026",
+   "titre": "Un Jodel D140 retraverse la Manche, une première depuis 1976",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace (actualités)",
+   "url": "https://www.defense.gouv.fr/air/actualites/jodel-d140-retraverse-manche-premiere-1976",
+   "type": "primaire",
+   "publie": "2026-10-28",
+   "consulte": "2026-12-15",
+   "note": "Jodel D140 de l'escadron d'instruction au vol à voile 25.535, doyen des avions en service (60 ans en 2026)."
+  },
+  {
+   "id": "es-aae-et88-2024",
+   "titre": "Dernier jalon du projet « Rêves de Gosse » à Djibouti",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace (actualités)",
+   "url": "https://www.defense.gouv.fr/air/actualites/dernier-jalon-du-projet-reves-gosse-djibouti",
+   "type": "primaire",
+   "publie": "2024-04-22",
+   "consulte": "2026-12-15",
+   "note": "Casa CN-235 de l'ET 88 « Larzac », BA 188 « Colonel Massart »."
+  },
+  {
+   "id": "es-aae-82-2025",
+   "titre": "Traversée du Pacifique : mission de projection et de coopération pour les Aviateurs de Tahiti",
+   "editeur": "Ministère des Armées, armée de l'Air et de l'Espace (actualités)",
+   "url": "https://www.defense.gouv.fr/air/actualites/traversee-du-pacifique-mission-projection-cooperation-aviateurs-tahiti",
+   "type": "primaire",
+   "publie": "2025-03-11",
+   "consulte": "2026-12-15",
+   "note": "Casa de l'ET 82 « Maine », détachement air 190 Tahiti-Faa'a."
   }
  ]
 }

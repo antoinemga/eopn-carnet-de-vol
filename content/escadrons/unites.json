@@ -95,19 +95,37 @@
      "sources": [
       "es-aae-djibouti-2023"
      ]
+    },
+    {
+     "date": "2024-05",
+     "texte": "L'escadre se délocalise à Cazaux (« une manœuvre majeure ») : le 2/3 Champagne y assure l'instruction de base, le 1/3 Navarre et le 3/3 Ardennes l'entraînement tactique.",
+     "statut": "officiel",
+     "sources": [
+      "es-aae-3e-cazaux-2024"
+     ]
+    },
+    {
+     "date": "2026-10-20",
+     "texte": "Un Mirage 2000D de l'escadron 2/3 Champagne s'écrase de nuit en Meurthe-et-Moselle ; ses deux navigants sont tués.",
+     "statut": "officiel",
+     "sources": [
+      "es-aae-m2000d-accident-2026"
+     ]
     }
    ],
    "reperes": [
     "Nancy = Mirage 2000D = Navarre, Champagne, Ardennes.",
     "Avions codés 3-xx."
    ],
-   "statut": "secondaire",
+   "statut": "officiel",
    "sources": [
+    "es-aae-page-m2000d",
+    "es-aae-3e-cazaux-2024",
     "es-wp-3e",
     "es-aae-djibouti-2023",
     "ep-synthese-aae-2025"
    ],
-   "verifie": "2026-12-12"
+   "verifie": "2026-12-15"
   },
   {
    "id": "4e-escadre-de-chasse",
@@ -395,7 +413,7 @@
     "a400m-atlas"
    ],
    "missions": [
-    "Escadre de transport d'Orléans-Bricy, centrée sur l'A400M Atlas."
+    "Escadre de transport d'Orléans-Bricy, sur A400M Atlas : elle regroupe les escadrons de transport 1/61 Touraine et 4/61 Béarn."
    ],
    "rang": "escadre",
    "jalons": [
@@ -423,17 +441,35 @@
       "es-wp-61e",
       "es-wp-aae"
      ]
+    },
+    {
+     "date": "2025-06-19",
+     "texte": "Pleine capacité opérationnelle de l'A400M Atlas annoncée au salon du Bourget.",
+     "statut": "officiel",
+     "sources": [
+      "es-aae-a400m-pco-2025"
+     ]
+    },
+    {
+     "date": "2026-11-18",
+     "texte": "La BA 123 réceptionne le 27e A400M Atlas, affecté au Béarn.",
+     "statut": "officiel",
+     "sources": [
+      "es-aae-a400m-27e-2026"
+     ]
     }
    ],
    "reperes": [
     "Orléans = A400M (Touraine, Béarn, et Poitou pour les forces spéciales)."
    ],
-   "statut": "secondaire",
+   "statut": "officiel",
    "sources": [
+    "es-aae-ba123-90ans-2026",
+    "es-aae-a400m-pco-2025",
     "es-wp-61e",
     "ep-synthese-aae-2025"
    ],
-   "verifie": "2026-12-12"
+   "verifie": "2026-12-15"
   },
   {
    "id": "64e-escadre-de-transport",
@@ -517,14 +553,41 @@
       "es-wp-33e",
       "es-wp-aae"
      ]
+    },
+    {
+     "date": "2024-12-19",
+     "texte": "Le MQ-9 Reaper passe au standard Block 5 ER (autonomie, armement, détection accrus).",
+     "statut": "officiel",
+     "sources": [
+      "es-aae-page-reaper"
+     ]
+    },
+    {
+     "date": "2026-04-02",
+     "texte": "Premiers tirs anti-drone de missiles Hellfire depuis un MQ-9 Reaper, sur le champ de tir de l'île du Levant.",
+     "statut": "officiel",
+     "sources": [
+      "es-aae-reaper-hellfire-2026"
+     ]
+    },
+    {
+     "date": "2026-06-10",
+     "texte": "Inauguration d'un plot Reaper sur la base aérienne 126 de Solenzara, en Corse.",
+     "statut": "officiel",
+     "sources": [
+      "es-aae-reaper-solenzara-2026"
+     ]
     }
    ],
-   "statut": "secondaire",
+   "statut": "officiel",
    "sources": [
+    "es-aae-page-reaper",
+    "es-aae-reaper-solenzara-2026",
+    "es-aae-14juillet-2025",
     "es-wp-33e",
     "ep-synthese-aae-2025"
    ],
-   "verifie": "2026-12-12"
+   "verifie": "2026-12-15"
   },
   {
    "id": "ec-1-4-gascogne",
@@ -618,19 +681,30 @@
      "sources": [
       "es-wp-ec-1-4"
      ]
+    },
+    {
+     "date": "2026-10",
+     "texte": "Mis à l'honneur pour le 70e anniversaire de la croix de la Valeur militaire : l'escadron a reçu la première de ces croix pour Serval et Barkhane (2013-2016).",
+     "statut": "officiel",
+     "sources": [
+      "es-aae-gascogne-cvm-2026"
+     ]
     }
    ],
    "reperes": [
     "Piège : Gascogne n'est pas en Gascogne, il vole à Saint-Dizier.",
     "Héritier du bombardement nucléaire (Mirage IV) : 1/91 jusqu'en 2016."
    ],
-   "statut": "secondaire",
+   "statut": "officiel",
    "sources": [
+    "es-aae-gascogne-cvm-2026",
+    "es-aae-volfa-2025",
+    "es-aae-parcours-chasse-2025",
     "es-wp-ec-1-4",
     "ep-synthese-aae-2025",
     "ep-wikipedia-en-escadrons-aae"
    ],
-   "verifie": "2026-12-12"
+   "verifie": "2026-12-15"
   },
   {
    "id": "ec-2-4-la-fayette",
@@ -660,11 +734,12 @@
     {
      "id": "spa-167",
      "nom": "SPA 167",
-     "statut": "secondaire",
+     "statut": "officiel",
      "sources": [
+      "es-aae-cigonex-2025",
       "es-wp-ec-2-4"
      ],
-     "heritage": "Cigogne de Romanet (ailes hautes)."
+     "heritage": "« Cigogne de Romanet » ; l'escadrille a organisé en 2025 l'exercice « Cigonex » qui a réuni les escadrilles à la cigogne."
     },
     {
      "id": "spa-81",
@@ -725,6 +800,14 @@
      "sources": [
       "es-wp-ec-2-4"
      ]
+    },
+    {
+     "date": "2026-04-14",
+     "texte": "110e anniversaire à Saint-Dizier, sous l'autorité du commandant des Forces aériennes stratégiques.",
+     "statut": "officiel",
+     "sources": [
+      "es-aae-la-fayette-110-2026"
+     ]
     }
    ],
    "reperes": [
@@ -735,9 +818,11 @@
    "sources": [
     "es-wp-ec-2-4",
     "ep-synthese-aae-2025",
-    "ep-wikipedia-en-escadrons-aae"
+    "ep-wikipedia-en-escadrons-aae",
+    "es-aae-la-fayette-110-2026",
+    "es-aae-cigonex-2025"
    ],
-   "verifie": "2026-12-12"
+   "verifie": "2026-12-15"
   },
   {
    "id": "etr-3-4-aquitaine",
@@ -759,7 +844,7 @@
     {
      "id": "4b3",
      "nom": "4B3",
-     "statut": "secondaire",
+     "statut": "incertain",
      "sources": [
       "es-wp-etr-3-4"
      ]
@@ -767,7 +852,7 @@
     {
      "id": "i-25-2",
      "nom": "I/25 (2)",
-     "statut": "secondaire",
+     "statut": "incertain",
      "sources": [
       "es-wp-etr-3-4"
      ]
@@ -806,18 +891,29 @@
      "sources": [
       "es-wp-etr-3-4"
      ]
+    },
+    {
+     "date": "2026-12",
+     "texte": "Premier escadron doté du MAG Trainer, simulateur d'entraînement aux manœuvres anti-g.",
+     "statut": "officiel",
+     "sources": [
+      "es-aae-anti-g-2026"
+     ]
     }
    ],
    "reperes": [
     "Tout futur pilote de Rafale, Air comme Marine, passe par l'Aquitaine."
    ],
-   "statut": "secondaire",
+   "statut": "officiel",
    "sources": [
+    "es-aae-etr-etp-2026",
+    "es-aae-anti-g-2026",
+    "es-aae-parcours-nosa-2025",
     "es-wp-etr-3-4",
     "ep-synthese-aae-2025",
     "ep-wikipedia-en-escadrons-aae"
    ],
-   "verifie": "2026-12-12"
+   "verifie": "2026-12-15"
   },
   {
    "id": "ec-1-5-vendee",
@@ -839,12 +935,13 @@
     {
      "id": "spa-26",
      "nom": "SPA 26",
-     "statut": "secondaire",
+     "statut": "officiel",
      "sources": [
+      "es-aae-cigonex-2025",
       "es-wp-ec-1-5",
       "es-wp-ec-1-2"
      ],
-     "heritage": "Cigogne de Saint-Galmier, rattachée au 1/2 Cigognes de 2009 à avril 2024."
+     "heritage": "« Cigogne de Saint-Galmier » ; rattachée au 1/2 Cigognes de 2009 à avril 2024."
     },
     {
      "id": "spa-124",
@@ -897,6 +994,14 @@
      "sources": [
       "es-wp-ec-1-5"
      ]
+    },
+    {
+     "date": "2025-04",
+     "texte": "Première mission d'évaluation des forces depuis sa recréation.",
+     "statut": "officiel",
+     "sources": [
+      "es-aae-vendee-2025"
+     ]
     }
    ],
    "reperes": [
@@ -908,9 +1013,11 @@
     "es-aae-orange-2024",
     "es-wp-ec-1-5",
     "ep-scramble-vendee-2024",
-    "ep-synthese-aae-2025"
+    "ep-synthese-aae-2025",
+    "es-aae-vendee-2025",
+    "es-aae-cigonex-2025"
    ],
-   "verifie": "2026-12-12"
+   "verifie": "2026-12-15"
   },
   {
    "id": "ec-2-30-normandie-niemen",
@@ -988,6 +1095,14 @@
      "sources": [
       "es-wp-rc-2-30"
      ]
+    },
+    {
+     "date": "2026-11-17",
+     "texte": "Accueille à Mont-de-Marsan une délégation du 150e escadron de l'armée de l'air de Singapour.",
+     "statut": "officiel",
+     "sources": [
+      "es-aae-normandie-niemen-2026"
+     ]
     }
    ],
    "reperes": [
@@ -998,9 +1113,10 @@
    "sources": [
     "es-wp-rc-2-30",
     "ep-synthese-aae-2025",
-    "ep-wikipedia-en-escadrons-aae"
+    "ep-wikipedia-en-escadrons-aae",
+    "es-aae-normandie-niemen-2026"
    ],
-   "verifie": "2026-12-12"
+   "verifie": "2026-12-15"
   },
   {
    "id": "ec-3-30-lorraine",
@@ -1008,11 +1124,10 @@
    "type": "chasse",
    "base": "ba118",
    "appareils": [
-    "rafale-c",
-    "rafale-b"
+    "rafale-c"
    ],
    "missions": [
-    "Escadron de Rafale de la 30e escadre ; héritier du groupe Lorraine des Forces aériennes françaises libres."
+    "Escadron de Rafale monoplaces (Rafale C) de la 30e escadre, à Mont-de-Marsan : défense aérienne et combat air-air (escadron référent air-air), missions polyvalentes."
    ],
    "rang": "escadron",
    "parent": "30e-escadre-de-chasse",
@@ -1072,6 +1187,14 @@
      ]
     },
     {
+     "date": "2016",
+     "texte": "S'installe à Mont-de-Marsan, sur Rafale monoplace exclusivement.",
+     "statut": "officiel",
+     "sources": [
+      "es-aae-mont-de-marsan-2024"
+     ]
+    },
+    {
      "date": "2016-06-24",
      "texte": "Échange avec le 1/7 Provence : seules les traditions passent ; le Lorraine rejoint Mont-de-Marsan.",
      "statut": "secondaire",
@@ -1085,13 +1208,15 @@
     "Piège : Lorraine est dans les Landes, à Mont-de-Marsan.",
     "Compagnon de la Libération."
    ],
-   "statut": "secondaire",
+   "statut": "officiel",
    "sources": [
+    "es-aae-mont-de-marsan-2024",
+    "es-aae-lorraine-2025",
     "es-wp-ec-3-30",
     "ep-synthese-aae-2025",
     "ep-wikipedia-en-escadrons-aae"
    ],
-   "verifie": "2026-12-12"
+   "verifie": "2026-12-15"
   },
   {
    "id": "ece-1-30-cote-d-argent",
@@ -1139,6 +1264,14 @@
      "sources": [
       "es-wp-ece-1-30"
      ]
+    },
+    {
+     "date": "2026-12-08",
+     "texte": "Un de ses Mirage 2000D effectue un premier vol expérimental avec une intelligence artificielle embarquée.",
+     "statut": "officiel",
+     "sources": [
+      "es-aae-ia-m2000d-2026"
+     ]
     }
    ],
    "reperes": [
@@ -1148,9 +1281,11 @@
    "statut": "secondaire",
    "sources": [
     "es-wp-ece-1-30",
-    "ep-synthese-aae-2025"
+    "ep-synthese-aae-2025",
+    "es-aae-ia-m2000d-2026",
+    "es-aae-ramstein-2025"
    ],
-   "verifie": "2026-12-12"
+   "verifie": "2026-12-15"
   },
   {
    "id": "ec-1-7-provence",
@@ -1158,8 +1293,7 @@
    "type": "chasse",
    "base": "ba104",
    "appareils": [
-    "rafale-c",
-    "rafale-b"
+    "rafale-c"
    ],
    "missions": [
     "Escadron de Rafale stationné à la base aérienne 104 d'Al Dhafra, aux Émirats arabes unis."
@@ -1219,19 +1353,37 @@
      "sources": [
       "es-wp-ec-1-7"
      ]
+    },
+    {
+     "date": "2026-02-28",
+     "texte": "Premier jour du conflit au Moyen-Orient : ses Rafale, aux Émirats arabes unis, sont en première ligne, renforcés ensuite par des avions venus de métropole.",
+     "statut": "officiel",
+     "sources": [
+      "es-aae-moyen-orient-2026"
+     ]
+    },
+    {
+     "date": "2026-10",
+     "texte": "Exercice Pégase 26 : trois Rafale C et 55 aviateurs de l'escadron engagés dans le plus grand exercice aérien multinational d'Asie.",
+     "statut": "officiel",
+     "sources": [
+      "es-aae-pegase26-2026"
+     ]
     }
    ],
    "reperes": [
     "Piège : Provence est aux Émirats arabes unis.",
     "Hors métropole : 1/7 Provence (Émirats) et 3/11 Corse (Djibouti)."
    ],
-   "statut": "secondaire",
+   "statut": "officiel",
    "sources": [
+    "es-aae-pegase26-2026",
+    "es-aae-moyen-orient-2026",
     "es-wp-ec-1-7",
     "ep-synthese-aae-2025",
     "ep-wikipedia-en-escadrons-aae"
    ],
-   "verifie": "2026-12-12"
+   "verifie": "2026-12-15"
   },
   {
    "id": "ec-1-2-cigognes",
@@ -1242,7 +1394,7 @@
     "mirage-2000-5f"
    ],
    "missions": [
-    "Groupe de chasse sur Mirage 2000-5F de la 2e escadre : défense aérienne et police du ciel ; il participe aux missions de l'OTAN dans les pays baltes."
+    "Groupe de chasse 01.002 sur Mirage 2000-5F, à Luxeuil depuis 2011 : dernier escadron spécialisé dans la défense aérienne (police du ciel, supériorité aérienne, escorte) ; missions de l'OTAN dans les pays baltes."
    ],
    "rang": "escadron",
    "parent": "2e-escadre-de-chasse",
@@ -1252,29 +1404,32 @@
     {
      "id": "spa-3",
      "nom": "SPA 3",
-     "statut": "secondaire",
+     "statut": "officiel",
      "sources": [
+      "es-aae-cigonex-2025",
       "es-wp-ec-1-2"
      ],
-     "heritage": "Cigogne de Guynemer."
+     "heritage": "« Cigogne de Guynemer »."
     },
     {
      "id": "spa-103",
      "nom": "SPA 103",
-     "statut": "secondaire",
+     "statut": "officiel",
      "sources": [
+      "es-aae-cigonex-2025",
       "es-wp-ec-1-2"
      ],
-     "heritage": "Cigogne de René Fonck."
+     "heritage": "« Cigogne de Fonck »."
     },
     {
      "id": "spa-73",
      "nom": "SPA 73",
-     "statut": "incertain",
+     "statut": "officiel",
      "sources": [
+      "es-aae-cigonex-2025",
       "es-wp-ec-1-2"
      ],
-     "heritage": "Cigogne « japonaise »."
+     "heritage": "« Cigogne japonaise »."
     }
    ],
    "jalons": [
@@ -1323,14 +1478,17 @@
     "Appellation officielle : groupe de chasse (GC) 1/2, et non escadron.",
     "Héritier de l'escadrille des Cigognes de Guynemer et René Fonck."
    ],
-   "statut": "secondaire",
+   "statut": "officiel",
    "sources": [
+    "es-aae-page-m2000-5f",
+    "es-aae-jep-2025",
+    "es-aae-cigonex-2025",
     "es-aae-cigognes-2022",
     "es-wp-ec-1-2",
     "ep-synthese-aae-2025",
     "ep-wikipedia-en-escadrons-aae"
    ],
-   "verifie": "2026-12-12",
+   "verifie": "2026-12-15",
    "traditions": "L'escadrille SPA 73 figure dans la liste de 2015 de Wikipédia mais pas dans ses appellations : rattachement actuel à confirmer."
   },
   {
@@ -1387,6 +1545,14 @@
      ]
     },
     {
+     "date": "1943",
+     "texte": "Le groupe de chasse reçoit le nom de « Navarre », comme « Champagne » et « Ardennes ».",
+     "statut": "officiel",
+     "sources": [
+      "es-aae-nancy-80-2023"
+     ]
+    },
+    {
      "date": "1967-09",
      "texte": "Installation à Nancy-Ochey.",
      "statut": "secondaire",
@@ -1414,13 +1580,16 @@
    "reperes": [
     "Navarre, Champagne, Ardennes = 1/3, 2/3, 3/3, tous à Nancy."
    ],
-   "statut": "secondaire",
+   "statut": "officiel",
    "sources": [
+    "es-aae-volfa-2025",
+    "es-aae-3e-cazaux-2024",
+    "es-aae-nancy-80-2023",
     "es-wp-ec-1-3",
     "ep-synthese-aae-2025",
     "ep-wikipedia-en-escadrons-aae"
    ],
-   "verifie": "2026-12-12"
+   "verifie": "2026-12-15"
   },
   {
    "id": "ec-2-3-champagne",
@@ -1432,7 +1601,7 @@
     "mirage-2000b"
    ],
    "missions": [
-    "Escadron de Mirage 2000D ; depuis 2022, il assure aussi la transformation des équipages sur Mirage 2000 grâce aux biplaces Mirage 2000B."
+    "Escadron de Mirage 2000D chargé de la formation : instruction de base de la 3e escadre et qualification des jeunes pilotes de combat opérationnels ; depuis 2022, transformation sur Mirage 2000 avec les biplaces Mirage 2000B."
    ],
    "rang": "escadron",
    "parent": "3e-escadre-de-chasse",
@@ -1442,11 +1611,12 @@
     {
      "id": "spa-67",
      "nom": "SPA 67",
-     "statut": "secondaire",
+     "statut": "officiel",
      "sources": [
+      "es-aae-cigonex-2025",
       "es-wp-ec-2-3"
      ],
-     "heritage": "Cigogne de Navarre."
+     "heritage": "« Cigogne de Navarre »."
     },
     {
      "id": "spa-75",
@@ -1477,6 +1647,14 @@
      ]
     },
     {
+     "date": "1943",
+     "texte": "Le groupe de chasse reçoit le nom de « Champagne ».",
+     "statut": "officiel",
+     "sources": [
+      "es-aae-nancy-80-2023"
+     ]
+    },
+    {
      "date": "1997-06",
      "texte": "Passage sur Mirage 2000D.",
      "statut": "secondaire",
@@ -1501,9 +1679,12 @@
    "sources": [
     "es-wp-ec-2-3",
     "ep-synthese-aae-2025",
-    "ep-wikipedia-en-escadrons-aae"
+    "ep-wikipedia-en-escadrons-aae",
+    "es-aae-3e-cazaux-2024",
+    "es-aae-m2000d-accident-2026",
+    "es-aae-cigonex-2025"
    ],
-   "verifie": "2026-12-12"
+   "verifie": "2026-12-15"
   },
   {
    "id": "ec-3-3-ardennes",
@@ -1559,6 +1740,14 @@
    },
    "jalons": [
     {
+     "date": "1943",
+     "texte": "Le groupe de chasse reçoit le nom de « Ardennes ».",
+     "statut": "officiel",
+     "sources": [
+      "es-aae-nancy-80-2023"
+     ]
+    },
+    {
      "date": "1943-10",
      "texte": "Naissance à Rayak (Liban), sur avions britanniques ; le nom Ardennes est donné par le général de Gaulle.",
      "statut": "secondaire",
@@ -1579,13 +1768,16 @@
     "Insigne : le sanglier des Ardennes.",
     "Pas d'escadrille de 1914-1918 à l'origine : unité née en 1943."
    ],
-   "statut": "secondaire",
+   "statut": "officiel",
    "sources": [
+    "es-aae-ardennes-ader-2025",
+    "es-aae-page-m2000d",
+    "es-aae-3e-cazaux-2024",
     "es-wp-ec-3-3",
     "ep-synthese-aae-2025",
     "ep-wikipedia-en-escadrons-aae"
    ],
-   "verifie": "2026-12-12"
+   "verifie": "2026-12-15"
   },
   {
    "id": "ec-3-11-corse",
@@ -1593,10 +1785,11 @@
    "type": "chasse",
    "base": "ba188",
    "appareils": [
-    "mirage-2000-5f"
+    "mirage-2000-5f",
+    "mirage-2000d"
    ],
    "missions": [
-    "Escadron de Mirage 2000-5F stationné à la base aérienne 188 de Djibouti, au sein des forces françaises à Djibouti."
+    "Escadron de chasse de la base aérienne 188 de Djibouti, au sein des forces françaises à Djibouti : trois Mirage 2000-5F, rejoints en août 2025 par deux Mirage 2000D rénovés ; défense de l'espace aérien et des eaux de Djibouti."
    ],
    "rang": "escadron",
    "numero": "3/11",
@@ -1653,20 +1846,32 @@
      "sources": [
       "es-wp-ec-3-11"
      ]
+    },
+    {
+     "date": "2025-08",
+     "texte": "Retour du Mirage 2000D à Djibouti : deux Mirage 2000D rénovés à mi-vie rejoignent les trois Mirage 2000-5F de l'escadron.",
+     "statut": "officiel",
+     "sources": [
+      "es-aae-m2000d-djibouti-2025"
+     ]
     }
    ],
    "reperes": [
     "Piège : Corse est à Djibouti ; en Corse (Solenzara) se trouve l'escadron d'hélicoptères 1/44.",
     "Avions codés 188-xx, comme la base."
    ],
-   "statut": "secondaire",
+   "statut": "officiel",
    "sources": [
+    "es-aae-m2000d-djibouti-2025",
+    "es-aae-pegase26-qatar-2026",
+    "es-aae-guepe-2026",
+    "es-aae-page-m2000-5f",
     "es-wp-ec-3-11",
     "ep-synthese-aae-2025",
     "ep-wikipedia-en-escadrons-aae",
     "ep-wikipedia-en-ec-3-11-corse"
    ],
-   "verifie": "2026-12-12"
+   "verifie": "2026-12-15"
   },
   {
    "id": "ec-3-8-cote-d-or",
@@ -1677,7 +1882,8 @@
     "alphajet"
    ],
    "missions": [
-    "Escadron sur Alphajet de la 8e escadre, à Cazaux ; ancien escadron d'entraînement devenu escadron de chasse par décision du 18 novembre 2025."
+    "Escadron sur Alphajet de la 8e escadre, à Cazaux ; ancien escadron d'entraînement devenu escadron de chasse par décision du 18 novembre 2025.",
+    "Ses Alphajet tractent les cibles (biroutes) des campagnes de tir air-air des Rafale en Corse."
    ],
    "rang": "escadron",
    "parent": "8e-escadre-de-chasse",
@@ -1758,12 +1964,14 @@
     "Avions codés 8-FA à 8-FP.",
     "EE puis EC : nouvelle appellation fixée par le Bulletin officiel du 16/01/2026."
    ],
-   "statut": "secondaire",
+   "statut": "officiel",
    "sources": [
+    "es-aae-4e-corse-2026",
     "es-bo-2958-2025",
+    "es-aae-tir-corse-2025",
     "es-wp-ec-3-8"
    ],
-   "verifie": "2026-12-12",
+   "verifie": "2026-12-15",
    "traditions": "Wikipédia annonce deux escadrilles mais en liste trois : la SPA 94 reste à confirmer."
   },
   {
@@ -1803,8 +2011,9 @@
     {
      "id": "br-129",
      "nom": "BR 129",
-     "statut": "secondaire",
+     "statut": "officiel",
      "sources": [
+      "es-aae-mouchotte-2023",
       "es-wp-ervts-1-31"
      ],
      "heritage": "Lapin trimardeur (opérateurs de ravitaillement)."
@@ -1831,13 +2040,15 @@
    "reperes": [
     "Bretagne = le premier escadron Phénix."
    ],
-   "statut": "secondaire",
+   "statut": "officiel",
    "sources": [
+    "es-aae-turquie-2023",
+    "es-aae-mouchotte-2023",
     "es-wp-ervts-1-31",
     "ep-synthese-aae-2025",
     "ep-wikipedia-en-escadrons-aae"
    ],
-   "verifie": "2026-12-12"
+   "verifie": "2026-12-15"
   },
   {
    "id": "ervts-2-31-esterel",
@@ -1887,9 +2098,10 @@
    "sources": [
     "es-wp-ervts-2-31",
     "ep-synthese-aae-2025",
-    "ep-wikipedia-en-escadrons-aae"
+    "ep-wikipedia-en-escadrons-aae",
+    "es-aae-mrtt-2023"
    ],
-   "verifie": "2026-12-12"
+   "verifie": "2026-12-15"
   },
   {
    "id": "etp-3-31-landes",
@@ -1942,9 +2154,10 @@
    "sources": [
     "es-aae-landes-2024",
     "es-wp-etp-3-31",
-    "ep-synthese-aae-2025"
+    "ep-synthese-aae-2025",
+    "es-aae-etr-etp-2026"
    ],
-   "verifie": "2026-12-12"
+   "verifie": "2026-12-15"
   },
   {
    "id": "et-1-61-touraine",
@@ -2010,13 +2223,15 @@
    "reperes": [
     "Touraine = premier sur Transall (1967), premier sur A400M (2014)."
    ],
-   "statut": "secondaire",
+   "statut": "officiel",
    "sources": [
+    "es-aae-ba123-90ans-2026",
+    "es-aae-parcours-transport-2025",
     "es-wp-et-1-61",
     "ep-synthese-aae-2025",
     "ep-wikipedia-en-escadrons-aae"
    ],
-   "verifie": "2026-12-12"
+   "verifie": "2026-12-15"
   },
   {
    "id": "et-4-61-bearn",
@@ -2035,21 +2250,39 @@
    "nomTradition": "Béarn",
    "jalons": [
     {
+     "date": "1944",
+     "texte": "Naissance de l'unité (80 ans célébrés le 18 octobre 2024).",
+     "statut": "officiel",
+     "sources": [
+      "es-aae-bearn-80-2024"
+     ]
+    },
+    {
      "date": "2021-09-09",
      "texte": "Recréé à Orléans sur A400M : deuxième escadron A400M.",
      "statut": "secondaire",
      "sources": [
       "es-wp-et-4-61"
      ]
+    },
+    {
+     "date": "2026-11-18",
+     "texte": "Reçoit le 27e A400M Atlas de l'armée de l'Air et de l'Espace.",
+     "statut": "officiel",
+     "sources": [
+      "es-aae-a400m-27e-2026"
+     ]
     }
    ],
-   "statut": "secondaire",
+   "statut": "officiel",
    "sources": [
+    "es-aae-a400m-27e-2026",
+    "es-aae-ba123-90ans-2026",
     "es-wp-et-4-61",
     "ep-synthese-aae-2025",
     "ep-wikipedia-en-escadrons-aae"
    ],
-   "verifie": "2026-12-12"
+   "verifie": "2026-12-15"
   },
   {
    "id": "et-3-61-poitou",
@@ -2062,7 +2295,7 @@
     "dhc-6-twin-otter"
    ],
    "missions": [
-    "Escadron de transport des opérations spéciales, mis à disposition du Commandement des opérations spéciales : infiltration et exfiltration de commandos, largage, posé d'assaut de nuit sous jumelles de vision nocturne."
+    "Escadron de transport des forces spéciales Air, rattaché au Commandement des opérations spéciales (COS) : infiltration et exfiltration de commandos, largage, posé d'assaut de nuit ; A400M, C-130H (en cours de remplacement) et DHC-6 Twin Otter."
    ],
    "rang": "escadron",
    "numero": "3/61",
@@ -2070,15 +2303,23 @@
    "jalons": [
     {
      "date": "1945-05-10",
-     "texte": "Création du groupe de transport IV/15 Poitou.",
-     "statut": "secondaire",
+     "texte": "Création à Lyon-Bron, sous le nom de groupe de transport 4/15 « Poitou ».",
+     "statut": "officiel",
      "sources": [
-      "es-wp-et-3-61"
+      "es-aae-poitou-80-2025"
+     ]
+    },
+    {
+     "date": "1953",
+     "texte": "S'installe à Orléans-Bricy et devient l'escadron de transport 3/61.",
+     "statut": "officiel",
+     "sources": [
+      "es-aae-ba123-90ans-2026"
      ]
     },
     {
      "date": "2006",
-     "texte": "Arrivée du C-130H Hercules.",
+     "texte": "Arrivée du C-130H Hercules, en service pendant vingt ans.",
      "statut": "officiel",
      "sources": [
       "es-aae-poitou-2026"
@@ -2105,14 +2346,16 @@
     "Poitou = les forces spéciales (Brigade des forces spéciales Air).",
     "En transition du C-130H vers l'A400M depuis septembre 2026."
    ],
-   "statut": "secondaire",
+   "statut": "officiel",
    "sources": [
     "es-aae-poitou-2026",
+    "es-aae-poitou-80-2025",
+    "es-aae-ba123-90ans-2026",
     "es-wp-et-3-61",
     "ep-synthese-aae-2025",
     "ep-wikipedia-en-escadrons-aae"
    ],
-   "verifie": "2026-12-12"
+   "verifie": "2026-12-15"
   },
   {
    "id": "et-1-62-vercors",
@@ -2176,14 +2419,15 @@
    "reperes": [
     "Ancien 1/62, devenu 1/64 au 1er janvier 2026 : l'id interne garde l'ancien numéro."
    ],
-   "statut": "secondaire",
+   "statut": "officiel",
    "sources": [
     "es-bo-72-2026",
+    "es-aae-hermes-2025",
     "es-wp-et-1-64",
     "ep-synthese-aae-2025",
     "ep-wikipedia-en-escadrons-aae"
    ],
-   "verifie": "2026-12-12"
+   "verifie": "2026-12-15"
   },
   {
    "id": "et-3-62-ventoux",
@@ -2236,6 +2480,14 @@
      ]
     },
     {
+     "date": "2016-07",
+     "texte": "Quitte Creil pour Évreux.",
+     "statut": "officiel",
+     "sources": [
+      "es-aae-et68-chef-2025"
+     ]
+    },
+    {
      "date": "2026-01-01",
      "texte": "Change de code : l'ET 03.062 Ventoux devient l'ET 02.064 Ventoux.",
      "statut": "officiel",
@@ -2247,14 +2499,15 @@
    "reperes": [
     "Ancien 3/62, devenu 2/64 au 1er janvier 2026."
    ],
-   "statut": "secondaire",
+   "statut": "officiel",
    "sources": [
     "es-bo-72-2026",
+    "es-aae-et68-chef-2025",
     "es-wp-et-2-64",
     "ep-synthese-aae-2025",
     "ep-wikipedia-en-escadrons-aae"
    ],
-   "verifie": "2026-12-12"
+   "verifie": "2026-12-15"
   },
   {
    "id": "etb-rhin-rhein",
@@ -2344,16 +2597,36 @@
     "tbm-700"
    ],
    "missions": [
-    "Liaison sur TBM 700 à Bordeaux-Mérignac."
+    "Aide au commandement et soutien logistique sur TBM 700, à Bordeaux-Mérignac (BA 106)."
    ],
    "rang": "escadron",
    "nomTradition": "Médoc",
-   "statut": "secondaire",
+   "statut": "officiel",
    "sources": [
+    "es-aae-medoc-80-2024",
+    "es-aae-medoc-jdc-2023",
     "ep-synthese-aae-2025",
     "ep-wikipedia-en-escadrons-aae"
    ],
-   "verifie": "2026-12-12"
+   "verifie": "2026-12-15",
+   "jalons": [
+    {
+     "date": "1944",
+     "texte": "Naissance de l'escadron en région bordelaise.",
+     "statut": "officiel",
+     "sources": [
+      "es-aae-medoc-80-2024"
+     ]
+    },
+    {
+     "date": "1974",
+     "texte": "Reçoit à Pauillac son nom de tradition « Médoc ».",
+     "statut": "officiel",
+     "sources": [
+      "es-aae-medoc-80-2024"
+     ]
+    }
+   ]
   },
   {
    "id": "ciet-340",
@@ -2368,9 +2641,10 @@
    "statut": "secondaire",
    "sources": [
     "ep-synthese-aae-2025",
-    "ep-wikipedia-en-escadrons-aae"
+    "ep-wikipedia-en-escadrons-aae",
+    "es-aae-a400m-pco-2025"
    ],
-   "verifie": "2026-12-12"
+   "verifie": "2026-12-15"
   },
   {
    "id": "et-50-reunion",
@@ -2388,12 +2662,13 @@
    "reperes": [
     "Ancêtre lointain : l'escadrille coloniale de Madagascar (1931)."
    ],
-   "statut": "secondaire",
+   "statut": "officiel",
    "sources": [
+    "es-aae-reunion-2024",
     "es-wp-et-50",
     "ep-synthese-aae-2025"
    ],
-   "verifie": "2026-12-12"
+   "verifie": "2026-12-15"
   },
   {
    "id": "et-52-tontouta",
@@ -2435,6 +2710,14 @@
      ]
     },
     {
+     "date": "2026-07-17",
+     "texte": "L'AAE annonce que l'ET 52 sera sa quatrième unité dotée du Caracal.",
+     "statut": "officiel",
+     "sources": [
+      "es-aae-caracal-nc-2026"
+     ]
+    },
+    {
      "date": "2026-08-13",
      "texte": "Dernier vol du Puma en Nouvelle-Calédonie.",
      "statut": "officiel",
@@ -2448,9 +2731,10 @@
     "es-aae-et52-2026",
     "es-aae-puma-nc-2026",
     "es-wp-et-52",
-    "ep-synthese-aae-2025"
+    "ep-synthese-aae-2025",
+    "es-aae-caracal-nc-2026"
    ],
-   "verifie": "2026-12-12"
+   "verifie": "2026-12-15"
   },
   {
    "id": "et-68-antilles-guyane",
@@ -2493,9 +2777,11 @@
     "es-aae-puma-guyane-2026",
     "es-aae-guyane-2025",
     "es-wp-et-68",
-    "ep-synthese-aae-2025"
+    "ep-synthese-aae-2025",
+    "es-aae-balbuzard-2026",
+    "es-aae-caracal-nc-2026"
    ],
-   "verifie": "2026-12-12"
+   "verifie": "2026-12-15"
   },
   {
    "id": "et-82-maine",
@@ -2528,6 +2814,14 @@
      ]
     },
     {
+     "date": "2025",
+     "texte": "Ses deux CN-235 réalisent 34 évacuations sanitaires (180 heures de vol) dans l'année.",
+     "statut": "officiel",
+     "sources": [
+      "es-aae-casa-tahiti-2026"
+     ]
+    },
+    {
      "date": "2026-04-15",
      "texte": "30 ans de mise en service du CN-235 en Polynésie.",
      "statut": "officiel",
@@ -2539,13 +2833,14 @@
    "reperes": [
     "Piège : Maine est à Tahiti."
    ],
-   "statut": "secondaire",
+   "statut": "officiel",
    "sources": [
     "es-aae-casa-tahiti-2026",
+    "es-aae-82-2025",
     "es-wp-et-82",
     "ep-synthese-aae-2025"
    ],
-   "verifie": "2026-12-12"
+   "verifie": "2026-12-15"
   },
   {
    "id": "et-88-larzac",
@@ -2553,11 +2848,12 @@
    "type": "transport",
    "base": "ba188",
    "appareils": [
-    "sa330-puma",
-    "cn-235"
+    "cn-235",
+    "h225m-caracal",
+    "sa330-puma"
    ],
    "missions": [
-    "Transport et hélicoptères des forces françaises à Djibouti (Puma, CN-235)."
+    "Transport et hélicoptères des forces françaises à Djibouti : CN-235 et Caracal (cité par l'AAE en juillet 2026) ; trois Puma y étaient encore signalés en 2023."
    ],
    "rang": "escadron",
    "nomTradition": "Larzac",
@@ -2589,14 +2885,24 @@
      "sources": [
       "es-wp-et-88"
      ]
+    },
+    {
+     "date": "2026-07",
+     "texte": "Cité par l'AAE parmi les trois unités déjà dotées du Caracal, avec l'EH 1/67 et l'ET 68.",
+     "statut": "officiel",
+     "sources": [
+      "es-aae-caracal-nc-2026"
+     ]
     }
    ],
    "statut": "secondaire",
    "sources": [
     "es-wp-et-88",
-    "ep-synthese-aae-2025"
+    "ep-synthese-aae-2025",
+    "es-aae-caracal-nc-2026",
+    "es-aae-et88-2024"
    ],
-   "verifie": "2026-12-12"
+   "verifie": "2026-12-15"
   },
   {
    "id": "eh-1-44-solenzara",
@@ -2612,13 +2918,14 @@
    "rang": "escadron",
    "numero": "1/44",
    "nomTradition": "Solenzara",
-   "statut": "secondaire",
+   "statut": "officiel",
    "sources": [
+    "es-aae-solenzara-sar-2025",
     "es-wp-eh-1-44",
     "ep-synthese-aae-2025",
     "ep-wikipedia-en-escadrons-aae"
    ],
-   "verifie": "2026-12-12"
+   "verifie": "2026-12-15"
   },
   {
    "id": "eh-1-67-pyrenees",
@@ -2629,18 +2936,20 @@
     "h225m-caracal"
    ],
    "missions": [
-    "Recherche et sauvetage (SAR) et sauvetage au combat (CSAR) sur Caracal, à Cazaux."
+    "Recherche et sauvetage (SAR) et sauvetage au combat (CSAR) sur Caracal, à Cazaux ; seule unité d'Europe à ravitailler en vol des hélicoptères en opérations (par KC-130J ou A400M)."
    ],
    "rang": "escadron",
    "numero": "1/67",
    "nomTradition": "Pyrénées",
-   "statut": "secondaire",
+   "statut": "officiel",
    "sources": [
+    "es-aae-page-caracal",
+    "es-aae-a400m-pco-2025",
     "es-wp-eh-1-67",
     "ep-synthese-aae-2025",
     "ep-wikipedia-en-escadrons-aae"
    ],
-   "verifie": "2026-12-12"
+   "verifie": "2026-12-15"
   },
   {
    "id": "eh-3-67-parisis",
@@ -2678,6 +2987,14 @@
    ],
    "jalons": [
     {
+     "date": "1964-10-01",
+     "texte": "Création officielle à la base aérienne 107 de Villacoublay.",
+     "statut": "officiel",
+     "sources": [
+      "es-aae-parisis-60-2024"
+     ]
+    },
+    {
      "date": "2026-02-12",
      "texte": "Décision du chef d'état-major : ses deux escadrilles reprennent les traditions Pégase noir et Pégase blanc.",
      "statut": "officiel",
@@ -2686,14 +3003,16 @@
      ]
     }
    ],
-   "statut": "secondaire",
+   "statut": "officiel",
    "sources": [
+    "es-aae-parisis-60-2024",
+    "es-aae-fennec-corse-2026",
     "es-bo-156-2026",
     "es-wp-eh-3-67",
     "ep-synthese-aae-2025",
     "ep-wikipedia-en-escadrons-aae"
    ],
-   "verifie": "2026-12-12"
+   "verifie": "2026-12-15"
   },
   {
    "id": "eh-1-65-alpilles",
@@ -2704,12 +3023,20 @@
     "as555-fennec"
    ],
    "missions": [
-    "Hélicoptères Fennec à Orange ; ex-EH 5/67, renuméroté 1/65 le 4 mai 2022."
+    "Hélicoptères Fennec à Orange : protection de l'espace aérien (mesures actives de sûreté aérienne), recherche et sauvetage, appui feu, appui renseignement et lutte antidrone."
    ],
    "rang": "escadron",
    "numero": "1/65",
    "nomTradition": "Alpilles",
    "jalons": [
+    {
+     "date": "1975-05-01",
+     "texte": "Création, le même jour que le centre d'instruction des équipages d'hélicoptères d'Orange.",
+     "statut": "officiel",
+     "sources": [
+      "es-aae-orange-50ans-2025"
+     ]
+    },
     {
      "date": "2011-08",
      "texte": "Transféré à Orange avec le centre d'instruction des équipages d'hélicoptères 341.",
@@ -2727,12 +3054,14 @@
      ]
     }
    ],
-   "statut": "secondaire",
+   "statut": "officiel",
    "sources": [
+    "es-aae-orange-50ans-2025",
+    "es-aae-fennec-corse-2026",
     "es-wp-eh-1-65",
     "ep-synthese-aae-2025"
    ],
-   "verifie": "2026-12-12"
+   "verifie": "2026-12-15"
   },
   {
    "id": "ed-1-33-belfort",
@@ -2760,15 +3089,6 @@
      "heritage": "Hache."
     },
     {
-     "id": "eala-9-72",
-     "nom": "EALA 9/72",
-     "statut": "secondaire",
-     "sources": [
-      "es-wp-ed-1-33"
-     ],
-     "heritage": "Petit Prince."
-    },
-    {
      "id": "br-244",
      "nom": "BR 244",
      "statut": "incertain",
@@ -2778,13 +3098,14 @@
      "heritage": "Léopard."
     }
    ],
-   "statut": "secondaire",
+   "statut": "officiel",
    "sources": [
+    "es-aae-page-reaper",
     "es-wp-ed-1-33",
     "ep-synthese-aae-2025",
     "ep-wikipedia-en-escadrons-aae"
    ],
-   "verifie": "2026-12-12",
+   "verifie": "2026-12-15",
    "traditions": "Escadrilles de l'ancien escadron de reconnaissance 1/33 (Mirage F1CR) ; leur affectation à l'escadron de drones reste à confirmer."
   },
   {
@@ -2802,12 +3123,13 @@
    "parent": "33e-esra",
    "numero": "2/33",
    "nomTradition": "Savoie",
-   "statut": "secondaire",
+   "statut": "officiel",
    "sources": [
+    "es-aae-savoie-2024",
     "es-wp-ed-2-33",
     "ep-synthese-aae-2025"
    ],
-   "verifie": "2026-12-12"
+   "verifie": "2026-12-15"
   },
   {
    "id": "etd-3-33-moselle",
@@ -2849,9 +3171,10 @@
    "statut": "secondaire",
    "sources": [
     "ep-scramble-perigord-2023",
-    "es-wp-er-4-33"
+    "es-wp-er-4-33",
+    "es-aae-er-4-33-2023"
    ],
-   "verifie": "2026-12-12"
+   "verifie": "2026-12-15"
   },
   {
    "id": "edca-36-berry",
@@ -2862,7 +3185,7 @@
     "e-3f-sdca"
    ],
    "missions": [
-    "Détection et commandement aéroportés sur E-3F (AWACS), à Avord."
+    "36e escadron de détection et de contrôle aéroportés : détection, commandement et contrôle aéroportés sur E-3F (AWACS), à Avord."
    ],
    "rang": "escadron",
    "nomTradition": "Berry",
@@ -2884,12 +3207,13 @@
      ]
     }
    ],
-   "statut": "secondaire",
+   "statut": "officiel",
    "sources": [
+    "es-aae-edca-japon-2025",
     "es-wp-edca-36",
     "ep-synthese-aae-2025"
    ],
-   "verifie": "2026-12-12"
+   "verifie": "2026-12-15"
   },
   {
    "id": "eat-319-capitaine-jean-dartigues",
@@ -2900,10 +3224,34 @@
     "emb-121-xingu"
    ],
    "missions": [
-    "École de l'aviation de transport, sur Xingu, à Avord."
+    "École de l'aviation de transport, à Avord : formation des élèves pilotes de transport sur Xingu jusqu'au macaron."
    ],
    "rang": "escadron",
    "jalons": [
+    {
+     "date": "1965",
+     "texte": "Constitution du groupement école 319.",
+     "statut": "officiel",
+     "sources": [
+      "es-aae-eat-2026"
+     ]
+    },
+    {
+     "date": "1994",
+     "texte": "Création de l'École de l'aviation de transport.",
+     "statut": "officiel",
+     "sources": [
+      "es-aae-eat-2026"
+     ]
+    },
+    {
+     "date": "2001",
+     "texte": "L'école est baptisée « Capitaine Jean Dartigues ».",
+     "statut": "officiel",
+     "sources": [
+      "es-aae-eat-2026"
+     ]
+    },
     {
      "date": "2025-06-30",
      "texte": "Son 2e escadron d'instruction en vol hérite des traditions de l'ex-escadron d'instruction sol du personnel navigant (EISPN).",
@@ -2913,13 +3261,15 @@
      ]
     }
    ],
-   "statut": "secondaire",
+   "statut": "officiel",
    "sources": [
+    "es-aae-eat-2026",
+    "es-aae-parcours-transport-2025",
     "es-bo-373-2025",
     "ep-synthese-aae-2025",
     "ep-wikipedia-en-escadrons-aae"
    ],
-   "verifie": "2026-12-12"
+   "verifie": "2026-12-15"
   },
   {
    "id": "cfami-5-312",
@@ -2928,15 +3278,17 @@
    "base": "ba701",
    "appareils": [],
    "missions": [
-    "Formation initiale au pilotage à Salon-de-Provence (Cirrus SR20/SR22 et Jodel D140 d'après la synthèse 2025)."
+    "Centre de formation aéronautique militaire initiale, à Salon-de-Provence : théorie, vol à voile et premières heures sur Cirrus SR20 ; le Pilatus PC-7 MKX doit remplacer les Cirrus SR20 de Salon et les Grob 120A de Cognac (programme Mentor 2)."
    ],
    "rang": "escadron",
    "statut": "secondaire",
    "sources": [
     "ep-synthese-aae-2025",
-    "ep-wikipedia-en-escadrons-aae"
+    "ep-wikipedia-en-escadrons-aae",
+    "es-aae-parcours-transport-2025",
+    "es-aae-pc7-mkx-2025"
    ],
-   "verifie": "2026-12-12"
+   "verifie": "2026-12-15"
   },
   {
    "id": "patrouille-de-france",
@@ -3106,7 +3458,7 @@
    "base": "ba125",
    "appareils": [],
    "missions": [
-    "Dernier escadron équipé du ravitailleur Boeing C-135 (C-135FR et KC-135RG), mis en sommeil le 30 juin 2025."
+    "Dernier escadron équipé du ravitailleur Boeing C-135 (C-135FR et KC-135RG), mis en sommeil le 30 juin 2025 ; l'AAE annonce qu'il renaîtra avec la flotte A330 MRTT."
    ],
    "rang": "escadron",
    "parent": "31e-earts",
@@ -3144,6 +3496,14 @@
      ]
     },
     {
+     "date": "1966-04-15",
+     "texte": "L'escadron voit le jour à Avord, base des Mirage IV de la dissuasion.",
+     "statut": "officiel",
+     "sources": [
+      "es-aae-sologne-avord-2025"
+     ]
+    },
+    {
      "date": "2019-10-04",
      "texte": "Création de l'ERV 4/31 Sologne, qui regroupe tous les C-135.",
      "statut": "secondaire",
@@ -3167,7 +3527,7 @@
     "es-aae-c135-2025",
     "es-wp-erv-4-31"
    ],
-   "verifie": "2026-12-12"
+   "verifie": "2026-12-15"
   },
   {
    "id": "ec-2-5-ile-de-france",
@@ -3239,6 +3599,187 @@
     "es-wp-8e"
    ],
    "verifie": "2026-12-12"
+  },
+  {
+   "id": "eac-315-christian-martell",
+   "designation": "EAC 315 Christian Martell",
+   "type": "formation",
+   "base": "ba709",
+   "appareils": [
+    "pc-21"
+   ],
+   "missions": [
+    "École de l'aviation de chasse, à Cognac depuis 2020 : après le tronc commun sur Grob 120, elle forme sur PC-21 les futurs pilotes de chasse et navigateurs officiers systèmes d'armes, qui reçoivent leur macaron avant de rejoindre Rafale, Mirage 2000 ou Reaper."
+   ],
+   "rang": "groupement",
+   "nomTradition": "Christian Martell",
+   "jalons": [
+    {
+     "date": "2018-08-30",
+     "texte": "Arrivée des deux premiers PC-21 à la base aérienne 709 de Cognac.",
+     "statut": "officiel",
+     "sources": [
+      "es-aae-page-pc21"
+     ]
+    },
+    {
+     "date": "2020",
+     "texte": "L'École de l'aviation de chasse s'implante à Cognac.",
+     "statut": "officiel",
+     "sources": [
+      "es-aae-macaronnage-cognac-2025"
+     ]
+    },
+    {
+     "date": "2024-10",
+     "texte": "Cinq PC-21 et onze élèves pilotes en entraînement à Solenzara (Corse).",
+     "statut": "officiel",
+     "sources": [
+      "es-aae-eac-solenzara-2024"
+     ]
+    }
+   ],
+   "reperes": [
+    "Cognac = PC-21 = école de chasse (EAC) + drones (33e ESRA).",
+    "Elle reprend la mission de formation tenue plus de 60 ans par la 8e escadre de Cazaux."
+   ],
+   "statut": "officiel",
+   "sources": [
+    "es-aae-macaronnage-cognac-2025",
+    "es-aae-eac-pc21-2022",
+    "es-aae-parcours-chasse-2025",
+    "es-aae-parcours-nosa-2025",
+    "es-aae-page-pc21"
+   ],
+   "verifie": "2026-12-15"
+  },
+  {
+   "id": "eiv-3-13-auvergne",
+   "designation": "EIV 3/13 Auvergne",
+   "type": "formation",
+   "base": "ba709",
+   "appareils": [
+    "pc-21"
+   ],
+   "missions": [
+    "Escadron d'instruction en vol de l'École de l'aviation de chasse : formation des futurs pilotes de chasse sur PC-21."
+   ],
+   "rang": "escadron",
+   "parent": "eac-315-christian-martell",
+   "nomTradition": "Auvergne",
+   "statut": "officiel",
+   "sources": [
+    "es-aae-mustang-2025",
+    "es-aae-eac-solenzara-2024",
+    "es-aae-cognac-2023"
+   ],
+   "verifie": "2026-12-15"
+  },
+  {
+   "id": "eiv-2-12-picardie",
+   "designation": "Escadron 2/12 Picardie",
+   "type": "formation",
+   "base": "ba709",
+   "appareils": [],
+   "missions": [
+    "Escadron de la base de Cognac chargé de former l'ensemble du personnel navigant (tronc commun) ; il abrite l'escadrille 9/72 « Petit Prince »."
+   ],
+   "rang": "escadron",
+   "nomTradition": "Picardie",
+   "escadrilles": [
+    {
+     "id": "eala-9-72",
+     "nom": "EALA 9/72",
+     "statut": "officiel",
+     "sources": [
+      "es-aae-cognac-90-2024"
+     ],
+     "heritage": "« Petit Prince » ; un TB-30 Epsilon à ses couleurs a été exposé en 2024 au centre de Cognac pour les 90 ans de l'AAE."
+    }
+   ],
+   "statut": "officiel",
+   "sources": [
+    "es-aae-cognac-90-2024",
+    "es-aae-cognac-2023"
+   ],
+   "verifie": "2026-12-15"
+  },
+  {
+   "id": "eiv-1-13-artois",
+   "designation": "Escadron 1/13 Artois",
+   "type": "formation",
+   "base": "ba709",
+   "appareils": [],
+   "missions": [
+    "Escadron de la base de Cognac (formation du personnel navigant) ; la synthèse AAE 2025 le classe parmi les escadrons d'instruction en vol."
+   ],
+   "rang": "escadron",
+   "nomTradition": "Artois",
+   "statut": "secondaire",
+   "sources": [
+    "es-aae-cognac-2023",
+    "ep-synthese-aae-2025"
+   ],
+   "verifie": "2026-12-15"
+  },
+  {
+   "id": "cieh-341-colonel-alexis-santini",
+   "designation": "CIEH 341 Colonel Alexis Santini",
+   "type": "formation",
+   "base": "ba115",
+   "appareils": [
+    "as555-fennec"
+   ],
+   "missions": [
+    "Centre d'instruction des équipages d'hélicoptères, à Orange : il forme tous les pilotes d'hélicoptères de l'armée de l'Air et de l'Espace (Fennec, simulateurs du pôle d'innovation Hélilab)."
+   ],
+   "rang": "escadron",
+   "nomTradition": "Colonel Alexis Santini",
+   "jalons": [
+    {
+     "date": "1975-05-01",
+     "texte": "Création ; issu d'une escadrille de l'escadron d'hélicoptères 2/68 « Maurienne », dont il reprend les traditions.",
+     "statut": "officiel",
+     "sources": [
+      "es-aae-orange-50ans-2025"
+     ]
+    }
+   ],
+   "statut": "officiel",
+   "sources": [
+    "es-aae-orange-50ans-2025"
+   ],
+   "verifie": "2026-12-15"
+  },
+  {
+   "id": "eea-5-64-dunkerque",
+   "designation": "EEA 5/64 Dunkerque",
+   "type": "renseignement",
+   "base": "ba105",
+   "appareils": [],
+   "missions": [
+    "Escadron électronique aéroporté (renseignement d'origine électromagnétique) d'Évreux, rattaché à la 64e escadre depuis le 1er janvier 2026 (ex-EEA 01.054) ; il a volé sur C-160 Gabriel, puis aussi sur ALSR en 2022."
+   ],
+   "rang": "escadron",
+   "parent": "64e-escadre-de-transport",
+   "numero": "5/64",
+   "nomTradition": "Dunkerque",
+   "jalons": [
+    {
+     "date": "2026-01-01",
+     "texte": "L'EEA 01.054 Dunkerque devient l'EEA 05.064 et rejoint la 64e escadre.",
+     "statut": "officiel",
+     "sources": [
+      "es-bo-72-2026"
+     ]
+    }
+   ],
+   "statut": "officiel",
+   "sources": [
+    "es-bo-72-2026",
+    "es-aae-er-4-33-2023"
+   ],
+   "verifie": "2026-12-15"
   }
  ]
 }

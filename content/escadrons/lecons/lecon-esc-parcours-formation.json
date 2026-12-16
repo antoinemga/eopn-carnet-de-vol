@@ -1,0 +1,180 @@
+{
+ "contenu": "eopn-contenu/1",
+ "id": "lecon-esc-parcours-formation",
+ "titre": "De Salon au macaron : le parcours du navigant",
+ "domaine": "culture-aae",
+ "eopn": [
+  "EOPN-020",
+  "EOPN-017"
+ ],
+ "niveau": 1,
+ "dureeMin": 9,
+ "objectifs": [
+  "Citer dans l'ordre les écoles d'un pilote de chasse, de transport et d'hélicoptère",
+  "Placer Salon, Cognac, Avord et Orange sur la carte",
+  "Distinguer école (avant le macaron) et transformation (après)"
+ ],
+ "prerequis": [],
+ "competences": [
+  "esc-parcours"
+ ],
+ "etapes": [
+  {
+   "type": "predis",
+   "question": "Un futur pilote de Rafale reçoit son macaron…",
+   "choix": [
+    "à Salon-de-Provence",
+    "à Cognac, après le PC-21",
+    "à Saint-Dizier, après la transformation Rafale"
+   ],
+   "revelation": "**À Cognac, après le PC-21**, à l'École de l'aviation de chasse 315. Le Rafale vient ensuite, à l'escadron de transformation Rafale 3/4 Aquitaine de Saint-Dizier.",
+   "sources": [
+    "es-aae-macaronnage-cognac-2025",
+    "es-aae-parcours-nosa-2025"
+   ]
+  },
+  {
+   "type": "carte",
+   "bases": [
+    "ba701",
+    "ba709",
+    "ba702",
+    "ba115",
+    "ba113"
+   ],
+   "legende": "**Les bases du parcours.** Salon-de-Provence (formation initiale, CFAMI), Cognac (tronc commun sur Grob 120 puis École de l'aviation de chasse sur PC-21), Avord (École de l'aviation de transport, Xingu), Orange (CIEH, hélicoptères), Saint-Dizier (transformation Rafale).",
+   "sources": [
+    "es-aae-parcours-transport-2025",
+    "es-aae-parcours-chasse-2025",
+    "es-aae-eat-2026",
+    "es-aae-orange-50ans-2025",
+    "es-aae-etr-etp-2026"
+   ]
+  },
+  {
+   "type": "exemple",
+   "enonce": "Suis le parcours du capitaine Jason, pilote de transport (portrait publié par l'AAE en août 2025).",
+   "etapes": [
+    {
+     "texte": "Salon-de-Provence : théorie, vol à voile et premières heures sur Cirrus SR20.",
+     "resultat": "Salon"
+    },
+    {
+     "texte": "Cognac : tronc commun d'élève pilote sur Grob 120.",
+     "resultat": "Cognac"
+    },
+    {
+     "texte": "Avord : École de l'aviation de transport, sur Xingu, jusqu'au macaron.",
+     "resultat": "Avord"
+    },
+    {
+     "texte": "Orléans : escadron de transport 1/61 Touraine, sur A400M.",
+     "resultat": "escadron"
+    }
+   ],
+   "sources": [
+    "es-aae-parcours-transport-2025",
+    "es-aae-eat-2026"
+   ]
+  },
+  {
+   "type": "comparaison",
+   "titre": "Trois parcours publiés par l'AAE",
+   "colonnes": [
+    "Étape",
+    "Pilote de transport",
+    "Pilote de chasse",
+    "Navigatrice (NOSA) de Rafale"
+   ],
+   "lignes": [
+    {
+     "libelle": "Début",
+     "cellules": [
+      "Salon : théorie, planeur, Cirrus SR20",
+      "Cognac : tronc commun sur Grob 120",
+      "École de l'air et de l'espace, puis Cirrus SR22 à Salon"
+     ]
+    },
+    {
+     "libelle": "École",
+     "cellules": [
+      "Avord : EAT, Xingu",
+      "Cognac : EAC, PC-21",
+      "Cognac : EAC, PC-21"
+     ]
+    },
+    {
+     "libelle": "Macaron",
+     "cellules": [
+      "À Avord",
+      "À Cognac",
+      "À Cognac"
+     ]
+    },
+    {
+     "libelle": "Ensuite",
+     "cellules": [
+      "ET 1/61 Touraine (A400M)",
+      "EC 1/4 Gascogne (Rafale)",
+      "ETR 3/4 Aquitaine (transformation Rafale)"
+     ]
+    }
+   ],
+   "sources": [
+    "es-aae-parcours-transport-2025",
+    "es-aae-parcours-chasse-2025",
+    "es-aae-parcours-nosa-2025",
+    "es-aae-macaronnage-cognac-2025",
+    "es-aae-eat-2026"
+   ]
+  },
+  {
+   "type": "texte",
+   "texte": "**Hélicoptères.** Tous les pilotes d'hélicoptères de l'AAE sont formés au **CIEH 341 Colonel Alexis Santini**, à Orange, sur Fennec, depuis 1975.",
+   "sources": [
+    "es-aae-orange-50ans-2025"
+   ]
+  },
+  {
+   "type": "texte",
+   "texte": "**Demain : Mentor 2.** Le Pilatus **PC-7 MKX**, implanté à Salon, doit remplacer à terme les Grob 120A de Cognac et les Cirrus SR20 de Salon : un même avion pour toute la formation initiale.",
+   "sources": [
+    "es-aae-pc7-mkx-2025"
+   ]
+  },
+  {
+   "type": "check",
+   "item": "ese-parc-transport"
+  },
+  {
+   "type": "check",
+   "item": "ese-parc-macaron-chasse"
+  },
+  {
+   "type": "check",
+   "item": "ese-parc-cognac"
+  },
+  {
+   "type": "check",
+   "item": "ese-parc-mentor2"
+  },
+  {
+   "type": "piege",
+   "texte": "**École ou transformation ?** L'école (EAC, EAT, CIEH) mène au macaron ; la transformation (ETR 3/4 sur Rafale, ETP 3/31 sur Phénix, 2/3 Champagne sur Mirage 2000) apprend un avion d'arme à des navigants déjà brevetés."
+  },
+  {
+   "type": "resume",
+   "points": [
+    "Salon : formation initiale (Cirrus, planeur).",
+    "Cognac : tronc commun (Grob 120), puis école de chasse (PC-21) et macaron.",
+    "Avord : école de transport (Xingu) et macaron ; Orange : hélicoptères (CIEH).",
+    "Après le macaron : transformation, puis escadron."
+   ]
+  }
+ ],
+ "verifie": {
+  "date": "2026-12-15",
+  "par": "fil Escadres et escadrons",
+  "pointsOuverts": []
+ }
+}
