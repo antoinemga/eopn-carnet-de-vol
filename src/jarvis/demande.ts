@@ -43,6 +43,11 @@ export const DOMAINES: Record<Route, Domaine> = {
     consigne:
       'Épreuves de sélection EOPN : tests psychotechniques (logique, spatial, mémoire, attention), anglais, entretiens, culture aéronautique et militaire. Ne prétends pas connaître le contenu exact d’un test s’il n’est pas public.',
   },
+  blanche: {
+    nom: 'Épreuve blanche',
+    consigne:
+      'Débriefing d’une épreuve blanche (conditions du jour J, correction à la fin). Explique la méthode qui donne la bonne réponse vite, puis le réflexe qui évite le piège. Ne prétends jamais connaître le barème ou le contenu officiel : ils ne sont pas publiés.',
+  },
   carnet: { nom: 'Méthode', consigne: 'Méthode d’entraînement, planification des révisions, analyse de ma progression.' },
   labo: { nom: 'Préparation EOPN', consigne: 'Préparation générale aux sélections EOPN.' },
 };

@@ -11,7 +11,7 @@ import { Shell, SectionHead } from '../shell/Shell';
 import './calcul.css';
 import './carnet.css';
 
-const CONTEXTE: Record<Seance['contexte'], string> = { mission: 'Mission du jour', libre: 'Entraînement libre', revanche: 'Revanche' };
+const CONTEXTE: Record<Seance['contexte'], string> = { mission: 'Mission du jour', libre: 'Entraînement libre', revanche: 'Revanche', blanc: 'Épreuve blanche' };
 
 function fmtDateHeure(ts: number) {
   const d = new Date(ts);

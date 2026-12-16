@@ -1,3 +1,4 @@
+import './blanche.css';
 // Épreuves : raisonnement, anglais, psychotechnique. Contenu livré par le fil Épreuves (content/epreuves/),
 // plus les générateurs de l'appli (suites). Découvrir = leçons par épreuve ; S'entraîner = banques et générateurs.
 
@@ -10,7 +11,7 @@ import { REGISTRE } from '../content/registry';
 import type { TLecon } from '../content/schema';
 import { useCarnet } from '../engine/carnet';
 import { SUITE_SKILLS, type SuiteSkill } from '../gen/suites';
-import { consumeParam } from '../lib/router';
+import { consumeParam, go } from '../lib/router';
 import { Shell } from '../shell/Shell';
 import { Icon, ICON_PATHS } from '../shell/icons';
 import { BanqueRun, LeconRun } from './Labo';
@@ -140,12 +141,32 @@ export function Epreuves() {
     >
       <div className="page">
         {quiz ? (
-          <Entrainer list={presentes} onRun={setRun} />
+          <>
+            <BlancheCarte />
+            <Entrainer list={presentes} onRun={setRun} />
+          </>
         ) : (
           <Decouvrir list={presentes} onLecon={(id) => setRun({ kind: 'lecon', id })} onTrain={(c) => setRun({ kind: 'banque', c })} />
         )}
       </div>
     </Shell>
+  );
+}
+
+/** Accès à l'épreuve blanche : les conditions du jour J, correction à la fin. */
+function BlancheCarte() {
+  return (
+    <section className="ep-blanche panel rise d1">
+      <div>
+        <span className="mono accent">ÉPREUVE BLANCHE · CONDITIONS DU JOUR J</span>
+        <h2 className="serif ep-blanche-h">Tout enchaîner, corriger à la fin.</h2>
+        <p className="muted">Anglais en entier (150 questions, 55 min), TAMI-C, problèmes du CSSA, culture pour les entretiens. Un chrono par test, pas de retour en arrière.</p>
+      </div>
+      <button type="button" className="btn" onClick={() => go('blanche')}>
+        Choisir une épreuve
+        <Icon d={ICON_PATHS.fleche} size={20} width={2} />
+      </button>
+    </section>
   );
 }
 

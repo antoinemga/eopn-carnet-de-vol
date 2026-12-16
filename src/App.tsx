@@ -1,3 +1,4 @@
+import { Blanche } from './screens/Blanche';
 import { SyncAuto } from './engine/sync';
 import { CarnetProvider, useCarnet } from './engine/carnet';
 import { Fragment } from 'react';
@@ -49,6 +50,8 @@ function ecran(route: Route) {
       return <Labo />;
     case 'carnet':
       return <Carnet />;
+    case 'blanche':
+      return <Blanche />;
     default:
       return <Accueil />;
   }

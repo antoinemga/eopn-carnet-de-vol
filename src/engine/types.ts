@@ -9,7 +9,7 @@ export const SCHEMA_VERSION = 1;
  */
 export type Module = 'maths' | 'instruments' | 'carte' | 'banque';
 export const MODULES: Module[] = ['maths', 'instruments', 'carte', 'banque'];
-export type Contexte = 'mission' | 'libre' | 'revanche';
+export type Contexte = 'mission' | 'libre' | 'revanche' | 'blanc';
 export type Resultat = 'juste' | 'faux';
 
 /** Une tentative : une réponse à un item. Jamais modifiée après écriture. */
