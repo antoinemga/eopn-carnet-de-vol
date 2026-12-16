@@ -27,6 +27,7 @@ import { Icon, ICON_PATHS } from '../shell/icons';
 import { BanqueRun, LeconRun } from './Labo';
 import { PerimeRun } from './Perime';
 import { SiglesRun } from './Sigles';
+import { ParcoursRun } from './Parcours';
 import { SIGLES_SKILL } from '../gen/sigles';
 import './calcul.css';
 import './comparaison.css';
@@ -37,7 +38,7 @@ const ROUTE: Route = 'escadrons';
 const COMPETENCES = ['esc-ordre-de-bataille', 'esc-organisation', 'esc-traditions', 'esc-actualite', 'esc-mission', 'esc-parcours'];
 const LECONS = () => [...REGISTRE.lecons.values()].filter((l) => l.id.startsWith('lecon-esc-'));
 
-type Run = { k: 'qsj' } | { k: 'desig' } | { k: 'perime' } | { k: 'sigles' } | { k: 'orga'; types: TUnite['type'][] } | { k: 'frise' } | { k: 'banque'; competences: string[] };
+type Run = { k: 'qsj' } | { k: 'desig' } | { k: 'perime' } | { k: 'sigles' } | { k: 'parcours' } | { k: 'orga'; types: TUnite['type'][] } | { k: 'frise' } | { k: 'banque'; competences: string[] };
 
 export function Escadrons() {
   const { mode, setMode } = useCarnet();
@@ -47,7 +48,7 @@ export function Escadrons() {
   });
   const [run, setRun] = useState<Run | null>(() => {
     const t = consumeParam('train');
-    return t === 'perime' ? { k: 'perime' } : t === 'sigles' ? { k: 'sigles' } : t === 'qsj' ? { k: 'qsj' } : t === 'desig' ? { k: 'desig' } : t === 'frise' ? { k: 'frise' } : t === 'orga' ? { k: 'orga', types: ['chasse'] } : null;
+    return t === 'perime' ? { k: 'perime' } : t === 'sigles' ? { k: 'sigles' } : t === 'parcours' ? { k: 'parcours' } : t === 'qsj' ? { k: 'qsj' } : t === 'desig' ? { k: 'desig' } : t === 'frise' ? { k: 'frise' } : t === 'orga' ? { k: 'orga', types: ['chasse'] } : null;
   });
   const [unite, setUnite] = useState<string | null>(() => {
     const u = consumeParam('unite');
@@ -62,6 +63,7 @@ export function Escadrons() {
   if (run?.k === 'qsj') return <QsjRun onExit={() => setRun(null)} />;
   if (run?.k === 'perime') return <PerimeRun onExit={() => setRun(null)} />;
   if (run?.k === 'sigles') return <SiglesRun onExit={() => setRun(null)} />;
+  if (run?.k === 'parcours') return <ParcoursRun onExit={() => setRun(null)} />;
   if (run?.k === 'desig') return <DesigRun onExit={() => setRun(null)} />;
   if (run?.k === 'orga') return <OrgaRun types={run.types} onExit={() => setRun(null)} />;
   if (run?.k === 'frise') return <FriseRun onExit={() => setRun(null)} />;
@@ -192,6 +194,17 @@ function Entrainer({ onRun }: { onRun: (r: Run) => void }) {
           <div className="launch-row">
             <button type="button" className="btn" onClick={() => onRun({ k: 'desig' })}>
               10 désignations
+              <Icon d={ICON_PATHS.fleche} size={20} width={2} />
+            </button>
+          </div>
+        </section>
+        <section className="launch panel rise d1 ob-launch">
+          <span className="mono accent launch-eopn">CARTE · ESC-PARCOURS</span>
+          <h2 className="serif launch-h">Trace ton parcours</h2>
+          <p className="launch-p">Transport, chasse, navigatrice de Rafale : touche les bases dans l’ordre, de Salon à l’escadron. Chaque étape s’ouvre (avion, unité), puis place le macaron et récite le parcours en 15 secondes.</p>
+          <div className="launch-row">
+            <button type="button" className="btn" onClick={() => onRun({ k: 'parcours' })}>
+              3 parcours
               <Icon d={ICON_PATHS.fleche} size={20} width={2} />
             </button>
           </div>

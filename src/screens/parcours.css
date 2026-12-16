@@ -1,0 +1,55 @@
+/* Trace ton parcours. Préfixe pc-. */
+.pc { display: grid; gap: 14px; max-width: 1180px; margin: 0 auto; padding: 4px 0 32px; }
+.pc-kick { font-size: 10.5px; letter-spacing: .16em; color: var(--accent); }
+.pc-titre { margin: 2px 0 0; font-size: 32px; font-style: italic; }
+.pc-consigne { margin: 4px 0 0; color: var(--lead); }
+.pc-grille { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 20px; align-items: start; }
+.pc-carte { border: 1px solid var(--rule2); background: var(--panel); }
+.pc-carte svg { display: block; width: 100%; height: auto; }
+.pc-seg { stroke: var(--holo); stroke-width: 3.5; stroke-linecap: round; stroke-dasharray: 1200; animation: pc-trace .7s var(--ease) both; filter: drop-shadow(0 0 6px var(--holo-edge)); }
+@keyframes pc-trace { from { stroke-dashoffset: 1200; } to { stroke-dashoffset: 0; } }
+.pc-hit { fill: transparent; }
+.pc-dot { fill: var(--bg); stroke: var(--muted); stroke-width: 2; transition: r .09s, fill .09s; }
+.pc-b.clic { cursor: pointer; }
+.pc-b:focus { outline: none; }
+.pc-b.clic:hover .pc-dot, .pc-b.clic:focus-visible .pc-dot { stroke: var(--holo); }
+.pc-b.on .pc-dot { fill: var(--holo); stroke: var(--holo); }
+.pc-b.err .pc-dot { stroke: var(--bad); fill: color-mix(in srgb, var(--bad) 35%, transparent); animation: pc-err .5s ease 1; }
+@keyframes pc-err { 50% { r: 16; } }
+.pc-num { font: 600 15px var(--mono); fill: var(--bg); pointer-events: none; }
+.pc-nom { font: 500 17px var(--mono); letter-spacing: .1em; fill: var(--text); pointer-events: none; }
+.pc-b.err .pc-nom { fill: var(--bad); }
+.pc-macaron rect { fill: var(--accent); }
+.pc-macaron text { font: 700 14px var(--mono); letter-spacing: .14em; fill: var(--on-accent); }
+.pc-macaron { animation: pc-pose .35s var(--ease) both; }
+@keyframes pc-pose { from { opacity: 0; transform: translateY(-12px); } }
+
+.pc-cote { display: grid; gap: 12px; }
+.pc-flash { margin: 0; padding: 10px 14px; border-left: 3px solid var(--bad); background: color-mix(in srgb, var(--bad) 10%, transparent); }
+.pc-vrac, .pc-avions { display: grid; gap: 8px; }
+.pc-carte-e { display: grid; gap: 4px; text-align: left; padding: 12px 14px; border: 1px solid var(--rule2); background: var(--panel); color: var(--text); cursor: pointer; }
+.pc-carte-e:hover { border-color: var(--holo); }
+.pc-carte-e .mono { font-size: 10px; letter-spacing: .12em; }
+.pc-etapes { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.pc-etape { display: grid; grid-template-columns: 26px minmax(0, 1fr); gap: 10px; padding: 10px 12px; border: 1px solid var(--holo-edge); background: var(--panel); animation: rise .35s var(--ease) both; }
+.pc-etape > div { display: grid; gap: 3px; }
+.pc-etape .mono { font-size: 10px; letter-spacing: .12em; }
+.pc-e-n { color: var(--holo); font-size: 14px !important; }
+.pc-km { font-weight: 400; }
+.pc-recit { display: grid; gap: 8px; padding: 16px 18px; border: 1px solid var(--holo-edge); background: var(--panel); }
+.pc-recit.bad { border-color: color-mix(in srgb, var(--bad) 45%, transparent); }
+.pc-recit .btn { justify-self: start; }
+.pc-verdict { font-size: 10.5px; letter-spacing: .16em; color: var(--ok); }
+.pc-recit.bad .pc-verdict { color: var(--bad); }
+.pc-recit > .mono.faint { font-size: 9.5px; letter-spacing: .14em; }
+.pc-phrase { margin: 0; font-size: 24px; }
+.pc-micro { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.pc-micro audio { height: 36px; max-width: 100%; }
+
+@media (max-width: 900px) {
+  .pc-grille { grid-template-columns: minmax(0, 1fr); }
+  .pc-nom { font-size: 26px; }
+  .pc-num { font-size: 18px; }
+  .pc-titre { font-size: 26px; }
+}
+@media (prefers-reduced-motion: reduce) { .pc-seg, .pc-etape, .pc-macaron { animation: none; } }

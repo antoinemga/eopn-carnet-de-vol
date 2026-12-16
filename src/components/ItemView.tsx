@@ -701,7 +701,7 @@ function Lecture({ texte, questions, rng, out, finish }: { texte: string; questi
 }
 
 /** Enregistre au micro pendant que `actif` est vrai ; l'audio reste en mémoire sur l'appareil, rien n'est stocké ni envoyé. */
-function useEnregistreur(actif: boolean) {
+export function useEnregistreur(actif: boolean) {
   const [url, setUrl] = useState<string | null>(null);
   const [err, setErr] = useState<string | null>(null);
   useEffect(() => {
