@@ -5,6 +5,6 @@ export default defineConfig({
   plugins: [contenu()],
   test: {
     environment: 'node',
-    include: ['src/**/*.test.ts'],
+    include: ['src/**/*.test.ts', 'design/stark/**/*.test.ts'],
   },
 });

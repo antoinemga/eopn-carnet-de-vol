@@ -8,6 +8,8 @@ import { BanqueDomaine, LeconsDomaine } from '../components/ContenuDomaine';
 import { BanqueRun, LeconRun } from './Labo';
 import { Icon, ICON_PATHS } from '../shell/icons';
 import { FreeRun } from './FreeRun';
+import { consumeParam } from '../lib/router';
+import { REGISTRE } from '../content/registry';
 import './calcul.css';
 
 interface Methode {
@@ -105,13 +107,19 @@ type Run = { kind: 'calcul' | 'problemes'; skills: MathSkill[]; budget: number }
 
 export function Calcul() {
   const { mode, etats } = useCarnet();
-  const [run, setRun] = useState<Run>(null);
+  // Lien profond ?train= (tableau de préparation) : un générateur de calcul ou une banque de contenu.
+  const [train] = useState(() => consumeParam('train'));
+  const [run, setRun] = useState<Run>(() =>
+    train && train in SKILLS
+      ? { kind: MENTAL.includes(train as MathSkill) ? 'calcul' : 'problemes', skills: [train as MathSkill], budget: MENTAL.includes(train as MathSkill) ? 20 : 6 }
+      : null,
+  );
   const [sprintSkill, setSprintSkill] = useState<string | null>(null);
   const [sprintSec, setSprintSec] = useState(90);
   const [probSkill, setProbSkill] = useState<string | null>(null);
   const [probN, setProbN] = useState(4);
 
-  const [banque, setBanque] = useState<string[] | null>(null);
+  const [banque, setBanque] = useState<string[] | null>(() => (train && REGISTRE.competences.has(train) ? [train] : null));
   const [lecon, setLecon] = useState<string | null>(null);
 
   if (run) return <FreeRun kind={run.kind} skills={run.skills} budget={run.budget} route="calcul" onExit={() => setRun(null)} />;
@@ -168,10 +176,15 @@ export function Calcul() {
               />
             </div>
 
-            <SectionHead title="Niveau par compétence" caption="Échelon de 1 à 5, réglé pour viser environ 80 % de réussite" />
-            <div className="table-wrap rise d3">
+            <details className="prep-comp rise d3">
+              <summary>
+                <span className="cap">Détail par compétence</span>
+                <span className="mono faint">Échelon de 1 à 5, réglé pour viser environ 80 % de réussite</span>
+              </summary>
+              <div className="table-wrap">
               <SkillTable etat={etats.maths} options={[...MENTAL, ...PROBLEMS].map((s) => ({ id: s, name: SKILLS[s].name }))} eopn={(id) => SKILLS[id as MathSkill].eopn.join(' · ')} />
             </div>
+            </details>
             <p className="note">
               Le référentiel officiel ne publie ni programme ni niveau : il parle seulement d’« arithmétique » (TAMI-C) et de « problèmes arithmétiques » (CSSA).
               Ce périmètre est donc une proposition, à ajuster dès qu’une source plus précise apparaît.

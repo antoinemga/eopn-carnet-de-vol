@@ -104,3 +104,11 @@
   .specs td .spec-v { white-space: normal; }
 }
 .hangar-tab.lock-hover::after { inset: 1px; }
+
+/* Pour l'entretien : les faits dans l'ordre d'une présentation de 30 secondes */
+.fiche-ent-liste { list-style: none; margin: 0; padding: 0; counter-reset: ent; display: grid; gap: 10px; }
+.fiche-ent-fait { counter-increment: ent; position: relative; padding: 12px 14px 10px 44px; border: 1px solid var(--rule); border-radius: 10px; }
+.fiche-ent-fait::before { content: counter(ent); position: absolute; left: 14px; top: 12px; font-family: var(--mono); font-size: 12px; opacity: 0.6; }
+.fiche-ent-fait p { margin: 4px 0 6px; }
+.fiche-ent-type { font-size: 11px; letter-spacing: 0.08em; }
+.fiche-ent-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }

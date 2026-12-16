@@ -9,9 +9,10 @@ import { useContexteJarvis } from '../jarvis/contexte';
 import { KM_PAR_NM, distanceNm, rose, routeVraie } from '../geo/nav';
 import { fmtNum } from '../lib/day';
 import { UnitesListe, unitesDe } from '../components/Unites';
-import { Shell, SectionHead } from '../shell/Shell';
+import { Shell } from '../shell/Shell';
 import { Icon, ICON_PATHS } from '../shell/icons';
 import { FreeRun } from './FreeRun';
+import { consumeParam } from '../lib/router';
 import './calcul.css';
 import './carte.css';
 
@@ -20,7 +21,10 @@ import { TableMission } from './TableMission';
 export function Carte() {
   const { mode } = useCarnet();
   const quiz = mode === 'entrainer';
-  const [run, setRun] = useState<{ skills: CarteSkill[]; budget: number } | null>(null);
+  const [run, setRun] = useState<{ skills: CarteSkill[]; budget: number } | null>(() => {
+    const t = consumeParam('train');
+    return t && t in CARTE_SKILLS ? { skills: [t as CarteSkill], budget: 10 } : null;
+  });
   if (run) return <FreeRun kind="carte" skills={run.skills} budget={run.budget} route="carte" onExit={() => setRun(null)} />;
   return (
     <Shell
@@ -334,10 +338,15 @@ function Entrainer({ onRun }: { onRun: (r: { skills: CarteSkill[]; budget: numbe
           </ol>
         </section>
       </div>
-      <SectionHead title="Niveau par compétence" caption="Échelon de 1 à 5, réglé pour viser environ 80 % de réussite" />
-      <div className="table-wrap rise d3">
+      <details className="prep-comp rise d3">
+        <summary>
+          <span className="cap">Détail par compétence</span>
+          <span className="mono faint">Échelon de 1 à 5, réglé pour viser environ 80 % de réussite</span>
+        </summary>
+        <div className="table-wrap">
         <SkillTable etat={etats.carte} options={opts} eopn={(id) => CARTE_SKILLS[id as CarteSkill].eopn.join(' · ')} />
       </div>
+      </details>
     </div>
   );
 }

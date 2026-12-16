@@ -10,6 +10,7 @@ import { ROTATION_SKILL } from '../gen/rotation';
 import { MATRICES_SKILL } from '../gen/matrices';
 import { PATRONS_SKILL } from '../gen/patrons';
 import { useCarnet } from '../engine/carnet';
+import { PreparationPlanche } from '../components/TableauPreparation';
 import { stockageEnMemoire } from '../engine/db';
 import { go, type Route } from '../lib/router';
 import { Icon, ICON_PATHS } from './icons';
@@ -141,7 +142,10 @@ export function Shell({ route, children, focus = false, hint, showBand = true }:
         </p>
       )}
       <main className="main">
-        <div className={`tp${sens === 'aucun' ? '' : ` tp-${sens}`}`}>{children}</div>
+        <div className={`tp${sens === 'aucun' ? '' : ` tp-${sens}`}`}>
+          {!focus && showBand && mode === 'entrainer' && <PreparationPlanche route={route} />}
+          {children}
+        </div>
       </main>
 
       {!focus && (

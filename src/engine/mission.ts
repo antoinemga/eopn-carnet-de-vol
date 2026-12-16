@@ -115,7 +115,7 @@ export function planMission(duree: Duree, etats: Record<Module, Etat>, today: st
       name: 'Navigation',
       what: `${cfg.carte} exercices sur la carte : placer une base, estimer une route, une distance, un temps de vol.`,
       pillar: 'Culture et maths',
-      eopn: ['EOPN-012', 'EOPN-019'],
+      eopn: ['EOPN-012'],
       minutes: Math.round(cfg.carte * 0.5) + 1,
       budget: cfg.carte,
       reviews: dueC,

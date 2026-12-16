@@ -18,3 +18,15 @@
 /* Plus de 9 étapes : aucun libellé dans la barre (il débordait sur l'étape suivante), libellé courant affiché dessous */
 .stepper-tres-dense .stepper .step-l { display: none; }
 .stepper-tres-dense .stepper-mob { display: block; }
+
+/* Tableau de préparation en tête de planche (S-4 · 1) : collé au contenu de la planche */
+.prep-page-tete { padding-bottom: 0; }
+.prep-carnet { margin-top: 4px; }
+details.prep-comp > summary { cursor: pointer; list-style: none; display: flex; align-items: baseline; gap: 10px; padding: 14px 0 8px; border-top: 1px solid var(--rule); }
+details.prep-comp > summary::-webkit-details-marker { display: none; }
+details.prep-comp > summary::before { content: '+'; font-family: var(--mono); color: var(--accent); width: 1em; }
+details.prep-comp[open] > summary::before { content: '−'; }
+.prep-accueil { margin-top: 28px; }
+.prep-accueil a { color: var(--accent); }
+.prep-page-tete + .page, .prep-page-tete + * .page:first-child { padding-top: 14px; }
+details.prep-comp > summary .mono { font-size: 11px; letter-spacing: .06em; }

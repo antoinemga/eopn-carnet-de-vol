@@ -1,3 +1,4 @@
+import { TableauPreparation } from '../components/TableauPreparation';
 import { synchroniser, useStatutSync } from '../engine/sync';
 import { useEffect, useRef, useState } from 'react';
 import { getPrefs, onPrefs, setPrefs, signal } from '../../design/stark/feedback';
@@ -87,7 +88,8 @@ export function Carnet() {
   const exportAge = reglages.dernierExport ? Math.floor((Date.now() - reglages.dernierExport) / 86_400_000) : null;
 
   return (
-    <Shell route="carnet" hint="Tout reste sur cet appareil. Exporte ton carnet chaque semaine dans iCloud Drive : c’est ta sauvegarde, et ce qui permet de passer d’un appareil à l’autre.">
+    <Shell route="carnet" hint="Ta progression reste sur cet appareil et se synchronise entre PC et iPhone dès que JARVIS est branché sur chacun. Exporte aussi ton carnet de temps en temps : c’est ta sauvegarde.">
+      <TableauPreparation />
       <div className="page">
         <div className="kpis rise d1">
           <Kpi v={`${streak(jours, today)} j`} l="Série en cours" />

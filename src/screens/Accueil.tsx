@@ -8,6 +8,7 @@ import { go } from '../lib/router';
 import { ModeSwitch, Shell, SectionHead } from '../shell/Shell';
 import { Icon, ICON_PATHS } from '../shell/icons';
 import { prepareMission } from './Vol';
+import { AFaireAccueil } from '../components/TableauPreparation';
 import './accueil.css';
 
 const DUREES: Duree[] = [8, 15, 25];
@@ -143,18 +144,15 @@ export function Accueil() {
                 </button>
               ))}
             </div>
-            <div className="levels">
-              <Level label="Calcul mental" etat={etats.maths} skills={['add', 'mul', 'div', 'frac', 'pct']} />
-              <Level label="Problèmes" etat={etats.maths} skills={['conv', 'vdt', 'r3', 'multi']} />
-              <Level label="Cadrans" etat={etats.instruments} skills={['alt', 'spd', 'hdg', 'vs', 'turn', 'att']} />
-              <Level label="Carte" etat={etats.carte} skills={['loc', 'ident', 'dist', 'cap', 'temps']} />
-              {needExport && (
+            <AFaireAccueil />
+            {needExport && (
+              <div className="levels">
                 <a className="levels-save" href="#carnet">
                   <span className="cap accent">Sauvegarde</span>
                   <span>{exportAge === null ? 'Aucune sauvegarde encore' : `Dernière il y a ${exportAge} jours`} : exporte ta progression.</span>
                 </a>
-              )}
-            </div>
+              </div>
+            )}
           </>
         ) : (
           <>
@@ -191,23 +189,6 @@ export function Accueil() {
   );
 }
 
-function Level({ label, etat, skills }: { label: string; etat: { skills: Record<string, { echelon: number; n: number }> }; skills: string[] }) {
-  const seen = skills.filter((s) => etat.skills[s]);
-  const avg = seen.length ? seen.reduce((a, s) => a + etat.skills[s].echelon, 0) / seen.length : 1;
-  const n = seen.reduce((a, s) => a + etat.skills[s].n, 0);
-  return (
-    <div className="level">
-      <span className="level-top">
-        <span className="cap">{label}</span>
-        <span className="mono muted">ÉCHELON {avg.toLocaleString('fr-FR', { maximumFractionDigits: 1 })} / 5</span>
-      </span>
-      <span className="level-bar">
-        <span style={{ width: `${((avg - 1) / 4) * 100}%` }} />
-      </span>
-      <span className="mono faint level-n">{n} RÉPONSES</span>
-    </div>
-  );
-}
 
 function MiniGauges() {
   return (

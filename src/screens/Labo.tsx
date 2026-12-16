@@ -101,10 +101,16 @@ export function LeconRun({ id, route = 'labo', onExit }: { id: string; route?: R
   );
 }
 
-export function BanqueRun({ competences, budget = 10, route = 'labo', onExit }: { competences: string[]; budget?: number; route?: Route; onExit: () => void }) {
+export function BanqueRun({ competences, budget = 10, route = 'labo', onExit, seulement }: { competences: string[]; budget?: number; route?: Route; onExit: () => void; seulement?: string[] }) {
   const { etats, record, startSeance, closeSeance } = useCarnet();
   const picker = useMemo(
-    () => new BanquePicker(etats.banque, REGISTRE.items, competences, dueRevisions(etats.banque, localDay())),
+    () =>
+      new BanquePicker(
+        etats.banque,
+        seulement ? new Map([...REGISTRE.items].filter(([id]) => seulement.includes(id))) : REGISTRE.items,
+        competences,
+        seulement ? [] : dueRevisions(etats.banque, localDay()),
+      ),
     // eslint-disable-next-line react-hooks/exhaustive-deps
     [],
   );

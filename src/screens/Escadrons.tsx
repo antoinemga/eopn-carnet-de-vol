@@ -227,10 +227,15 @@ function Entrainer({ onRun }: { onRun: (r: Run) => void }) {
           </div>
         </section>
       </div>
-      <SectionHead title="Niveau par compétence" caption="Échelon de 1 à 5" />
-      <div className="table-wrap rise d3">
+      <details className="prep-comp rise d3">
+        <summary>
+          <span className="cap">Détail par compétence</span>
+          <span className="mono faint">Échelon de 1 à 5</span>
+        </summary>
+        <div className="table-wrap">
         <SkillTable etat={etats.banque} options={opts} eopn={(id) => REGISTRE.competences.get(id)?.eopn.join(' · ') ?? ''} />
       </div>
+      </details>
     </div>
   );
 }

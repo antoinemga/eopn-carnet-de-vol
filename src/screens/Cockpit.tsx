@@ -16,6 +16,7 @@ import { FreeRun } from './FreeRun';
 import { AttitudeRun } from './Attitude';
 import { ATTITUDE_SKILL } from '../gen/attitude';
 import { consumeParam } from '../lib/router';
+import { REGISTRE } from '../content/registry';
 import { Vue3D } from '../instruments/Exterieur';
 import { CREDIT } from '../gen/rafale-b';
 import { HudVue } from './HudVue';
@@ -52,14 +53,15 @@ function step(s: Sim, dt: number): Sim {
 export function Cockpit() {
   const { mode } = useCarnet();
   const quiz = mode === 'entrainer';
-  const [run, setRun] = useState<{ skills: InstSkill[]; budget: number } | null>(null);
+  // Lien profond ?train= : générateur de cadrans, attitude inverse, pilotage tête haute ou banque de contenu.
   const [train] = useState(() => consumeParam('train'));
+  const [run, setRun] = useState<{ skills: InstSkill[]; budget: number } | null>(() => (train && train in INST_SKILLS ? { skills: [train as InstSkill], budget: 10 } : null));
   const [att, setAtt] = useState(() => train === ATTITUDE_SKILL);
   const [pil, setPil] = useState(() => train === PILOTAGE_SKILL);
+  const [banque, setBanque] = useState<string[] | null>(() => (train && REGISTRE.competences.has(train) ? [train] : null));
+  const [lecon, setLecon] = useState<string | null>(null);
   if (att) return <AttitudeRun route="cockpit" onExit={() => setAtt(false)} />;
   if (pil) return <PilotageRun route="cockpit" onExit={() => setPil(false)} />;
-  const [banque, setBanque] = useState<string[] | null>(null);
-  const [lecon, setLecon] = useState<string | null>(null);
   if (run) return <FreeRun kind="cadrans" skills={run.skills} budget={run.budget} route="cockpit" onExit={() => setRun(null)} />;
   if (banque) return <BanqueRun competences={banque} route="cockpit" onExit={() => setBanque(null)} />;
   if (lecon) return <LeconRun id={lecon} route="cockpit" onExit={() => setLecon(null)} />;

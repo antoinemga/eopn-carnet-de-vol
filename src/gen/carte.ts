@@ -1,5 +1,5 @@
 // Exercices sur la carte de France : localiser une base, l'identifier, naviguer entre deux bases.
-// Sert la culture du terrain (EOPN-019, 020) et l'arithmétique en situation (EOPN-001, 012).
+// Sert la culture du terrain (EOPN-020) et l'arithmétique en situation (EOPN-001, 012).
 // Chaque valeur est calculée à partir des coordonnées embarquées : rien n'est saisi à la main.
 
 import { BASES, type BaseAerienne } from '../geo/carte-data';
@@ -16,8 +16,8 @@ export function convergence(lon: number): number | null {
 export type CarteSkill = 'loc' | 'ident' | 'dist' | 'cap' | 'temps';
 
 export const CARTE_SKILLS: Record<CarteSkill, { name: string; eopn: string[] }> = {
-  loc: { name: 'Placer une base', eopn: ['EOPN-019', 'EOPN-020'] },
-  ident: { name: 'Reconnaître une base', eopn: ['EOPN-019', 'EOPN-020'] },
+  loc: { name: 'Placer une base', eopn: ['EOPN-020'] },
+  ident: { name: 'Reconnaître une base', eopn: ['EOPN-020'] },
   dist: { name: 'Estimer une distance', eopn: ['EOPN-001', 'EOPN-012'] },
   cap: { name: 'Estimer une route', eopn: ['EOPN-012'] },
   temps: { name: 'Temps et carburant', eopn: ['EOPN-001', 'EOPN-012'] },

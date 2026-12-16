@@ -9,7 +9,8 @@ import { REGISTRE, imageUrl } from '../content/registry';
 import { VuesAppareil } from '../components/VuesAppareil';
 import { Grandeur } from '../components/Grandeur';
 import { convertir, type UniteAero } from '../lib/grandeurs';
-import { brut, useContexteJarvis } from '../jarvis/contexte';
+import { brut, ouvrirJarvis, useContexteJarvis } from '../jarvis/contexte';
+import { BanqueDomaine, LeconsDomaine } from '../components/ContenuDomaine';
 import { sourcesTexte } from '../jarvis/faits';
 import type { TAppareil, TValeur } from '../content/schema';
 import { useCarnet } from '../engine/carnet';
@@ -45,12 +46,12 @@ export function Hangar() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
   const quiz = mode === 'entrainer';
-  const [run, setRun] = useState<string[] | null>(null);
+  const [run, setRun] = useState<{ c: string[]; seulement?: string[] } | null>(null);
   const [lecon, setLecon] = useState<string | null>(() => {
     const l = consumeParam('lecon');
     return l && REGISTRE.lecons.has(l) ? l : null;
   });
-  if (run) return <BanqueRun competences={run} route="hangar" onExit={() => setRun(null)} />;
+  if (run) return <BanqueRun competences={run.c} seulement={run.seulement} budget={run.seulement?.length ?? 10} route="hangar" onExit={() => setRun(null)} />;
   if (lecon) return <LeconRun id={lecon} route="hangar" onExit={() => setLecon(null)} />;
   return (
     <Shell
@@ -62,9 +63,9 @@ export function Hangar() {
           <p className="launch-p">Les fiches du Hangar arrivent : aucune n’est encore livrée.</p>
         </div>
       ) : quiz ? (
-        <Entrainer onRun={setRun} />
+        <Entrainer onRun={(c) => setRun({ c })} />
       ) : (
-        <Explorer onLecon={setLecon} />
+        <Explorer onLecon={setLecon} onOral={(id) => setRun({ c: [REGISTRE.items.get(id)!.competence], seulement: [id] })} />
       )}
     </Shell>
   );
@@ -72,7 +73,7 @@ export function Hangar() {
 
 // ---------- Découvrir ----------
 
-function Explorer({ onLecon }: { onLecon: (id: string) => void }) {
+function Explorer({ onLecon, onOral }: { onLecon: (id: string) => void; onOral: (item: string) => void }) {
   const list = appareils();
   const [id, setId] = useState(() => {
     const a = consumeParam('appareil');
@@ -123,7 +124,7 @@ function Explorer({ onLecon }: { onLecon: (id: string) => void }) {
         ))}
       </nav>
 
-      <Fiche key={a.id} a={a} b={b} cmp={cmp} setCmp={setCmp} others={list.filter((x) => x.id !== a.id)} onOpen={setId} />
+      <Fiche key={a.id} a={a} b={b} cmp={cmp} setCmp={setCmp} others={list.filter((x) => x.id !== a.id)} onOpen={setId} onOral={onOral} />
 
       {lecons.length > 0 && (
         <>
@@ -141,11 +142,12 @@ function Explorer({ onLecon }: { onLecon: (id: string) => void }) {
           </div>
         </>
       )}
+      <LeconsDomaine domaines={['aeronautique']} titre="Comment ça vole" caption="Mécanique du vol, pas à pas" onLecon={onLecon} />
     </div>
   );
 }
 
-function Fiche({ a, b, cmp, setCmp, others, onOpen }: { a: TAppareil; b?: TAppareil; cmp: string; setCmp: (s: string) => void; others: TAppareil[]; onOpen: (id: string) => void }) {
+function Fiche({ a, b, cmp, setCmp, others, onOpen, onOral }: { a: TAppareil; b?: TAppareil; cmp: string; setCmp: (s: string) => void; others: TAppareil[]; onOpen: (id: string) => void; onOral: (item: string) => void }) {
   const [terme, setTerme] = useState<string | null>(null);
   const fil = REGISTRE.fil.get(a.id) ?? '';
   const t = terme ? REGISTRE.termes.get(terme) : undefined;
@@ -244,9 +246,11 @@ function Fiche({ a, b, cmp, setCmp, others, onOpen }: { a: TAppareil; b?: TAppar
             </section>
           )}
 
+          <Entretien a={a} onTerme={setTerme} onOral={onOral} />
+
           {a.anecdotes.length > 0 && (
             <section>
-              <SectionHead title="Pour l’entretien" caption="Anecdotes sourcées" />
+              <SectionHead title={a.entretien.length ? 'Pour aller plus loin' : 'Pour l’entretien'} caption="Anecdotes sourcées" />
               {a.anecdotes.map((x, i) => (
                 <div key={i} className="fiche-bloc">
                   <p>
@@ -368,6 +372,58 @@ function contexteAppareil(a: TAppareil) {
   };
 }
 
+const TYPES_ENTRETIEN: Record<TAppareil['entretien'][number]['type'], string> = {
+  role: 'MISSION',
+  unites: 'UNITÉS ET BASES',
+  chiffre: 'CHIFFRE CLÉ',
+  actualite: 'ACTUALITÉ',
+  histoire: 'HISTOIRE',
+};
+const ORDRE_ENTRETIEN = Object.keys(TYPES_ENTRETIEN);
+
+/** Les faits que le jury attend, dans l'ordre d'une présentation de trente secondes, avec l'entraînement à l'oral. */
+function Entretien({ a, onTerme, onOral }: { a: TAppareil; onTerme: (t: string) => void; onOral: (item: string) => void }) {
+  if (!a.entretien.length) return null;
+  const faits = [...a.entretien].sort((x, y) => ORDRE_ENTRETIEN.indexOf(x.type) - ORDRE_ENTRETIEN.indexOf(y.type));
+  const oral = `hg-oral30-${a.id}`;
+  return (
+    <section className="fiche-ent">
+      <SectionHead title="Pour l’entretien" caption="L’ordre d’une présentation de 30 secondes" right={`${faits.length} FAITS`} />
+      <ol className="fiche-ent-liste">
+        {faits.map((f, i) => (
+          <li key={i} className="fiche-ent-fait">
+            <span className="mono accent fiche-ent-type">{TYPES_ENTRETIEN[f.type]}</span>
+            <p>
+              <RichText text={f.texte} onTerme={onTerme} />
+            </p>
+            <SourceLine ids={f.sources} statut={f.statut} date={f.date} />
+          </li>
+        ))}
+      </ol>
+      <div className="fiche-ent-actions">
+        {REGISTRE.items.has(oral) && (
+          <button type="button" className="btn" onClick={() => onOral(oral)}>
+            Me présenter le {a.nomCourt} en 30 s
+            <Icon d={ICON_PATHS.fleche} size={20} width={2} />
+          </button>
+        )}
+        <button
+          type="button"
+          className="btn ghost"
+          onClick={() =>
+            ouvrirJarvis({
+              question: `Donne-moi une présentation modèle du ${a.nomCourt} pour l’entretien, en 30 secondes à l’oral (80 mots environ), dans l’ordre mission, unités, chiffre clé daté, actualité. Puis les deux erreurs à ne pas faire devant le jury.`,
+              envoyer: true,
+            })
+          }
+        >
+          Présentation modèle · JARVIS
+        </button>
+      </div>
+    </section>
+  );
+}
+
 function Ligne({ label, va, vb, cmp, annee }: { label: string; va?: TValeur; vb?: TValeur; cmp: boolean; annee?: boolean }) {
   return (
     <tr>
@@ -405,7 +461,15 @@ function Entrainer({ onRun }: { onRun: (c: string[]) => void }) {
             <span className="mono muted">{(skill ? count(skill) : opts.reduce((s, o) => s + count(o.id), 0)).toString()} QUESTIONS DISPONIBLES</span>
           </div>
         </section>
-        <section className="launch panel rise d2">
+        <BanqueDomaine
+          domaines={['aeronautique']}
+          className="rise d2"
+          eyebrow="EOPN-020 · MÉCANIQUE DU VOL · TECHNIQUE"
+          titre="Comment ça vole"
+          texte="Portance, traînée, facteur de charge, décrochage, motorisation : les principes que le jury attend d’un futur pilote, appliqués aux appareils du Hangar."
+          onRun={onRun}
+        />
+        <section className="launch panel rise d3">
           <span className="mono accent launch-eopn">MÉTHODE</span>
           <h2 className="serif launch-h">Lire un avion</h2>
           <ol className="howto">
@@ -421,10 +485,15 @@ function Entrainer({ onRun }: { onRun: (c: string[]) => void }) {
           </ol>
         </section>
       </div>
-      <SectionHead title="Niveau par compétence" caption="Échelon de 1 à 5" />
-      <div className="table-wrap rise d3">
+      <details className="prep-comp rise d3">
+        <summary>
+          <span className="cap">Détail par compétence</span>
+          <span className="mono faint">Échelon de 1 à 5</span>
+        </summary>
+        <div className="table-wrap">
         <SkillTable etat={etats.banque} options={opts} eopn={(id) => REGISTRE.competences.get(id)?.eopn.join(' · ') ?? ''} />
       </div>
+      </details>
     </div>
   );
 }

@@ -25,7 +25,7 @@ interface Props {
 const NAMES: Record<LegKind, { wp: string; name: string; eopn: string[] }> = {
   calcul: { wp: 'LIBRE · CALCUL', name: 'Sprint de calcul', eopn: ['EOPN-001'] },
   cadrans: { wp: 'LIBRE · COCKPIT', name: 'Lecture rapide', eopn: ['EOPN-010', 'EOPN-011'] },
-  carte: { wp: 'LIBRE · CARTE', name: 'Navigation', eopn: ['EOPN-012', 'EOPN-019'] },
+  carte: { wp: 'LIBRE · CARTE', name: 'Navigation', eopn: ['EOPN-012'] },
   problemes: { wp: 'LIBRE · PROBLÈMES', name: 'Problèmes de vol', eopn: ['EOPN-012'] },
   aptitude: { wp: 'LIBRE · APTITUDES', name: 'Aptitudes', eopn: [] }, // jamais lancé en vol libre : les aptitudes ont leurs propres écrans
 };

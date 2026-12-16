@@ -11,7 +11,7 @@ import type { TLecon } from '../content/schema';
 import { useCarnet } from '../engine/carnet';
 import { SUITE_SKILLS, type SuiteSkill } from '../gen/suites';
 import { consumeParam } from '../lib/router';
-import { Shell, SectionHead } from '../shell/Shell';
+import { Shell } from '../shell/Shell';
 import { Icon, ICON_PATHS } from '../shell/icons';
 import { BanqueRun, LeconRun } from './Labo';
 import { SuitesRun } from './Suites';
@@ -107,7 +107,7 @@ export function Epreuves() {
     if (t === ROTATION_SKILL) return { kind: 'rotation' };
     if (t === MATRICES_SKILL) return { kind: 'matrices' };
     if (t === PATRONS_SKILL) return { kind: 'patrons' };
-    if (t === 'salle-operations') return { kind: 'salleops' };
+    if (t === 'salle-operations' || t === SALLEOPS_SKILL) return { kind: 'salleops' };
     if (t === 'palonnier') return { kind: 'palonnier' };
     if (t === 'multitache') return { kind: 'multitache' };
     if (t === 'poursuite') return { kind: 'poursuite' };
@@ -234,14 +234,19 @@ function Entrainer({ list, onRun }: { list: typeof EPREUVES; onRun: (r: Run) => 
           <Lanceur key={e.dom} e={e} k={k} onRun={onRun} />
         ))}
       </div>
-      <SectionHead title="Niveau par compétence" caption="Échelon de 1 à 5, banques et générateurs" />
-      <div className="table-wrap rise d4">
+      <details className="prep-comp rise d3">
+        <summary>
+          <span className="cap">Détail par compétence</span>
+          <span className="mono faint">Échelon de 1 à 5, banques et générateurs</span>
+        </summary>
+        <div className="table-wrap">
         <SkillTable
           etat={etats.banque}
           options={opts}
           eopn={(id) => REGISTRE.competences.get(id)?.eopn.join(' · ') ?? SUITE_SKILLS[id as SuiteSkill]?.eopn.join(' · ') ?? CODAGE_SKILLS[id as CodageSkill]?.eopn.join(' · ') ?? COMPARAISON_SKILLS[id]?.eopn.join(' · ') ?? ROTATION_SKILLS[id]?.eopn.join(' · ') ?? ''}
         />
       </div>
+      </details>
     </>
   );
 }
