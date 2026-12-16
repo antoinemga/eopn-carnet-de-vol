@@ -33,6 +33,8 @@ import { PatronsQuestion } from './Patrons';
 import { makeSoItem } from '../gen/salleops';
 import { SalleOpsQuestion } from './SalleOps';
 import { go } from '../lib/router';
+import { fr as frTete, makeTete, NOMS_FAMILLES, TETE } from '../gen/calcultete';
+import { CAUSES, makePanne, NOMS_PANNES, PANNES } from '../gen/pannes';
 import { Shell, SectionHead } from '../shell/Shell';
 import { Icon, ICON_PATHS } from '../shell/icons';
 import './debrief.css';
@@ -90,6 +92,20 @@ function regen(t: Tentative): Regen {
     const it = makeMatItem(t.echelon, t.seed);
     const rep = it.choix.findIndex((c) => c.juste) + 1;
     return { prompt: `Matrices · échelon ${it.echelon}${it.echelon === 5 ? ' · superposition' : ''}`, answer: `choix ${rep}`, why: it.explication, skillName: MATRICES_SKILLS[MATRICES_SKILL].name, carte: null };
+  }
+  if (t.module === 'banque' && t.itemKey.startsWith('tete:')) {
+    const it = makeTete(t.echelon, t.seed);
+    return {
+      prompt: it.enonce,
+      answer: `${frTete(it.exact, it.dec)} ${it.unite}${it.sens ? ` · ${it.sens.choix[it.sens.bon].replace('Je suis ', '').toLowerCase()}` : ''}`,
+      why: `${it.etapes.join(' ')} Exact : ${it.exactCalcul}.`,
+      skillName: `${TETE.nom} · ${NOMS_FAMILLES[it.famille]}`,
+      carte: null,
+    };
+  }
+  if (t.module === 'banque' && t.itemKey.startsWith('inst-pannes:')) {
+    const it = makePanne(t.echelon, t.seed);
+    return { prompt: `Diagnostic de panne · ${it.scenario}`, answer: NOMS_PANNES[it.panne], why: CAUSES[it.panne], skillName: PANNES.nom, carte: null };
   }
   if (t.module === 'banque' && t.itemKey.startsWith('esc-')) {
     const skillName = REGISTRE.competences.get(t.skill)?.nom ?? t.skill;
@@ -173,8 +189,8 @@ export function Debrief() {
 
   const all = seance.tentatives;
   const ok = all.filter((t) => t.resultat === 'juste').length;
-  // Les exercices d'escadrons générés (Qui suis-je, désignation, frise, organigramme) se rejouent depuis leur planche, pas en revanche.
-  const errors = all.filter((t) => t.resultat === 'faux' && !t.sprint && !t.itemKey.startsWith('esc-'));
+  // Les exercices générés à écran propre (escadrons, pannes, calcul de tête) se rejouent depuis leur planche, pas en revanche.
+  const errors = all.filter((t) => t.resultat === 'faux' && !t.sprint && !/^(esc-|inst-pannes:|tete:)/.test(t.itemKey));
   const minutes = Math.max(1, Math.round(((seance.fin ?? Date.now()) - seance.debut) / 60000));
 
   if (revanche) return <Revanche errors={errors} onEnd={() => setRevanche(false)} />;

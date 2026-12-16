@@ -10,6 +10,7 @@ import { CODAGE_SKILLS } from '../gen/codage';
 import { COMPARAISON_SKILLS } from '../gen/comparaison';
 import { INST_SKILLS } from '../gen/instruments';
 import { SKILLS as MATHS } from '../gen/maths';
+import { TETE, TETE_SKILL } from '../gen/calcultete';
 import { MATRICES_SKILLS } from '../gen/matrices';
 import { MULTI, MULTI_SKILL } from '../gen/multitache';
 import { PALONNIER, PALONNIER_SKILL } from '../gen/palonnier';
@@ -82,6 +83,7 @@ const gen = (route: Route, table: Record<string, { name: string; eopn: string[] 
 
 const GENERATEURS: Exercice[] = [
   ...gen('calcul', MATHS),
+  { cle: `banque:${TETE_SKILL}`, nom: TETE.nom, quoi: 'Règle du 60, plan à 3°, ISA, vent de travers, TAS : règle de tête et valeur exacte.', eopn: TETE.eopn, genre: 'generateur', route: 'calcul', train: TETE_SKILL },
   ...gen('cockpit', INST_SKILLS),
   ...gen('cockpit', ATTITUDE_SKILLS),
   ...gen('cockpit', { [PILOTAGE_SKILL]: { name: PILOTAGE.nom, eopn: PILOTAGE.eopn } }),

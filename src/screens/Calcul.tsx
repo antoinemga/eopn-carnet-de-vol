@@ -8,6 +8,8 @@ import { BanqueDomaine, LeconsDomaine } from '../components/ContenuDomaine';
 import { BanqueRun, LeconRun } from './Labo';
 import { Icon, ICON_PATHS } from '../shell/icons';
 import { FreeRun } from './FreeRun';
+import { CalculTeteRun } from './CalculTete';
+import { TETE_LECON, TETE_SKILL } from '../gen/calcultete';
 import { consumeParam } from '../lib/router';
 import { REGISTRE } from '../content/registry';
 import './calcul.css';
@@ -119,12 +121,14 @@ export function Calcul() {
   const [probSkill, setProbSkill] = useState<string | null>(null);
   const [probN, setProbN] = useState(4);
 
-  const [banque, setBanque] = useState<string[] | null>(() => (train && REGISTRE.competences.has(train) ? [train] : null));
+  const [tete, setTete] = useState(train === TETE_SKILL);
+  const [banque, setBanque] = useState<string[] | null>(() => (train && train !== TETE_SKILL && REGISTRE.competences.has(train) ? [train] : null));
   const [lecon, setLecon] = useState<string | null>(() => {
     const l = consumeParam('lecon');
     return l && REGISTRE.lecons.has(l) ? l : null;
   });
 
+  if (tete) return <CalculTeteRun route="calcul" onExit={() => setTete(false)} />;
   if (run) return <FreeRun kind={run.kind} skills={run.skills} budget={run.budget} route="calcul" onExit={() => setRun(null)} />;
   if (banque) return <BanqueRun competences={banque} route="calcul" onExit={() => setBanque(null)} />;
   if (lecon) return <LeconRun id={lecon} route="calcul" onExit={() => setLecon(null)} />;
@@ -169,8 +173,25 @@ export function Calcul() {
                   </button>
                 </div>
               </section>
+              <section className="launch panel rise d3">
+                <span className="mono accent launch-eopn">EOPN-012 · CALCUL DE TÊTE DU PILOTE</span>
+                <h2 className="serif launch-h">Règles de tête en vol</h2>
+                <p className="launch-p">
+                  Règle du 60, plan à 3°, température standard, vent de travers, vitesse vraie, calage, virage : la règle de tête et la valeur exacte sont
+                  acceptées. Saisie au pavé, chrono cible, schéma tracé à la correction.
+                </p>
+                <div className="launch-row">
+                  <button type="button" className="btn ghost" onClick={() => setLecon(TETE_LECON)}>
+                    Revoir les règles
+                  </button>
+                  <button type="button" className="btn" onClick={() => setTete(true)}>
+                    Lancer 8 énoncés
+                    <Icon d={ICON_PATHS.fleche} size={20} width={2} />
+                  </button>
+                </div>
+              </section>
               <BanqueDomaine
-                className="rise d3"
+                className="rise d4"
                 domaines={['maths']}
                 eyebrow="EOPN-001 · EOPN-012 · CALCUL DU PILOTE"
                 titre="Unités et calcul aéro"

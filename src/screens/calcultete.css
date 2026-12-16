@@ -1,0 +1,71 @@
+/* Calcul de tête du pilote. Préfixe ct-. */
+.ct { display: grid; gap: 18px; max-width: 860px; margin: 0 auto; padding: 8px 0 32px; }
+.ct-carte {
+  display: grid; gap: 14px; padding: 20px 24px 18px; border: 1px solid var(--rule2); border-left: 3px solid var(--accent);
+  background: linear-gradient(180deg, var(--accent-soft), transparent 70%), var(--panel); animation: rise .4s var(--ease) both;
+}
+.ct-carte.fini { border-left-color: var(--holo); }
+.ct-tete { display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap; }
+.ct-kick { font-size: 10.5px; letter-spacing: .16em; color: var(--accent); }
+.ct-corps { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 340px); gap: 20px; align-items: center; }
+.ct-corps:has(> :only-child) { grid-template-columns: minmax(0, 1fr); }
+.ct-enonce { margin: 0; font-size: 23px; line-height: 1.35; }
+
+.ct-chrono { display: inline-flex; align-items: center; gap: 10px; }
+.ct-chrono .mono { font-size: 10px; letter-spacing: .12em; color: var(--muted); min-width: 64px; text-align: right; }
+.ct-chrono-barre { position: relative; width: 120px; height: 3px; background: var(--rule2); overflow: hidden; }
+.ct-chrono-barre > span { position: absolute; inset: 0; transform-origin: left; background: var(--holo); transition: transform .25s linear; }
+.ct-chrono.tard .ct-chrono-barre > span { background: var(--accent); }
+.ct-chrono.tard .mono { color: var(--accent); }
+
+.ct-schema { width: 100%; height: auto; max-height: 220px; overflow: visible; }
+.ct-t { font: 500 10px var(--mono); letter-spacing: .1em; fill: var(--muted); }
+.ct-t-acc { fill: var(--holo); }
+.ct-t-faint { fill: var(--faint); font-size: 8.5px; }
+.ct-l { stroke: var(--text); stroke-width: 1.6; fill: none; }
+.ct-l-ref { stroke: var(--rule2); stroke-width: 1.2; stroke-dasharray: 5 4; fill: none; }
+.ct-l-cote { stroke: var(--muted); stroke-width: 1; stroke-dasharray: 2 3; }
+.ct-l-corr { stroke: var(--holo); stroke-width: 1.6; stroke-dasharray: 6 4; fill: none; }
+.ct-l-trav { stroke: var(--holo); stroke-width: 2.4; }
+.ct-l-face { stroke: var(--holo); stroke-width: 1.6; opacity: .7; }
+.ct-arc { stroke: var(--holo); stroke-width: 1.6; fill: none; }
+.ct-pt { fill: var(--bg); stroke: var(--text); stroke-width: 1.4; }
+.ct-av { fill: var(--holo); stroke: none; }
+.ct-sol { stroke: var(--muted); stroke-width: 1.4; }
+.ct-axe { stroke: var(--rule2); stroke-width: 1; stroke-dasharray: 8 6; }
+.ct-piste { fill: var(--accent-soft); stroke: var(--rule2); stroke-width: 1; }
+.ct-vent { stroke: var(--accent); stroke-width: 2; }
+.ct-fleche { fill: var(--accent); }
+.ct-aile { stroke: var(--holo); stroke-width: 3; stroke-linecap: round; }
+.ct-barre { fill: var(--rule2); }
+.ct-barre-acc { fill: var(--holo); }
+.ct-trace { stroke-dasharray: 420; animation: ct-trace .7s var(--ease) both; }
+.ct-fondu.ct-trace, circle.ct-trace, rect.ct-trace { stroke-dasharray: none; animation: ct-fondu .5s var(--ease) both; }
+@keyframes ct-trace { from { stroke-dashoffset: 420; opacity: .3; } to { stroke-dashoffset: 0; opacity: 1; } }
+@keyframes ct-fondu { from { opacity: 0; } }
+
+.ct-rep { display: grid; gap: 14px; }
+.ct-saisie { display: grid; gap: 6px; max-width: 420px; }
+.ct-saisie.off { opacity: .45; }
+.ct-unite { font-size: 10px; letter-spacing: .14em; }
+.ct-sens { display: grid; gap: 10px; padding: 16px 18px; border: 1px dashed var(--accent); }
+.ct-sens-b { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.ct-att-sens { font-size: .6em; color: var(--muted); }
+.ct-ecart { display: grid; gap: 4px; }
+.ct-ecart .mono { font-size: 10px; letter-spacing: .12em; }
+.ct-etapes { display: grid; gap: 6px; }
+.ct-etape, .ct-exact { display: grid; grid-template-columns: 20px minmax(0, 1fr); gap: 8px; align-items: baseline; }
+.ct-exact { color: var(--muted); padding-top: 6px; border-top: 1px solid var(--rule); }
+.ct-num { font-size: 10px; color: var(--holo); }
+
+@media (max-width: 720px) {
+  .ct-corps { grid-template-columns: minmax(0, 1fr); }
+  .ct-enonce { font-size: 20px; }
+  .ct-carte { padding: 16px 16px 14px; }
+  .ct-sens-b { grid-template-columns: minmax(0, 1fr); }
+  .ct-chrono-barre { width: 80px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ct-carte, .ct-trace { animation: none; }
+  .ct-chrono-barre > span { transition: none; }
+}
