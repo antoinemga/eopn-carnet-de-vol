@@ -135,7 +135,135 @@
    ]
   }
  ],
- "reperes": [],
+ "reperes": [
+  {
+   "id": "helice",
+   "nom": "Hélice et turbopropulseur",
+   "x": 0.88,
+   "y": 0.6,
+   "court": "Deux turbopropulseurs",
+   "explication": "Le Vador est un bimoteur à [[turbopropulseur|turbopropulseurs]] : une turbine entraîne l'hélice. C'est un avion d'affaires civil, le King Air 350, modifié pour le renseignement.",
+   "termes": [
+    "turbopropulseur"
+   ],
+   "sources": [
+    "hg-minarm-alsr-lpm"
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.83,
+    "y": 0.343,
+    "l": 0.07,
+    "h": 0.54
+   },
+   "famille": "motorisation"
+  },
+  {
+   "id": "cockpit",
+   "nom": "Cockpit",
+   "x": 0.79,
+   "y": 0.486,
+   "court": "Deux pilotes",
+   "explication": "Deux pilotes à l'avant. Derrière eux, dans la cabine, trois spécialistes : un officier renseignement coordinateur de mission, un opérateur d'écoute et un opérateur de boule optronique.",
+   "termes": [],
+   "sources": [
+    "hg-minarm-alsr-lpm"
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.75,
+    "y": 0.414,
+    "l": 0.09,
+    "h": 0.15
+   },
+   "famille": "cabine"
+  },
+  {
+   "id": "cabine",
+   "nom": "Cabine des opérateurs",
+   "x": 0.47,
+   "y": 0.514,
+   "court": "Trois spécialistes",
+   "explication": "Sur le Vador, la cabine accueille les postes de l'officier renseignement, de l'opérateur d'écoute ([[roem|ROEM]]) et de l'opérateur de la boule optronique. Les images et les écoutes partent en temps réel vers le sol.",
+   "termes": [
+    "roem"
+   ],
+   "sources": [
+    "hg-minarm-alsr-lpm"
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.32,
+    "y": 0.4,
+    "l": 0.35,
+    "h": 0.14
+   },
+   "famille": "cabine"
+  },
+  {
+   "id": "capteurs",
+   "nom": "Carénages et antennes de mission",
+   "x": 0.65,
+   "y": 0.757,
+   "court": "Capteurs ajoutés",
+   "explication": "Un avion de renseignement se reconnaît à ce qu'on lui ajoute : carénages sous le ventre, antennes sur le dos. Le Vador porte une [[boule-optronique|boule optronique]] (caméras de jour et infrarouge, désignation laser) et des capteurs d'écoute ; leur forme exacte diffère de celle du MC-12W.",
+   "termes": [
+    "boule-optronique"
+   ],
+   "sources": [
+    "hg-minarm-alsr-lpm",
+    "hg-wiki-mc12w-en"
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.56,
+    "y": 0.7,
+    "l": 0.17,
+    "h": 0.1
+   },
+   "famille": "capteurs"
+  },
+  {
+   "id": "empennage",
+   "nom": "Empennage en T",
+   "x": 0.12,
+   "y": 0.186,
+   "court": "Empennage en T",
+   "explication": "Le plan horizontal est perché en haut de la dérive : c'est un [[empennage-en-t|empennage en T]], signature des King Air 200 et 350.",
+   "termes": [
+    "empennage-en-t"
+   ],
+   "sources": [
+    "hg-wiki-king-air-en"
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.0,
+    "y": 0.086,
+    "l": 0.24,
+    "h": 0.3
+   },
+   "famille": "voilure"
+  },
+  {
+   "id": "train",
+   "nom": "Train d'atterrissage",
+   "x": 0.62,
+   "y": 0.857,
+   "court": "Train rentrant",
+   "explication": "Train tricycle rentrant : le Vador se pose sur des pistes courtes et peut être déployé loin, à court préavis, avec peu de logistique.",
+   "termes": [],
+   "sources": [
+    "hg-minarm-alsr-lpm"
+   ],
+   "cadre": {
+    "x": 0.57,
+    "y": 0.743,
+    "l": 0.36,
+    "h": 0.13
+   }
+  }
+ ],
  "anecdotes": [],
  "entretien": [
   {
@@ -176,14 +304,14 @@
   }
  ],
  "photo": {
-  "fichier": "assets/appareils/alsr-vador.webp",
-  "alt": "ALSR Vador blanc vu de dessous en vol, ailes et empennage en T visibles, image floue, détouré.",
-  "legende": "ALSR Vador F-RACG survolant la Dordogne, 21 avril 2026, vu de dessous. Détourage pour l'appli.",
-  "auteur": "Cjp24",
-  "licence": "CC BY-SA 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Beechcraft_Super_King_Air_350_ALSR_Vador,_F-RACG.jpg",
-  "largeur": 606,
-  "hauteur": 607
+  "fichier": "assets/vues/alsr-vador/profil.webp",
+  "alt": "Beechcraft MC-12W gris de l'US Air Force au parking, vu de profil, nez à droite : hélices quadripales, cockpit, hublots, antennes et carénages sur le dos et sous le ventre, empennage en T.",
+  "legende": "MC-12W Liberty 09-0641 de l'US Air Force, Waco (Texas), février 2026. Même avion de base que le Vador (King Air 350) et même métier, le renseignement léger ; ses capteurs et sa peinture diffèrent. Aucune photo libre nette d'un Vador français n'a été trouvée. Recadré.",
+  "auteur": "Duncan Kirk",
+  "licence": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:090641_MC-12W,_TSTC_Waco_02-02-26_(55103999155).jpg",
+  "largeur": 2400,
+  "hauteur": 896
  },
  "photos": [],
  "verifie": {
@@ -192,7 +320,343 @@
   "pointsOuverts": [
    "Seule photo libre trouvée : vue de dessous, floue ; aucun repère placé.",
    "Performances (vitesse, endurance, masse) non publiées dans les sources officielles consultées.",
-   "Unité ER 4/33 Périgord : source secondaire, absente du fichier des unités."
+   "Unité ER 4/33 Périgord : source secondaire, absente du fichier des unités.",
+   "Aucune photo libre nette du Vador français (une seule, floue, vue de dessous) : profil et vue de face montrent le MC-12W américain, même King Air 350 et même métier, capteurs différents.",
+   "Aucun plan en trait libre du King Air 350 trouvé sur Commons (16/12/2026)."
   ]
- }
+ },
+ "vues": [
+  {
+   "id": "profil",
+   "type": "profil",
+   "titre": "Profil (MC-12W américain, même avion de base)",
+   "image": {
+    "fichier": "assets/vues/alsr-vador/profil.webp",
+    "alt": "Beechcraft MC-12W gris de l'US Air Force au parking, vu de profil, nez à droite : hélices quadripales, cockpit, hublots, antennes et carénages sur le dos et sous le ventre, empennage en T.",
+    "legende": "MC-12W Liberty 09-0641 de l'US Air Force, Waco (Texas), février 2026. Même avion de base que le Vador (King Air 350) et même métier, le renseignement léger ; ses capteurs et sa peinture diffèrent. Aucune photo libre nette d'un Vador français n'a été trouvée. Recadré.",
+    "auteur": "Duncan Kirk",
+    "licence": "CC BY 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:090641_MC-12W,_TSTC_Waco_02-02-26_(55103999155).jpg",
+    "largeur": 2400,
+    "hauteur": 896
+   },
+   "detoure": false,
+   "reperes": [
+    {
+     "id": "helice",
+     "nom": "Hélice et turbopropulseur",
+     "x": 0.88,
+     "y": 0.6,
+     "court": "Deux turbopropulseurs",
+     "explication": "Le Vador est un bimoteur à [[turbopropulseur|turbopropulseurs]] : une turbine entraîne l'hélice. C'est un avion d'affaires civil, le King Air 350, modifié pour le renseignement.",
+     "termes": [
+      "turbopropulseur"
+     ],
+     "sources": [
+      "hg-minarm-alsr-lpm"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.83,
+      "y": 0.343,
+      "l": 0.07,
+      "h": 0.54
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "cockpit",
+     "nom": "Cockpit",
+     "x": 0.79,
+     "y": 0.486,
+     "court": "Deux pilotes",
+     "explication": "Deux pilotes à l'avant. Derrière eux, dans la cabine, trois spécialistes : un officier renseignement coordinateur de mission, un opérateur d'écoute et un opérateur de boule optronique.",
+     "termes": [],
+     "sources": [
+      "hg-minarm-alsr-lpm"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.75,
+      "y": 0.414,
+      "l": 0.09,
+      "h": 0.15
+     },
+     "famille": "cabine"
+    },
+    {
+     "id": "cabine",
+     "nom": "Cabine des opérateurs",
+     "x": 0.47,
+     "y": 0.514,
+     "court": "Trois spécialistes",
+     "explication": "Sur le Vador, la cabine accueille les postes de l'officier renseignement, de l'opérateur d'écoute ([[roem|ROEM]]) et de l'opérateur de la boule optronique. Les images et les écoutes partent en temps réel vers le sol.",
+     "termes": [
+      "roem"
+     ],
+     "sources": [
+      "hg-minarm-alsr-lpm"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.32,
+      "y": 0.4,
+      "l": 0.35,
+      "h": 0.14
+     },
+     "famille": "cabine"
+    },
+    {
+     "id": "capteurs",
+     "nom": "Carénages et antennes de mission",
+     "x": 0.65,
+     "y": 0.757,
+     "court": "Capteurs ajoutés",
+     "explication": "Un avion de renseignement se reconnaît à ce qu'on lui ajoute : carénages sous le ventre, antennes sur le dos. Le Vador porte une [[boule-optronique|boule optronique]] (caméras de jour et infrarouge, désignation laser) et des capteurs d'écoute ; leur forme exacte diffère de celle du MC-12W.",
+     "termes": [
+      "boule-optronique"
+     ],
+     "sources": [
+      "hg-minarm-alsr-lpm",
+      "hg-wiki-mc12w-en"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.56,
+      "y": 0.7,
+      "l": 0.17,
+      "h": 0.1
+     },
+     "famille": "capteurs"
+    },
+    {
+     "id": "empennage",
+     "nom": "Empennage en T",
+     "x": 0.12,
+     "y": 0.186,
+     "court": "Empennage en T",
+     "explication": "Le plan horizontal est perché en haut de la dérive : c'est un [[empennage-en-t|empennage en T]], signature des King Air 200 et 350.",
+     "termes": [
+      "empennage-en-t"
+     ],
+     "sources": [
+      "hg-wiki-king-air-en"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.0,
+      "y": 0.086,
+      "l": 0.24,
+      "h": 0.3
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "train",
+     "nom": "Train d'atterrissage",
+     "x": 0.62,
+     "y": 0.857,
+     "court": "Train rentrant",
+     "explication": "Train tricycle rentrant : le Vador se pose sur des pistes courtes et peut être déployé loin, à court préavis, avec peu de logistique.",
+     "termes": [],
+     "sources": [
+      "hg-minarm-alsr-lpm"
+     ],
+     "cadre": {
+      "x": 0.57,
+      "y": 0.743,
+      "l": 0.36,
+      "h": 0.13
+     }
+    }
+   ]
+  },
+  {
+   "id": "vol",
+   "type": "avant",
+   "titre": "En approche, de face (MC-12 américain)",
+   "image": {
+    "fichier": "assets/vues/alsr-vador/vol.webp",
+    "alt": "MC-12 Liberty gris de l'US Air Force en approche, vu de face, train sorti : ailes droites à winglets, deux moteurs, carénage sous le fuselage, antennes sur le dos, empennage en T.",
+    "legende": "MC-12 Liberty de l'US Air Force à l'atterrissage, Balad (Irak), 10 juin 2009 : même avion de base que le Vador. Recadré.",
+    "auteur": "Senior Airman Tiffany Trojca, US Air Force",
+    "licence": "Domaine public (armée américaine)",
+    "url": "https://commons.wikimedia.org/wiki/File:MC-12_Liberty.jpg",
+    "largeur": 2400,
+    "hauteur": 596
+   },
+   "detoure": false,
+   "reperes": [
+    {
+     "id": "capteurs",
+     "nom": "Carénages et antennes de mission",
+     "x": 0.46,
+     "y": 0.86,
+     "court": "Capteurs ajoutés",
+     "explication": "Un avion de renseignement se reconnaît à ce qu'on lui ajoute : carénages sous le ventre, antennes sur le dos. Le Vador porte une [[boule-optronique|boule optronique]] (caméras de jour et infrarouge, désignation laser) et des capteurs d'écoute ; leur forme exacte diffère de celle du MC-12W.",
+     "termes": [
+      "boule-optronique"
+     ],
+     "sources": [
+      "hg-minarm-alsr-lpm",
+      "hg-wiki-mc12w-en"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.41,
+      "y": 0.76,
+      "l": 0.1,
+      "h": 0.17
+     },
+     "famille": "capteurs"
+    },
+    {
+     "id": "helice",
+     "nom": "Hélice et turbopropulseur",
+     "x": 0.63,
+     "y": 0.58,
+     "court": "Deux turbopropulseurs",
+     "explication": "Le Vador est un bimoteur à [[turbopropulseur|turbopropulseurs]] : une turbine entraîne l'hélice. C'est un avion d'affaires civil, le King Air 350, modifié pour le renseignement.",
+     "termes": [
+      "turbopropulseur"
+     ],
+     "sources": [
+      "hg-minarm-alsr-lpm"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.56,
+      "y": 0.36,
+      "l": 0.14,
+      "h": 0.4
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "empennage",
+     "nom": "Empennage en T",
+     "x": 0.33,
+     "y": 0.1,
+     "court": "Empennage en T",
+     "explication": "Le plan horizontal est perché en haut de la dérive : c'est un [[empennage-en-t|empennage en T]], signature des King Air 200 et 350.",
+     "termes": [
+      "empennage-en-t"
+     ],
+     "sources": [
+      "hg-wiki-king-air-en"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.19,
+      "y": 0.0,
+      "l": 0.28,
+      "h": 0.22
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "aile",
+     "nom": "Aile droite à winglets",
+     "x": 0.15,
+     "y": 0.52,
+     "court": "Aile droite",
+     "explication": "Aile basse, droite et longue, terminée par de petites ailettes relevées (winglets) : faite pour voler longtemps et économiquement, pas vite.",
+     "termes": [],
+     "sources": [
+      "hg-wiki-king-air-en"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.0,
+      "y": 0.33,
+      "l": 0.33,
+      "h": 0.3
+     },
+     "famille": "voilure"
+    }
+   ]
+  },
+  {
+   "id": "dessous",
+   "type": "vol",
+   "titre": "Le Vador français, vu de dessous",
+   "image": {
+    "fichier": "assets/vues/alsr-vador/dessous.webp",
+    "alt": "ALSR Vador blanc de l'armée de l'Air et de l'Espace vu de dessous en vol, image floue : ailes droites, deux moteurs, empennage en T.",
+    "legende": "ALSR Vador F-RACG survolant la Dordogne, 21 avril 2026 : la seule photo libre du Vador français trouvée, prise de loin (600 px).",
+    "auteur": "Cjp24",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Beechcraft_Super_King_Air_350_ALSR_Vador,_F-RACG.jpg",
+    "largeur": 600,
+    "hauteur": 450
+   },
+   "detoure": false,
+   "reperes": [
+    {
+     "id": "helice",
+     "nom": "Hélice et turbopropulseur",
+     "x": 0.33,
+     "y": 0.52,
+     "court": "Deux turbopropulseurs",
+     "explication": "Le Vador est un bimoteur à [[turbopropulseur|turbopropulseurs]] : une turbine entraîne l'hélice. C'est un avion d'affaires civil, le King Air 350, modifié pour le renseignement.",
+     "termes": [
+      "turbopropulseur"
+     ],
+     "sources": [
+      "hg-minarm-alsr-lpm"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.27,
+      "y": 0.45,
+      "l": 0.2,
+      "h": 0.3
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "empennage",
+     "nom": "Empennage en T",
+     "x": 0.71,
+     "y": 0.28,
+     "court": "Empennage en T",
+     "explication": "Le plan horizontal est perché en haut de la dérive : c'est un [[empennage-en-t|empennage en T]], signature des King Air 200 et 350.",
+     "termes": [
+      "empennage-en-t"
+     ],
+     "sources": [
+      "hg-wiki-king-air-en"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.64,
+      "y": 0.17,
+      "l": 0.17,
+      "h": 0.22
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "aile",
+     "nom": "Aile droite à winglets",
+     "x": 0.36,
+     "y": 0.33,
+     "court": "Aile droite",
+     "explication": "Aile basse, droite et longue, terminée par de petites ailettes relevées (winglets) : faite pour voler longtemps et économiquement, pas vite.",
+     "termes": [],
+     "sources": [
+      "hg-wiki-king-air-en"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.28,
+      "y": 0.2,
+      "l": 0.18,
+      "h": 0.25
+     },
+     "famille": "voilure"
+    }
+   ]
+  }
+ ]
 }
