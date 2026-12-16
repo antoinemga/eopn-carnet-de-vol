@@ -1,0 +1,838 @@
+{
+ "contenu": "eopn-contenu/1",
+ "id": "c-160-transall",
+ "nom": "Transall C-160",
+ "nomCourt": "Transall",
+ "famille": "transport",
+ "constructeur": "Transall (Nord-Aviation, puis Aérospatiale, et MBB)",
+ "pays": "France et Allemagne",
+ "enService": false,
+ "service": {
+  "depuis": {
+   "valeur": 1967,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-avions-hommes-1992"
+   ],
+   "note": "Premier C-160 (F1) livré le 22 novembre 1967 à l'escadron 1/61 Touraine, à Orléans (Sirpa Air, 1992). Version Nouvelle Génération (NG) : premier vol le 8 avril 1981, en service le 1er avril 1982 à l'escadron 1/64 Béarn, à Évreux (plaquette)."
+  },
+  "retrait": {
+   "valeur": 2022,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-aerotime-transall-2022",
+    "hg-wiki-transall-en"
+   ],
+   "note": "Tournée d'adieu du dernier Transall de transport au départ d'Évreux en mars 2022 ; les deux derniers C-160G Gabriel de renseignement électronique ont été retirés la même année (sources secondaires). L'A400M Atlas a pris la suite."
+  },
+  "effectif": {
+   "valeur": "75 à 79",
+   "precision": "exacte",
+   "statut": "incertain",
+   "sources": [
+    "hg-wiki-transall-en",
+    "hg-aae-cp-c160-transall"
+   ],
+   "note": "50 C-160F de première génération, puis 25 C-160NG selon la plaquette d'époque (« 10 des 25 appareils ») ou 29 selon Wikipédia, qui compte peut-être les versions spéciales (2 Gabriel, 4 Astarté). Total non confirmé par une source officielle. Plus en service."
+  },
+  "unites": [],
+  "remarques": "Selon le livre du Sirpa Air de 1992 : C-160F à la 61e escadre de transport d'Orléans (dotation complète en juillet 1970), C-160NG à la 64e escadre d'Évreux, escadrons 1/64 Béarn (avril 1982) et 2/64 Anjou (juillet 1983). Le dernier escadron de Transall de transport était à Évreux (source secondaire)."
+ },
+ "resume": "Le bimoteur de transport tactique franco-allemand qui a porté les troupes et le fret de l'armée de l'Air pendant 55 ans, de 1967 à 2022 : pistes sommaires d'Afrique, largages de parachutistes, et même ravitaillement en vol pour sa version NG. L'A400M Atlas l'a remplacé.",
+ "roles": [
+  "Transport logistique et tactique",
+  "Largage de parachutistes et de matériel",
+  "Ravitaillement en vol (10 des 25 C-160NG)",
+  "Missions humanitaires et évacuations"
+ ],
+ "specs": {
+  "envergure": {
+   "valeur": 40,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-c160-transall"
+   ],
+   "unite": "m",
+   "libelle": "Envergure"
+  },
+  "longueur": {
+   "valeur": 33.6,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-c160-transall"
+   ],
+   "unite": "m",
+   "libelle": "Longueur"
+  },
+  "hauteur": {
+   "valeur": 11.65,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-c160-transall"
+   ],
+   "unite": "m",
+   "libelle": "Hauteur"
+  },
+  "masseVide": {
+   "valeur": 29,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-c160-transall"
+   ],
+   "unite": "t",
+   "libelle": "Masse à vide équipé"
+  },
+  "masseMax": {
+   "valeur": 51,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-c160-transall",
+    "hg-wiki-transall-en"
+   ],
+   "unite": "t",
+   "note": "La copie de la plaquette porte « 511 » : lire 51 t, valeur que donne aussi Wikipédia pour le C-160NG.",
+   "libelle": "Masse maximale au décollage"
+  },
+  "carburant": {
+   "valeur": 19500,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-c160-transall"
+   ],
+   "unite": "L",
+   "note": "Plus 9 000 L dans un réservoir de secteur central (C-160NG).",
+   "libelle": "Carburant interne"
+  },
+  "ravitaillement": {
+   "valeur": "oui",
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-c160-transall"
+   ],
+   "note": "Le C-160NG pouvait être ravitaillé, et 10 des 25 avions avaient un système de ravitailleur « Horse and Drum » (tuyau et panier).",
+   "libelle": "Ravitaillement en vol"
+  },
+  "moteurs": {
+   "valeur": 2,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-c160-transall"
+   ],
+   "unite": "unités",
+   "note": "Turbopropulseurs Rolls-Royce Tyne 22.",
+   "libelle": "Nombre de moteurs"
+  },
+  "puissanceUnitaire": {
+   "valeur": "5 665 ch",
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-c160-transall"
+   ],
+   "note": "Puissance sur l'hélice (plaquette).",
+   "libelle": "Puissance par moteur"
+  },
+  "plafond": {
+   "valeur": 8000,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-c160-transall"
+   ],
+   "unite": "m",
+   "libelle": "Plafond opérationnel"
+  },
+  "vitesseMax": {
+   "valeur": 515,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-c160-transall"
+   ],
+   "unite": "km/h",
+   "note": "À 4 875 m.",
+   "libelle": "Vitesse maximale"
+  },
+  "roulageDecollage": {
+   "valeur": 990,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-c160-transall"
+   ],
+   "unite": "m",
+   "libelle": "Roulage au décollage"
+  },
+  "roulageAtterrissage": {
+   "valeur": 870,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-c160-transall"
+   ],
+   "unite": "m",
+   "libelle": "Roulage à l'atterrissage"
+  },
+  "passagers": {
+   "valeur": 91,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-c160-transall"
+   ],
+   "unite": "personnes",
+   "libelle": "Passagers"
+  },
+  "fret": {
+   "valeur": 14,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-c160-transall"
+   ],
+   "unite": "t",
+   "libelle": "Fret maximal"
+  },
+  "equipage": {
+   "valeur": 5,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-c160-transall"
+   ],
+   "unite": "personnes",
+   "note": "2 pilotes, 1 navigateur, 1 mécanicien de conduite, 1 chef de soute.",
+   "libelle": "Équipage"
+  }
+ },
+ "sections": [
+  {
+   "titre": "Un avion franco-allemand",
+   "blocs": [
+    {
+     "texte": "« Transall » vient de Transporter Allianz : le C-160 a été construit en commun par la France et l'Allemagne. L'armée de l'Air a reçu ses premiers C-160F en 1967, puis une deuxième série, le C-160 Nouvelle Génération, à partir de 1982 (Sirpa Air, 1992 ; source secondaire pour le nom).",
+     "termes": [],
+     "sources": [
+      "hg-sirpa-avions-hommes-1992",
+      "hg-aae-cp-c160-transall",
+      "hg-wiki-transall-en"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Fait pour les pistes courtes",
+   "blocs": [
+    {
+     "texte": "[[aile-haute|Aile haute]], deux [[turbopropulseur|turbopropulseurs]] Tyne de 5 665 ch, train d'atterrissage logé dans des carénages sur les flancs et [[rampe-cargo|rampe arrière]] : il roulait 990 m au décollage et 870 m à l'atterrissage, et pouvait emporter 91 passagers ou 14 t de fret (plaquette).",
+     "termes": [
+      "aile-haute",
+      "turbopropulseur",
+      "rampe-cargo",
+      "piste-sommaire"
+     ],
+     "sources": [
+      "hg-aae-cp-c160-transall"
+     ]
+    },
+    {
+     "texte": "Le Sirpa Air le décrivait en 1992 comme « avion de transport tactique par excellence », parfaitement adapté au théâtre africain.",
+     "termes": [],
+     "sources": [
+      "hg-sirpa-avions-hommes-1992"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Un transporteur qui ravitaille",
+   "blocs": [
+    {
+     "texte": "Le C-160NG pouvait être [[ravitaillement-en-vol|ravitaillé en vol]], et 10 des 25 avions de la 64e escadre portaient un système de ravitailleur à [[tuyau-panier|tuyau et panier]] : un avion de transport pouvait ainsi ravitailler des avions de combat (plaquette, Sirpa Air 1992).",
+     "termes": [
+      "ravitaillement-en-vol",
+      "tuyau-panier"
+     ],
+     "sources": [
+      "hg-aae-cp-c160-transall",
+      "hg-sirpa-avions-hommes-1992"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "De Kolwezi au Golfe",
+   "blocs": [
+    {
+     "texte": "En mai 1978, des Transall ont participé au largage des légionnaires sur Kolwezi, au Zaïre (source secondaire). Pendant la guerre du Golfe, le transport aérien militaire a volé 11 000 heures en 1 340 missions, et le C-160 y a confirmé sa polyvalence logistique et tactique (Sirpa Air, 1992).",
+     "termes": [],
+     "sources": [
+      "hg-wiki-transall-en",
+      "hg-sirpa-avions-hommes-1992"
+     ]
+    },
+    {
+     "texte": "Il a aussi servi aux missions humanitaires : séismes au Pérou (1970) et au Nicaragua (1972), sécheresses au Sahel (1974) et en Éthiopie (1985), mission pour la Croix-Rouge au Soudan en 1988 (Sirpa Air, 1992).",
+     "termes": [],
+     "sources": [
+      "hg-sirpa-avions-hommes-1992"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Des versions spéciales",
+   "blocs": [
+    {
+     "texte": "Deux C-160G Gabriel faisaient du renseignement électronique (de 1989 à 2022) et quatre C-160H Astarté assuraient la transmission d'ordres aux sous-marins nucléaires (de 1988 à 2001) (source secondaire).",
+     "termes": [
+      "guerre-electronique"
+     ],
+     "sources": [
+      "hg-wiki-transall-en"
+     ]
+    }
+   ]
+  }
+ ],
+ "differences": [
+  {
+   "avec": "a400m-atlas",
+   "sujet": "Le successeur",
+   "ici": "Bimoteur, 2 Tyne de 5 665 ch, 91 passagers ou 14 t de fret.",
+   "laBas": "Quadrimoteur, 4 TP400, jusqu’à 116 parachutistes, ravitaillable et ravitailleur.",
+   "pourquoi": "L'A400M a repris toutes les missions du Transall, y compris le ravitaillement en vol, avec bien plus de charge et d'allonge.",
+   "sources": [
+    "hg-aae-cp-c160-transall",
+    "hg-sirpa-a400m-2019"
+   ]
+  },
+  {
+   "avec": "c-130h",
+   "sujet": "Deux transporteurs tactiques",
+   "ici": "Bimoteur franco-allemand, en service de 1967 à 2022.",
+   "laBas": "Quadrimoteur américain, arrivé à Orléans en décembre 1987 pour compléter le Transall.",
+   "pourquoi": "Le Sirpa Air écrivait en 1992 que les Hercules avaient été achetés « pour préserver le potentiel et prolonger la durée de vie » des Transall en attendant un avion de transport futur : ce sera l'A400M.",
+   "sources": [
+    "hg-sirpa-avions-hommes-1992",
+    "hg-aae-cp-c130h30"
+   ]
+  }
+ ],
+ "reperes": [
+  {
+   "id": "cockpit",
+   "nom": "Poste de pilotage",
+   "x": 0.08,
+   "y": 0.7,
+   "court": "5 navigants",
+   "explication": "Deux pilotes, un navigateur et un mécanicien de conduite à l'avant ; le chef de soute en arrière, avec le chargement (plaquette).",
+   "termes": [
+    "chef-de-soute"
+   ],
+   "sources": [
+    "hg-aae-cp-c160-transall"
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.05,
+    "y": 0.64,
+    "l": 0.08,
+    "h": 0.12
+   },
+   "famille": "cabine"
+  },
+  {
+   "id": "helice",
+   "nom": "Turbopropulseur et hélice",
+   "x": 0.26,
+   "y": 0.66,
+   "court": "2 × 5 665 ch",
+   "explication": "Deux [[turbopropulseur|turbopropulseurs]] Rolls-Royce Tyne de 5 665 ch chacun, sur l'hélice (plaquette) : économes à basse vitesse et à basse altitude, le domaine du transport tactique.",
+   "termes": [
+    "turbopropulseur"
+   ],
+   "sources": [
+    "hg-aae-cp-c160-transall"
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.24,
+    "y": 0.4,
+    "l": 0.05,
+    "h": 0.53
+   },
+   "famille": "motorisation"
+  },
+  {
+   "id": "aile",
+   "nom": "Aile haute",
+   "x": 0.44,
+   "y": 0.55,
+   "court": "Soute dégagée",
+   "explication": "L'[[aile-haute|aile haute]] passe au-dessus du fuselage : la soute reste d'un seul tenant, le plancher est bas et les hélices restent loin des cailloux d'une piste sommaire.",
+   "termes": [
+    "aile-haute",
+    "piste-sommaire"
+   ],
+   "sources": [
+    "hg-aae-cp-c160-transall"
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.35,
+    "y": 0.46,
+    "l": 0.16,
+    "h": 0.14
+   },
+   "famille": "voilure"
+  },
+  {
+   "id": "train",
+   "nom": "Train dans des carénages",
+   "x": 0.41,
+   "y": 0.9,
+   "court": "Pistes courtes",
+   "explication": "Le train principal se range dans des carénages sur les flancs, sans couper la soute. Il roulait 990 m au décollage et 870 m à l'atterrissage (plaquette).",
+   "termes": [
+    "piste-sommaire"
+   ],
+   "sources": [
+    "hg-aae-cp-c160-transall"
+   ],
+   "cadre": {
+    "x": 0.28,
+    "y": 0.83,
+    "l": 0.25,
+    "h": 0.14
+   }
+  },
+  {
+   "id": "rampe",
+   "nom": "Rampe arrière",
+   "x": 0.8,
+   "y": 0.8,
+   "court": "91 passagers ou 14 t",
+   "explication": "Sous la queue relevée, une [[rampe-cargo|rampe]] s'abaisse pour charger véhicules et palettes, et s'ouvre en vol pour larguer : 91 passagers ou 14 t de fret (plaquette).",
+   "termes": [
+    "rampe-cargo",
+    "largage"
+   ],
+   "sources": [
+    "hg-aae-cp-c160-transall"
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.62,
+    "y": 0.66,
+    "l": 0.37,
+    "h": 0.24
+   },
+   "famille": "cabine"
+  },
+  {
+   "id": "derive",
+   "nom": "Dérive",
+   "x": 0.92,
+   "y": 0.2,
+   "court": "Stabilité de route",
+   "explication": "Une grande dérive : avec elle, l'avion mesure 11,65 m de haut (plaquette).",
+   "termes": [],
+   "sources": [
+    "hg-aae-cp-c160-transall"
+   ],
+   "cadre": {
+    "x": 0.83,
+    "y": 0.0,
+    "l": 0.17,
+    "h": 0.45
+   },
+   "famille": "voilure"
+  }
+ ],
+ "anecdotes": [],
+ "entretien": [
+  {
+   "texte": "Avion de transport tactique franco-allemand, il a servi de 1967 à 2022 : transport, largage de parachutistes, pistes sommaires, et ravitaillement en vol pour la version NG.",
+   "type": "role",
+   "statut": "secondaire",
+   "sources": [
+    "hg-sirpa-avions-hommes-1992",
+    "hg-aae-cp-c160-transall",
+    "hg-aerotime-transall-2022"
+   ]
+  },
+  {
+   "texte": "En mai 1978, des Transall ont participé au largage des légionnaires sur Kolwezi.",
+   "type": "histoire",
+   "statut": "secondaire",
+   "sources": [
+    "hg-wiki-transall-en"
+   ]
+  },
+  {
+   "texte": "Le C-160NG emportait 91 passagers ou 14 t de fret, avec deux turbopropulseurs Tyne de 5 665 ch (plaquette d'époque).",
+   "type": "chiffre",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-c160-transall"
+   ]
+  },
+  {
+   "texte": "Les C-160NG étaient à la 64e escadre de transport d'Évreux, escadrons 1/64 Béarn et 2/64 Anjou (plaquette d'époque).",
+   "type": "unites",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-c160-transall",
+    "hg-sirpa-avions-hommes-1992"
+   ]
+  }
+ ],
+ "photo": {
+  "fichier": "assets/vues/c-160-transall/plan.png",
+  "alt": "Dessin au trait d'un Transall C-160 vu de profil, nez à gauche : cockpit vitré, aile haute avec le moteur et sa grande hélice, carénage de train sur le flanc, fuselage relevé vers la rampe arrière, grande dérive.",
+  "legende": "Profil du Transall C-160 de l'armée de l'Air. Dessin simplifié converti en trait pour l'appli (couleurs retirées) ; ce n'est pas un plan coté, les proportions sont approchées.",
+  "auteur": "Six Plus by Libé",
+  "licence": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:C-160_TRANSALL_-_illustration.svg",
+  "largeur": 3637,
+  "hauteur": 1183
+ },
+ "photos": [],
+ "verifie": {
+  "date": "2026-12-16",
+  "par": "fil Hangar",
+  "pointsOuverts": [
+   "Effectif total : 50 C-160F + 25 C-160NG (plaquette) ou 29 (Wikipédia) ; à confirmer.",
+   "Date de retrait (2022) d'après des sources secondaires (AeroTime, Wikipédia).",
+   "Masse maximale lue « 511 » sur la copie de la plaquette (51 t).",
+   "Pas de plan coté libre du Transall : profil simplifié Libé (pas d'échelle)."
+  ]
+ },
+ "vues": [
+  {
+   "id": "plan",
+   "type": "profil",
+   "titre": "Profil dessiné",
+   "image": {
+    "fichier": "assets/vues/c-160-transall/plan.png",
+    "alt": "Dessin au trait d'un Transall C-160 vu de profil, nez à gauche : cockpit vitré, aile haute avec le moteur et sa grande hélice, carénage de train sur le flanc, fuselage relevé vers la rampe arrière, grande dérive.",
+    "legende": "Profil du Transall C-160 de l'armée de l'Air. Dessin simplifié converti en trait pour l'appli (couleurs retirées) ; ce n'est pas un plan coté, les proportions sont approchées.",
+    "auteur": "Six Plus by Libé",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:C-160_TRANSALL_-_illustration.svg",
+    "largeur": 3637,
+    "hauteur": 1183
+   },
+   "detoure": false,
+   "reperes": [
+    {
+     "id": "cockpit",
+     "nom": "Poste de pilotage",
+     "x": 0.08,
+     "y": 0.7,
+     "court": "5 navigants",
+     "explication": "Deux pilotes, un navigateur et un mécanicien de conduite à l'avant ; le chef de soute en arrière, avec le chargement (plaquette).",
+     "termes": [
+      "chef-de-soute"
+     ],
+     "sources": [
+      "hg-aae-cp-c160-transall"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.05,
+      "y": 0.64,
+      "l": 0.08,
+      "h": 0.12
+     },
+     "famille": "cabine"
+    },
+    {
+     "id": "helice",
+     "nom": "Turbopropulseur et hélice",
+     "x": 0.26,
+     "y": 0.66,
+     "court": "2 × 5 665 ch",
+     "explication": "Deux [[turbopropulseur|turbopropulseurs]] Rolls-Royce Tyne de 5 665 ch chacun, sur l'hélice (plaquette) : économes à basse vitesse et à basse altitude, le domaine du transport tactique.",
+     "termes": [
+      "turbopropulseur"
+     ],
+     "sources": [
+      "hg-aae-cp-c160-transall"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.24,
+      "y": 0.4,
+      "l": 0.05,
+      "h": 0.53
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "aile",
+     "nom": "Aile haute",
+     "x": 0.44,
+     "y": 0.55,
+     "court": "Soute dégagée",
+     "explication": "L'[[aile-haute|aile haute]] passe au-dessus du fuselage : la soute reste d'un seul tenant, le plancher est bas et les hélices restent loin des cailloux d'une piste sommaire.",
+     "termes": [
+      "aile-haute",
+      "piste-sommaire"
+     ],
+     "sources": [
+      "hg-aae-cp-c160-transall"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.35,
+      "y": 0.46,
+      "l": 0.16,
+      "h": 0.14
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "train",
+     "nom": "Train dans des carénages",
+     "x": 0.41,
+     "y": 0.9,
+     "court": "Pistes courtes",
+     "explication": "Le train principal se range dans des carénages sur les flancs, sans couper la soute. Il roulait 990 m au décollage et 870 m à l'atterrissage (plaquette).",
+     "termes": [
+      "piste-sommaire"
+     ],
+     "sources": [
+      "hg-aae-cp-c160-transall"
+     ],
+     "cadre": {
+      "x": 0.28,
+      "y": 0.83,
+      "l": 0.25,
+      "h": 0.14
+     }
+    },
+    {
+     "id": "rampe",
+     "nom": "Rampe arrière",
+     "x": 0.8,
+     "y": 0.8,
+     "court": "91 passagers ou 14 t",
+     "explication": "Sous la queue relevée, une [[rampe-cargo|rampe]] s'abaisse pour charger véhicules et palettes, et s'ouvre en vol pour larguer : 91 passagers ou 14 t de fret (plaquette).",
+     "termes": [
+      "rampe-cargo",
+      "largage"
+     ],
+     "sources": [
+      "hg-aae-cp-c160-transall"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.62,
+      "y": 0.66,
+      "l": 0.37,
+      "h": 0.24
+     },
+     "famille": "cabine"
+    },
+    {
+     "id": "derive",
+     "nom": "Dérive",
+     "x": 0.92,
+     "y": 0.2,
+     "court": "Stabilité de route",
+     "explication": "Une grande dérive : avec elle, l'avion mesure 11,65 m de haut (plaquette).",
+     "termes": [],
+     "sources": [
+      "hg-aae-cp-c160-transall"
+     ],
+     "cadre": {
+      "x": 0.83,
+      "y": 0.0,
+      "l": 0.17,
+      "h": 0.45
+     },
+     "famille": "voilure"
+    }
+   ]
+  },
+  {
+   "id": "trois-quarts",
+   "type": "trois-quarts",
+   "titre": "Au roulage",
+   "image": {
+    "fichier": "assets/vues/c-160-transall/trois-quarts.webp",
+    "alt": "Transall gris au roulage vu de trois quarts avant gauche, nez à gauche : nez noir, cockpit vitré, inscription « Armée de l'air », hélice en mouvement devant le moteur, aile haute au-dessus, carénage de train et roues.",
+    "legende": "Transall C-160R de l'armée de l'Air au roulage, 13 juillet 2014. Recadré.",
+    "auteur": "Ronnie Macdonald",
+    "licence": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Transall_C-160R_04_(14705407564).jpg",
+    "largeur": 2400,
+    "hauteur": 1184
+   },
+   "detoure": false,
+   "reperes": [
+    {
+     "id": "cockpit",
+     "nom": "Poste de pilotage",
+     "x": 0.18,
+     "y": 0.5,
+     "court": "5 navigants",
+     "explication": "Deux pilotes, un navigateur et un mécanicien de conduite à l'avant ; le chef de soute en arrière, avec le chargement (plaquette).",
+     "termes": [
+      "chef-de-soute"
+     ],
+     "sources": [
+      "hg-aae-cp-c160-transall"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.11,
+      "y": 0.42,
+      "l": 0.14,
+      "h": 0.12
+     },
+     "famille": "cabine"
+    },
+    {
+     "id": "helice",
+     "nom": "Turbopropulseur et hélice",
+     "x": 0.66,
+     "y": 0.38,
+     "court": "2 × 5 665 ch",
+     "explication": "Deux [[turbopropulseur|turbopropulseurs]] Rolls-Royce Tyne de 5 665 ch chacun, sur l'hélice (plaquette) : économes à basse vitesse et à basse altitude, le domaine du transport tactique.",
+     "termes": [
+      "turbopropulseur"
+     ],
+     "sources": [
+      "hg-aae-cp-c160-transall"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.55,
+      "y": 0.08,
+      "l": 0.2,
+      "h": 0.55
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "aile",
+     "nom": "Aile haute",
+     "x": 0.9,
+     "y": 0.29,
+     "court": "Soute dégagée",
+     "explication": "L'[[aile-haute|aile haute]] passe au-dessus du fuselage : la soute reste d'un seul tenant, le plancher est bas et les hélices restent loin des cailloux d'une piste sommaire.",
+     "termes": [
+      "aile-haute",
+      "piste-sommaire"
+     ],
+     "sources": [
+      "hg-aae-cp-c160-transall"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.72,
+      "y": 0.24,
+      "l": 0.28,
+      "h": 0.12
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "train",
+     "nom": "Train dans des carénages",
+     "x": 0.82,
+     "y": 0.86,
+     "court": "Pistes courtes",
+     "explication": "Le train principal se range dans des carénages sur les flancs, sans couper la soute. Il roulait 990 m au décollage et 870 m à l'atterrissage (plaquette).",
+     "termes": [
+      "piste-sommaire"
+     ],
+     "sources": [
+      "hg-aae-cp-c160-transall"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.6,
+      "y": 0.64,
+      "l": 0.38,
+      "h": 0.3
+     }
+    }
+   ]
+  },
+  {
+   "id": "largage",
+   "type": "vol",
+   "titre": "Largage de parachutistes",
+   "image": {
+    "fichier": "assets/vues/c-160-transall/largage.webp",
+    "alt": "Ciel nuageux : un Transall vu de loin à gauche, et une vingtaine de parachutistes sous voiles rondes qui descendent en ligne derrière lui.",
+    "legende": "Parachutistes britanniques largués d'un C-160 français pendant l'exercice Joint Warrior, en Écosse, 16 avril 2012. Photo du ministère britannique de la Défense. Recadré.",
+    "auteur": "Mark Owens, British Army",
+    "licence": "Open Government Licence (Royaume-Uni)",
+    "url": "https://commons.wikimedia.org/wiki/File:Paratroopers_from_3_PARA_Deploy_from_a_French_C160_Aircraft_During_Exercise_Joint_Warrior_MOD_45153891.jpg",
+    "largeur": 2400,
+    "hauteur": 1600
+   },
+   "detoure": false,
+   "reperes": [
+    {
+     "id": "avion-largueur",
+     "nom": "Le Transall",
+     "x": 0.095,
+     "y": 0.336,
+     "court": "Vol lent et bas",
+     "explication": "Pour larguer, l'avion vole lentement, à basse hauteur et en ligne droite au-dessus de la zone de saut ; les parachutistes sortent par les portes latérales arrière ou par la rampe.",
+     "termes": [
+      "largage",
+      "transport-tactique"
+     ],
+     "sources": [
+      "hg-sirpa-avions-hommes-1992"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.02,
+      "y": 0.28,
+      "l": 0.15,
+      "h": 0.1
+     }
+    },
+    {
+     "id": "parachutistes",
+     "nom": "Le stick",
+     "x": 0.4,
+     "y": 0.48,
+     "court": "Ouverture automatique",
+     "explication": "Les parachutistes sautent à la suite : une sangle accrochée dans l'avion ouvre leur voile. Ils retombent groupés sur la zone : c'est l'intérêt du [[largage]].",
+     "termes": [
+      "largage"
+     ],
+     "sources": [
+      "hg-sirpa-avions-hommes-1992"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.17,
+      "y": 0.37,
+      "l": 0.4,
+      "h": 0.25
+     }
+    }
+   ]
+  }
+ ]
+}

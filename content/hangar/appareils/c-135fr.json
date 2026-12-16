@@ -1,0 +1,890 @@
+{
+ "contenu": "eopn-contenu/1",
+ "id": "c-135fr",
+ "nom": "Boeing C-135FR",
+ "nomCourt": "C-135FR",
+ "famille": "ravitaillement",
+ "constructeur": "Boeing",
+ "pays": "États-Unis",
+ "enService": false,
+ "service": {
+  "depuis": {
+   "valeur": 1964,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-avions-hommes-1992"
+   ],
+   "note": "Premier C-135F reçu à Istres le 3 février 1964 (Sirpa Air, 1992 ; AeroTime donne le 5 février). Remotorisés avec des CFM56, ils sont devenus C-135FR : toute la flotte l'était le 15 avril 1988 (Sirpa Air, 1992)."
+  },
+  "retrait": {
+   "valeur": 2023,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-aerotime-c135fr-2023"
+   ],
+   "note": "Derniers C-135FR retirés fin 2023, à la livraison du 12e A330 MRTT Phénix (source secondaire). Les 3 derniers KC-135, de la même famille, ont été retirés le 30 juin 2025 à Istres (ministère des Armées)."
+  },
+  "effectif": {
+   "valeur": "12 à 14",
+   "precision": "exacte",
+   "statut": "incertain",
+   "sources": [
+    "hg-aerotime-c135fr-2023",
+    "hg-wiki-mirage-iv-en"
+   ],
+   "note": "12 C-135F commandés selon AeroTime ; Wikipédia (article Mirage IV) parle de 14 avions, 12 plus 2 de réserve. Un C-135F s'est écrasé à Hao le 30 juin 1972 (Sirpa Air, 1992). Plus en service."
+  },
+  "unites": [],
+  "remarques": "Selon le livre du Sirpa Air de 1992 : 93e escadre de ravitaillement en vol, escadrons 1/93 Aunis (Istres), 2/93 Sologne (Avord) et 3/93 Landes (Istres depuis le 5 septembre 1991). Jusqu'en 1976, chaque escadre de Mirage IV avait son escadron de ravitailleurs. Le 30 juin 2025, l'escadron 4/31 Sologne a été mis en sommeil au retrait des derniers KC-135 (ministère des Armées)."
+ },
+ "resume": "Le ravitailleur quadriréacteur acheté pour la dissuasion : de 1964 à 2023, il a permis aux Mirage IV, puis à tous les avions de combat français, d'aller loin. Sa perche rigide se terminait par un tuyau souple et un panier, adapté aux perches des avions français. Le Phénix l'a remplacé.",
+ "roles": [
+  "Ravitaillement en vol des forces nucléaires (Mirage IV P, puis Mirage 2000N)",
+  "Ravitaillement des avions de combat en opérations",
+  "Transport de passagers, de fret et évacuations sanitaires"
+ ],
+ "specs": {
+  "envergure": {
+   "valeur": 40,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-c135fr"
+   ],
+   "unite": "m",
+   "libelle": "Envergure"
+  },
+  "longueur": {
+   "valeur": 41.5,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-c135fr"
+   ],
+   "unite": "m",
+   "libelle": "Longueur"
+  },
+  "hauteur": {
+   "valeur": 12.8,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-c135fr"
+   ],
+   "unite": "m",
+   "libelle": "Hauteur"
+  },
+  "masseVide": {
+   "valeur": 56,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-c135fr"
+   ],
+   "unite": "t",
+   "note": "123 000 lb sur la plaquette.",
+   "libelle": "Masse à vide équipé"
+  },
+  "masseMax": {
+   "valeur": 146,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-c135fr"
+   ],
+   "unite": "t",
+   "note": "322 500 lb ; 125 t (275 500 lb) en version cargo.",
+   "libelle": "Masse maximale au décollage (ravitailleur)"
+  },
+  "carburant": {
+   "valeur": 83,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-c135fr"
+   ],
+   "unite": "t",
+   "note": "182 000 lb ; 89 t avec le réservoir de pont supérieur (upper deck tank).",
+   "libelle": "Carburant emporté"
+  },
+  "moteurs": {
+   "valeur": 4,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-c135fr"
+   ],
+   "unite": "unités",
+   "note": "Réacteurs CFM56-2-B1 (CFM International, coentreprise de la SNECMA et de General Electric).",
+   "libelle": "Nombre de moteurs"
+  },
+  "pousseeUnitaire": {
+   "valeur": 10,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-c135fr"
+   ],
+   "unite": "t",
+   "note": "22 000 lb.",
+   "libelle": "Poussée par moteur"
+  },
+  "plafond": {
+   "valeur": 50000,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-c135fr"
+   ],
+   "unite": "ft",
+   "libelle": "Plafond opérationnel"
+  },
+  "machMax": {
+   "valeur": 0.9,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-c135fr"
+   ],
+   "unite": "Mach",
+   "libelle": "Vitesse maximale"
+  },
+  "perche": {
+   "valeur": 14,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-avions-hommes-1992"
+   ],
+   "unite": "m",
+   "note": "Prolongée par un tuyau souple de 2,40 m et un panier (Sirpa Air, 1992).",
+   "libelle": "Perche rigide"
+  },
+  "passagers": {
+   "valeur": 102,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-c135fr"
+   ],
+   "unite": "personnes",
+   "libelle": "Passagers"
+  },
+  "fret": {
+   "valeur": 25,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-c135fr"
+   ],
+   "unite": "t",
+   "note": "En palettes ; 32 t en vrac.",
+   "libelle": "Fret"
+  },
+  "evasan": {
+   "valeur": "40 brancards et 33 sièges",
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-c135fr"
+   ],
+   "libelle": "Version sanitaire"
+  },
+  "equipage": {
+   "valeur": 4,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-c135fr"
+   ],
+   "unite": "personnes",
+   "note": "2 pilotes, 1 navigateur, 1 opérateur de ravitaillement en vol.",
+   "libelle": "Équipage"
+  }
+ },
+ "sections": [
+  {
+   "titre": "Acheté pour la dissuasion",
+   "blocs": [
+    {
+     "texte": "Le Mirage IV ne pouvait pas atteindre seul ses objectifs : la France a acheté des ravitailleurs Boeing C-135F. Le premier est arrivé à Istres le 3 février 1964 ; en 1965, chacune des escadres de Mirage IV avait son escadron de ravitaillement (Sirpa Air, 1992).",
+     "termes": [],
+     "sources": [
+      "hg-sirpa-avions-hommes-1992"
+     ]
+    },
+    {
+     "texte": "Le 1er juillet 1976, ces escadrons ont été regroupés dans la 93e escadre de ravitaillement en vol, à Istres (Sirpa Air, 1992).",
+     "termes": [],
+     "sources": [
+      "hg-sirpa-avions-hommes-1992"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Une perche rigide qui finit par un panier",
+   "blocs": [
+    {
+     "texte": "Le C-135 américain ravitaille par une [[perche-rigide|perche rigide]] (« flying boom ») qu'un opérateur pilote jusqu'au réceptacle de l'avion ravitaillé. Les avions français, eux, ont une perche et viennent se brancher dans un panier : la perche de 14 m du C-135FR se prolongeait donc par un tuyau souple de 2,40 m et un panier (Sirpa Air, 1992).",
+     "termes": [
+      "ravitaillement-en-vol",
+      "perche-rigide",
+      "tuyau-panier"
+     ],
+     "sources": [
+      "hg-sirpa-avions-hommes-1992"
+     ]
+    },
+    {
+     "texte": "L'opérateur de ravitaillement, allongé à l'arrière, guidait les pilotes à la voix : « deux mètres, un mètre, entrée du panier, contact ». On l'appelait familièrement le « boomer » (Sirpa Air, 1992).",
+     "termes": [],
+     "sources": [
+      "hg-sirpa-avions-hommes-1992"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Remotorisé en C-135FR",
+   "blocs": [
+    {
+     "texte": "Les C-135F ont reçu des réacteurs [[double-flux|à double flux]] CFM56 de 10 t de [[poussee|poussée]] chacun ; toute la flotte était remotorisée le 15 avril 1988, et les avions sont devenus C-135FR (Sirpa Air, 1992). Ils emportaient 83 t de carburant, 89 t avec un réservoir supplémentaire (plaquette).",
+     "termes": [
+      "poussee",
+      "double-flux"
+     ],
+     "sources": [
+      "hg-sirpa-avions-hommes-1992",
+      "hg-aae-cp-c135fr"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Au service de toute la chasse",
+   "blocs": [
+    {
+     "texte": "La plaquette d'époque cite les avions qu'il ravitaillait à l'entraînement : Mirage IV P, Mirage 2000B, C et N, Mirage F1 C et CR, Jaguar. Pendant la guerre du Golfe, jusqu'à cinq C-135FR opéraient depuis Riyad pour les avions de combat d'Al Ahsa (Sirpa Air, 1992).",
+     "termes": [],
+     "sources": [
+      "hg-aae-cp-c135fr",
+      "hg-sirpa-avions-hommes-1992"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "La relève du Phénix",
+   "blocs": [
+    {
+     "texte": "L'A330 MRTT Phénix l'a remplacé : les derniers C-135FR ont quitté le service fin 2023 (source secondaire) et les 3 derniers KC-135 le 30 juin 2025 à Istres (ministère des Armées).",
+     "termes": [],
+     "sources": [
+      "hg-aerotime-c135fr-2023",
+      "hg-minarm-kc135-2025"
+     ]
+    }
+   ]
+  }
+ ],
+ "differences": [
+  {
+   "avec": "a330-mrtt-phenix",
+   "sujet": "Le successeur",
+   "ici": "83 t de carburant (89 t au maximum), 102 passagers.",
+   "laBas": "110 t de carburant, 272 passagers, et une vraie version d’évacuation sanitaire.",
+   "pourquoi": "Le Phénix fait à la fois ravitailleur, avion de transport et avion sanitaire, avec bien plus de carburant ; il a remplacé à lui seul les C-135FR, les KC-135 et des avions de transport stratégique.",
+   "sources": [
+    "hg-aae-cp-c135fr",
+    "hg-sirpa-phenix-2018",
+    "hg-minarm-kc135-2025"
+   ]
+  }
+ ],
+ "reperes": [
+  {
+   "id": "cockpit",
+   "nom": "Poste de pilotage",
+   "x": 0.06,
+   "y": 0.69,
+   "court": "3 navigants à l’avant",
+   "explication": "Deux pilotes et un navigateur à l'avant ; l'opérateur de ravitaillement s'installe à l'arrière, au-dessus de la perche (plaquette).",
+   "termes": [],
+   "sources": [
+    "hg-aae-cp-c135fr"
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.03,
+    "y": 0.62,
+    "l": 0.06,
+    "h": 0.1
+   },
+   "famille": "cabine"
+  },
+  {
+   "id": "porte-cargo",
+   "nom": "Porte cargo",
+   "x": 0.1,
+   "y": 0.85,
+   "court": "Fret et passagers",
+   "explication": "Une grande porte latérale à l'avant : il emportait aussi 102 passagers ou 25 t de fret en palettes, et pouvait être aménagé en avion sanitaire (40 brancards, plaquette).",
+   "termes": [
+    "palette",
+    "evasan"
+   ],
+   "sources": [
+    "hg-aae-cp-c135fr"
+   ],
+   "cadre": {
+    "x": 0.08,
+    "y": 0.78,
+    "l": 0.04,
+    "h": 0.1
+   },
+   "famille": "cabine"
+  },
+  {
+   "id": "reacteurs",
+   "nom": "Réacteurs CFM56",
+   "x": 0.42,
+   "y": 0.9,
+   "court": "4 × 10 t",
+   "explication": "Quatre réacteurs [[double-flux|à double flux]] CFM56 de 10 t de poussée chacun, montés en 1985-1988 à la place des réacteurs d'origine (plaquette, Sirpa Air 1992).",
+   "termes": [
+    "double-flux",
+    "poussee"
+   ],
+   "sources": [
+    "hg-aae-cp-c135fr",
+    "hg-sirpa-avions-hommes-1992"
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.3,
+    "y": 0.78,
+    "l": 0.23,
+    "h": 0.22
+   },
+   "famille": "motorisation"
+  },
+  {
+   "id": "aile",
+   "nom": "Aile en flèche",
+   "x": 0.55,
+   "y": 0.74,
+   "court": "Mach 0,9",
+   "explication": "Une aile basse en flèche, celle d'un avion de ligne de la génération du Boeing 707 : Mach 0,9 au maximum, plafond de 50 000 ft (plaquette).",
+   "termes": [],
+   "sources": [
+    "hg-aae-cp-c135fr"
+   ],
+   "cadre": {
+    "x": 0.28,
+    "y": 0.7,
+    "l": 0.42,
+    "h": 0.12
+   },
+   "famille": "voilure"
+  },
+  {
+   "id": "derive",
+   "nom": "Dérive",
+   "x": 0.93,
+   "y": 0.35,
+   "court": "Haute de 12,8 m",
+   "explication": "La dérive porte l'avion à 12,8 m de haut (plaquette).",
+   "termes": [],
+   "sources": [
+    "hg-aae-cp-c135fr"
+   ],
+   "cadre": {
+    "x": 0.82,
+    "y": 0.0,
+    "l": 0.18,
+    "h": 0.62
+   },
+   "famille": "voilure"
+  }
+ ],
+ "anecdotes": [],
+ "entretien": [
+  {
+   "texte": "Ravitailleur quadriréacteur acheté pour la dissuasion : de 1964 à 2023, il a ravitaillé les Mirage IV puis tous les avions de combat français.",
+   "type": "role",
+   "statut": "secondaire",
+   "sources": [
+    "hg-sirpa-avions-hommes-1992",
+    "hg-aerotime-c135fr-2023"
+   ]
+  },
+  {
+   "texte": "Sa perche rigide de 14 m se prolongeait par un tuyau souple de 2,40 m et un panier, adapté aux perches des avions français (Sirpa Air, 1992).",
+   "type": "chiffre",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-avions-hommes-1992"
+   ]
+  },
+  {
+   "texte": "Les 3 derniers KC-135 ont été retirés le 30 juin 2025 à Istres : le Phénix assure désormais seul le ravitaillement en vol.",
+   "type": "actualite",
+   "statut": "officiel",
+   "sources": [
+    "hg-minarm-kc135-2025"
+   ],
+   "date": "2025-06-26"
+  },
+  {
+   "texte": "Ils étaient à la 93e escadre de ravitaillement en vol, escadrons 1/93 Aunis, 2/93 Sologne et 3/93 Landes (plaquette d'époque).",
+   "type": "unites",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-c135fr",
+    "hg-sirpa-avions-hommes-1992"
+   ]
+  }
+ ],
+ "photo": {
+  "fichier": "assets/vues/c-135fr/plan.png",
+  "alt": "Dessin au trait d'un C-135FR vu de profil, nez à gauche : cockpit, porte cargo à l'avant, aile en flèche basse avec réacteurs en nacelles, dérive haute. La perche de ravitaillement n'est pas dessinée.",
+  "legende": "Profil du C-135FR de l'armée de l'Air. Dessin simplifié converti en trait pour l'appli (couleurs retirées) ; ce n'est pas un plan coté, les proportions sont approchées.",
+  "auteur": "Six Plus by Libé",
+  "licence": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:C135-FR_-_illustration.svg",
+  "largeur": 3800,
+  "hauteur": 1140
+ },
+ "photos": [],
+ "verifie": {
+  "date": "2026-12-16",
+  "par": "fil Hangar",
+  "pointsOuverts": [
+   "Effectif : 12 (AeroTime) ou 14 (Wikipédia, article Mirage IV) ; à confirmer.",
+   "Retrait des C-135FR fin 2023 d'après AeroTime (secondaire) ; seule la note du ministère sur les KC-135 (30 juin 2025) est officielle.",
+   "Date du premier avion : 3 février 1964 (Sirpa Air 1992) ou 5 février (AeroTime).",
+   "Pas de plan coté libre du C-135FR : profil simplifié Libé (pas d'échelle).",
+   "Défilé de 2018 : avion du GRV 2/91 Bretagne selon le titre du fichier Commons, sans vérification du numéro."
+  ]
+ },
+ "vues": [
+  {
+   "id": "plan",
+   "type": "profil",
+   "titre": "Profil dessiné",
+   "image": {
+    "fichier": "assets/vues/c-135fr/plan.png",
+    "alt": "Dessin au trait d'un C-135FR vu de profil, nez à gauche : cockpit, porte cargo à l'avant, aile en flèche basse avec réacteurs en nacelles, dérive haute. La perche de ravitaillement n'est pas dessinée.",
+    "legende": "Profil du C-135FR de l'armée de l'Air. Dessin simplifié converti en trait pour l'appli (couleurs retirées) ; ce n'est pas un plan coté, les proportions sont approchées.",
+    "auteur": "Six Plus by Libé",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:C135-FR_-_illustration.svg",
+    "largeur": 3800,
+    "hauteur": 1140
+   },
+   "detoure": false,
+   "reperes": [
+    {
+     "id": "cockpit",
+     "nom": "Poste de pilotage",
+     "x": 0.06,
+     "y": 0.69,
+     "court": "3 navigants à l’avant",
+     "explication": "Deux pilotes et un navigateur à l'avant ; l'opérateur de ravitaillement s'installe à l'arrière, au-dessus de la perche (plaquette).",
+     "termes": [],
+     "sources": [
+      "hg-aae-cp-c135fr"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.03,
+      "y": 0.62,
+      "l": 0.06,
+      "h": 0.1
+     },
+     "famille": "cabine"
+    },
+    {
+     "id": "porte-cargo",
+     "nom": "Porte cargo",
+     "x": 0.1,
+     "y": 0.85,
+     "court": "Fret et passagers",
+     "explication": "Une grande porte latérale à l'avant : il emportait aussi 102 passagers ou 25 t de fret en palettes, et pouvait être aménagé en avion sanitaire (40 brancards, plaquette).",
+     "termes": [
+      "palette",
+      "evasan"
+     ],
+     "sources": [
+      "hg-aae-cp-c135fr"
+     ],
+     "cadre": {
+      "x": 0.08,
+      "y": 0.78,
+      "l": 0.04,
+      "h": 0.1
+     },
+     "famille": "cabine"
+    },
+    {
+     "id": "reacteurs",
+     "nom": "Réacteurs CFM56",
+     "x": 0.42,
+     "y": 0.9,
+     "court": "4 × 10 t",
+     "explication": "Quatre réacteurs [[double-flux|à double flux]] CFM56 de 10 t de poussée chacun, montés en 1985-1988 à la place des réacteurs d'origine (plaquette, Sirpa Air 1992).",
+     "termes": [
+      "double-flux",
+      "poussee"
+     ],
+     "sources": [
+      "hg-aae-cp-c135fr",
+      "hg-sirpa-avions-hommes-1992"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.3,
+      "y": 0.78,
+      "l": 0.23,
+      "h": 0.22
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "aile",
+     "nom": "Aile en flèche",
+     "x": 0.55,
+     "y": 0.74,
+     "court": "Mach 0,9",
+     "explication": "Une aile basse en flèche, celle d'un avion de ligne de la génération du Boeing 707 : Mach 0,9 au maximum, plafond de 50 000 ft (plaquette).",
+     "termes": [],
+     "sources": [
+      "hg-aae-cp-c135fr"
+     ],
+     "cadre": {
+      "x": 0.28,
+      "y": 0.7,
+      "l": 0.42,
+      "h": 0.12
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "derive",
+     "nom": "Dérive",
+     "x": 0.93,
+     "y": 0.35,
+     "court": "Haute de 12,8 m",
+     "explication": "La dérive porte l'avion à 12,8 m de haut (plaquette).",
+     "termes": [],
+     "sources": [
+      "hg-aae-cp-c135fr"
+     ],
+     "cadre": {
+      "x": 0.82,
+      "y": 0.0,
+      "l": 0.18,
+      "h": 0.62
+     },
+     "famille": "voilure"
+    }
+   ]
+  },
+  {
+   "id": "vol",
+   "type": "vol",
+   "titre": "En vol, panier au bout de la perche",
+   "image": {
+    "fichier": "assets/vues/c-135fr/vol.webp",
+    "alt": "C-135FR gris en virage vu de dessous et de côté, nez à gauche : inscription « Armée de l'air », quatre réacteurs sous les ailes en flèche, dérive avec insigne, perche rigide sous la queue terminée par un tuyau et un panier.",
+    "legende": "C-135FR (code 31-CF) de l'armée de l'Air au Royal International Air Tattoo, Fairford (Royaume-Uni), 20 juillet 2019. Recadré.",
+    "auteur": "wallycacsabre",
+    "licence": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:2019_Royal_International_Air_Tattoo_1P4A1339_(48389993957).jpg",
+    "largeur": 2400,
+    "hauteur": 1306
+   },
+   "detoure": false,
+   "reperes": [
+    {
+     "id": "perche",
+     "nom": "Perche rigide",
+     "x": 0.94,
+     "y": 0.55,
+     "court": "14 m + panier",
+     "explication": "Sous la queue, la [[perche-rigide|perche rigide]] de 14 m que l'opérateur dirigeait ; elle se terminait par un tuyau souple de 2,40 m et un panier, pour les perches des avions français (Sirpa Air, 1992).",
+     "termes": [
+      "perche-rigide",
+      "tuyau-panier"
+     ],
+     "sources": [
+      "hg-sirpa-avions-hommes-1992"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.9,
+      "y": 0.48,
+      "l": 0.1,
+      "h": 0.14
+     },
+     "famille": "ravitaillement"
+    },
+    {
+     "id": "reacteurs",
+     "nom": "Réacteurs CFM56",
+     "x": 0.41,
+     "y": 0.44,
+     "court": "4 × 10 t",
+     "explication": "Quatre réacteurs [[double-flux|à double flux]] CFM56 de 10 t de poussée chacun, montés en 1985-1988 à la place des réacteurs d'origine (plaquette, Sirpa Air 1992).",
+     "termes": [
+      "double-flux",
+      "poussee"
+     ],
+     "sources": [
+      "hg-aae-cp-c135fr",
+      "hg-sirpa-avions-hommes-1992"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.35,
+      "y": 0.38,
+      "l": 0.12,
+      "h": 0.12
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "cockpit",
+     "nom": "Poste de pilotage",
+     "x": 0.09,
+     "y": 0.52,
+     "court": "3 navigants à l’avant",
+     "explication": "Deux pilotes et un navigateur à l'avant ; l'opérateur de ravitaillement s'installe à l'arrière, au-dessus de la perche (plaquette).",
+     "termes": [],
+     "sources": [
+      "hg-aae-cp-c135fr"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.04,
+      "y": 0.46,
+      "l": 0.1,
+      "h": 0.12
+     },
+     "famille": "cabine"
+    },
+    {
+     "id": "derive",
+     "nom": "Dérive",
+     "x": 0.84,
+     "y": 0.38,
+     "court": "Haute de 12,8 m",
+     "explication": "La dérive porte l'avion à 12,8 m de haut (plaquette).",
+     "termes": [],
+     "sources": [
+      "hg-aae-cp-c135fr"
+     ],
+     "cadre": {
+      "x": 0.76,
+      "y": 0.27,
+      "l": 0.15,
+      "h": 0.25
+     },
+     "famille": "voilure"
+    }
+   ]
+  },
+  {
+   "id": "face",
+   "type": "avant",
+   "titre": "De face",
+   "image": {
+    "fichier": "assets/vues/c-135fr/face.webp",
+    "alt": "C-135FR gris vu exactement de face sur un parking : nez noir, cockpit, quatre grosses nacelles de réacteurs sous l'aile, dérive haute.",
+    "legende": "C-135FR français pendant un exercice aérien de coalition, base de Langley (États-Unis), 1er décembre 2015. Photo de l'US Air Force (Senior Airman Aubrey White). Recadré.",
+    "auteur": "Senior Airman Aubrey White, US Air Force",
+    "licence": "Domaine public (armée américaine)",
+    "url": "https://commons.wikimedia.org/wiki/File:1st_Fighter_Wing_hosts_coalition_aerial_exercise_151201-F-YC840-163.jpg",
+    "largeur": 2400,
+    "hauteur": 961
+   },
+   "detoure": false,
+   "reperes": [
+    {
+     "id": "reacteurs",
+     "nom": "Réacteurs CFM56",
+     "x": 0.31,
+     "y": 0.74,
+     "court": "4 × 10 t",
+     "explication": "Quatre réacteurs [[double-flux|à double flux]] CFM56 de 10 t de poussée chacun, montés en 1985-1988 à la place des réacteurs d'origine (plaquette, Sirpa Air 1992).",
+     "termes": [
+      "double-flux",
+      "poussee"
+     ],
+     "sources": [
+      "hg-aae-cp-c135fr",
+      "hg-sirpa-avions-hommes-1992"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.13,
+      "y": 0.64,
+      "l": 0.25,
+      "h": 0.2
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "cockpit",
+     "nom": "Poste de pilotage",
+     "x": 0.5,
+     "y": 0.6,
+     "court": "3 navigants à l’avant",
+     "explication": "Deux pilotes et un navigateur à l'avant ; l'opérateur de ravitaillement s'installe à l'arrière, au-dessus de la perche (plaquette).",
+     "termes": [],
+     "sources": [
+      "hg-aae-cp-c135fr"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.46,
+      "y": 0.55,
+      "l": 0.09,
+      "h": 0.08
+     },
+     "famille": "cabine"
+    },
+    {
+     "id": "derive",
+     "nom": "Dérive",
+     "x": 0.495,
+     "y": 0.35,
+     "court": "Haute de 12,8 m",
+     "explication": "La dérive porte l'avion à 12,8 m de haut (plaquette).",
+     "termes": [],
+     "sources": [
+      "hg-aae-cp-c135fr"
+     ],
+     "cadre": {
+      "x": 0.47,
+      "y": 0.24,
+      "l": 0.05,
+      "h": 0.3
+     },
+     "famille": "voilure"
+    }
+   ]
+  },
+  {
+   "id": "defile",
+   "type": "vol",
+   "titre": "Défilé du 14 juillet",
+   "image": {
+    "fichier": "assets/vues/c-135fr/defile.webp",
+    "alt": "Vu de dessous dans un ciel bleu : un C-135 en tête, nez à droite, sa perche rigide tendue vers l'arrière avec le panier au bout, puis quatre Rafale en formation derrière lui.",
+    "legende": "C-135FR du groupe de ravitaillement en vol 2/91 Bretagne avec 2 Rafale C et 2 Rafale B, défilé aérien du 14 juillet 2018 à Paris. Photo pivotée d'un quart de tour (prise de dessous) et recadrée.",
+    "auteur": "Ibex73",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:C135_GRV_2-91_Bretagne,_2_Rafale_C,_1_Rafafale_B_30e_escadre_de_chasse,_1_Rafale_B_4é_escadre_de_chasse_(1).jpg",
+    "largeur": 3220,
+    "hauteur": 1600
+   },
+   "detoure": false,
+   "reperes": [
+    {
+     "id": "panier",
+     "nom": "Le panier",
+     "x": 0.51,
+     "y": 0.505,
+     "court": "Au bout de la perche",
+     "explication": "Au bout de la perche rigide, le tuyau souple et son panier : le Rafale vient y planter sa perche. C'est l'adaptation française du ravitailleur américain.",
+     "termes": [
+      "tuyau-panier"
+     ],
+     "sources": [
+      "hg-sirpa-avions-hommes-1992"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.49,
+      "y": 0.46,
+      "l": 0.05,
+      "h": 0.09
+     },
+     "famille": "ravitaillement"
+    },
+    {
+     "id": "rafale",
+     "nom": "Le Rafale ravitaillé",
+     "x": 0.4,
+     "y": 0.52,
+     "court": "Perche dans le panier",
+     "explication": "Le Rafale de tête, juste derrière le panier : c'est la position de ravitaillement. Le C-135FR emportait 83 t de carburant, 89 t au maximum (plaquette).",
+     "termes": [
+      "ravitaillement-en-vol"
+     ],
+     "sources": [
+      "hg-aae-cp-c135fr"
+     ],
+     "cadre": {
+      "x": 0.33,
+      "y": 0.4,
+      "l": 0.16,
+      "h": 0.23
+     },
+     "famille": "ravitaillement"
+    },
+    {
+     "id": "perche",
+     "nom": "Perche rigide",
+     "x": 0.57,
+     "y": 0.5,
+     "court": "14 m + panier",
+     "explication": "Sous la queue, la [[perche-rigide|perche rigide]] de 14 m que l'opérateur dirigeait ; elle se terminait par un tuyau souple de 2,40 m et un panier, pour les perches des avions français (Sirpa Air, 1992).",
+     "termes": [
+      "perche-rigide",
+      "tuyau-panier"
+     ],
+     "sources": [
+      "hg-sirpa-avions-hommes-1992"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.53,
+      "y": 0.46,
+      "l": 0.07,
+      "h": 0.08
+     },
+     "famille": "ravitaillement"
+    },
+    {
+     "id": "reacteurs",
+     "nom": "Réacteurs CFM56",
+     "x": 0.82,
+     "y": 0.3,
+     "court": "4 × 10 t",
+     "explication": "Quatre réacteurs [[double-flux|à double flux]] CFM56 de 10 t de poussée chacun, montés en 1985-1988 à la place des réacteurs d'origine (plaquette, Sirpa Air 1992).",
+     "termes": [
+      "double-flux",
+      "poussee"
+     ],
+     "sources": [
+      "hg-aae-cp-c135fr",
+      "hg-sirpa-avions-hommes-1992"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.78,
+      "y": 0.25,
+      "l": 0.07,
+      "h": 0.09
+     },
+     "famille": "motorisation"
+    }
+   ]
+  }
+ ]
+}
