@@ -56,3 +56,7 @@ details.prep-comp > summary .mono { font-size: 11px; letter-spacing: .06em; }
 .es-exo.conseil { border-color: var(--accent); background: linear-gradient(90deg, var(--accent-soft), transparent 70%), var(--panel); }
 button.es-blanche { width: 100%; text-align: left; cursor: pointer; font: inherit; }
 button.es-blanche + button.es-blanche { margin-top: 2px; }
+
+/* ---------- Accueil Découvrir : carte du contenu (S-4 · 4 B) ---------- */
+.home-body .sv-app { padding: 8px 0 0; max-width: none; }
+.sv-liste .es-lecon-b { min-width: 0; }

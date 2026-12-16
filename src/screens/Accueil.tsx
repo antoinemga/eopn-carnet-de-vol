@@ -9,6 +9,7 @@ import { ModeSwitch, Shell, SectionHead } from '../shell/Shell';
 import { Icon, ICON_PATHS } from '../shell/icons';
 import { prepareMission } from './Vol';
 import { AFaireAccueil } from '../components/TableauPreparation';
+import { CarteContenu } from '../components/CarteContenu';
 import './accueil.css';
 
 const DUREES: Duree[] = [8, 15, 25];
@@ -156,32 +157,7 @@ export function Accueil() {
           </>
         ) : (
           <>
-            <SectionHead title="Quartier libre" caption="Pas de chrono, pas de note" right="2 PLANCHES À EXPLORER" />
-            <div className="mods">
-              <a className="mod card lock-hover" href="#cockpit">
-                <span className="serif mod-num">03</span>
-                <span className="mod-ill" aria-hidden="true">
-                  <MiniGauges />
-                </span>
-                <span className="mod-foot">
-                  <span className="serif mod-name">Cockpit</span>
-                  <span className="mod-what">Prends le manche, regarde les six cadrans réagir, touche-les pour les comprendre.</span>
-                </span>
-              </a>
-              <a className="mod card lock-hover" href="#calcul">
-                <span className="serif mod-num">02</span>
-                <span className="mod-ill mono" aria-hidden="true">
-                  <span className="mod-calc">
-                    25 × 48
-                    <br />= 1 200
-                  </span>
-                </span>
-                <span className="mod-foot">
-                  <span className="serif mod-name">Méthodes de calcul</span>
-                  <span className="mod-what">Les astuces de calcul mental et les conversions de l'aviation, expliquées pas à pas.</span>
-                </span>
-              </a>
-            </div>
+            <CarteContenu />
           </>
         )}
       </section>
@@ -189,18 +165,3 @@ export function Accueil() {
   );
 }
 
-
-function MiniGauges() {
-  return (
-    <svg viewBox="0 0 300 110" width="100%" height="100%">
-      {[50, 150, 250].map((cx, i) => (
-        <g key={cx}>
-          <circle cx={cx} cy="55" r="44" fill="#0E0F11" stroke="var(--rule2)" />
-          <circle cx={cx} cy="55" r="36" fill="none" stroke="var(--steel)" strokeDasharray="1 5.2" strokeWidth="6" opacity=".6" />
-          <path d={`M${cx} 55 L${cx + [22, -14, 4][i]} ${55 - [18, 26, -30][i]}`} stroke="#fff" strokeWidth="3" strokeLinecap="round" />
-          <circle cx={cx} cy="55" r="4" fill="var(--accent)" />
-        </g>
-      ))}
-    </svg>
-  );
-}

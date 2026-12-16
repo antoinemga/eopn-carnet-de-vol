@@ -59,7 +59,10 @@ export function Cockpit() {
   const [att, setAtt] = useState(() => train === ATTITUDE_SKILL);
   const [pil, setPil] = useState(() => train === PILOTAGE_SKILL);
   const [banque, setBanque] = useState<string[] | null>(() => (train && REGISTRE.competences.has(train) ? [train] : null));
-  const [lecon, setLecon] = useState<string | null>(null);
+  const [lecon, setLecon] = useState<string | null>(() => {
+    const l = consumeParam('lecon');
+    return l && REGISTRE.lecons.has(l) ? l : null;
+  });
   if (att) return <AttitudeRun route="cockpit" onExit={() => setAtt(false)} />;
   if (pil) return <PilotageRun route="cockpit" onExit={() => setPil(false)} />;
   if (run) return <FreeRun kind="cadrans" skills={run.skills} budget={run.budget} route="cockpit" onExit={() => setRun(null)} />;

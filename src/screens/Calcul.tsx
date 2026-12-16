@@ -120,7 +120,10 @@ export function Calcul() {
   const [probN, setProbN] = useState(4);
 
   const [banque, setBanque] = useState<string[] | null>(() => (train && REGISTRE.competences.has(train) ? [train] : null));
-  const [lecon, setLecon] = useState<string | null>(null);
+  const [lecon, setLecon] = useState<string | null>(() => {
+    const l = consumeParam('lecon');
+    return l && REGISTRE.lecons.has(l) ? l : null;
+  });
 
   if (run) return <FreeRun kind={run.kind} skills={run.skills} budget={run.budget} route="calcul" onExit={() => setRun(null)} />;
   if (banque) return <BanqueRun competences={banque} route="calcul" onExit={() => setBanque(null)} />;
