@@ -1,0 +1,794 @@
+{
+ "contenu": "eopn-contenu/1",
+ "id": "jaguar-a",
+ "nom": "SEPECAT Jaguar A",
+ "nomCourt": "Jaguar A",
+ "famille": "combat",
+ "constructeur": "SEPECAT (Breguet et British Aircraft Corporation)",
+ "pays": "France et Royaume-Uni",
+ "enService": false,
+ "service": {
+  "depuis": {
+   "valeur": 1972,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-jaguar-a"
+   ],
+   "note": "Mise en service le 31 mai 1972 (plaquette). L'escadron 1/7 Provence, premier escadron équipé en mai 1973, a été déclaré opérationnel en septembre 1974 (source secondaire)."
+  },
+  "retrait": {
+   "valeur": 2005,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-wiki-jaguar-en"
+   ],
+   "note": "Retrait le 1er juillet 2005 ; dernier escadron : le 1/7 Provence. Le Rafale a pris la suite pour l'attaque au sol."
+  },
+  "effectif": {
+   "valeur": 160,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-wiki-jaguar-en"
+   ],
+   "unite": "unités",
+   "note": "Jaguar A monoplaces reçus par l'armée de l'Air, livrés à partir de 1973, plus 40 biplaces d'entraînement Jaguar E. Plus en service."
+  },
+  "unites": [],
+  "remarques": "Selon la plaquette d'époque : 7e escadre de chasse (Saint-Dizier), 11e escadre de chasse (Toul), escadron 5/330 Côte d'Argent (Mont-de-Marsan) et CITac 339 (Luxeuil). Le dernier escadron, le 1/7 Provence, l'a quitté en juillet 2005 (source secondaire)."
+ },
+ "resume": "L'avion d'attaque franco-britannique de l'armée de l'Air de 1972 à 2005 : un biréacteur rustique conçu pour pénétrer à basse altitude et se poser sur des terrains sommaires. Il a été engagé en Afrique, dans la guerre du Golfe et en Bosnie.",
+ "roles": [
+  "Pénétration à basse altitude",
+  "Assaut conventionnel et armement guidé laser",
+  "Guerre électronique (missile antiradar AS 37 Martel)"
+ ],
+ "specs": {
+  "envergure": {
+   "valeur": 8.69,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-jaguar-a"
+   ],
+   "unite": "m",
+   "libelle": "Envergure"
+  },
+  "longueur": {
+   "valeur": 16.83,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-jaguar-a"
+   ],
+   "unite": "m",
+   "libelle": "Longueur"
+  },
+  "hauteur": {
+   "valeur": 4.8,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-jaguar-a"
+   ],
+   "unite": "m",
+   "libelle": "Hauteur"
+  },
+  "masseVide": {
+   "valeur": 7.5,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-jaguar-a"
+   ],
+   "unite": "t",
+   "libelle": "Masse à vide équipé"
+  },
+  "masseMax": {
+   "valeur": 15,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-jaguar-a"
+   ],
+   "unite": "t",
+   "libelle": "Masse maximale au décollage"
+  },
+  "carburant": {
+   "valeur": 4200,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-jaguar-a"
+   ],
+   "unite": "L",
+   "note": "7 800 L au maximum avec réservoirs externes.",
+   "libelle": "Carburant interne"
+  },
+  "ravitaillement": {
+   "valeur": "oui",
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-jaguar-a"
+   ],
+   "libelle": "Ravitaillement en vol"
+  },
+  "moteurs": {
+   "valeur": 2,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-jaguar-a"
+   ],
+   "unite": "unités",
+   "note": "Réacteurs Rolls-Royce/Turbomeca Adour Mk 102.",
+   "libelle": "Nombre de moteurs"
+  },
+  "pousseeUnitaire": {
+   "valeur": 3255,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-jaguar-a"
+   ],
+   "unite": "daN",
+   "libelle": "Poussée avec postcombustion par moteur"
+  },
+  "vitesseMax": {
+   "valeur": 650,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-jaguar-a"
+   ],
+   "unite": "kt",
+   "libelle": "Vitesse maximale"
+  },
+  "machMax": {
+   "valeur": 1.35,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-jaguar-a"
+   ],
+   "unite": "Mach",
+   "libelle": "Vitesse maximale (Mach)"
+  },
+  "plafond": {
+   "valeur": 40000,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-jaguar-a"
+   ],
+   "unite": "ft",
+   "libelle": "Plafond opérationnel"
+  },
+  "roulageDecollage": {
+   "valeur": 1500,
+   "precision": "jusqua",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-jaguar-a"
+   ],
+   "unite": "m",
+   "note": "De 1 000 à 1 500 m selon la charge.",
+   "libelle": "Roulage au décollage"
+  },
+  "emportMax": {
+   "valeur": 3.5,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-jaguar-a"
+   ],
+   "unite": "t",
+   "libelle": "Masse d'emport maximale"
+  },
+  "armement": {
+   "valeur": "2 canons DEFA 553 de 30 mm, Magic R 550, AS 30 laser, AS 37 Martel",
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-jaguar-a"
+   ],
+   "libelle": "Armement"
+  },
+  "equipage": {
+   "valeur": 1,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-jaguar-a"
+   ],
+   "unite": "personnes",
+   "libelle": "Équipage"
+  }
+ },
+ "sections": [
+  {
+   "titre": "Un avion franco-britannique",
+   "blocs": [
+    {
+     "texte": "Le Jaguar a été construit par SEPECAT, société commune à Breguet et à British Aircraft Corporation créée en 1966. L'armée de l'Air a reçu 160 monoplaces Jaguar A et 40 biplaces Jaguar E (source secondaire).",
+     "termes": [],
+     "sources": [
+      "hg-wiki-jaguar-en"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Bas, vite et rustique",
+   "blocs": [
+    {
+     "texte": "Ses missions : pénétration à basse altitude et assaut conventionnel. Il pouvait se poser sur un terrain sommairement aménagé (plaquette).",
+     "termes": [
+      "piste-sommaire"
+     ],
+     "sources": [
+      "hg-aae-cp-jaguar-a"
+     ]
+    },
+    {
+     "texte": "Deux réacteurs Adour de 3 255 daN avec [[postcombustion]], 650 kt (Mach 1,35), [[plafond]] opérationnel de 40 000 ft, 3,5 t d'armement, et la capacité de [[ravitaillement-en-vol|ravitaillement en vol]] (plaquette).",
+     "termes": [
+      "postcombustion",
+      "plafond",
+      "ravitaillement-en-vol"
+     ],
+     "sources": [
+      "hg-aae-cp-jaguar-a"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Laser et antiradar",
+   "blocs": [
+    {
+     "texte": "À la 11e escadre de Toul, les escadrons 1/11 et 3/11 mettaient en œuvre l'armement guidé laser (missile AS 30 laser) et l'escadron 2/11 la [[guerre-electronique|guerre électronique]] avec le missile antiradar AS 37 Martel (plaquette).",
+     "termes": [
+      "guerre-electronique"
+     ],
+     "sources": [
+      "hg-aae-cp-jaguar-a"
+     ]
+    },
+    {
+     "texte": "Certains Jaguar de la 7e escadre pouvaient porter la bombe nucléaire AN-52, dans un rôle dit préstratégique, jusqu'au retrait de cette arme en septembre 1991 (source secondaire).",
+     "termes": [],
+     "sources": [
+      "hg-wiki-jaguar-en"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "De l'Afrique au Golfe",
+   "blocs": [
+    {
+     "texte": "Mauritanie en décembre 1977 (opération Lamantin), Tchad en 1978, 1983 et 1986 : le 16 février 1986, 11 Jaguar ont attaqué la piste de Ouadi Doum (source secondaire).",
+     "termes": [],
+     "sources": [
+      "hg-wiki-jaguar-en"
+     ]
+    },
+    {
+     "texte": "Guerre du Golfe : jusqu'à 28 Jaguar en Arabie saoudite et 615 sorties de combat ; le 17 janvier 1991, 12 Jaguar ont attaqué la base d'Ahmed al-Jaber, au Koweït. En 1995, en Bosnie, 6 Jaguar basés en Italie ont effectué 63 missions de frappe (source secondaire).",
+     "termes": [],
+     "sources": [
+      "hg-wiki-jaguar-en"
+     ]
+    }
+   ]
+  }
+ ],
+ "differences": [
+  {
+   "avec": "mirage-2000d",
+   "sujet": "L'attaque au sol",
+   "ici": "Monoplace : le pilote navigue et tire seul, à basse altitude, Mach 1,35 au plus.",
+   "laBas": "Biplace : un pilote et un navigateur officier systèmes d’armes, Mach 1,4.",
+   "pourquoi": "Sur le 2000D, la place arrière répartit le travail entre deux personnes ; le pilote de Jaguar faisait tout seul.",
+   "sources": [
+    "hg-aae-cp-jaguar-a",
+    "hg-aae-mirage-2000d"
+   ]
+  },
+  {
+   "avec": "rafale-c",
+   "sujet": "Le successeur",
+   "ici": "Avion d’attaque spécialisé, retiré en 2005.",
+   "laBas": "Avion omnirôle : attaque, défense aérienne, reconnaissance et dissuasion.",
+   "pourquoi": "Le Rafale a repris l'attaque au sol du Jaguar en plus de ses autres missions (source secondaire pour la reprise).",
+   "sources": [
+    "hg-wiki-jaguar-en",
+    "hg-aae-rafale-f4"
+   ]
+  }
+ ],
+ "reperes": [
+  {
+   "id": "cockpit",
+   "nom": "Cockpit monoplace",
+   "x": 0.69,
+   "y": 0.39,
+   "court": "Un seul pilote",
+   "explication": "Un seul pilote, qui naviguait, pilotait à basse altitude et tirait seul (plaquette : équipage 1).",
+   "termes": [],
+   "sources": [
+    "hg-aae-cp-jaguar-a"
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.64,
+    "y": 0.33,
+    "l": 0.14,
+    "h": 0.13
+   },
+   "famille": "cabine"
+  },
+  {
+   "id": "entree-air",
+   "nom": "Entrée d'air",
+   "x": 0.61,
+   "y": 0.48,
+   "court": "Une par réacteur",
+   "explication": "Une entrée d'air de chaque côté, juste derrière le cockpit, pour chacun des deux réacteurs Adour de 3 255 daN avec [[postcombustion]] (plaquette).",
+   "termes": [
+    "entree-d-air",
+    "postcombustion"
+   ],
+   "sources": [
+    "hg-aae-cp-jaguar-a"
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.57,
+    "y": 0.42,
+    "l": 0.07,
+    "h": 0.14
+   },
+   "famille": "motorisation"
+  },
+  {
+   "id": "derive",
+   "nom": "Dérive",
+   "x": 0.22,
+   "y": 0.25,
+   "court": "Stabilité de route",
+   "explication": "La dérive empêche l'avion de déraper ; la gouverne de direction, à son bord arrière, se commande au palonnier.",
+   "termes": [],
+   "sources": [
+    "hg-faa-phak-ch6"
+   ],
+   "cadre": {
+    "x": 0.17,
+    "y": 0.09,
+    "l": 0.14,
+    "h": 0.35
+   },
+   "famille": "voilure"
+  },
+  {
+   "id": "train",
+   "nom": "Train d'atterrissage robuste",
+   "x": 0.53,
+   "y": 0.83,
+   "court": "Terrains sommaires",
+   "explication": "Un train robuste : le Jaguar était conçu pour se poser sur un terrain sommairement aménagé, au plus près du front (plaquette).",
+   "termes": [
+    "piste-sommaire"
+   ],
+   "sources": [
+    "hg-aae-cp-jaguar-a"
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.35,
+    "y": 0.7,
+    "l": 0.45,
+    "h": 0.2
+   }
+  }
+ ],
+ "anecdotes": [],
+ "entretien": [
+  {
+   "texte": "Avion d'attaque franco-britannique, conçu pour pénétrer à basse altitude et se poser sur des terrains sommaires ; il a servi de 1972 à 2005.",
+   "type": "role",
+   "statut": "secondaire",
+   "sources": [
+    "hg-aae-cp-jaguar-a",
+    "hg-wiki-jaguar-en"
+   ]
+  },
+  {
+   "texte": "Deux réacteurs Adour, Mach 1,35 et 3,5 t d'armement ; l'armée de l'Air a reçu 160 Jaguar A et 40 biplaces Jaguar E.",
+   "type": "chiffre",
+   "statut": "secondaire",
+   "sources": [
+    "hg-aae-cp-jaguar-a",
+    "hg-wiki-jaguar-en"
+   ]
+  },
+  {
+   "texte": "Pendant la guerre du Golfe, jusqu'à 28 Jaguar ont été déployés en Arabie saoudite ; ils ont effectué 615 sorties de combat.",
+   "type": "histoire",
+   "statut": "secondaire",
+   "sources": [
+    "hg-wiki-jaguar-en"
+   ]
+  },
+  {
+   "texte": "Le 16 février 1986, au Tchad, 11 Jaguar ont attaqué la piste libyenne de Ouadi Doum.",
+   "type": "histoire",
+   "statut": "secondaire",
+   "sources": [
+    "hg-wiki-jaguar-en"
+   ]
+  },
+  {
+   "texte": "Le dernier escadron de Jaguar a été le 1/7 Provence, en juillet 2005 ; le Rafale a pris la suite pour l'attaque au sol.",
+   "type": "unites",
+   "statut": "secondaire",
+   "sources": [
+    "hg-wiki-jaguar-en"
+   ]
+  }
+ ],
+ "photo": {
+  "fichier": "assets/vues/jaguar-a/profil.webp",
+  "alt": "Jaguar A camouflé gris et vert au roulage, vu de profil, légèrement de trois quarts avant, nez à droite : nez pointu, verrière, entrée d'air derrière le cockpit, aile haute, grande dérive, train à grosses roues.",
+  "legende": "Jaguar A de l'armée de l'Air au roulage, 1987. Recadré.",
+  "auteur": "clipperarctic",
+  "licence": "CC BY-SA 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:FaF_Jaguar_(6961681152).jpg",
+  "largeur": 2400,
+  "hauteur": 1085
+ },
+ "photos": [],
+ "verifie": {
+  "date": "2026-12-16",
+  "par": "fil Hangar",
+  "pointsOuverts": [
+   "Plaquette d'époque non datée : constructeur mal lisible sur la copie (la mention « Dornier » y est probablement une erreur de mise en page), constructeur repris de Wikipédia.",
+   "Écart : mise en service le 31 mai 1972 (plaquette) contre livraisons à partir de 1973 (Wikipédia).",
+   "Effectif reçu, opérations et retrait d'après Wikipédia (secondaire).",
+   "Plan en trait libre du Jaguar non recherché en détail : à faire."
+  ]
+ },
+ "vues": [
+  {
+   "id": "profil",
+   "type": "profil",
+   "titre": "Profil",
+   "image": {
+    "fichier": "assets/vues/jaguar-a/profil.webp",
+    "alt": "Jaguar A camouflé gris et vert au roulage, vu de profil, légèrement de trois quarts avant, nez à droite : nez pointu, verrière, entrée d'air derrière le cockpit, aile haute, grande dérive, train à grosses roues.",
+    "legende": "Jaguar A de l'armée de l'Air au roulage, 1987. Recadré.",
+    "auteur": "clipperarctic",
+    "licence": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:FaF_Jaguar_(6961681152).jpg",
+    "largeur": 2400,
+    "hauteur": 1085
+   },
+   "detoure": false,
+   "reperes": [
+    {
+     "id": "cockpit",
+     "nom": "Cockpit monoplace",
+     "x": 0.69,
+     "y": 0.39,
+     "court": "Un seul pilote",
+     "explication": "Un seul pilote, qui naviguait, pilotait à basse altitude et tirait seul (plaquette : équipage 1).",
+     "termes": [],
+     "sources": [
+      "hg-aae-cp-jaguar-a"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.64,
+      "y": 0.33,
+      "l": 0.14,
+      "h": 0.13
+     },
+     "famille": "cabine"
+    },
+    {
+     "id": "entree-air",
+     "nom": "Entrée d'air",
+     "x": 0.61,
+     "y": 0.48,
+     "court": "Une par réacteur",
+     "explication": "Une entrée d'air de chaque côté, juste derrière le cockpit, pour chacun des deux réacteurs Adour de 3 255 daN avec [[postcombustion]] (plaquette).",
+     "termes": [
+      "entree-d-air",
+      "postcombustion"
+     ],
+     "sources": [
+      "hg-aae-cp-jaguar-a"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.57,
+      "y": 0.42,
+      "l": 0.07,
+      "h": 0.14
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "derive",
+     "nom": "Dérive",
+     "x": 0.22,
+     "y": 0.25,
+     "court": "Stabilité de route",
+     "explication": "La dérive empêche l'avion de déraper ; la gouverne de direction, à son bord arrière, se commande au palonnier.",
+     "termes": [],
+     "sources": [
+      "hg-faa-phak-ch6"
+     ],
+     "cadre": {
+      "x": 0.17,
+      "y": 0.09,
+      "l": 0.14,
+      "h": 0.35
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "train",
+     "nom": "Train d'atterrissage robuste",
+     "x": 0.53,
+     "y": 0.83,
+     "court": "Terrains sommaires",
+     "explication": "Un train robuste : le Jaguar était conçu pour se poser sur un terrain sommairement aménagé, au plus près du front (plaquette).",
+     "termes": [
+      "piste-sommaire"
+     ],
+     "sources": [
+      "hg-aae-cp-jaguar-a"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.35,
+      "y": 0.7,
+      "l": 0.45,
+      "h": 0.2
+     }
+    }
+   ]
+  },
+  {
+   "id": "vol",
+   "type": "vol",
+   "titre": "En vol, perche sortie",
+   "image": {
+    "fichier": "assets/vues/jaguar-a/vol.webp",
+    "alt": "Jaguar A camouflé gris et vert en vol au-dessus de la mer, vu d'en haut et de trois quarts avant : perche de ravitaillement sortie à côté du nez, missiles sous les ailes, deux réservoirs, aile en flèche.",
+    "legende": "Jaguar A de l'escadron de chasse 1/7 Provence s'approchant d'un ravitailleur américain au-dessus de l'Adriatique (opération Joint Forge, Bosnie), 8 avril 2003. Recadré.",
+    "auteur": "TSgt Mike Buytas, US Air Force",
+    "licence": "Domaine public (armée américaine)",
+    "url": "https://commons.wikimedia.org/wiki/File:French_Jaguar_A_of_EC_1-7_Provence_in_flight_over_the_Adriatic_Sea,_8_April_2003_(DF-SD-05-05511).jpg",
+    "largeur": 2400,
+    "hauteur": 1819
+   },
+   "detoure": false,
+   "reperes": [
+    {
+     "id": "perche",
+     "nom": "Perche de ravitaillement",
+     "x": 0.65,
+     "y": 0.68,
+     "court": "Sortie pour ravitailler",
+     "explication": "Perche de [[ravitaillement-en-vol|ravitaillement en vol]] sortie : sur cette photo, le Jaguar s'approche d'un ravitailleur. Elle lui permettait d'aller loin malgré ses 4 200 L de carburant interne (plaquette).",
+     "termes": [
+      "ravitaillement-en-vol"
+     ],
+     "sources": [
+      "hg-aae-cp-jaguar-a"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.62,
+      "y": 0.64,
+      "l": 0.08,
+      "h": 0.08
+     },
+     "famille": "ravitaillement"
+    },
+    {
+     "id": "magic",
+     "nom": "Missile Magic",
+     "x": 0.2,
+     "y": 0.55,
+     "court": "Autodéfense air-air",
+     "explication": "Missile air-air Magic R 550, pour se défendre contre un chasseur ; les canons DEFA de 30 mm complétaient l'armement (plaquette).",
+     "termes": [],
+     "sources": [
+      "hg-aae-cp-jaguar-a"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.12,
+      "y": 0.49,
+      "l": 0.12,
+      "h": 0.11
+     },
+     "famille": "emports"
+    },
+    {
+     "id": "reservoir",
+     "nom": "Réservoir externe",
+     "x": 0.34,
+     "y": 0.63,
+     "court": "Jusqu'à 7 800 L",
+     "explication": "Avec ses réservoirs externes, le Jaguar passait de 4 200 L de carburant interne à 7 800 L au maximum (plaquette).",
+     "termes": [],
+     "sources": [
+      "hg-aae-cp-jaguar-a"
+     ],
+     "cadre": {
+      "x": 0.23,
+      "y": 0.52,
+      "l": 0.18,
+      "h": 0.18
+     },
+     "famille": "emports"
+    },
+    {
+     "id": "cockpit",
+     "nom": "Cockpit monoplace",
+     "x": 0.63,
+     "y": 0.55,
+     "court": "Un seul pilote",
+     "explication": "Un seul pilote, qui naviguait, pilotait à basse altitude et tirait seul (plaquette : équipage 1).",
+     "termes": [],
+     "sources": [
+      "hg-aae-cp-jaguar-a"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.59,
+      "y": 0.49,
+      "l": 0.1,
+      "h": 0.13
+     },
+     "famille": "cabine"
+    },
+    {
+     "id": "entree-air",
+     "nom": "Entrée d'air",
+     "x": 0.55,
+     "y": 0.58,
+     "court": "Une par réacteur",
+     "explication": "Une entrée d'air de chaque côté, juste derrière le cockpit, pour chacun des deux réacteurs Adour de 3 255 daN avec [[postcombustion]] (plaquette).",
+     "termes": [
+      "entree-d-air",
+      "postcombustion"
+     ],
+     "sources": [
+      "hg-aae-cp-jaguar-a"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.52,
+      "y": 0.53,
+      "l": 0.06,
+      "h": 0.13
+     },
+     "famille": "motorisation"
+    }
+   ]
+  },
+  {
+   "id": "face",
+   "type": "avant",
+   "titre": "De face",
+   "image": {
+    "fichier": "assets/vues/jaguar-a/face.webp",
+    "alt": "Jaguar A gris exposé au sol, vu exactement de face : verrière, deux entrées d'air de part et d'autre, aile haute inclinée vers le bas, train à grosses roues.",
+    "legende": "Jaguar A n° A157 exposé au meeting aérien de Chièvres (Belgique), juin 1989. Recadré.",
+    "auteur": "Jean-Pol Grandmont",
+    "licence": "GFDL et CC BY 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Jaguar_N_A_157_-_Jun_1989_CAB.JPG",
+    "largeur": 2400,
+    "hauteur": 1492
+   },
+   "detoure": false,
+   "reperes": [
+    {
+     "id": "entree-air",
+     "nom": "Entrée d'air",
+     "x": 0.39,
+     "y": 0.38,
+     "court": "Une par réacteur",
+     "explication": "Une entrée d'air de chaque côté, juste derrière le cockpit, pour chacun des deux réacteurs Adour de 3 255 daN avec [[postcombustion]] (plaquette).",
+     "termes": [
+      "entree-d-air",
+      "postcombustion"
+     ],
+     "sources": [
+      "hg-aae-cp-jaguar-a"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.35,
+      "y": 0.31,
+      "l": 0.08,
+      "h": 0.14
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "aile-haute",
+     "nom": "Aile haute",
+     "x": 0.85,
+     "y": 0.44,
+     "court": "Inclinée vers le bas",
+     "explication": "L'aile est fixée en haut du fuselage et ses bouts descendent légèrement : c'est un dièdre négatif. Une aile haute est naturellement stable en roulis ; le dièdre négatif rend l'avion plus vif.",
+     "termes": [
+      "aile-haute"
+     ],
+     "sources": [
+      "hg-faa-phak-ch5"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.6,
+      "y": 0.37,
+      "l": 0.36,
+      "h": 0.12
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "train",
+     "nom": "Train d'atterrissage robuste",
+     "x": 0.36,
+     "y": 0.76,
+     "court": "Terrains sommaires",
+     "explication": "Un train robuste : le Jaguar était conçu pour se poser sur un terrain sommairement aménagé, au plus près du front (plaquette).",
+     "termes": [
+      "piste-sommaire"
+     ],
+     "sources": [
+      "hg-aae-cp-jaguar-a"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.32,
+      "y": 0.55,
+      "l": 0.37,
+      "h": 0.3
+     }
+    },
+    {
+     "id": "cockpit",
+     "nom": "Cockpit monoplace",
+     "x": 0.49,
+     "y": 0.26,
+     "court": "Un seul pilote",
+     "explication": "Un seul pilote, qui naviguait, pilotait à basse altitude et tirait seul (plaquette : équipage 1).",
+     "termes": [],
+     "sources": [
+      "hg-aae-cp-jaguar-a"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.43,
+      "y": 0.19,
+      "l": 0.13,
+      "h": 0.12
+     },
+     "famille": "cabine"
+    }
+   ]
+  }
+ ]
+}

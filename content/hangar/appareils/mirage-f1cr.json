@@ -1,0 +1,847 @@
+{
+ "contenu": "eopn-contenu/1",
+ "id": "mirage-f1cr",
+ "nom": "Dassault Mirage F1 CR",
+ "nomCourt": "Mirage F1 CR",
+ "famille": "combat",
+ "constructeur": "Avions Marcel Dassault-Breguet Aviation",
+ "pays": "France",
+ "enService": false,
+ "service": {
+  "depuis": {
+   "valeur": 1983,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-mirage-f1cr"
+   ],
+   "note": "Mise en service en 1983 (plaquette) : premier vol le 20 novembre 1981, escadron 2/33 Savoie opérationnel en septembre 1983 (source secondaire)."
+  },
+  "retrait": {
+   "valeur": 2014,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-flightglobal-f1-2014",
+    "hg-wiki-mirage-f1-en"
+   ],
+   "note": "Retrait du service opérationnel le 13 juin 2014 à Mont-de-Marsan, à l'escadron 2/33 Savoie ; derniers vols au défilé du 14 juillet 2014."
+  },
+  "effectif": {
+   "valeur": 64,
+   "precision": "exacte",
+   "statut": "incertain",
+   "sources": [
+    "hg-wiki-mirage-f1-en"
+   ],
+   "unite": "unités",
+   "note": "64 F1 CR commandés par l'armée de l'Air selon Wikipédia, nombre livré non précisé. L'armée de l'Air a reçu 246 Mirage F1 toutes versions. Plus en service."
+  },
+  "unites": [],
+  "remarques": "Selon la plaquette d'époque : 33e escadre de reconnaissance de Strasbourg, escadrons 1/33 Belfort, 2/33 Savoie et 3/33 Moselle. Les derniers F1 CR ont volé à Mont-de-Marsan, à l'escadron 2/33 Savoie, jusqu'en 2014 (source secondaire). Les noms Belfort et Savoie sont aujourd'hui portés par des escadrons de drones."
+ },
+ "resume": "La version de reconnaissance du Mirage F1, de 1983 à 2014 : un chasseur monoplace Mach 2,1 équipé d'une caméra sous le nez et d'un capteur infrarouge, complétés par des nacelles comme le radar latéral Raphaël. Il a photographié pour l'armée de l'Air du Tchad au Mali, en passant par le Golfe et la Libye.",
+ "roles": [
+  "Reconnaissance aérienne tactique",
+  "Assaut conventionnel",
+  "Défense aérienne"
+ ],
+ "specs": {
+  "envergure": {
+   "valeur": 8.44,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-mirage-f1cr"
+   ],
+   "unite": "m",
+   "libelle": "Envergure"
+  },
+  "longueur": {
+   "valeur": 15.33,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-mirage-f1cr"
+   ],
+   "unite": "m",
+   "libelle": "Longueur"
+  },
+  "hauteur": {
+   "valeur": 4.5,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-mirage-f1cr"
+   ],
+   "unite": "m",
+   "libelle": "Hauteur"
+  },
+  "masseVide": {
+   "valeur": 8.1,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-mirage-f1cr"
+   ],
+   "unite": "t",
+   "libelle": "Masse à vide équipé"
+  },
+  "masseMax": {
+   "valeur": 15.2,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-mirage-f1cr"
+   ],
+   "unite": "t",
+   "libelle": "Masse maximale au décollage"
+  },
+  "carburant": {
+   "valeur": 4100,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-mirage-f1cr"
+   ],
+   "unite": "L",
+   "note": "6 374 L au maximum avec réservoirs externes.",
+   "libelle": "Carburant interne"
+  },
+  "ravitaillement": {
+   "valeur": "oui",
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-mirage-f1cr"
+   ],
+   "libelle": "Ravitaillement en vol"
+  },
+  "moteurs": {
+   "valeur": 1,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-mirage-f1cr"
+   ],
+   "unite": "unités",
+   "note": "Réacteur SNECMA Atar 9K50.",
+   "libelle": "Nombre de moteurs"
+  },
+  "pousseeSec": {
+   "valeur": 4770,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-mirage-f1cr"
+   ],
+   "unite": "daN",
+   "libelle": "Poussée à sec"
+  },
+  "pousseeUnitaire": {
+   "valeur": 6830,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-mirage-f1cr"
+   ],
+   "unite": "daN",
+   "libelle": "Poussée avec postcombustion"
+  },
+  "machMax": {
+   "valeur": 2.1,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-mirage-f1cr"
+   ],
+   "unite": "Mach",
+   "libelle": "Vitesse maximale"
+  },
+  "facteurCharge": {
+   "valeur": "−3 g / +7,2 g",
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-mirage-f1cr"
+   ],
+   "libelle": "Facteur de charge"
+  },
+  "armement": {
+   "valeur": "1 canon de 30 mm, 2 Magic R 550, bombes lisses et freinées",
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-mirage-f1cr"
+   ],
+   "libelle": "Armement"
+  },
+  "capteurs": {
+   "valeur": "Caméra Omera 40 (panoramique) ou Omera 33 (verticale), Super Cyclope infrarouge, radar latéral Raphaël",
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-mirage-f1cr",
+    "hg-wiki-mirage-f1-en"
+   ],
+   "note": "Le radar latéral Raphaël était une nacelle sous le fuselage (source secondaire).",
+   "libelle": "Capteurs de reconnaissance"
+  },
+  "radar": {
+   "valeur": "Cyrano IV-MR (air-air et air-sol)",
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-mirage-f1cr"
+   ],
+   "libelle": "Radar"
+  },
+  "equipage": {
+   "valeur": 1,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-mirage-f1cr"
+   ],
+   "unite": "personnes",
+   "libelle": "Équipage"
+  }
+ },
+ "sections": [
+  {
+   "titre": "Un chasseur devenu l'œil de l'armée de l'Air",
+   "blocs": [
+    {
+     "texte": "Le F1 CR est la version de [[reconnaissance-aerienne|reconnaissance]] du Mirage F1. Premier vol le 20 novembre 1981, escadron 2/33 Savoie opérationnel en septembre 1983 (source secondaire). Missions : reconnaissance tactique, assaut conventionnel et défense aérienne (plaquette).",
+     "termes": [
+      "reconnaissance-aerienne"
+     ],
+     "sources": [
+      "hg-wiki-mirage-f1-en",
+      "hg-aae-cp-mirage-f1cr"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Des capteurs dans l’avion et en nacelle",
+   "blocs": [
+    {
+     "texte": "Une caméra Omera 40 pour les photos panoramiques ou une Omera 33 pour les photos verticales, un Super Cyclope qui enregistre l'image infrarouge (thermographie), un radar à antennes latérales Raphaël, un radar Cyrano IV-MR et une centrale à inertie pour naviguer sans aide extérieure (plaquette).",
+     "termes": [],
+     "sources": [
+      "hg-aae-cp-mirage-f1cr"
+     ]
+    },
+    {
+     "texte": "La caméra était logée sous le nez et le Super Cyclope à la place du canon gauche, d'où un seul canon ; le radar latéral Raphaël, lui, était une nacelle accrochée sous le fuselage (source secondaire).",
+     "termes": [],
+     "sources": [
+      "hg-wiki-mirage-f1-en"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Mach 2,1 et ravitaillable",
+   "blocs": [
+    {
+     "texte": "Un réacteur Atar 9K50 : 4 770 daN de [[poussee|poussée]] à sec, 6 830 daN avec [[postcombustion]]. [[mach|Mach 2,1]], [[facteur-de-charge|facteur de charge]] de −3 g à +7,2 g. 4 100 L de carburant interne, 6 374 L au maximum, et [[ravitaillement-en-vol|ravitaillement en vol]] (plaquette).",
+     "termes": [
+      "poussee",
+      "postcombustion",
+      "mach",
+      "facteur-de-charge",
+      "ravitaillement-en-vol"
+     ],
+     "sources": [
+      "hg-aae-cp-mirage-f1cr"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "En opérations",
+   "blocs": [
+    {
+     "texte": "Tchad, février 1986 : deux F1 CR ont photographié la piste de Ouadi Doum avant et après la frappe ; deux F1 CR du 2/33 ont ensuite stationné en permanence à N'Djamena (source secondaire).",
+     "termes": [],
+     "sources": [
+      "hg-wiki-mirage-f1-en"
+     ]
+    },
+    {
+     "texte": "Guerre du Golfe : quatre F1 CR de la 33e escadre en Arabie saoudite dès septembre 1990, première mission de combat le 26 janvier 1991, 114 sorties (source secondaire). Puis Libye en 2011, depuis Solenzara, et Mali en 2013 (source secondaire).",
+     "termes": [],
+     "sources": [
+      "hg-wiki-mirage-f1-en"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "La fin d'une lignée",
+   "blocs": [
+    {
+     "texte": "Le 13 juin 2014, à Mont-de-Marsan, l'escadron 2/33 Savoie a retiré les derniers Mirage F1 du service opérationnel : 11 F1 CR et 3 biplaces F1 B. Ils ont défilé une dernière fois le 14 juillet 2014 (source secondaire).",
+     "termes": [],
+     "sources": [
+      "hg-flightglobal-f1-2014",
+      "hg-wiki-mirage-f1-en"
+     ]
+    },
+    {
+     "texte": "La reconnaissance est passée au Rafale, qui emporte ses capteurs dans une nacelle, la Reco NG.",
+     "termes": [
+      "reconnaissance-aerienne"
+     ],
+     "sources": [
+      "hg-wiki-mirage-f1-en",
+      "hg-dassault-rafale-adapter"
+     ]
+    }
+   ]
+  }
+ ],
+ "differences": [
+  {
+   "avec": "rafale-c",
+   "sujet": "Faire de la reconnaissance",
+   "ici": "Avion spécialisé : caméra sous le nez et capteur infrarouge à la place d’un canon, plus des nacelles.",
+   "laBas": "Avion omnirôle : capteurs dans une nacelle Reco NG, accrochée seulement pour la mission.",
+   "pourquoi": "Avec une nacelle, n'importe quel Rafale peut faire de la reconnaissance puis repartir sur une autre mission ; le F1 CR, modifié dans sa structure, restait un avion de reconnaissance.",
+   "sources": [
+    "hg-aae-cp-mirage-f1cr",
+    "hg-dassault-rafale-adapter",
+    "hg-wiki-mirage-f1-en"
+   ]
+  }
+ ],
+ "reperes": [
+  {
+   "id": "perche",
+   "nom": "Perche de ravitaillement",
+   "x": 0.85,
+   "y": 0.53,
+   "court": "Devant la verrière",
+   "explication": "Une perche de [[ravitaillement-en-vol|ravitaillement en vol]], fixée devant la verrière : 4 100 L de carburant interne, 6 374 L avec réservoirs externes, et davantage en ravitaillant (plaquette).",
+   "termes": [
+    "ravitaillement-en-vol"
+   ],
+   "sources": [
+    "hg-aae-cp-mirage-f1cr"
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.81,
+    "y": 0.47,
+    "l": 0.08,
+    "h": 0.1
+   },
+   "famille": "ravitaillement"
+  },
+  {
+   "id": "cockpit",
+   "nom": "Cockpit monoplace",
+   "x": 0.715,
+   "y": 0.53,
+   "court": "Un seul pilote",
+   "explication": "Un seul pilote, qui conduisait seul la mission de reconnaissance avec une centrale à inertie pour naviguer sans aide extérieure (plaquette).",
+   "termes": [],
+   "sources": [
+    "hg-aae-cp-mirage-f1cr"
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.67,
+    "y": 0.47,
+    "l": 0.09,
+    "h": 0.1
+   },
+   "famille": "cabine"
+  },
+  {
+   "id": "nez",
+   "nom": "Radar Cyrano IV-MR",
+   "x": 0.91,
+   "y": 0.65,
+   "court": "Dans le nez",
+   "explication": "Sous le cône du nez, le radar Cyrano IV-MR, pour l'air-air et l'air-sol (plaquette).",
+   "termes": [],
+   "sources": [
+    "hg-aae-cp-mirage-f1cr"
+   ],
+   "cadre": {
+    "x": 0.85,
+    "y": 0.58,
+    "l": 0.12,
+    "h": 0.13
+   },
+   "famille": "capteurs"
+  },
+  {
+   "id": "camera",
+   "nom": "Caméra de reconnaissance",
+   "x": 0.8,
+   "y": 0.72,
+   "court": "Sous le nez",
+   "explication": "Sous le nez, une caméra Omera 40 pour les photos panoramiques ou Omera 33 pour les photos verticales (plaquette). C'est ce qui faisait du F1 CR un avion de [[reconnaissance-aerienne|reconnaissance]].",
+   "termes": [
+    "reconnaissance-aerienne"
+   ],
+   "sources": [
+    "hg-aae-cp-mirage-f1cr",
+    "hg-wiki-mirage-f1-en"
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.74,
+    "y": 0.66,
+    "l": 0.12,
+    "h": 0.08
+   },
+   "famille": "capteurs"
+  },
+  {
+   "id": "aile",
+   "nom": "Aile haute en flèche",
+   "x": 0.43,
+   "y": 0.6,
+   "court": "Pas de delta",
+   "explication": "Contrairement au Mirage III et au Mirage 2000 à aile delta, le F1 a une aile en flèche fixée en haut du fuselage et un empennage horizontal classique.",
+   "termes": [
+    "aile-haute",
+    "aile-delta"
+   ],
+   "sources": [
+    "hg-wiki-mirage-f1-en"
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.33,
+    "y": 0.5,
+    "l": 0.25,
+    "h": 0.13
+   },
+   "famille": "voilure"
+  },
+  {
+   "id": "tuyere",
+   "nom": "Tuyère",
+   "x": 0.07,
+   "y": 0.62,
+   "court": "6 830 daN avec PC",
+   "explication": "Un seul réacteur Atar 9K50 : 4 770 daN de poussée à sec, 6 830 daN avec [[postcombustion]], pour Mach 2,1 (plaquette).",
+   "termes": [
+    "postcombustion",
+    "poussee"
+   ],
+   "sources": [
+    "hg-aae-cp-mirage-f1cr"
+   ],
+   "cadre": {
+    "x": 0.05,
+    "y": 0.53,
+    "l": 0.07,
+    "h": 0.19
+   },
+   "famille": "motorisation"
+  }
+ ],
+ "anecdotes": [],
+ "entretien": [
+  {
+   "texte": "Version de reconnaissance du Mirage F1, en service de 1983 à 2014 : caméra, capteur infrarouge et nacelles de reconnaissance, avec des capacités d'assaut et de défense aérienne.",
+   "type": "role",
+   "statut": "secondaire",
+   "sources": [
+    "hg-aae-cp-mirage-f1cr",
+    "hg-wiki-mirage-f1-en",
+    "hg-flightglobal-f1-2014"
+   ]
+  },
+  {
+   "texte": "Un réacteur Atar 9K50 de 6 830 daN avec postcombustion, Mach 2,1, ravitaillable en vol (plaquette d'époque).",
+   "type": "chiffre",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-mirage-f1cr"
+   ]
+  },
+  {
+   "texte": "Les derniers Mirage F1 ont quitté le service opérationnel le 13 juin 2014 à Mont-de-Marsan, à l'escadron 2/33 Savoie.",
+   "type": "histoire",
+   "statut": "secondaire",
+   "sources": [
+    "hg-flightglobal-f1-2014",
+    "hg-wiki-mirage-f1-en"
+   ]
+  },
+  {
+   "texte": "Les escadrons 1/33 Belfort et 2/33 Savoie, autrefois sur F1 CR, sont aujourd'hui des escadrons de drones.",
+   "type": "unites",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-mirage-f1cr",
+    "hg-aae-chiffres-2025"
+   ]
+  }
+ ],
+ "photo": {
+  "fichier": "assets/vues/mirage-f1cr/profil.webp",
+  "alt": "Mirage F1 CR en livrée spéciale pixelisée grise, noire et rouge au roulage, vu de profil, nez à droite : nez pointu noir, perche de ravitaillement devant la verrière, aile haute en flèche, grosse charge sous le fuselage, dérive décorée « 100 ans de reco ».",
+  "legende": "Mirage F1 CR n° 604 (code 118-CF) de l'escadron 2/33 Savoie, en décoration du centenaire de la reconnaissance aérienne (1913-2013), RAF Fairford (Royaume-Uni), 22 juillet 2013. Recadré.",
+  "auteur": "MilborneOne",
+  "licence": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:A2406-France-MirageF1-604-RIAT2013.JPG",
+  "largeur": 2400,
+  "hauteur": 904
+ },
+ "photos": [],
+ "verifie": {
+  "date": "2026-12-16",
+  "par": "fil Hangar",
+  "pointsOuverts": [
+   "Nombre de F1 CR livrés non confirmé : 64 commandés selon Wikipédia (statut incertain).",
+   "Opérations et retrait d'après Wikipédia et FlightGlobal (secondaires).",
+   "Aucun plan en trait libre du F1 CR vérifié sur Commons (16/12/2026)."
+  ]
+ },
+ "vues": [
+  {
+   "id": "profil",
+   "type": "profil",
+   "titre": "Profil",
+   "image": {
+    "fichier": "assets/vues/mirage-f1cr/profil.webp",
+    "alt": "Mirage F1 CR en livrée spéciale pixelisée grise, noire et rouge au roulage, vu de profil, nez à droite : nez pointu noir, perche de ravitaillement devant la verrière, aile haute en flèche, grosse charge sous le fuselage, dérive décorée « 100 ans de reco ».",
+    "legende": "Mirage F1 CR n° 604 (code 118-CF) de l'escadron 2/33 Savoie, en décoration du centenaire de la reconnaissance aérienne (1913-2013), RAF Fairford (Royaume-Uni), 22 juillet 2013. Recadré.",
+    "auteur": "MilborneOne",
+    "licence": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:A2406-France-MirageF1-604-RIAT2013.JPG",
+    "largeur": 2400,
+    "hauteur": 904
+   },
+   "detoure": false,
+   "reperes": [
+    {
+     "id": "perche",
+     "nom": "Perche de ravitaillement",
+     "x": 0.85,
+     "y": 0.53,
+     "court": "Devant la verrière",
+     "explication": "Une perche de [[ravitaillement-en-vol|ravitaillement en vol]], fixée devant la verrière : 4 100 L de carburant interne, 6 374 L avec réservoirs externes, et davantage en ravitaillant (plaquette).",
+     "termes": [
+      "ravitaillement-en-vol"
+     ],
+     "sources": [
+      "hg-aae-cp-mirage-f1cr"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.81,
+      "y": 0.47,
+      "l": 0.08,
+      "h": 0.1
+     },
+     "famille": "ravitaillement"
+    },
+    {
+     "id": "cockpit",
+     "nom": "Cockpit monoplace",
+     "x": 0.715,
+     "y": 0.53,
+     "court": "Un seul pilote",
+     "explication": "Un seul pilote, qui conduisait seul la mission de reconnaissance avec une centrale à inertie pour naviguer sans aide extérieure (plaquette).",
+     "termes": [],
+     "sources": [
+      "hg-aae-cp-mirage-f1cr"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.67,
+      "y": 0.47,
+      "l": 0.09,
+      "h": 0.1
+     },
+     "famille": "cabine"
+    },
+    {
+     "id": "nez",
+     "nom": "Radar Cyrano IV-MR",
+     "x": 0.91,
+     "y": 0.65,
+     "court": "Dans le nez",
+     "explication": "Sous le cône du nez, le radar Cyrano IV-MR, pour l'air-air et l'air-sol (plaquette).",
+     "termes": [],
+     "sources": [
+      "hg-aae-cp-mirage-f1cr"
+     ],
+     "cadre": {
+      "x": 0.85,
+      "y": 0.58,
+      "l": 0.12,
+      "h": 0.13
+     },
+     "famille": "capteurs"
+    },
+    {
+     "id": "camera",
+     "nom": "Caméra de reconnaissance",
+     "x": 0.8,
+     "y": 0.72,
+     "court": "Sous le nez",
+     "explication": "Sous le nez, une caméra Omera 40 pour les photos panoramiques ou Omera 33 pour les photos verticales (plaquette). C'est ce qui faisait du F1 CR un avion de [[reconnaissance-aerienne|reconnaissance]].",
+     "termes": [
+      "reconnaissance-aerienne"
+     ],
+     "sources": [
+      "hg-aae-cp-mirage-f1cr",
+      "hg-wiki-mirage-f1-en"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.74,
+      "y": 0.66,
+      "l": 0.12,
+      "h": 0.08
+     },
+     "famille": "capteurs"
+    },
+    {
+     "id": "aile",
+     "nom": "Aile haute en flèche",
+     "x": 0.43,
+     "y": 0.6,
+     "court": "Pas de delta",
+     "explication": "Contrairement au Mirage III et au Mirage 2000 à aile delta, le F1 a une aile en flèche fixée en haut du fuselage et un empennage horizontal classique.",
+     "termes": [
+      "aile-haute",
+      "aile-delta"
+     ],
+     "sources": [
+      "hg-wiki-mirage-f1-en"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.33,
+      "y": 0.5,
+      "l": 0.25,
+      "h": 0.13
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "tuyere",
+     "nom": "Tuyère",
+     "x": 0.07,
+     "y": 0.62,
+     "court": "6 830 daN avec PC",
+     "explication": "Un seul réacteur Atar 9K50 : 4 770 daN de poussée à sec, 6 830 daN avec [[postcombustion]], pour Mach 2,1 (plaquette).",
+     "termes": [
+      "postcombustion",
+      "poussee"
+     ],
+     "sources": [
+      "hg-aae-cp-mirage-f1cr"
+     ],
+     "cadre": {
+      "x": 0.05,
+      "y": 0.53,
+      "l": 0.07,
+      "h": 0.19
+     },
+     "famille": "motorisation"
+    }
+   ]
+  },
+  {
+   "id": "decollage",
+   "type": "vol",
+   "titre": "Au décollage, postcombustion allumée",
+   "image": {
+    "fichier": "assets/vues/mirage-f1cr/decollage.webp",
+    "alt": "Mirage F1 CR camouflé gris en montée juste après le décollage, vu de trois quarts arrière : postcombustion rouge dans la tuyère, missiles en bout d'aile, perche de ravitaillement devant la verrière.",
+    "legende": "Mirage F1 CR au décollage, Royal International Air Tattoo, RAF Fairford (Royaume-Uni), 22 juillet 2013. Recadré.",
+    "auteur": "Tim Felce (Airwolfhound)",
+    "licence": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:F1_Mirage_-_RIAT_2013_(9360552488).jpg",
+    "largeur": 2400,
+    "hauteur": 1191
+   },
+   "detoure": false,
+   "reperes": [
+    {
+     "id": "tuyere",
+     "nom": "Tuyère",
+     "x": 0.73,
+     "y": 0.8,
+     "court": "6 830 daN avec PC",
+     "explication": "Un seul réacteur Atar 9K50 : 4 770 daN de poussée à sec, 6 830 daN avec [[postcombustion]], pour Mach 2,1 (plaquette).",
+     "termes": [
+      "postcombustion",
+      "poussee"
+     ],
+     "sources": [
+      "hg-aae-cp-mirage-f1cr"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.67,
+      "y": 0.69,
+      "l": 0.11,
+      "h": 0.21
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "magic",
+     "nom": "Missile en bout d'aile",
+     "x": 0.14,
+     "y": 0.58,
+     "court": "Magic R 550",
+     "explication": "En bout d'aile, un missile air-air d'autodéfense : le F1 CR emportait 2 Magic R 550 et gardait un canon de 30 mm (plaquette).",
+     "termes": [],
+     "sources": [
+      "hg-aae-cp-mirage-f1cr"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.07,
+      "y": 0.5,
+      "l": 0.17,
+      "h": 0.14
+     },
+     "famille": "emports"
+    },
+    {
+     "id": "perche",
+     "nom": "Perche de ravitaillement",
+     "x": 0.15,
+     "y": 0.17,
+     "court": "Devant la verrière",
+     "explication": "Une perche de [[ravitaillement-en-vol|ravitaillement en vol]], fixée devant la verrière : 4 100 L de carburant interne, 6 374 L avec réservoirs externes, et davantage en ravitaillant (plaquette).",
+     "termes": [
+      "ravitaillement-en-vol"
+     ],
+     "sources": [
+      "hg-aae-cp-mirage-f1cr"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.12,
+      "y": 0.11,
+      "l": 0.05,
+      "h": 0.13
+     },
+     "famille": "ravitaillement"
+    }
+   ]
+  },
+  {
+   "id": "trois-quarts",
+   "type": "trois-quarts",
+   "titre": "De trois quarts avant",
+   "image": {
+    "fichier": "assets/vues/mirage-f1cr/trois-quarts.webp",
+    "alt": "Mirage F1 CR en livrée spéciale pixelisée au roulage, vu de trois quarts avant gauche : perche de ravitaillement, nez noir, entrée d'air avec son demi-cône, aile haute en flèche, grosse charge sous le fuselage.",
+    "legende": "Mirage F1 CR n° 604 (code 118-CF), décoration « 100 ans de reco », Royal International Air Tattoo, RAF Fairford, 18 juillet 2013. Recadré.",
+    "auteur": "Tim Felce (Airwolfhound)",
+    "licence": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Mirage_F1_-_RIAT_2013_-_Explored_-)_(9435404999).jpg",
+    "largeur": 2400,
+    "hauteur": 1440
+   },
+   "detoure": false,
+   "reperes": [
+    {
+     "id": "souris",
+     "nom": "Entrée d'air et demi-cône",
+     "x": 0.39,
+     "y": 0.57,
+     "court": "Ralentir l’air",
+     "explication": "Au centre de l'entrée d'air, un demi-cône (la [[souris]]) : à vitesse supersonique, il crée des ondes de choc qui ralentissent l'air avant le réacteur.",
+     "termes": [
+      "souris",
+      "entree-d-air"
+     ],
+     "sources": [
+      "hg-nasa-inlet"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.36,
+      "y": 0.48,
+      "l": 0.08,
+      "h": 0.18
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "perche",
+     "nom": "Perche de ravitaillement",
+     "x": 0.12,
+     "y": 0.41,
+     "court": "Devant la verrière",
+     "explication": "Une perche de [[ravitaillement-en-vol|ravitaillement en vol]], fixée devant la verrière : 4 100 L de carburant interne, 6 374 L avec réservoirs externes, et davantage en ravitaillant (plaquette).",
+     "termes": [
+      "ravitaillement-en-vol"
+     ],
+     "sources": [
+      "hg-aae-cp-mirage-f1cr"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.1,
+      "y": 0.38,
+      "l": 0.09,
+      "h": 0.12
+     },
+     "famille": "ravitaillement"
+    },
+    {
+     "id": "nez",
+     "nom": "Radar Cyrano IV-MR",
+     "x": 0.15,
+     "y": 0.6,
+     "court": "Dans le nez",
+     "explication": "Sous le cône du nez, le radar Cyrano IV-MR, pour l'air-air et l'air-sol (plaquette).",
+     "termes": [],
+     "sources": [
+      "hg-aae-cp-mirage-f1cr"
+     ],
+     "cadre": {
+      "x": 0.08,
+      "y": 0.51,
+      "l": 0.15,
+      "h": 0.18
+     },
+     "famille": "capteurs"
+    },
+    {
+     "id": "aile",
+     "nom": "Aile haute en flèche",
+     "x": 0.78,
+     "y": 0.56,
+     "court": "Pas de delta",
+     "explication": "Contrairement au Mirage III et au Mirage 2000 à aile delta, le F1 a une aile en flèche fixée en haut du fuselage et un empennage horizontal classique.",
+     "termes": [
+      "aile-haute",
+      "aile-delta"
+     ],
+     "sources": [
+      "hg-wiki-mirage-f1-en"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.52,
+      "y": 0.5,
+      "l": 0.45,
+      "h": 0.15
+     },
+     "famille": "voilure"
+    }
+   ]
+  }
+ ]
+}

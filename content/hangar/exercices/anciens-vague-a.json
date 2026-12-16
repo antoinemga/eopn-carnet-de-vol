@@ -1,0 +1,502 @@
+{
+ "contenu": "eopn-contenu/1",
+ "competences": [
+  {
+   "id": "hangar-anciens",
+   "nom": "Connaître les appareils d'hier",
+   "domaine": "hangar",
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "description": "Reconnaître les appareils retirés de l'armée de l'Air, savoir ce qu'ils faisaient, quand et avec quelles escadres, pour parler d'histoire au jury sans les confondre avec la flotte actuelle."
+  }
+ ],
+ "items": [
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [
+    {
+     "image": {
+      "fichier": "assets/vues/mirage-iv-p/profil.webp",
+      "alt": "Mirage IV P camouflé gris et vert au roulage, vu de profil exact, nez à droite : longue perche dans le nez, verrière, entrée d'air sur le flanc, grande aile delta, train principal à quatre roues, dérive et deux tuyères à l'arrière.",
+      "legende": "Mirage IV P n° 61 (code CH) de l'escadron de reconnaissance stratégique 1/91 Gascogne, Mont-de-Marsan, 15 mai 2004, un an avant le retrait. Recadré.",
+      "auteur": "Jerry Gunner",
+      "licence": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:61_CH_AMD_Mirage_IVP_ERS_1_91_GASCOGNE_from_BA118_Mont_de_Marsan_(3114194268).jpg",
+      "largeur": 2400,
+      "hauteur": 713
+     },
+     "appareil": "mirage-iv-p"
+    }
+   ],
+   "pieges": [],
+   "sources": [
+    "hg-aae-cp-mirage-ivp",
+    "hg-wiki-mirage-iv-en",
+    "hg-wiki-mirage-f1-en"
+   ],
+   "termes": [
+    "aile-delta"
+   ],
+   "competence": "hangar-anciens",
+   "id": "hg-anc-id-mirage-iv",
+   "format": "qcm",
+   "niveau": 1,
+   "tempsCible": 10,
+   "enonce": "Cet avion, photographié en 2004, a été retiré du service en 2005. Lequel était-ce ?",
+   "choix": [
+    {
+     "texte": "Mirage IV P",
+     "juste": true,
+     "pourquoi": "Grande aile delta, deux tuyères, perche dans le nez et train principal à quatre roues : le bombardier biplace de la dissuasion."
+    },
+    {
+     "texte": "Mirage F1 CR",
+     "juste": false,
+     "pourquoi": "Le F1 avait une aile en flèche fixée en haut du fuselage et un empennage horizontal, pas une aile delta."
+    },
+    {
+     "texte": "Jaguar A",
+     "juste": false,
+     "pourquoi": "Le Jaguar avait une aile haute en flèche, un empennage horizontal et deux entrées d'air rectangulaires."
+    },
+    {
+     "texte": "Mirage 2000C",
+     "juste": false,
+     "pourquoi": "Aile delta aussi, mais un seul réacteur et une silhouette bien plus courte."
+    }
+   ],
+   "explication": "Un Mirage IV se reconnaissait à sa taille (23,32 m de long) et à ses deux tuyères sous une aile delta.",
+   "verifie": {
+    "date": "2026-12-16",
+    "statut": "secondaire"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [
+    {
+     "image": {
+      "fichier": "assets/vues/mirage-iv-p/profil.webp",
+      "alt": "Mirage IV P camouflé gris et vert au roulage, vu de profil exact, nez à droite : longue perche dans le nez, verrière, entrée d'air sur le flanc, grande aile delta, train principal à quatre roues, dérive et deux tuyères à l'arrière.",
+      "legende": "Mirage IV P n° 61 (code CH) de l'escadron de reconnaissance stratégique 1/91 Gascogne, Mont-de-Marsan, 15 mai 2004, un an avant le retrait. Recadré.",
+      "auteur": "Jerry Gunner",
+      "licence": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:61_CH_AMD_Mirage_IVP_ERS_1_91_GASCOGNE_from_BA118_Mont_de_Marsan_(3114194268).jpg",
+      "largeur": 2400,
+      "hauteur": 713
+     },
+     "appareil": "mirage-iv-p"
+    }
+   ],
+   "pieges": [],
+   "sources": [
+    "hg-aae-cp-mirage-ivp",
+    "hg-wiki-mirage-iv-en"
+   ],
+   "termes": [
+    "ravitaillement-en-vol"
+   ],
+   "competence": "hangar-anciens",
+   "id": "hg-anc-reperer-perche-m4",
+   "format": "reperer",
+   "niveau": 1,
+   "tempsCible": 12,
+   "enonce": "Touchez l'élément qui permettait au Mirage IV de se ravitailler en vol.",
+   "cible": {
+    "x": 0.93,
+    "y": 0.52,
+    "rayon": 0.07
+   },
+   "repere": "perche",
+   "explication": "La perche fixe dans le nez : le rayon d'action du Mirage IV dépassait déjà 4 000 km (plaquette), et le ravitaillement l'allongeait encore.",
+   "verifie": {
+    "date": "2026-12-16",
+    "statut": "secondaire"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-wiki-mirage-iv-en"
+   ],
+   "termes": [],
+   "competence": "hangar-anciens",
+   "id": "hg-anc-vf-m4-dissuasion",
+   "format": "vrai-faux",
+   "niveau": 1,
+   "tempsCible": 12,
+   "enonce": "Le Mirage IV a porté la dissuasion nucléaire aéroportée jusqu'en 1996.",
+   "reponse": true,
+   "justification": "Vrai : la mission nucléaire du Mirage IV P a pris fin le 31 juillet 1996, au profit du Mirage 2000N ; l'avion a ensuite servi en reconnaissance stratégique jusqu'en 2005.",
+   "explication": "Deux dates à ne pas confondre : 1996, fin du nucléaire ; 2005, retrait complet.",
+   "verifie": {
+    "date": "2026-12-16",
+    "statut": "secondaire"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-aae-cp-mirage-ivp"
+   ],
+   "termes": [],
+   "competence": "hangar-anciens",
+   "id": "hg-anc-m4-record",
+   "format": "qcm",
+   "niveau": 2,
+   "tempsCible": 15,
+   "enonce": "Quel record le Mirage IV A 001 a-t-il battu le 19 septembre 1960 ?",
+   "choix": [
+    {
+     "texte": "Le record du monde de vitesse sur 1 000 km en circuit fermé, à 1 821 km/h de moyenne",
+     "juste": true
+    },
+    {
+     "texte": "Le record du monde d'altitude",
+     "juste": false,
+     "pourquoi": "La plaquette ne cite que le record de vitesse sur 1 000 km."
+    },
+    {
+     "texte": "Le premier vol à Mach 2,2",
+     "juste": false,
+     "pourquoi": "Mach 2,2 était sa vitesse maximale, pas un record cité par la plaquette."
+    },
+    {
+     "texte": "Le plus long vol sans escale d'un bombardier",
+     "juste": false,
+     "pourquoi": "Aucun record de ce type n'est cité par la plaquette."
+    }
+   ],
+   "explication": "Plaquette de la 91e escadre de bombardement : Mirage IV A 001, 19 septembre 1960, 1 000 km en circuit fermé à 1 821 km/h de moyenne.",
+   "verifie": {
+    "date": "2026-12-16",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [
+    {
+     "image": {
+      "fichier": "assets/vues/mirage-iv-p/decollage.webp",
+      "alt": "Mirage IV P camouflé en montée raide juste après le décollage, vu de dessous et de côté : train encore sorti, fusées allumées sous le fuselage, postcombustion, grande aile delta.",
+      "legende": "Mirage IV P n° 53 (code BZ) au décollage assisté par fusées pendant une présentation en vol, Mont-de-Marsan, 18 juillet 1998. Recadré.",
+      "auteur": "Rob Schleiffert",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Mirage_IVP_(17017214482).jpg",
+      "largeur": 2400,
+      "hauteur": 1209
+     },
+     "appareil": "mirage-iv-p"
+    }
+   ],
+   "pieges": [],
+   "sources": [
+    "hg-wiki-mirage-iv-en",
+    "hg-aae-cp-mirage-ivp"
+   ],
+   "termes": [
+    "rato"
+   ],
+   "competence": "hangar-anciens",
+   "id": "hg-anc-m4-rato",
+   "format": "qcm",
+   "niveau": 1,
+   "tempsCible": 12,
+   "enonce": "Sur cette photo de 1998, qu'est-ce qui aidait ce Mirage IV P à décoller lourd sur une piste plus courte ?",
+   "choix": [
+    {
+     "texte": "Des fusées à poudre accrochées sous l’avion (décollage assisté par fusées)",
+     "juste": true,
+     "pourquoi": "Le Mirage IV pouvait en porter 12."
+    },
+    {
+     "texte": "Un parachute de freinage",
+     "juste": false,
+     "pourquoi": "Un parachute sert à freiner à l'atterrissage, pas à décoller."
+    },
+    {
+     "texte": "Une catapulte, comme sur un porte-avions",
+     "juste": false,
+     "pourquoi": "Le Mirage IV décollait de pistes terrestres ; les fusées étaient sous l'avion."
+    },
+    {
+     "texte": "Un troisième réacteur",
+     "juste": false,
+     "pourquoi": "Le Mirage IV n'avait que deux réacteurs Atar."
+    }
+   ],
+   "explication": "Les fusées poussaient quelques secondes, puis s'éteignaient : c'est le décollage assisté par fusées (RATO).",
+   "verifie": {
+    "date": "2026-12-16",
+    "statut": "secondaire"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [
+    {
+     "image": {
+      "fichier": "assets/vues/jaguar-a/face.webp",
+      "alt": "Jaguar A gris exposé au sol, vu exactement de face : verrière, deux entrées d'air de part et d'autre, aile haute inclinée vers le bas, train à grosses roues.",
+      "legende": "Jaguar A n° A157 exposé au meeting aérien de Chièvres (Belgique), juin 1989. Recadré.",
+      "auteur": "Jean-Pol Grandmont",
+      "licence": "GFDL et CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Jaguar_N_A_157_-_Jun_1989_CAB.JPG",
+      "largeur": 2400,
+      "hauteur": 1492
+     },
+     "appareil": "jaguar-a"
+    }
+   ],
+   "pieges": [],
+   "sources": [
+    "hg-aae-cp-jaguar-a"
+   ],
+   "termes": [
+    "piste-sommaire"
+   ],
+   "competence": "hangar-anciens",
+   "id": "hg-anc-jaguar-terrain",
+   "format": "qcm",
+   "niveau": 1,
+   "tempsCible": 12,
+   "enonce": "D'après sa plaquette d'époque, quelle caractéristique particulière avait le Jaguar A ?",
+   "choix": [
+    {
+     "texte": "Il pouvait se poser sur un terrain sommairement aménagé",
+     "juste": true,
+     "pourquoi": "D'où son train d'atterrissage robuste."
+    },
+    {
+     "texte": "Il pouvait décoller à la verticale",
+     "juste": false,
+     "pourquoi": "Il lui fallait 1 000 à 1 500 m de roulage au décollage."
+    },
+    {
+     "texte": "Il était biplace en tandem",
+     "juste": false,
+     "pourquoi": "Le Jaguar A était monoplace ; le biplace s'appelait Jaguar E."
+    },
+    {
+     "texte": "Il volait à Mach 2",
+     "juste": false,
+     "pourquoi": "Sa vitesse maximale était de 650 kt, soit Mach 1,35."
+    }
+   ],
+   "explication": "Le Jaguar avait été conçu pour l'attaque à basse altitude au plus près du front, depuis des terrains rustiques.",
+   "verifie": {
+    "date": "2026-12-16",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-aae-cp-mirage-ivp",
+    "hg-aae-cp-jaguar-a",
+    "hg-aae-cp-mirage-f1cr"
+   ],
+   "termes": [],
+   "competence": "hangar-anciens",
+   "id": "hg-anc-escadres",
+   "format": "association",
+   "niveau": 2,
+   "tempsCible": 30,
+   "enonce": "Associe chaque appareil retiré à l'escadre qui le mettait en œuvre, d'après sa plaquette d'époque.",
+   "paires": [
+    [
+     "Mirage IV P",
+     "91e escadre de bombardement (Mont-de-Marsan)"
+    ],
+    [
+     "Jaguar A",
+     "11e escadre de chasse (Toul)"
+    ],
+    [
+     "Mirage F1 CR",
+     "33e escadre de reconnaissance (Strasbourg)"
+    ]
+   ],
+   "explication": "Le nom de l'escadre disait le métier : bombardement, chasse (ici attaque au sol), reconnaissance.",
+   "verifie": {
+    "date": "2026-12-16",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-aae-cp-mirage-ivp",
+    "hg-aae-cp-jaguar-a",
+    "hg-aae-cp-mirage-f1cr",
+    "hg-wiki-mirage-iv-en",
+    "hg-wiki-jaguar-en",
+    "hg-flightglobal-f1-2014"
+   ],
+   "termes": [],
+   "competence": "hangar-anciens",
+   "id": "hg-anc-frise",
+   "format": "ordre",
+   "niveau": 2,
+   "tempsCible": 30,
+   "enonce": "Range ces événements du plus ancien au plus récent.",
+   "ordre": [
+    "Mise en service du Mirage IV A",
+    "Mise en service du Jaguar A",
+    "Mise en service du Mirage F1 CR",
+    "Fin de la mission nucléaire du Mirage IV P",
+    "Retrait du Jaguar",
+    "Retrait des derniers Mirage F1"
+   ],
+   "explication": "1964, 1972, 1983, puis 1996, 2005 et 2014 : trois avions, trois générations, et une fin de service tous les neuf ans environ.",
+   "verifie": {
+    "date": "2026-12-16",
+    "statut": "secondaire"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [
+    {
+     "image": {
+      "fichier": "assets/vues/mirage-f1cr/profil.webp",
+      "alt": "Mirage F1 CR en livrée spéciale pixelisée grise, noire et rouge au roulage, vu de profil, nez à droite : nez pointu noir, perche de ravitaillement devant la verrière, aile haute en flèche, grosse charge sous le fuselage, dérive décorée « 100 ans de reco ».",
+      "legende": "Mirage F1 CR n° 604 (code 118-CF) de l'escadron 2/33 Savoie, en décoration du centenaire de la reconnaissance aérienne (1913-2013), RAF Fairford (Royaume-Uni), 22 juillet 2013. Recadré.",
+      "auteur": "MilborneOne",
+      "licence": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:A2406-France-MirageF1-604-RIAT2013.JPG",
+      "largeur": 2400,
+      "hauteur": 904
+     },
+     "appareil": "mirage-f1cr"
+    }
+   ],
+   "pieges": [],
+   "sources": [
+    "hg-aae-cp-mirage-f1cr",
+    "hg-wiki-mirage-f1-en",
+    "hg-dassault-rafale-adapter"
+   ],
+   "termes": [
+    "reconnaissance-aerienne"
+   ],
+   "competence": "hangar-anciens",
+   "id": "hg-anc-f1cr-capteurs",
+   "format": "qcm",
+   "niveau": 2,
+   "tempsCible": 15,
+   "enonce": "Comment le Mirage F1 CR emportait-il ses capteurs de reconnaissance ?",
+   "choix": [
+    {
+     "texte": "Une caméra sous le nez et un capteur infrarouge à la place d'un canon, plus des nacelles comme le radar latéral Raphaël",
+     "juste": true
+    },
+    {
+     "texte": "Uniquement dans une nacelle Reco NG",
+     "juste": false,
+     "pourquoi": "La Reco NG est la nacelle du Rafale, son successeur.",
+     "piege": "anciens-reco-ng"
+    },
+    {
+     "texte": "Dans un dôme radar au-dessus du fuselage",
+     "juste": false,
+     "pourquoi": "C'est la silhouette d'un avion de détection comme l'E-3F, pas d'un chasseur de reconnaissance."
+    },
+    {
+     "texte": "Il n'en avait pas : il transmettait les images d'un drone",
+     "juste": false,
+     "pourquoi": "Le F1 CR prenait lui-même ses photos."
+    }
+   ],
+   "explication": "Caméra Omera 40 ou 33 sous le nez, Super Cyclope infrarouge, radar latéral Raphaël en nacelle (plaquette et Wikipédia).",
+   "verifie": {
+    "date": "2026-12-16",
+    "statut": "secondaire"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-flightglobal-f1-2014",
+    "hg-wiki-mirage-f1-en"
+   ],
+   "termes": [],
+   "competence": "hangar-anciens",
+   "id": "hg-anc-f1-retrait",
+   "format": "qcm",
+   "niveau": 1,
+   "tempsCible": 10,
+   "enonce": "En quelle année les derniers Mirage F1 ont-ils quitté le service opérationnel de l'armée de l'Air ?",
+   "choix": [
+    {
+     "texte": "2014",
+     "juste": true,
+     "pourquoi": "Le 13 juin 2014, à Mont-de-Marsan, à l'escadron 2/33 Savoie."
+    },
+    {
+     "texte": "2005",
+     "juste": false,
+     "pourquoi": "C'est l'année du retrait du Jaguar et du Mirage IV P."
+    },
+    {
+     "texte": "1996",
+     "juste": false,
+     "pourquoi": "C'est la fin de la mission nucléaire du Mirage IV P."
+    },
+    {
+     "texte": "2010",
+     "juste": false,
+     "pourquoi": "Trop tôt : les F1 CR ont encore volé au-dessus de la Libye en 2011 et du Mali en 2013."
+    }
+   ],
+   "explication": "Les derniers (11 F1 CR et 3 biplaces F1 B) ont défilé une dernière fois le 14 juillet 2014.",
+   "verifie": {
+    "date": "2026-12-16",
+    "statut": "secondaire"
+   }
+  }
+ ]
+}

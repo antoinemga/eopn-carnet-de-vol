@@ -1068,6 +1068,76 @@
    "publie": null,
    "consulte": "2026-12-15",
    "note": "Article non daté, postérieur au 6 décembre 2024"
+  },
+  {
+   "id": "hg-aae-cp-mirage-ivp",
+   "titre": "Mirage IV P : caractéristiques et performances",
+   "editeur": "Armée de l'air, 91e escadre de bombardement (Mont-de-Marsan)",
+   "url": "https://www.traditions-air.fr/texte/documents_pdf/CP_MirageIVP.pdf",
+   "type": "primaire",
+   "publie": null,
+   "consulte": "2026-12-16",
+   "note": "Plaquette d'époque non datée (Mirage IV P porteur de l'ASMP, donc entre 1986 et 1996), copie hébergée par traditions-air.fr ; masse maximale illisible, désignation du réacteur peu lisible"
+  },
+  {
+   "id": "hg-aae-cp-jaguar-a",
+   "titre": "Jaguar A : caractéristiques et performances",
+   "editeur": "Armée de l'air, 11e escadre de chasse (Toul)",
+   "url": "https://www.traditions-air.fr/texte/documents_pdf/CP_JaguarA.pdf",
+   "type": "primaire",
+   "publie": null,
+   "consulte": "2026-12-16",
+   "note": "Plaquette d'époque non datée (vers 1990), copie hébergée par traditions-air.fr"
+  },
+  {
+   "id": "hg-aae-cp-mirage-f1cr",
+   "titre": "Mirage F1 CR : caractéristiques et performances",
+   "editeur": "Armée de l'air, 33e escadre de reconnaissance (Strasbourg)",
+   "url": "https://www.traditions-air.fr/texte/documents_pdf/CP_MirageF1CR.pdf",
+   "type": "primaire",
+   "publie": null,
+   "consulte": "2026-12-16",
+   "note": "Plaquette d'époque non datée (vers 1990), copie hébergée par traditions-air.fr"
+  },
+  {
+   "id": "hg-wiki-mirage-iv-en",
+   "titre": "Dassault Mirage IV",
+   "editeur": "Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Dassault_Mirage_IV",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-16",
+   "note": "62 Mirage IV A de série (1964-1968) ; 18 modernisés en IV P (contrat de juillet 1984, retour en service le 1er mai 1986) ; fin du bombardement le 31 juillet 1996, reconnaissance jusqu’en 2005"
+  },
+  {
+   "id": "hg-wiki-jaguar-en",
+   "titre": "SEPECAT Jaguar",
+   "editeur": "Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/SEPECAT_Jaguar",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-16",
+   "note": "160 Jaguar A et 40 Jaguar E pour la France ; retrait le 1er juillet 2005 (escadron 1/7 Provence) ; opérations en Afrique, guerre du Golfe, Bosnie"
+  },
+  {
+   "id": "hg-wiki-mirage-f1-en",
+   "titre": "Dassault Mirage F1",
+   "editeur": "Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Dassault_Mirage_F1",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-16",
+   "note": "246 Mirage F1 reçus par l’armée de l’Air, dont 64 F1 CR commandés ; premier vol du F1 CR le 20 novembre 1981 ; retrait le 13 juin 2014"
+  },
+  {
+   "id": "hg-flightglobal-f1-2014",
+   "titre": "France retires last Mirage F1s",
+   "editeur": "FlightGlobal",
+   "url": "https://www.flightglobal.com/france-retires-last-mirage-f1s/113543.article",
+   "type": "secondaire",
+   "publie": "2014-06-18",
+   "consulte": "2026-12-16",
+   "note": "Cérémonie du 13 juin 2014 à Mont-de-Marsan (escadron 2/33 Savoie) ; 11 F1 CR et 3 F1 B ; défilé du 14 juillet 2014"
   }
  ]
 }
