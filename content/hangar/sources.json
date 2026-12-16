@@ -1010,6 +1010,56 @@
    "note": "MC-12W : King Air 350 et 350ER modifiés pour le renseignement (ISR) par l’US Air Force"
   },
   {
+   "id": "hg-aae-eac-80ans-2024",
+   "titre": "« Former et combattre » : 80 ans de l'École de l'aviation de chasse (plaquette, avec fiche technique du PC-21)",
+   "editeur": "Armée de l'Air et de l'Espace, École de l'aviation de chasse (copie traditions-air.fr)",
+   "url": "https://www.traditions-air.fr/texte/documents_pdf/plaquette_80ans_EAC_nov2024.pdf",
+   "type": "primaire",
+   "publie": null,
+   "consulte": "2026-12-15",
+   "note": "Novembre 2024. Fiche technique du PC-21 p. 12-13 : 11,22 × 9,11 × 3,75 m, 2 270 kg à vide, 3 600 kg au décollage, 689 km/h, -4/+8 g, 690 L, 544 kg"
+  },
+  {
+   "id": "hg-faa-phak-ch6",
+   "titre": "Pilot's Handbook of Aeronautical Knowledge (FAA-H-8083-25C), chapitre 6 : Flight Controls",
+   "editeur": "Federal Aviation Administration (États-Unis)",
+   "url": "https://www.faa.gov/sites/faa.gov/files/08_phak_ch6.pdf",
+   "type": "primaire",
+   "publie": null,
+   "consulte": "2026-12-15",
+   "note": "Gouvernes : profondeur = tangage, ailerons = roulis, direction = lacet ; empennage en T ; dispositifs hypersustentateurs et spoilers"
+  },
+  {
+   "id": "hg-aopa-spades-2025",
+   "titre": "How it works: aileron spades",
+   "editeur": "AOPA (Flight Training)",
+   "url": "https://aopa.org/news-and-media/all-news/2025/september/flight-training/how-it-works-aileron-spades",
+   "type": "secondaire",
+   "publie": "2025-10-01",
+   "consulte": "2026-12-15",
+   "note": "Palette sur un mât, en avant de la charnière de l’aileron : elle aide l’aileron à braquer et réduit l’effort au manche, utile en voltige"
+  },
+  {
+   "id": "hg-dassault-dfcs-2022",
+   "titre": "Digital Flight Control System (DFCS)",
+   "editeur": "Dassault Falcon",
+   "url": "https://www.dassaultfalcon.com/news/digital-flight-control-system-dfcs/",
+   "type": "primaire",
+   "publie": "2022-07-01",
+   "consulte": "2026-12-15",
+   "note": "Falcon 7X (en service en 2007) : premier avion d’affaires à commandes de vol numériques, dérivées de celles du Rafale ; mini-manche, protections du domaine de vol"
+  },
+  {
+   "id": "hg-faa-phak-ch5",
+   "titre": "Pilot's Handbook of Aeronautical Knowledge (FAA-H-8083-25C), chapitre 5 : Aerodynamics of Flight",
+   "editeur": "Federal Aviation Administration (États-Unis)",
+   "url": "https://www.faa.gov/sites/faa.gov/files/07_phak_ch5_0.pdf",
+   "type": "primaire",
+   "publie": null,
+   "consulte": "2026-12-15",
+   "note": "Stabilité latérale : dièdre, flèche, effet de quille, répartition des masses"
+  },
+  {
    "id": "hg-chaviation-falcon",
    "titre": "France begins Falcon government jet fleet rollover",
    "editeur": "ch-aviation",

@@ -194,8 +194,8 @@
   {
    "id": "helice",
    "nom": "Hélice",
-   "x": 0.06,
-   "y": 0.62,
+   "x": 0.9,
+   "y": 0.645,
    "court": "PT6A-64, 552 kW.",
    "explication": "Hélice entraînée par un [[turbopropulseur]] Pratt & Whitney Canada PT6A-64.",
    "termes": [
@@ -206,18 +206,18 @@
    ],
    "essentiel": true,
    "cadre": {
-    "x": 0.0,
-    "y": 0.35,
-    "l": 0.11,
-    "h": 0.55
+    "x": 0.84,
+    "y": 0.4,
+    "l": 0.12,
+    "h": 0.47
    },
    "famille": "motorisation"
   },
   {
    "id": "cockpit",
    "nom": "Poste de pilotage",
-   "x": 0.36,
-   "y": 0.5,
+   "x": 0.64,
+   "y": 0.52,
    "court": "1 ou 2 pilotes.",
    "explication": "Un ou deux pilotes.",
    "termes": [],
@@ -226,37 +226,18 @@
    ],
    "essentiel": true,
    "cadre": {
-    "x": 0.27,
-    "y": 0.4,
-    "l": 0.15,
-    "h": 0.2
-   },
-   "famille": "cabine"
-  },
-  {
-   "id": "porte",
-   "nom": "Porte cabine",
-   "x": 0.54,
-   "y": 0.48,
-   "court": "5 ou 6 passagers.",
-   "explication": "Cabine pour 5 ou 6 passagers.",
-   "termes": [],
-   "sources": [
-    "hg-flugzeuginfo-tbm700"
-   ],
-   "cadre": {
-    "x": 0.5,
-    "y": 0.38,
-    "l": 0.08,
-    "h": 0.26
+    "x": 0.58,
+    "y": 0.45,
+    "l": 0.14,
+    "h": 0.15
    },
    "famille": "cabine"
   },
   {
    "id": "aile",
    "nom": "Aile basse",
-   "x": 0.55,
-   "y": 0.66,
+   "x": 0.45,
+   "y": 0.71,
    "court": "12,86 m d’envergure.",
    "explication": "Aile basse de 12,86 m d'envergure.",
    "termes": [],
@@ -265,18 +246,18 @@
    ],
    "essentiel": true,
    "cadre": {
-    "x": 0.37,
-    "y": 0.56,
-    "l": 0.45,
-    "h": 0.14
+    "x": 0.2,
+    "y": 0.61,
+    "l": 0.42,
+    "h": 0.19
    },
    "famille": "voilure"
   },
   {
    "id": "train",
    "nom": "Train rentrant",
-   "x": 0.33,
-   "y": 0.86,
+   "x": 0.69,
+   "y": 0.89,
    "court": "Ici sorti.",
    "explication": "Train d'atterrissage, sorti au roulage.",
    "termes": [],
@@ -284,10 +265,10 @@
     "hg-flugzeuginfo-tbm700"
    ],
    "cadre": {
-    "x": 0.14,
-    "y": 0.74,
-    "l": 0.4,
-    "h": 0.2
+    "x": 0.46,
+    "y": 0.79,
+    "l": 0.37,
+    "h": 0.18
    }
   }
  ],
@@ -342,13 +323,13 @@
  ],
  "photo": {
   "fichier": "assets/vues/tbm-700/profil.webp",
-  "alt": "TBM 700 blanc de l'armée de l'Air au roulage, vu de profil, nez à gauche : hélice, cockpit, porte arrière, aile basse, train sorti.",
-  "legende": "TBM 700 (code XI) à la base aérienne 118 de Mont-de-Marsan, 2012. Recadré.",
-  "auteur": "happy days photos and art",
+  "alt": "TBM 700 blanc de l'armée de l'Air au roulage, vu de profil côté droit, nez à droite : hélice en mouvement, cockpit, hublots, aile basse, train sorti, dérive en flèche.",
+  "legende": "TBM 700 n° 131 (code XQ) de l'armée de l'Air, 17 juillet 2023. Recadré.",
+  "auteur": "Ronnie Macdonald",
   "licence": "CC BY 2.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Socata_TBM_700_French_Air_Force_(7177613331).jpg",
+  "url": "https://commons.wikimedia.org/wiki/File:Socata_TBM_700_5D4_0805_(53075084637).jpg",
   "largeur": 2400,
-  "hauteur": 1024
+  "hauteur": 994
  },
  "photos": [],
  "verifie": {
@@ -366,6 +347,104 @@
    "titre": "Profil",
    "image": {
     "fichier": "assets/vues/tbm-700/profil.webp",
+    "alt": "TBM 700 blanc de l'armée de l'Air au roulage, vu de profil côté droit, nez à droite : hélice en mouvement, cockpit, hublots, aile basse, train sorti, dérive en flèche.",
+    "legende": "TBM 700 n° 131 (code XQ) de l'armée de l'Air, 17 juillet 2023. Recadré.",
+    "auteur": "Ronnie Macdonald",
+    "licence": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Socata_TBM_700_5D4_0805_(53075084637).jpg",
+    "largeur": 2400,
+    "hauteur": 994
+   },
+   "detoure": false,
+   "reperes": [
+    {
+     "id": "helice",
+     "nom": "Hélice",
+     "x": 0.9,
+     "y": 0.645,
+     "court": "PT6A-64, 552 kW.",
+     "explication": "Hélice entraînée par un [[turbopropulseur]] Pratt & Whitney Canada PT6A-64.",
+     "termes": [
+      "turbopropulseur"
+     ],
+     "sources": [
+      "hg-flugzeuginfo-tbm700"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.84,
+      "y": 0.4,
+      "l": 0.12,
+      "h": 0.47
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "cockpit",
+     "nom": "Poste de pilotage",
+     "x": 0.64,
+     "y": 0.52,
+     "court": "1 ou 2 pilotes.",
+     "explication": "Un ou deux pilotes.",
+     "termes": [],
+     "sources": [
+      "hg-flugzeuginfo-tbm700"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.58,
+      "y": 0.45,
+      "l": 0.14,
+      "h": 0.15
+     },
+     "famille": "cabine"
+    },
+    {
+     "id": "aile",
+     "nom": "Aile basse",
+     "x": 0.45,
+     "y": 0.71,
+     "court": "12,86 m d’envergure.",
+     "explication": "Aile basse de 12,86 m d'envergure.",
+     "termes": [],
+     "sources": [
+      "hg-flugzeuginfo-tbm700"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.2,
+      "y": 0.61,
+      "l": 0.42,
+      "h": 0.19
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "train",
+     "nom": "Train rentrant",
+     "x": 0.69,
+     "y": 0.89,
+     "court": "Ici sorti.",
+     "explication": "Train d'atterrissage, sorti au roulage.",
+     "termes": [],
+     "sources": [
+      "hg-flugzeuginfo-tbm700"
+     ],
+     "cadre": {
+      "x": 0.46,
+      "y": 0.79,
+      "l": 0.37,
+      "h": 0.18
+     }
+    }
+   ]
+  },
+  {
+   "id": "gauche",
+   "type": "profil",
+   "titre": "Au roulage, côté gauche (porte cabine)",
+   "image": {
+    "fichier": "assets/vues/tbm-700/gauche.webp",
     "alt": "TBM 700 blanc de l'armée de l'Air au roulage, vu de profil, nez à gauche : hélice, cockpit, porte arrière, aile basse, train sorti.",
     "legende": "TBM 700 (code XI) à la base aérienne 118 de Mont-de-Marsan, 2012. Recadré.",
     "auteur": "happy days photos and art",
@@ -474,6 +553,201 @@
       "l": 0.4,
       "h": 0.2
      }
+    }
+   ]
+  },
+  {
+   "id": "approche",
+   "type": "vol",
+   "titre": "En approche, volets sortis",
+   "image": {
+    "fichier": "assets/vues/tbm-700/approche.webp",
+    "alt": "TBM 700 de l'armée de l'Air en approche, vu de profil côté droit : grands volets sortis sous l'aile, train sorti, hélice.",
+    "legende": "TBM 700 n° 146 (code XR) à la base aérienne 701 de Salon-de-Provence, 24 mai 2013. Recadré.",
+    "auteur": "Laurent Errera",
+    "licence": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Socata_TBM-700_Armée_de_lAir_(FAF)_146_XR_-_MSN_146_(9690083978).jpg",
+    "largeur": 2400,
+    "hauteur": 1238
+   },
+   "detoure": false,
+   "reperes": [
+    {
+     "id": "volets",
+     "nom": "Volets sortis",
+     "x": 0.485,
+     "y": 0.53,
+     "court": "Pour voler lentement",
+     "explication": "À l'approche, les volets glissent vers l'arrière et vers le bas : l'aile devient plus grande et plus cambrée, porte davantage à basse vitesse, et l'avion peut se poser court. Rentrés, ils laissent l'aile fine pour la croisière.",
+     "termes": [],
+     "sources": [
+      "hg-faa-phak-ch6"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.43,
+      "y": 0.39,
+      "l": 0.19,
+      "h": 0.35
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "helice",
+     "nom": "Hélice",
+     "x": 0.92,
+     "y": 0.73,
+     "court": "PT6A-64, 552 kW.",
+     "explication": "Hélice entraînée par un [[turbopropulseur]] Pratt & Whitney Canada PT6A-64.",
+     "termes": [
+      "turbopropulseur"
+     ],
+     "sources": [
+      "hg-flugzeuginfo-tbm700"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.89,
+      "y": 0.53,
+      "l": 0.07,
+      "h": 0.39
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "cockpit",
+     "nom": "Poste de pilotage",
+     "x": 0.63,
+     "y": 0.53,
+     "court": "1 ou 2 pilotes.",
+     "explication": "Un ou deux pilotes.",
+     "termes": [],
+     "sources": [
+      "hg-flugzeuginfo-tbm700"
+     ],
+     "cadre": {
+      "x": 0.59,
+      "y": 0.48,
+      "l": 0.13,
+      "h": 0.12
+     },
+     "famille": "cabine"
+    },
+    {
+     "id": "train",
+     "nom": "Train rentrant",
+     "x": 0.57,
+     "y": 0.91,
+     "court": "Ici sorti.",
+     "explication": "Train d'atterrissage, sorti au roulage.",
+     "termes": [],
+     "sources": [
+      "hg-flugzeuginfo-tbm700"
+     ],
+     "cadre": {
+      "x": 0.5,
+      "y": 0.73,
+      "l": 0.33,
+      "h": 0.23
+     }
+    }
+   ]
+  },
+  {
+   "id": "face",
+   "type": "avant",
+   "titre": "De face",
+   "image": {
+    "fichier": "assets/vues/tbm-700/face.webp",
+    "alt": "TBM 700 de l'armée de l'Air au roulage, vu exactement de face : hélice en mouvement, aile basse droite et longue, train tricycle, dérive.",
+    "legende": "TBM 700 de l'armée de l'Air au roulage, 8 juin 2017. Recadré.",
+    "auteur": "Bernardo Fernández Copado",
+    "licence": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Dsc_2653_36106125330_o_(49072364561).jpg",
+    "largeur": 2400,
+    "hauteur": 802
+   },
+   "detoure": false,
+   "reperes": [
+    {
+     "id": "helice",
+     "nom": "Hélice",
+     "x": 0.52,
+     "y": 0.6,
+     "court": "PT6A-64, 552 kW.",
+     "explication": "Hélice entraînée par un [[turbopropulseur]] Pratt & Whitney Canada PT6A-64.",
+     "termes": [
+      "turbopropulseur"
+     ],
+     "sources": [
+      "hg-flugzeuginfo-tbm700"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.44,
+      "y": 0.36,
+      "l": 0.16,
+      "h": 0.48
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "aile",
+     "nom": "Aile basse",
+     "x": 0.2,
+     "y": 0.6,
+     "court": "12,86 m d’envergure.",
+     "explication": "Aile basse de 12,86 m d'envergure.",
+     "termes": [],
+     "sources": [
+      "hg-flugzeuginfo-tbm700"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.05,
+      "y": 0.52,
+      "l": 0.4,
+      "h": 0.2
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "train",
+     "nom": "Train rentrant",
+     "x": 0.36,
+     "y": 0.84,
+     "court": "Ici sorti.",
+     "explication": "Train d'atterrissage, sorti au roulage.",
+     "termes": [],
+     "sources": [
+      "hg-flugzeuginfo-tbm700"
+     ],
+     "cadre": {
+      "x": 0.34,
+      "y": 0.72,
+      "l": 0.31,
+      "h": 0.2
+     }
+    },
+    {
+     "id": "derive-tbm",
+     "nom": "Dérive",
+     "x": 0.475,
+     "y": 0.24,
+     "court": "Lacet",
+     "explication": "La dérive empêche l'avion de déraper ; sa gouverne de direction, commandée au palonnier, contrôle le lacet. Sur un monomoteur à hélice, le pilote s'en sert aussi pour compenser l'effet de l'hélice au décollage.",
+     "termes": [],
+     "sources": [
+      "hg-faa-phak-ch6",
+      "hg-faa-phak-ch5"
+     ],
+     "cadre": {
+      "x": 0.46,
+      "y": 0.08,
+      "l": 0.04,
+      "h": 0.36
+     },
+     "famille": "voilure"
     }
    ]
   }

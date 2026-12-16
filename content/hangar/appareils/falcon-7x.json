@@ -495,6 +495,212 @@
      "famille": "cabine"
     }
    ]
+  },
+  {
+   "id": "trois-quarts",
+   "type": "trois-quarts",
+   "titre": "Au roulage (trois quarts avant)",
+   "image": {
+    "fichier": "assets/vues/falcon-7x/trois-quarts.webp",
+    "alt": "Falcon 7X blanc « République française » au roulage, vu de trois quarts avant droit : trois réacteurs à l'arrière, dérive tricolore, hublots, poste de pilotage.",
+    "legende": "Falcon 7X F-RAFB de l'escadron de transport 60, 21 février 2017. Recadré.",
+    "auteur": "Dylan Agbagni",
+    "licence": "CC0 (domaine public)",
+    "url": "https://commons.wikimedia.org/wiki/File:F-RAFB_-_Falcon_7x_République_Française_(32255083153).jpg",
+    "largeur": 2400,
+    "hauteur": 1040
+   },
+   "detoure": false,
+   "reperes": [
+    {
+     "id": "reacteur-central",
+     "nom": "Réacteur central",
+     "x": 0.47,
+     "y": 0.42,
+     "court": "Entrée d’air à la base de la dérive.",
+     "explication": "Le troisième réacteur PW307A est logé à l'arrière ; son entrée d'air s'ouvre à la base de la dérive.",
+     "termes": [],
+     "sources": [
+      "hg-dassault-falcon-famille"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.4,
+      "y": 0.35,
+      "l": 0.1,
+      "h": 0.14
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "reacteurs-lateraux",
+     "nom": "Réacteurs latéraux",
+     "x": 0.36,
+     "y": 0.59,
+     "court": "2 réacteurs sur les flancs.",
+     "explication": "Deux réacteurs PW307A de 28,49 kN fixés de part et d'autre du fuselage arrière.",
+     "termes": [
+      "poussee"
+     ],
+     "sources": [
+      "hg-dassault-falcon-famille"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.28,
+      "y": 0.51,
+      "l": 0.12,
+      "h": 0.19
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "cabine",
+     "nom": "Cabine",
+     "x": 0.58,
+     "y": 0.6,
+     "court": "11,91 m de long.",
+     "explication": "Cabine de 11,91 m, pour 8 à 19 passagers.",
+     "termes": [],
+     "sources": [
+      "hg-dassault-falcon-famille"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.46,
+      "y": 0.55,
+      "l": 0.23,
+      "h": 0.11
+     },
+     "famille": "cabine"
+    },
+    {
+     "id": "cdve",
+     "nom": "Commandes de vol numériques",
+     "x": 0.84,
+     "y": 0.55,
+     "court": "Héritées du Rafale",
+     "explication": "Le Falcon 7X, en service depuis 2007, est le premier avion d'affaires à [[cdve|commandes de vol électriques numériques]], dérivées de celles du Rafale : un mini-manche latéral au lieu d'un volant, et un calculateur qui protège l'avion des sorties du domaine de vol (Dassault).",
+     "termes": [
+      "cdve"
+     ],
+     "sources": [
+      "hg-dassault-dfcs-2022"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.78,
+      "y": 0.5,
+      "l": 0.12,
+      "h": 0.11
+     },
+     "famille": "cabine"
+    }
+   ]
+  },
+  {
+   "id": "dessous",
+   "type": "vol",
+   "titre": "Vu de dessous",
+   "image": {
+    "fichier": "assets/vues/falcon-7x/dessous.webp",
+    "alt": "Falcon 7X de la République française vu de dessous, train sorti : aile en flèche terminée par des winglets, deux réacteurs sur les flancs et le troisième dans la queue, plan horizontal en flèche.",
+    "legende": "Falcon 7X F-RAFA au-dessus de La Rochelle, 15 mars 2010. Recadré.",
+    "auteur": "Jean-Pierre Bazard",
+    "licence": "CC BY-SA 3.0 et GFDL",
+    "url": "https://commons.wikimedia.org/wiki/File:Un_avion_Falcon_7X_de_la_flotte_présidentielle_française.JPG",
+    "largeur": 2400,
+    "hauteur": 2268
+   },
+   "detoure": false,
+   "reperes": [
+    {
+     "id": "reacteurs-lateraux",
+     "nom": "Réacteurs latéraux",
+     "x": 0.56,
+     "y": 0.44,
+     "court": "2 réacteurs sur les flancs.",
+     "explication": "Deux réacteurs PW307A de 28,49 kN fixés de part et d'autre du fuselage arrière.",
+     "termes": [
+      "poussee"
+     ],
+     "sources": [
+      "hg-dassault-falcon-famille"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.48,
+      "y": 0.4,
+      "l": 0.15,
+      "h": 0.1
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "reacteur-central",
+     "nom": "Réacteur central",
+     "x": 0.79,
+     "y": 0.43,
+     "court": "Entrée d’air à la base de la dérive.",
+     "explication": "Le troisième réacteur PW307A est logé à l'arrière ; son entrée d'air s'ouvre à la base de la dérive.",
+     "termes": [],
+     "sources": [
+      "hg-dassault-falcon-famille"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.74,
+      "y": 0.38,
+      "l": 0.08,
+      "h": 0.1
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "aile-fleche",
+     "nom": "Aile en flèche à winglets",
+     "x": 0.3,
+     "y": 0.29,
+     "court": "26,21 m, Mach 0,90",
+     "explication": "L'aile est en flèche, comme celle d'un avion de ligne : elle permet de voler vite, jusqu'à Mach 0,90 selon Dassault. Ses bouts se relèvent en ailettes (winglets). Envergure : 26,21 m.",
+     "termes": [
+      "mach"
+     ],
+     "sources": [
+      "hg-dassault-falcon-famille"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.24,
+      "y": 0.0,
+      "l": 0.19,
+      "h": 0.61
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "empennage-f7x",
+     "nom": "Plan horizontal",
+     "x": 0.9,
+     "y": 0.5,
+     "court": "Tangage",
+     "explication": "Le plan horizontal, lui aussi en flèche, stabilise l'avion en tangage ; sa gouverne de profondeur fait monter ou descendre le nez. Sur le 7X, elle est pilotée par les commandes de vol numériques.",
+     "termes": [
+      "cdve"
+     ],
+     "sources": [
+      "hg-faa-phak-ch6",
+      "hg-dassault-dfcs-2022"
+     ],
+     "cadre": {
+      "x": 0.78,
+      "y": 0.4,
+      "l": 0.2,
+      "h": 0.17
+     },
+     "famille": "voilure"
+    }
+   ]
   }
  ]
 }

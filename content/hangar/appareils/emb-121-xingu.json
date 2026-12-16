@@ -287,30 +287,31 @@
   {
    "id": "helice",
    "nom": "Hélice et moteur",
-   "x": 0.6,
-   "y": 0.6,
-   "court": "PT6A-135, 559 kW.",
-   "explication": "Un des deux [[turbopropulseur|turbopropulseurs]] PT6A-135 de 559 kW, dans sa nacelle sur l'aile.",
+   "x": 0.85,
+   "y": 0.68,
+   "court": "2 × 680 ch.",
+   "explication": "Un des deux [[turbopropulseur|turbopropulseurs]] PT6 de 680 ch (plaquette de l'armée de l'Air), dans sa nacelle sur l'aile.",
    "termes": [
     "turbopropulseur"
    ],
    "sources": [
+    "hg-aae-cp-xingu",
     "hg-wiki-xingu-en"
    ],
    "essentiel": true,
    "cadre": {
-    "x": 0.55,
-    "y": 0.36,
-    "l": 0.09,
-    "h": 0.4
+    "x": 0.8,
+    "y": 0.42,
+    "l": 0.1,
+    "h": 0.38
    },
    "famille": "motorisation"
   },
   {
    "id": "cockpit",
    "nom": "Poste de pilotage",
-   "x": 0.62,
-   "y": 0.38,
+   "x": 0.73,
+   "y": 0.53,
    "court": "2 pilotes côte à côte.",
    "explication": "Deux places de pilote côte à côte, comme sur les avions de transport.",
    "termes": [],
@@ -320,37 +321,38 @@
    ],
    "essentiel": true,
    "cadre": {
-    "x": 0.6,
-    "y": 0.3,
+    "x": 0.67,
+    "y": 0.45,
     "l": 0.12,
-    "h": 0.14
+    "h": 0.17
    },
    "famille": "cabine"
   },
   {
    "id": "cabine",
    "nom": "Cabine",
-   "x": 0.46,
-   "y": 0.42,
-   "court": "Jusqu'à 9 passagers.",
-   "explication": "Cabine pressurisée pour 9 passagers au maximum.",
+   "x": 0.54,
+   "y": 0.53,
+   "court": "7 passagers.",
+   "explication": "Cabine pressurisée : 7 passagers dans la version de l'armée de l'Air (plaquette), 9 au maximum selon la version civile.",
    "termes": [],
    "sources": [
+    "hg-aae-cp-xingu",
     "hg-wiki-xingu-en"
    ],
    "cadre": {
-    "x": 0.39,
-    "y": 0.32,
-    "l": 0.18,
-    "h": 0.16
+    "x": 0.46,
+    "y": 0.45,
+    "l": 0.19,
+    "h": 0.18
    },
    "famille": "cabine"
   },
   {
    "id": "empennage",
    "nom": "Empennage en T",
-   "x": 0.17,
-   "y": 0.15,
+   "x": 0.1,
+   "y": 0.12,
    "court": "Gouverne de profondeur en haut.",
    "explication": "Le plan horizontal est perché en haut de la dérive : c'est un [[empennage-en-t|empennage en T]].",
    "termes": [
@@ -362,17 +364,17 @@
    "essentiel": true,
    "cadre": {
     "x": 0.04,
-    "y": 0.0,
-    "l": 0.3,
-    "h": 0.36
+    "y": 0.04,
+    "l": 0.27,
+    "h": 0.5
    },
    "famille": "voilure"
   },
   {
    "id": "train",
    "nom": "Train principal",
-   "x": 0.41,
-   "y": 0.76,
+   "x": 0.65,
+   "y": 0.88,
    "court": "Rentrant.",
    "explication": "Train rentrant, ici sorti au sol.",
    "termes": [],
@@ -380,10 +382,10 @@
     "hg-wiki-xingu-en"
    ],
    "cadre": {
-    "x": 0.38,
-    "y": 0.66,
-    "l": 0.35,
-    "h": 0.22
+    "x": 0.48,
+    "y": 0.75,
+    "l": 0.36,
+    "h": 0.2
    }
   }
  ],
@@ -439,13 +441,13 @@
  ],
  "photo": {
   "fichier": "assets/vues/emb-121-xingu/profil.webp",
-  "alt": "Xingu gris clair de l'armée de l'Air au parking, vu de trois quarts avant, nez à droite : hélices, cockpit, hublots, empennage en T.",
-  "legende": "Xingu n° 078 (code YE), Kleine-Brogel (Belgique), 8 septembre 2018. Recadré.",
-  "auteur": "Alf van Beem",
-  "licence": "Domaine public (versé par l’auteur)",
-  "url": "https://commons.wikimedia.org/wiki/File:Embraer_EMB121_Xingu_YE078_pic1.jpg",
-  "largeur": 2400,
-  "hauteur": 1100
+  "alt": "Xingu gris de l'armée de l'Air roulant sur une piste, vu de profil exact, nez à droite : hélice, cockpit, quatre hublots, aile basse, empennage en T, train sorti.",
+  "legende": "Xingu de l'armée de l'Air (code ZE), aéroport de Manchester (Royaume-Uni), 19 octobre 2015. Recadré.",
+  "auteur": "Riik@mctr",
+  "licence": "CC BY-SA 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Military_aircraft_at_Manchester_Airport_(22316086781).jpg",
+  "largeur": 1843,
+  "hauteur": 820
  },
  "photos": [],
  "verifie": {
@@ -463,6 +465,128 @@
    "titre": "Profil",
    "image": {
     "fichier": "assets/vues/emb-121-xingu/profil.webp",
+    "alt": "Xingu gris de l'armée de l'Air roulant sur une piste, vu de profil exact, nez à droite : hélice, cockpit, quatre hublots, aile basse, empennage en T, train sorti.",
+    "legende": "Xingu de l'armée de l'Air (code ZE), aéroport de Manchester (Royaume-Uni), 19 octobre 2015. Recadré.",
+    "auteur": "Riik@mctr",
+    "licence": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Military_aircraft_at_Manchester_Airport_(22316086781).jpg",
+    "largeur": 1843,
+    "hauteur": 820
+   },
+   "detoure": false,
+   "reperes": [
+    {
+     "id": "helice",
+     "nom": "Hélice et moteur",
+     "x": 0.85,
+     "y": 0.68,
+     "court": "2 × 680 ch.",
+     "explication": "Un des deux [[turbopropulseur|turbopropulseurs]] PT6 de 680 ch (plaquette de l'armée de l'Air), dans sa nacelle sur l'aile.",
+     "termes": [
+      "turbopropulseur"
+     ],
+     "sources": [
+      "hg-aae-cp-xingu",
+      "hg-wiki-xingu-en"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.8,
+      "y": 0.42,
+      "l": 0.1,
+      "h": 0.38
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "cockpit",
+     "nom": "Poste de pilotage",
+     "x": 0.73,
+     "y": 0.53,
+     "court": "2 pilotes côte à côte.",
+     "explication": "Deux places de pilote côte à côte, comme sur les avions de transport.",
+     "termes": [],
+     "sources": [
+      "hg-wiki-xingu-en",
+      "hg-aae-chiffres-2025"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.67,
+      "y": 0.45,
+      "l": 0.12,
+      "h": 0.17
+     },
+     "famille": "cabine"
+    },
+    {
+     "id": "cabine",
+     "nom": "Cabine",
+     "x": 0.54,
+     "y": 0.53,
+     "court": "7 passagers.",
+     "explication": "Cabine pressurisée : 7 passagers dans la version de l'armée de l'Air (plaquette), 9 au maximum selon la version civile.",
+     "termes": [],
+     "sources": [
+      "hg-aae-cp-xingu",
+      "hg-wiki-xingu-en"
+     ],
+     "cadre": {
+      "x": 0.46,
+      "y": 0.45,
+      "l": 0.19,
+      "h": 0.18
+     },
+     "famille": "cabine"
+    },
+    {
+     "id": "empennage",
+     "nom": "Empennage en T",
+     "x": 0.1,
+     "y": 0.12,
+     "court": "Gouverne de profondeur en haut.",
+     "explication": "Le plan horizontal est perché en haut de la dérive : c'est un [[empennage-en-t|empennage en T]].",
+     "termes": [
+      "empennage-en-t"
+     ],
+     "sources": [
+      "hg-wiki-xingu-en"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.04,
+      "y": 0.04,
+      "l": 0.27,
+      "h": 0.5
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "train",
+     "nom": "Train principal",
+     "x": 0.65,
+     "y": 0.88,
+     "court": "Rentrant.",
+     "explication": "Train rentrant, ici sorti au sol.",
+     "termes": [],
+     "sources": [
+      "hg-wiki-xingu-en"
+     ],
+     "cadre": {
+      "x": 0.48,
+      "y": 0.75,
+      "l": 0.36,
+      "h": 0.2
+     }
+    }
+   ]
+  },
+  {
+   "id": "trois-quarts",
+   "type": "trois-quarts",
+   "titre": "Au parking (trois quarts avant)",
+   "image": {
+    "fichier": "assets/vues/emb-121-xingu/trois-quarts.webp",
     "alt": "Xingu gris clair de l'armée de l'Air au parking, vu de trois quarts avant, nez à droite : hélices, cockpit, hublots, empennage en T.",
     "legende": "Xingu n° 078 (code YE), Kleine-Brogel (Belgique), 8 septembre 2018. Recadré.",
     "auteur": "Alf van Beem",
@@ -478,12 +602,13 @@
      "nom": "Hélice et moteur",
      "x": 0.6,
      "y": 0.6,
-     "court": "PT6A-135, 559 kW.",
-     "explication": "Un des deux [[turbopropulseur|turbopropulseurs]] PT6A-135 de 559 kW, dans sa nacelle sur l'aile.",
+     "court": "2 × 680 ch.",
+     "explication": "Un des deux [[turbopropulseur|turbopropulseurs]] PT6 de 680 ch (plaquette de l'armée de l'Air), dans sa nacelle sur l'aile.",
      "termes": [
       "turbopropulseur"
      ],
      "sources": [
+      "hg-aae-cp-xingu",
       "hg-wiki-xingu-en"
      ],
      "essentiel": true,
@@ -521,10 +646,11 @@
      "nom": "Cabine",
      "x": 0.46,
      "y": 0.42,
-     "court": "Jusqu'à 9 passagers.",
-     "explication": "Cabine pressurisée pour 9 passagers au maximum.",
+     "court": "7 passagers.",
+     "explication": "Cabine pressurisée : 7 passagers dans la version de l'armée de l'Air (plaquette), 9 au maximum selon la version civile.",
      "termes": [],
      "sources": [
+      "hg-aae-cp-xingu",
       "hg-wiki-xingu-en"
      ],
      "cadre": {
@@ -574,6 +700,89 @@
       "l": 0.35,
       "h": 0.22
      }
+    }
+   ]
+  },
+  {
+   "id": "dessous",
+   "type": "vol",
+   "titre": "Vu de dessous",
+   "image": {
+    "fichier": "assets/vues/emb-121-xingu/dessous.webp",
+    "alt": "Xingu de l'armée de l'Air vu de dessous, nez vers le haut : deux moteurs dans leurs nacelles sur l'aile, cocardes sous les ailes, plan horizontal en haut de la dérive.",
+    "legende": "Xingu de l'armée de l'Air au-dessus de Paris, 14 juillet 2018. Recadré.",
+    "auteur": "Eric Salard",
+    "licence": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Emb_(28607347717).jpg",
+    "largeur": 2400,
+    "hauteur": 1169
+   },
+   "detoure": false,
+   "reperes": [
+    {
+     "id": "helice",
+     "nom": "Hélice et moteur",
+     "x": 0.34,
+     "y": 0.21,
+     "court": "2 × 680 ch.",
+     "explication": "Un des deux [[turbopropulseur|turbopropulseurs]] PT6 de 680 ch (plaquette de l'armée de l'Air), dans sa nacelle sur l'aile.",
+     "termes": [
+      "turbopropulseur"
+     ],
+     "sources": [
+      "hg-aae-cp-xingu",
+      "hg-wiki-xingu-en"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.27,
+      "y": 0.12,
+      "l": 0.15,
+      "h": 0.23
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "aile-xingu",
+     "nom": "Aile",
+     "x": 0.17,
+     "y": 0.42,
+     "court": "14,05 m d’envergure",
+     "explication": "Aile basse et droite de 14,05 m (plaquette de l'armée de l'Air), avec un moteur de chaque côté du fuselage : un bimoteur garde de quoi voler si un moteur tombe en panne, une leçon centrale de l'école de transport.",
+     "termes": [],
+     "sources": [
+      "hg-aae-cp-xingu"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.02,
+      "y": 0.32,
+      "l": 0.42,
+      "h": 0.29
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "empennage-dessous",
+     "nom": "Plan horizontal (vu de dessous)",
+     "x": 0.39,
+     "y": 0.71,
+     "court": "En haut de la dérive",
+     "explication": "Vu d'en bas, le plan horizontal paraît collé au fuselage ; en réalité il est perché au sommet de la dérive ([[empennage-en-t|empennage en T]]), au-dessus du souffle des hélices.",
+     "termes": [
+      "empennage-en-t"
+     ],
+     "sources": [
+      "hg-wiki-xingu-en",
+      "hg-faa-phak-ch6"
+     ],
+     "cadre": {
+      "x": 0.29,
+      "y": 0.65,
+      "l": 0.37,
+      "h": 0.14
+     },
+     "famille": "voilure"
     }
    ]
   }

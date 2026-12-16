@@ -259,10 +259,52 @@
  ],
  "reperes": [
   {
+   "id": "helice-propulsive",
+   "nom": "Hélice propulsive",
+   "x": 0.075,
+   "y": 0.48,
+   "court": "Elle pousse, à l’arrière",
+   "explication": "L'hélice est à l'arrière : elle pousse le drone au lieu de le tirer. Elle est entraînée par un turbopropulseur de 900 ch (Sirpa, 2019). L'avant reste dégagé pour les capteurs.",
+   "termes": [
+    "turbopropulseur"
+   ],
+   "sources": [
+    "hg-sirpa-reaper-2019"
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.05,
+    "y": 0.3,
+    "l": 0.07,
+    "h": 0.58
+   },
+   "famille": "motorisation"
+  },
+  {
+   "id": "queue",
+   "nom": "Empennage en V",
+   "x": 0.24,
+   "y": 0.13,
+   "court": "En V vers le haut.",
+   "explication": "Empennage en V, à l'arrière du drone.",
+   "termes": [],
+   "sources": [
+    "hg-sirpa-reaper-2019"
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.09,
+    "y": 0.08,
+    "l": 0.22,
+    "h": 0.77
+   },
+   "famille": "voilure"
+  },
+  {
    "id": "boule",
    "nom": "Boule optronique",
-   "x": 0.59,
-   "y": 0.55,
+   "x": 0.86,
+   "y": 0.72,
    "court": "Caméras jour et infrarouge, laser.",
    "explication": "La [[boule-optronique|boule optronique]] tourne pour garder la cible dans l'image ; son désignateur laser guide les bombes.",
    "termes": [
@@ -274,40 +316,18 @@
    ],
    "essentiel": true,
    "cadre": {
-    "x": 0.54,
-    "y": 0.46,
-    "l": 0.1,
-    "h": 0.18
+    "x": 0.83,
+    "y": 0.65,
+    "l": 0.07,
+    "h": 0.14
    },
    "famille": "capteurs"
   },
   {
-   "id": "armement",
-   "nom": "Armement sous l’aile",
-   "x": 0.28,
-   "y": 0.67,
-   "court": "Ici, un drone américain armé.",
-   "explication": "Sur cette photo de l'US Air Force, des missiles sont accrochés sous l'aile. Les Reaper français emportent des bombes guidées laser GBU-12.",
-   "termes": [
-    "bombe-guidee"
-   ],
-   "sources": [
-    "hg-minarm-reaper-lpm"
-   ],
-   "essentiel": true,
-   "cadre": {
-    "x": 0.23,
-    "y": 0.58,
-    "l": 0.18,
-    "h": 0.18
-   },
-   "famille": "emports"
-  },
-  {
    "id": "aile",
    "nom": "Aile",
-   "x": 0.75,
-   "y": 0.32,
+   "x": 0.59,
+   "y": 0.5,
    "court": "20 m d’envergure.",
    "explication": "Une aile longue et fine de 20 m d'envergure, pour un drone de 11 m de long.",
    "termes": [
@@ -318,38 +338,18 @@
    ],
    "essentiel": true,
    "cadre": {
-    "x": 0.6,
-    "y": 0.15,
-    "l": 0.4,
-    "h": 0.25
-   },
-   "famille": "voilure"
-  },
-  {
-   "id": "queue",
-   "nom": "Empennage en V",
-   "x": 0.45,
-   "y": 0.23,
-   "court": "En V vers le haut.",
-   "explication": "Empennage en V, à l'arrière du drone.",
-   "termes": [],
-   "sources": [
-    "hg-sirpa-reaper-2019"
-   ],
-   "essentiel": true,
-   "cadre": {
     "x": 0.38,
-    "y": 0.03,
-    "l": 0.17,
-    "h": 0.4
+    "y": 0.45,
+    "l": 0.5,
+    "h": 0.12
    },
    "famille": "voilure"
   },
   {
    "id": "train",
    "nom": "Train d’atterrissage",
-   "x": 0.55,
-   "y": 0.77,
+   "x": 0.48,
+   "y": 0.88,
    "court": "Le drone décolle d’une piste.",
    "explication": "Le Reaper décolle et atterrit sur une piste, comme un avion.",
    "termes": [],
@@ -357,10 +357,10 @@
     "hg-sirpa-reaper-2019"
    ],
    "cadre": {
-    "x": 0.31,
-    "y": 0.66,
-    "l": 0.29,
-    "h": 0.32
+    "x": 0.41,
+    "y": 0.67,
+    "l": 0.36,
+    "h": 0.3
    }
   }
  ],
@@ -413,13 +413,13 @@
  ],
  "photo": {
   "fichier": "assets/vues/mq-9-reaper/profil.webp",
-  "alt": "Drone MQ-9 Reaper de l'US Air Force en approche, vu de trois quarts avant, train sorti : boule optronique sous le nez, bombe et missiles sous l'aile, empennage en V, hélice propulsive à l'arrière.",
-  "legende": "MQ-9 Reaper de l'US Air Force en approche, Afghanistan, décembre 2007 : même modèle que les Reaper français, mais aucune photo libre d'un Reaper français n'a été trouvée. Recadré.",
-  "auteur": "Staff Sgt. Brian Ferguson, US Air Force",
+  "alt": "Drone MQ-9 Reaper gris de l'US Air Force au parking, vu de profil exact, nez à droite : nez bombé, boule optronique sous le nez, aile longue vue par la tranche, train tricycle calé, empennage en V et hélice propulsive à l'arrière.",
+  "legende": "MQ-9 Reaper 16-307 de l'US Air Force, base des Marines de Kaneohe Bay (Hawaï), 6 juillet 2022 : même modèle que les Reaper français. Recadré.",
+  "auteur": "Airman 1st Class Ariel O'Shea, US Air Force",
   "licence": "Domaine public (armée américaine)",
-  "url": "https://commons.wikimedia.org/wiki/File:MQ-9_Reaper_in_flight_(2007).jpg",
-  "largeur": 1920,
-  "hauteur": 823
+  "url": "https://commons.wikimedia.org/wiki/File:General_Atomics_MQ-9_Reaper_lands_at_MCAS_Kaneohe_Bay,_Hawaii_(USA),_on_6_July_2022_(220706-F-IU083-1286).JPG",
+  "largeur": 2400,
+  "hauteur": 1033
  },
  "photos": [],
  "verifie": {
@@ -428,16 +428,139 @@
   "pointsOuverts": [
    "Photo d'un Reaper américain : aucune photo libre d'un Reaper français trouvée.",
    "Caractéristiques du Block 1 (fiche 2019) ; celles du Block 5 français restent à sourcer officiellement.",
-   "Aucun plan libre du MQ-9 sur Commons (seulement du RQ-1 Predator, appareil différent) ; photo d'un Reaper américain, vue de trois quarts et non de profil strict."
+   "Aucun plan libre du MQ-9 sur Commons (seulement du RQ-1 Predator, appareil différent)."
   ]
  },
  "vues": [
   {
    "id": "profil",
    "type": "profil",
-   "titre": "En approche (trois quarts avant)",
+   "titre": "Profil (Reaper américain)",
    "image": {
     "fichier": "assets/vues/mq-9-reaper/profil.webp",
+    "alt": "Drone MQ-9 Reaper gris de l'US Air Force au parking, vu de profil exact, nez à droite : nez bombé, boule optronique sous le nez, aile longue vue par la tranche, train tricycle calé, empennage en V et hélice propulsive à l'arrière.",
+    "legende": "MQ-9 Reaper 16-307 de l'US Air Force, base des Marines de Kaneohe Bay (Hawaï), 6 juillet 2022 : même modèle que les Reaper français. Recadré.",
+    "auteur": "Airman 1st Class Ariel O'Shea, US Air Force",
+    "licence": "Domaine public (armée américaine)",
+    "url": "https://commons.wikimedia.org/wiki/File:General_Atomics_MQ-9_Reaper_lands_at_MCAS_Kaneohe_Bay,_Hawaii_(USA),_on_6_July_2022_(220706-F-IU083-1286).JPG",
+    "largeur": 2400,
+    "hauteur": 1033
+   },
+   "detoure": false,
+   "reperes": [
+    {
+     "id": "helice-propulsive",
+     "nom": "Hélice propulsive",
+     "x": 0.075,
+     "y": 0.48,
+     "court": "Elle pousse, à l’arrière",
+     "explication": "L'hélice est à l'arrière : elle pousse le drone au lieu de le tirer. Elle est entraînée par un turbopropulseur de 900 ch (Sirpa, 2019). L'avant reste dégagé pour les capteurs.",
+     "termes": [
+      "turbopropulseur"
+     ],
+     "sources": [
+      "hg-sirpa-reaper-2019"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.05,
+      "y": 0.3,
+      "l": 0.07,
+      "h": 0.58
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "queue",
+     "nom": "Empennage en V",
+     "x": 0.24,
+     "y": 0.13,
+     "court": "En V vers le haut.",
+     "explication": "Empennage en V, à l'arrière du drone.",
+     "termes": [],
+     "sources": [
+      "hg-sirpa-reaper-2019"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.09,
+      "y": 0.08,
+      "l": 0.22,
+      "h": 0.77
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "boule",
+     "nom": "Boule optronique",
+     "x": 0.86,
+     "y": 0.72,
+     "court": "Caméras jour et infrarouge, laser.",
+     "explication": "La [[boule-optronique|boule optronique]] tourne pour garder la cible dans l'image ; son désignateur laser guide les bombes.",
+     "termes": [
+      "boule-optronique"
+     ],
+     "sources": [
+      "hg-sirpa-reaper-2019",
+      "hg-minarm-reaper-lpm"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.83,
+      "y": 0.65,
+      "l": 0.07,
+      "h": 0.14
+     },
+     "famille": "capteurs"
+    },
+    {
+     "id": "aile",
+     "nom": "Aile",
+     "x": 0.59,
+     "y": 0.5,
+     "court": "20 m d’envergure.",
+     "explication": "Une aile longue et fine de 20 m d'envergure, pour un drone de 11 m de long.",
+     "termes": [
+      "drone-male"
+     ],
+     "sources": [
+      "hg-sirpa-reaper-2019"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.38,
+      "y": 0.45,
+      "l": 0.5,
+      "h": 0.12
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "train",
+     "nom": "Train d’atterrissage",
+     "x": 0.48,
+     "y": 0.88,
+     "court": "Le drone décolle d’une piste.",
+     "explication": "Le Reaper décolle et atterrit sur une piste, comme un avion.",
+     "termes": [],
+     "sources": [
+      "hg-sirpa-reaper-2019"
+     ],
+     "cadre": {
+      "x": 0.41,
+      "y": 0.67,
+      "l": 0.36,
+      "h": 0.3
+     }
+    }
+   ]
+  },
+  {
+   "id": "approche",
+   "type": "trois-quarts",
+   "titre": "En approche (trois quarts avant)",
+   "image": {
+    "fichier": "assets/vues/mq-9-reaper/approche.webp",
     "alt": "Drone MQ-9 Reaper de l'US Air Force en approche, vu de trois quarts avant, train sorti : boule optronique sous le nez, bombe et missiles sous l'aile, empennage en V, hélice propulsive à l'arrière.",
     "legende": "MQ-9 Reaper de l'US Air Force en approche, Afghanistan, décembre 2007 : même modèle que les Reaper français, mais aucune photo libre d'un Reaper français n'a été trouvée. Recadré.",
     "auteur": "Staff Sgt. Brian Ferguson, US Air Force",
@@ -552,6 +675,213 @@
       "l": 0.29,
       "h": 0.32
      }
+    }
+   ]
+  },
+  {
+   "id": "face",
+   "type": "avant",
+   "titre": "De face, armé (Reaper américain)",
+   "image": {
+    "fichier": "assets/vues/mq-9-reaper/face.webp",
+    "alt": "Drone MQ-9 Reaper de l'US Air Force au parking, vu exactement de face : nez bombé, boule optronique dessous, quatre bombes accrochées sous l'aile, empennage en V qui dessine une croix avec l'aile, train haut sur pattes.",
+    "legende": "MQ-9 Reaper américain armé de quatre bombes GBU-38, Kandahar (Afghanistan), 22 février 2018. Recadré.",
+    "auteur": "Tech. Sgt. Paul Labbe, US Air Force",
+    "licence": "Domaine public (armée américaine)",
+    "url": "https://commons.wikimedia.org/wiki/File:An_MQ-9_Reaper_armed_with_four_GBU-38_JDAM_parks_on_a_flightline_on_Kandahar_Airfield,_Afghanistan_in_February_2018_-_2.jpg",
+    "largeur": 2400,
+    "hauteur": 1276
+   },
+   "detoure": false,
+   "reperes": [
+    {
+     "id": "bombes",
+     "nom": "Bombes sous l’aile",
+     "x": 0.23,
+     "y": 0.64,
+     "court": "Le drone peut frapper",
+     "explication": "Ce Reaper américain porte quatre bombes GBU-38 à guidage GPS. Les Reaper français ont d'abord été armés de deux bombes guidées laser GBU-12 de 250 kg (Block 1, fin 2019) ; le Block 5 peut emporter GBU-12, GBU-49 (laser et GPS) et missiles Hellfire (Sirpa, 2019).",
+     "termes": [
+      "bombe-guidee"
+     ],
+     "sources": [
+      "hg-sirpa-reaper-2019"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.2,
+      "y": 0.52,
+      "l": 0.17,
+      "h": 0.19
+     },
+     "famille": "emports"
+    },
+    {
+     "id": "boule",
+     "nom": "Boule optronique",
+     "x": 0.53,
+     "y": 0.72,
+     "court": "Caméras jour et infrarouge, laser.",
+     "explication": "La [[boule-optronique|boule optronique]] tourne pour garder la cible dans l'image ; son désignateur laser guide les bombes.",
+     "termes": [
+      "boule-optronique"
+     ],
+     "sources": [
+      "hg-sirpa-reaper-2019",
+      "hg-minarm-reaper-lpm"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.48,
+      "y": 0.65,
+      "l": 0.1,
+      "h": 0.13
+     },
+     "famille": "capteurs"
+    },
+    {
+     "id": "queue",
+     "nom": "Empennage en V",
+     "x": 0.2,
+     "y": 0.14,
+     "court": "En V vers le haut.",
+     "explication": "Empennage en V, à l'arrière du drone.",
+     "termes": [],
+     "sources": [
+      "hg-sirpa-reaper-2019"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.12,
+      "y": 0.05,
+      "l": 0.33,
+      "h": 0.42
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "aile",
+     "nom": "Aile",
+     "x": 0.1,
+     "y": 0.51,
+     "court": "20 m d’envergure.",
+     "explication": "Une aile longue et fine de 20 m d'envergure, pour un drone de 11 m de long.",
+     "termes": [
+      "drone-male"
+     ],
+     "sources": [
+      "hg-sirpa-reaper-2019"
+     ],
+     "cadre": {
+      "x": 0.0,
+      "y": 0.47,
+      "l": 0.45,
+      "h": 0.1
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "train",
+     "nom": "Train d’atterrissage",
+     "x": 0.3,
+     "y": 0.88,
+     "court": "Le drone décolle d’une piste.",
+     "explication": "Le Reaper décolle et atterrit sur une piste, comme un avion.",
+     "termes": [],
+     "sources": [
+      "hg-sirpa-reaper-2019"
+     ],
+     "cadre": {
+      "x": 0.28,
+      "y": 0.55,
+      "l": 0.48,
+      "h": 0.43
+     }
+    }
+   ]
+  },
+  {
+   "id": "vol",
+   "type": "vol",
+   "titre": "En vol (Reaper américain)",
+   "image": {
+    "fichier": "assets/vues/mq-9-reaper/vol.webp",
+    "alt": "Drone MQ-9 Reaper gris en vol au-dessus de collines et de villes, vu de trois quarts avant gauche et un peu d'en haut : longue aile fine, nez bombé, boule optronique sous le nez, hélice propulsive à l'arrière.",
+    "legende": "MQ-9 Reaper de la Garde nationale de Californie en vol d'entraînement au-dessus de la Californie du Sud, 2017. Recadré.",
+    "auteur": "Garde nationale des États-Unis",
+    "licence": "Domaine public (armée américaine)",
+    "url": "https://commons.wikimedia.org/wiki/File:California_National_Guard_(38342840914).jpg",
+    "largeur": 2400,
+    "hauteur": 719
+   },
+   "detoure": false,
+   "reperes": [
+    {
+     "id": "aile-male",
+     "nom": "Aile de planeur",
+     "x": 0.2,
+     "y": 0.6,
+     "court": "20 m, 24 h de vol",
+     "explication": "Une aile très longue et fine, comme celle d'un planeur : 20 m d'envergure pour 11 m de long. C'est elle qui donne au Reaper son endurance d'environ 24 heures (Sirpa, 2019), le « LE » de drone MALE (moyenne altitude longue endurance).",
+     "termes": [
+      "drone-male"
+     ],
+     "sources": [
+      "hg-sirpa-reaper-2019"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.02,
+      "y": 0.16,
+      "l": 0.58,
+      "h": 0.62
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "boule",
+     "nom": "Boule optronique",
+     "x": 0.37,
+     "y": 0.51,
+     "court": "Caméras jour et infrarouge, laser.",
+     "explication": "La [[boule-optronique|boule optronique]] tourne pour garder la cible dans l'image ; son désignateur laser guide les bombes.",
+     "termes": [
+      "boule-optronique"
+     ],
+     "sources": [
+      "hg-sirpa-reaper-2019",
+      "hg-minarm-reaper-lpm"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.34,
+      "y": 0.45,
+      "l": 0.06,
+      "h": 0.13
+     },
+     "famille": "capteurs"
+    },
+    {
+     "id": "helice-propulsive",
+     "nom": "Hélice propulsive",
+     "x": 0.92,
+     "y": 0.67,
+     "court": "Elle pousse, à l’arrière",
+     "explication": "L'hélice est à l'arrière : elle pousse le drone au lieu de le tirer. Elle est entraînée par un turbopropulseur de 900 ch (Sirpa, 2019). L'avant reste dégagé pour les capteurs.",
+     "termes": [
+      "turbopropulseur"
+     ],
+     "sources": [
+      "hg-sirpa-reaper-2019"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.86,
+      "y": 0.33,
+      "l": 0.1,
+      "h": 0.44
+     },
+     "famille": "motorisation"
     }
    ]
   }

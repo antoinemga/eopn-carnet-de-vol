@@ -441,6 +441,316 @@
      }
     }
    ]
+  },
+  {
+   "id": "face",
+   "type": "avant",
+   "titre": "De face",
+   "image": {
+    "fichier": "assets/vues/a330-200/face.webp",
+    "alt": "A330 blanc de la République française tracté sur un parking, vu exactement de face : grande dérive, aile légèrement relevée vers les bouts, deux gros réacteurs sous l'aile, train principal à quatre roues de chaque côté.",
+    "legende": "A330-200 F-RARF de l'armée de l'Air, 13 décembre 2013. Recadré (filigrane retiré par recadrage).",
+    "auteur": "Spotting973 (Guillaume Normand)",
+    "licence": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:F-RARF_(11411240183).jpg",
+    "largeur": 2400,
+    "hauteur": 1555
+   },
+   "detoure": false,
+   "reperes": [
+    {
+     "id": "reacteur",
+     "nom": "Réacteur",
+     "x": 0.21,
+     "y": 0.78,
+     "court": "Biréacteur.",
+     "explication": "Un des deux réacteurs sous les ailes.",
+     "termes": [],
+     "sources": [
+      "hg-airbus-a330-200"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.16,
+      "y": 0.7,
+      "l": 0.12,
+      "h": 0.17
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "cockpit",
+     "nom": "Poste de pilotage",
+     "x": 0.55,
+     "y": 0.59,
+     "court": "Avion de ligne.",
+     "explication": "Poste de pilotage d'avion de ligne A330.",
+     "termes": [],
+     "sources": [
+      "hg-airbus-a330-200"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.49,
+      "y": 0.56,
+      "l": 0.13,
+      "h": 0.07
+     },
+     "famille": "cabine"
+    },
+    {
+     "id": "derive",
+     "nom": "Dérive",
+     "x": 0.54,
+     "y": 0.22,
+     "court": "Aux couleurs nationales.",
+     "explication": "Dérive peinte aux couleurs bleu, blanc, rouge, avec l'inscription « République française » sur le fuselage.",
+     "termes": [],
+     "sources": [
+      "hg-airbus-a330-200"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.52,
+      "y": 0.02,
+      "l": 0.05,
+      "h": 0.47
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "aile-a330",
+     "nom": "Aile",
+     "x": 0.11,
+     "y": 0.64,
+     "court": "60,3 m d’envergure",
+     "explication": "60,3 m d'un bout d'aile à l'autre, plus que la longueur de l'avion (58,82 m). Vue de face, l'aile remonte vers ses extrémités : ce dièdre rend l'avion naturellement stable en roulis.",
+     "termes": [],
+     "sources": [
+      "hg-airbus-a330-200",
+      "hg-faa-phak-ch5"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.0,
+      "y": 0.59,
+      "l": 0.45,
+      "h": 0.12
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "train",
+     "nom": "Train principal",
+     "x": 0.36,
+     "y": 0.87,
+     "court": "Sous l’aile.",
+     "explication": "Train principal à boggies sous l'emplanture des ailes.",
+     "termes": [],
+     "sources": [
+      "hg-airbus-a330-200"
+     ],
+     "cadre": {
+      "x": 0.32,
+      "y": 0.72,
+      "l": 0.1,
+      "h": 0.18
+     }
+    }
+   ]
+  },
+  {
+   "id": "dessous",
+   "type": "vol",
+   "titre": "Vu de dessous",
+   "image": {
+    "fichier": "assets/vues/a330-200/dessous.webp",
+    "alt": "A330 de la République française vu de dessous en vol : aile en flèche, deux réacteurs, carénages en forme de canoë sous l'aile, plan horizontal et dérive tricolore.",
+    "legende": "A330-200 F-RARF de l'armée de l'Air en vol, 30 octobre 2015. Recadré (filigrane retiré par recadrage).",
+    "auteur": "Spotting973 (Guillaume Normand)",
+    "licence": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Airbus_A330-323_French_Air_Force_F-RARF_(22423724910).jpg",
+    "largeur": 2400,
+    "hauteur": 1782
+   },
+   "detoure": false,
+   "reperes": [
+    {
+     "id": "reacteur",
+     "nom": "Réacteur",
+     "x": 0.35,
+     "y": 0.36,
+     "court": "Biréacteur.",
+     "explication": "Un des deux réacteurs sous les ailes.",
+     "termes": [],
+     "sources": [
+      "hg-airbus-a330-200"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.31,
+      "y": 0.31,
+      "l": 0.13,
+      "h": 0.1
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "aile-a330",
+     "nom": "Aile",
+     "x": 0.58,
+     "y": 0.19,
+     "court": "60,3 m d’envergure",
+     "explication": "60,3 m d'un bout d'aile à l'autre, plus que la longueur de l'avion (58,82 m). Vue de face, l'aile remonte vers ses extrémités : ce dièdre rend l'avion naturellement stable en roulis.",
+     "termes": [],
+     "sources": [
+      "hg-airbus-a330-200",
+      "hg-faa-phak-ch5"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.41,
+      "y": 0.02,
+      "l": 0.33,
+      "h": 0.47
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "rails-volets",
+     "nom": "Carénages des rails de volets",
+     "x": 0.545,
+     "y": 0.32,
+     "court": "Les « canoës »",
+     "explication": "Sous l'aile, ces carénages allongés abritent les rails sur lesquels les volets glissent vers l'arrière et vers le bas : l'aile devient plus grande et plus cambrée pour voler lentement au décollage et à l'atterrissage.",
+     "termes": [],
+     "sources": [
+      "hg-faa-phak-ch6"
+     ],
+     "cadre": {
+      "x": 0.46,
+      "y": 0.22,
+      "l": 0.17,
+      "h": 0.2
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "empennage-a330",
+     "nom": "Plan horizontal",
+     "x": 0.85,
+     "y": 0.72,
+     "court": "Tangage",
+     "explication": "Le plan horizontal stabilise l'avion en tangage ; la gouverne de profondeur, à son bord arrière, fait monter ou descendre le nez.",
+     "termes": [],
+     "sources": [
+      "hg-faa-phak-ch6"
+     ],
+     "cadre": {
+      "x": 0.8,
+      "y": 0.57,
+      "l": 0.15,
+      "h": 0.26
+     },
+     "famille": "voilure"
+    }
+   ]
+  },
+  {
+   "id": "decollage",
+   "type": "vol",
+   "titre": "Au décollage",
+   "image": {
+    "fichier": "assets/vues/a330-200/decollage.webp",
+    "alt": "A330 blanc de la République française juste après le décollage, vu de trois quarts : train encore sorti, condensation au-dessus de l'aile, dérive tricolore.",
+    "legende": "A330-200 F-RARF en vol d'entraînement à la base aérienne 105 d'Évreux, 22 août 2011. Recadré.",
+    "auteur": "Dval027",
+    "licence": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:F-RARF_-_A330-200_-_French_Airforce_-_EVX_-_Training_BA105_CTM1275_-_04365.jpg",
+    "largeur": 2400,
+    "hauteur": 960
+   },
+   "detoure": false,
+   "reperes": [
+    {
+     "id": "reacteur",
+     "nom": "Réacteur",
+     "x": 0.61,
+     "y": 0.75,
+     "court": "Biréacteur.",
+     "explication": "Un des deux réacteurs sous les ailes.",
+     "termes": [],
+     "sources": [
+      "hg-airbus-a330-200"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.55,
+      "y": 0.67,
+      "l": 0.11,
+      "h": 0.2
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "cockpit",
+     "nom": "Poste de pilotage",
+     "x": 0.935,
+     "y": 0.4,
+     "court": "Avion de ligne.",
+     "explication": "Poste de pilotage d'avion de ligne A330.",
+     "termes": [],
+     "sources": [
+      "hg-airbus-a330-200"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.9,
+      "y": 0.35,
+      "l": 0.08,
+      "h": 0.1
+     },
+     "famille": "cabine"
+    },
+    {
+     "id": "derive",
+     "nom": "Dérive",
+     "x": 0.12,
+     "y": 0.45,
+     "court": "Aux couleurs nationales.",
+     "explication": "Dérive peinte aux couleurs bleu, blanc, rouge, avec l'inscription « République française » sur le fuselage.",
+     "termes": [],
+     "sources": [
+      "hg-airbus-a330-200"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.04,
+      "y": 0.28,
+      "l": 0.21,
+      "h": 0.38
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "train",
+     "nom": "Train principal",
+     "x": 0.52,
+     "y": 0.87,
+     "court": "Sous l’aile.",
+     "explication": "Train principal à boggies sous l'emplanture des ailes.",
+     "termes": [],
+     "sources": [
+      "hg-airbus-a330-200"
+     ],
+     "cadre": {
+      "x": 0.49,
+      "y": 0.77,
+      "l": 0.07,
+      "h": 0.15
+     }
+    }
+   ]
   }
  ]
 }
