@@ -76,8 +76,9 @@ function construire(): Fiche[] {
   for (const a of REGISTRE.appareils.values()) {
     const lieu = `Hangar · ${a.nom}`;
     const s = a.service;
-    add(lieu, `${a.nom} en service depuis ${fmtValeur(s.depuis)}.`, s.depuis.sources, s.depuis.statut);
-    add(lieu, `${a.nom} : ${fmtValeur(s.effectif)} en service à l’armée de l’Air et de l’Espace.`, s.effectif.sources, s.effectif.statut);
+    add(lieu, `${a.nom} ${a.enService ? 'en service depuis' : 'entré en service en'} ${fmtValeur(s.depuis)}.`, s.depuis.sources, s.depuis.statut);
+    if (a.enService) add(lieu, `${a.nom} : ${fmtValeur(s.effectif)} en service à l’armée de l’Air et de l’Espace.`, s.effectif.sources, s.effectif.statut);
+    else add(lieu, `${a.nom} : ${fmtValeur(s.effectif)} reçus par l’armée de l’Air au total ; plus en service${s.retrait ? ` (retrait ${fmtValeur(s.retrait)})` : ''}.`, s.effectif.sources, s.effectif.statut);
     if (s.retrait) add(lieu, `${a.nom} : retrait ${fmtValeur(s.retrait)}.`, s.retrait.sources, s.retrait.statut);
     for (const sp of Object.values(a.specs)) add(lieu, `${a.nom}, ${sp.libelle.toLowerCase()} : ${fmtValeur(sp)}${sp.note ? ` (${sp.note})` : ''}.`, sp.sources, sp.statut);
     for (const sec of a.sections) for (const b of sec.blocs) add(`${lieu} · ${sec.titre}`, b.texte, b.sources);

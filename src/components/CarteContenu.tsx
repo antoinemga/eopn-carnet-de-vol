@@ -67,6 +67,19 @@ function secteurs(lus: ReturnType<typeof useDecouverte>): Secteur[] {
       ouvrir: () => go('hangar', { appareil: a.id }),
     })),
   });
+  const vieux = [...REGISTRE.appareils.values()].filter((a) => !a.enService).sort((a, b) => a.nomCourt.localeCompare(b.nomCourt, 'fr'));
+  out.push({
+    id: 'anciens',
+    titre: 'Hangar des anciens',
+    sous: 'appareils retirés du service',
+    noeuds: vieux.map((a) => ({
+      cle: `appareil:${a.id}`,
+      titre: a.nomCourt,
+      lu: etatDe(lus, `appareil:${a.id}`),
+      meta: `retiré en ${String(a.service.retrait?.valeur ?? '?')}`,
+      ouvrir: () => go('hangar', { appareil: a.id }),
+    })),
+  });
   const unites = [...REGISTRE.unites.values()].filter((u) => !u.etat || u.etat === 'actif').sort((a, b) => a.designation.localeCompare(b.designation, 'fr', { numeric: true }));
   out.push({
     id: 'unites',

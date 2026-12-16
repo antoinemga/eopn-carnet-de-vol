@@ -38,6 +38,9 @@ const appareils = () => {
   const ordre = Object.keys(FAMILLES);
   return [...REGISTRE.appareils.values()].filter((a) => a.enService).sort((x, y) => ordre.indexOf(x.famille) - ordre.indexOf(y.famille));
 };
+/** Hangar des anciens : appareils retirés, du plus récemment retiré au plus ancien. Jamais mêlés à la flotte actuelle. */
+const anciens = () =>
+  [...REGISTRE.appareils.values()].filter((a) => !a.enService).sort((x, y) => Number(y.service.retrait?.valeur ?? 0) - Number(x.service.retrait?.valeur ?? 0));
 
 export function Hangar() {
   const { mode, setMode } = useCarnet();
@@ -76,9 +79,10 @@ export function Hangar() {
 
 function Explorer({ onLecon, onOral }: { onLecon: (id: string) => void; onOral: (item: string) => void }) {
   const list = appareils();
+  const vieux = anciens();
   const [id, setId] = useState(() => {
     const a = consumeParam('appareil');
-    return a && list.some((x) => x.id === a) ? a : list[0]?.id;
+    return a && REGISTRE.appareils.has(a) ? a : list[0]?.id;
   });
   const [cmp, setCmp] = useState<string>('');
   const a = REGISTRE.appareils.get(id) ?? list[0];
@@ -123,9 +127,29 @@ function Explorer({ onLecon, onOral }: { onLecon: (id: string) => void; onOral: 
               ))}
           </div>
         ))}
+        {vieux.length > 0 && (
+          <div className="hangar-fam hangar-anciens">
+            <span className="mono accent hangar-fam-h">ANCIENS</span>
+            {vieux.map((x) => (
+              <button
+                key={x.id}
+                type="button"
+                className={`hangar-tab lock-hover${x.id === a.id ? ' on' : ''}`}
+                aria-pressed={x.id === a.id}
+                onClick={() => {
+                  setId(x.id);
+                  setCmp('');
+                }}
+              >
+                <img src={imageUrl(REGISTRE.fil.get(x.id) ?? '', x.photo.fichier)} alt="" loading="lazy" />
+                <span>{x.nomCourt}</span>
+              </button>
+            ))}
+          </div>
+        )}
       </nav>
 
-      <Fiche key={a.id} a={a} b={b} cmp={cmp} setCmp={setCmp} others={list.filter((x) => x.id !== a.id)} onOpen={setId} onOral={onOral} />
+      <Fiche key={a.id} a={a} b={b} cmp={cmp} setCmp={setCmp} others={(a.enService ? list : vieux).filter((x) => x.id !== a.id)} onOpen={setId} onOral={onOral} />
 
       {lecons.length > 0 && (
         <>
@@ -164,6 +188,7 @@ function Fiche({ a, b, cmp, setCmp, others, onOpen, onOral }: { a: TAppareil; b?
     <article className="fiche">
       <header className="fiche-head rise">
         <span className="mono accent">
+          {!a.enService && `ANCIEN · RETIRÉ EN ${String(a.service.retrait?.valeur ?? '?')} · `}
           {FAMILLES[a.famille].toUpperCase()} · {a.constructeur.toUpperCase()} · {a.pays.toUpperCase()}
         </span>
         <h2 className="serif fiche-h">{a.nom}</h2>
@@ -296,8 +321,14 @@ function Fiche({ a, b, cmp, setCmp, others, onOpen, onOral }: { a: TAppareil; b?
                 </thead>
               )}
               <tbody>
-                <Ligne label="En service depuis" va={a.service.depuis} vb={b?.service.depuis} cmp={!!b} annee />
-                <Ligne label={`Effectif${a.service.effectif.date ? ` au ${a.service.effectif.date.split('-').reverse().join('/')}` : ''}`} va={a.service.effectif} vb={b?.service.effectif} cmp={!!b} />
+                <Ligne label={a.enService ? 'En service depuis' : 'Entrée en service'} va={a.service.depuis} vb={b?.service.depuis} cmp={!!b} annee />
+                {!a.enService && <Ligne label="Retrait du service" va={a.service.retrait} vb={b?.service.retrait} cmp={!!b} annee />}
+                <Ligne
+                  label={a.enService ? `Effectif${a.service.effectif.date ? ` au ${a.service.effectif.date.split('-').reverse().join('/')}` : ''}` : 'Reçus par l’armée de l’Air'}
+                  va={a.service.effectif}
+                  vb={b?.service.effectif}
+                  cmp={!!b}
+                />
                 {keys.map((k) => {
                   const sa = a.specs[k];
                   const sb = b?.specs[k];
@@ -370,7 +401,7 @@ function contexteAppareil(a: TAppareil) {
     sujet: `la fiche du ${a.nom} dans le Hangar`,
     faits: [
       `${a.nom} (${a.constructeur}, ${a.pays}) : ${brut(a.resume)}`,
-      `En service depuis ${fmt(a.service.depuis, true)} ; effectif : ${a.service.effectif.valeur === null ? `non publié${a.service.effectif.note ? ` (${a.service.effectif.note})` : ''}` : fmt(a.service.effectif)}${a.service.effectif.date ? ` au ${a.service.effectif.date}` : ''}.`,
+      `${a.enService ? '' : `Appareil retiré du service (${fmt(a.service.retrait, true)}). `}${a.enService ? 'En service depuis' : 'Entré en service en'} ${fmt(a.service.depuis, true)} ; ${a.enService ? 'effectif' : 'reçus au total'} : ${a.service.effectif.valeur === null ? `non publié${a.service.effectif.note ? ` (${a.service.effectif.note})` : ''}` : fmt(a.service.effectif)}${a.service.effectif.date ? ` au ${a.service.effectif.date}` : ''}.`,
       'Caractéristiques :',
       ...lignes,
       sourcesTexte(ids),
