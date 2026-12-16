@@ -16,6 +16,7 @@ import { PALONNIER_SKILL } from '../gen/palonnier';
 import { PATRONS_SKILL } from '../gen/patrons';
 import { PANNES_SKILL } from '../gen/pannes';
 import { TETE, TETE_SKILL } from '../gen/calcultete';
+import { SIGLES_NOM, SIGLES_SKILL } from '../gen/sigles';
 import { PILOTAGE_SKILL } from '../gen/pilotage';
 import { POURSUITE_SKILL } from '../gen/poursuite';
 import { ROTATION_SKILL } from '../gen/rotation';
@@ -38,6 +39,7 @@ const GENERATEURS: Record<string, string> = {
   [PILOTAGE_SKILL]: 'Pilotage tête haute',
   [PANNES_SKILL]: 'Diagnostic de panne',
   [TETE_SKILL]: TETE.nom,
+  [SIGLES_SKILL]: SIGLES_NOM,
   [COMPARAISON_SKILL]: 'Comparaison de chaînes',
   [ROTATION_SKILL]: 'Rotation mentale',
   [MATRICES_SKILL]: 'Matrices',
@@ -74,6 +76,7 @@ export const CALIBRAGE: Record<string, string[]> = {
 /** Ouvre l'exercice d'une clé « module:compétence » sur la bonne planche. */
 export function lancerCle(cle: string): void {
   const [m, s] = cle.split(':') as [Module, string];
+  if (s === SIGLES_SKILL) return go('escadrons', { train: 'sigles' });
   const route: Route =
     m === 'maths' || s === TETE_SKILL ? 'calcul' : m === 'instruments' || s === ATTITUDE_SKILL || s === PILOTAGE_SKILL || s === PANNES_SKILL ? 'cockpit' : m === 'carte' ? 'carte' : 'epreuves';
   go(route, { train: s });
