@@ -1308,6 +1308,56 @@
    "publie": null,
    "consulte": "2026-12-16",
    "note": "Livre officiel à jour au 1er septembre 1992, tiré de la rubrique « Un avion, une unité » d'Air Actualités ; contient les mêmes fiches « caractéristiques et performances » que les plaquettes CP_* et l'historique de chaque escadre (dates d'arrivée des appareils). Copie hébergée par traditions-air.fr"
+  },
+  {
+   "id": "hg-aae-cp-dc8-72cf",
+   "titre": "DC 8 72 CF : caractéristiques et performances",
+   "editeur": "Armée de l'air, escadron de transport 3/60 Esterel (Villacoublay)",
+   "url": "https://www.traditions-air.fr/texte/documents_pdf/CP_DC8-72CF.pdf",
+   "type": "primaire",
+   "publie": null,
+   "consulte": "2026-12-16",
+   "note": "Fiche d'époque (vers 1992, reprise dans le livre du Sirpa Air) ; masse maximale lue « 1521 » (152 t), carburant « 91 8001 » (91 800 L), rayon d'action « 750 km » manifestement tronqué (non repris)"
+  },
+  {
+   "id": "hg-aae-cp-n262",
+   "titre": "Nord 262 « Frégate » : caractéristiques et performances",
+   "editeur": "Armée de l'air, 65e escadre de transport GAEL (Villacoublay)",
+   "url": "https://www.traditions-air.fr/texte/documents_pdf/CP_N262Fregate.pdf",
+   "type": "primaire",
+   "publie": null,
+   "consulte": "2026-12-16",
+   "note": "Fiche d'époque (vers 1992) ; unités ET 1/65 Vendôme, ETE 41 Verdun, ETE 43 Médoc, ETE 44 Mistral, GE 316 (N 262 AEN)"
+  },
+  {
+   "id": "hg-aae-cp-n262-aen",
+   "titre": "Nord 262 « AEN » : caractéristiques et performances",
+   "editeur": "Armée de l'air, groupement école 316 (Toulouse-Francazal)",
+   "url": "https://www.traditions-air.fr/texte/documents_pdf/CP_N262_AEN.pdf",
+   "type": "primaire",
+   "publie": null,
+   "consulte": "2026-12-16",
+   "note": "Fiche d'époque (vers 1992) de la version d'entraînement à la navigation : 2 pilotes, 1 mécanicien, 6 navigateurs"
+  },
+  {
+   "id": "hg-wiki-esterel-fr",
+   "titre": "Escadron de transport 3/60 Esterel",
+   "editeur": "Wikipédia (en français)",
+   "url": "https://fr.wikipedia.org/wiki/Escadron_de_transport_3/60_Esterel",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-16",
+   "note": "DC-8-55 et -72 de 1968 à 2004 (F-RAFA à F-RAFD, F-RAFF, F-RAFG), flotte « jusqu'à son extinction en 2004 » ; A310 dès 1993, A340 en 2006, A330-200 de 2020 à 2022"
+  },
+  {
+   "id": "hg-technoscience-n262",
+   "titre": "Nord-Aviation N262",
+   "editeur": "Techno-Science.net (reprise d’un article de Wikipédia)",
+   "url": "https://www.techno-science.net/fr/definitions/nord-aviation-n262",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-16",
+   "note": "N 262 de l'armée de l'Air dans les escadrons de transport et d'entraînement 41 à 44 et à l'ET 1/65 ; « les derniers appareils ont été réformés le 1 juillet 2004 »"
   }
  ]
 }

@@ -1,0 +1,527 @@
+{
+ "contenu": "eopn-contenu/1",
+ "id": "nord-262",
+ "nom": "Nord 262 Frégate",
+ "nomCourt": "Nord 262",
+ "famille": "liaison",
+ "constructeur": "Nord-Aviation, puis Aérospatiale",
+ "pays": "France",
+ "enService": false,
+ "service": {
+  "depuis": {
+   "valeur": 1968,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-n262",
+    "hg-sirpa-avions-hommes-1992"
+   ],
+   "note": "Mise en service en 1968 (fiche d'époque) ; premier vol du type en 1961. Version AEN d'entraînement à la navigation en service en 1986."
+  },
+  "retrait": {
+   "valeur": 2004,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-technoscience-n262"
+   ],
+   "note": "« Les derniers appareils ont été réformés le 1er juillet 2004 » (reprise d'un article de Wikipédia, source secondaire)."
+  },
+  "effectif": {
+   "valeur": "non établi",
+   "precision": "exacte",
+   "statut": "incertain",
+   "sources": [
+    "hg-sirpa-avions-hommes-1992"
+   ],
+   "note": "Aucune source consultée ne donne le total reçu par l'armée de l'Air. En 1973, l'escadron 1/65 Vendôme en avait six (Sirpa Air, 1992). Plus en service."
+  },
+  "unites": [],
+  "remarques": "Selon la fiche d'époque : ET 1/65 Vendôme (Villacoublay), escadrons de transport et d'entraînement 41 Verdun (Metz), 43 Médoc (Mérignac) et 44 Mistral (Aix-les-Milles), et groupement école 316 à Toulouse-Francazal pour la version AEN."
+ },
+ "resume": "Le petit bimoteur de liaison de l'armée de l'Air de 1968 à 2004 : transport de personnalités, liaisons régionales, évacuations sanitaires. Sa version AEN, à Toulouse, a formé les navigateurs de l'armée de l'Air.",
+ "roles": [
+  "Liaisons et transport de personnalités",
+  "Évacuations sanitaires",
+  "Formation des navigateurs (version AEN, groupement école 316)"
+ ],
+ "specs": {
+  "envergure": {
+   "valeur": 22.6,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-n262"
+   ],
+   "unite": "m",
+   "libelle": "Envergure"
+  },
+  "longueur": {
+   "valeur": 19.28,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-n262"
+   ],
+   "unite": "m",
+   "libelle": "Longueur"
+  },
+  "hauteur": {
+   "valeur": 6.27,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-n262"
+   ],
+   "unite": "m",
+   "libelle": "Hauteur"
+  },
+  "masseVide": {
+   "valeur": 7.5,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-n262"
+   ],
+   "unite": "t",
+   "note": "8,3 t pour la version AEN.",
+   "libelle": "Masse à vide équipé"
+  },
+  "masseMax": {
+   "valeur": 10.8,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-n262"
+   ],
+   "unite": "t",
+   "libelle": "Masse maximale au décollage"
+  },
+  "carburant": {
+   "valeur": 2,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-n262"
+   ],
+   "unite": "t",
+   "libelle": "Carburant maximal"
+  },
+  "moteurs": {
+   "valeur": 2,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-n262"
+   ],
+   "unite": "unités",
+   "note": "Turbopropulseurs Turbomeca Bastan VII.",
+   "libelle": "Nombre de moteurs"
+  },
+  "puissanceUnitaire": {
+   "valeur": "1 060 ch",
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-n262"
+   ],
+   "note": "Sur l'hélice.",
+   "libelle": "Puissance par moteur"
+  },
+  "plafond": {
+   "valeur": 8200,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-n262"
+   ],
+   "unite": "m",
+   "libelle": "Plafond opérationnel"
+  },
+  "vitesseMax": {
+   "valeur": 238,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-n262"
+   ],
+   "unite": "kt",
+   "note": "440 km/h.",
+   "libelle": "Vitesse maximale"
+  },
+  "roulageDecollage": {
+   "valeur": 780,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-n262"
+   ],
+   "unite": "m",
+   "libelle": "Roulage au décollage"
+  },
+  "roulageAtterrissage": {
+   "valeur": 710,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-n262"
+   ],
+   "unite": "m",
+   "libelle": "Roulage à l'atterrissage"
+  },
+  "passagers": {
+   "valeur": 24,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-n262"
+   ],
+   "unite": "personnes",
+   "note": "10 sur la version AEN, qui emportait 6 navigateurs en formation.",
+   "libelle": "Passagers"
+  },
+  "equipage": {
+   "valeur": 4,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-n262"
+   ],
+   "unite": "personnes",
+   "note": "2 pilotes, 1 mécanicien de conduite, 1 chef de sécurité cabine.",
+   "libelle": "Équipage"
+  }
+ },
+ "sections": [
+  {
+   "titre": "Le bimoteur des liaisons",
+   "blocs": [
+    {
+     "texte": "À Villacoublay, l'escadron 1/65 Vendôme du GAEL (groupement aérien d'entraînement et de liaison) a reçu ses premiers Nord 262 en 1968 ; en 1973, il en avait six (Sirpa Air, 1992).",
+     "termes": [],
+     "sources": [
+      "hg-sirpa-avions-hommes-1992"
+     ]
+    },
+    {
+     "texte": "Liaisons pour l'administration centrale, transport de personnalités civiles et militaires, [[evasan|évacuations sanitaires]] et instruction : 24 passagers, deux [[turbopropulseur|turbopropulseurs]] Bastan de 1 060 ch, 440 km/h (fiche d'époque).",
+     "termes": [
+      "evasan",
+      "turbopropulseur"
+     ],
+     "sources": [
+      "hg-aae-cp-n262"
+     ]
+    },
+    {
+     "texte": "En région, les escadrons de transport et d'entraînement de Metz, Mérignac et Aix-les-Milles en avaient aussi (fiche d'époque).",
+     "termes": [],
+     "sources": [
+      "hg-aae-cp-n262"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "L'école des navigateurs",
+   "blocs": [
+    {
+     "texte": "En 1986, le Nord 262 AEN (avion école de navigation) a remplacé le Noratlas au groupement école 316 de Toulouse-Francazal. Avec 2 pilotes, 1 mécanicien et 6 navigateurs à bord, il formait les navigateurs de combat et ceux du transport et du ravitaillement (Sirpa Air, 1992, et fiche AEN).",
+     "termes": [],
+     "sources": [
+      "hg-sirpa-avions-hommes-1992",
+      "hg-aae-cp-n262-aen"
+     ]
+    },
+    {
+     "texte": "Le besoin en navigateurs a culminé en 1989, avec 45 brevets délivrés (Sirpa Air, 1992).",
+     "termes": [],
+     "sources": [
+      "hg-sirpa-avions-hommes-1992"
+     ]
+    }
+   ]
+  }
+ ],
+ "differences": [
+  {
+   "avec": "cn-235",
+   "sujet": "Deux bimoteurs à aile haute",
+   "ici": "24 passagers, 10,8 t au décollage, liaison et formation.",
+   "laBas": "44 passagers ou 36 parachutistes, 16,5 t, transport tactique.",
+   "pourquoi": "Le Nord 262 était un avion de liaison ; le CN-235, plus gros, a une rampe arrière et fait du transport tactique.",
+   "sources": [
+    "hg-aae-cp-n262",
+    "hg-blm-cn235",
+    "hg-wiki-cn235-fr"
+   ]
+  }
+ ],
+ "reperes": [
+  {
+   "id": "cockpit",
+   "nom": "Poste de pilotage",
+   "x": 0.82,
+   "y": 0.52,
+   "court": "2 pilotes",
+   "explication": "Deux pilotes, un mécanicien de conduite et un chef de sécurité cabine (fiche d'époque).",
+   "termes": [],
+   "sources": [
+    "hg-aae-cp-n262"
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.75,
+    "y": 0.42,
+    "l": 0.14,
+    "h": 0.12
+   },
+   "famille": "cabine"
+  },
+  {
+   "id": "helice",
+   "nom": "Turbopropulseur Bastan",
+   "x": 0.6,
+   "y": 0.36,
+   "court": "2 × 1 060 ch",
+   "explication": "Deux [[turbopropulseur|turbopropulseurs]] Turbomeca Bastan VII de 1 060 ch sur l'hélice : 440 km/h au maximum (fiche d'époque).",
+   "termes": [
+    "turbopropulseur"
+   ],
+   "sources": [
+    "hg-aae-cp-n262"
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.52,
+    "y": 0.12,
+    "l": 0.14,
+    "h": 0.42
+   },
+   "famille": "motorisation"
+  },
+  {
+   "id": "aile",
+   "nom": "Aile haute",
+   "x": 0.3,
+   "y": 0.28,
+   "court": "Pistes courtes",
+   "explication": "L'[[aile-haute|aile haute]] dégage la cabine ; il roulait 780 m au décollage et 710 m à l'atterrissage (fiche d'époque).",
+   "termes": [
+    "aile-haute"
+   ],
+   "sources": [
+    "hg-aae-cp-n262"
+   ],
+   "cadre": {
+    "x": 0.03,
+    "y": 0.15,
+    "l": 0.45,
+    "h": 0.2
+   },
+   "famille": "voilure"
+  },
+  {
+   "id": "cabine",
+   "nom": "Cabine",
+   "x": 0.42,
+   "y": 0.5,
+   "court": "24 passagers",
+   "explication": "24 passagers en liaison ; sur la version AEN, 6 élèves navigateurs avec leurs postes de travail (fiches d'époque).",
+   "termes": [],
+   "sources": [
+    "hg-aae-cp-n262",
+    "hg-aae-cp-n262-aen"
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.25,
+    "y": 0.45,
+    "l": 0.35,
+    "h": 0.1
+   },
+   "famille": "cabine"
+  },
+  {
+   "id": "train",
+   "nom": "Carénage de train",
+   "x": 0.45,
+   "y": 0.64,
+   "court": "Sous le fuselage",
+   "explication": "Le train principal se range dans un carénage sous le fuselage, comme sur la plupart des avions à aile haute.",
+   "termes": [],
+   "sources": [
+    "hg-aae-cp-n262"
+   ],
+   "cadre": {
+    "x": 0.35,
+    "y": 0.56,
+    "l": 0.2,
+    "h": 0.16
+   }
+  }
+ ],
+ "anecdotes": [],
+ "entretien": [
+  {
+   "texte": "Bimoteur de liaison de l'armée de l'Air de 1968 à 2004 : personnalités, liaisons régionales, évacuations sanitaires.",
+   "type": "role",
+   "statut": "secondaire",
+   "sources": [
+    "hg-aae-cp-n262",
+    "hg-technoscience-n262"
+   ]
+  },
+  {
+   "texte": "Sa version AEN a formé les navigateurs de l'armée de l'Air à Toulouse à partir de 1986, avec 6 élèves à bord.",
+   "type": "histoire",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-avions-hommes-1992",
+    "hg-aae-cp-n262-aen"
+   ]
+  }
+ ],
+ "photo": {
+  "fichier": "assets/vues/nord-262/profil.webp",
+  "alt": "Nord 262 blanc à extrémités orange, au sol, vu de trois quarts avant droit, nez à droite : nez orange, cockpit vitré, aile haute avec moteur et hélice, carénage de train sous le fuselage, hublots ronds.",
+  "legende": "Nord 262 n° 110 (code AS) de l'escadron de transport et d'entraînement 41 Verdun sur la base aérienne 112 de Reims, septembre 1997. Recadré.",
+  "auteur": "Mike-tango",
+  "licence": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:N262_ETE41.jpg",
+  "largeur": 1920,
+  "hauteur": 873
+ },
+ "photos": [],
+ "verifie": {
+  "date": "2026-12-16",
+  "par": "fil Hangar",
+  "pointsOuverts": [
+   "Effectif total reçu non trouvé.",
+   "Date de retrait (1er juillet 2004) d'après une reprise de Wikipédia (secondaire).",
+   "Une seule photo libre d'un Nord 262 de l'armée de l'Air trouvée sur Commons (16/12/2026)."
+  ]
+ },
+ "vues": [
+  {
+   "id": "profil",
+   "type": "profil",
+   "titre": "Profil",
+   "image": {
+    "fichier": "assets/vues/nord-262/profil.webp",
+    "alt": "Nord 262 blanc à extrémités orange, au sol, vu de trois quarts avant droit, nez à droite : nez orange, cockpit vitré, aile haute avec moteur et hélice, carénage de train sous le fuselage, hublots ronds.",
+    "legende": "Nord 262 n° 110 (code AS) de l'escadron de transport et d'entraînement 41 Verdun sur la base aérienne 112 de Reims, septembre 1997. Recadré.",
+    "auteur": "Mike-tango",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:N262_ETE41.jpg",
+    "largeur": 1920,
+    "hauteur": 873
+   },
+   "detoure": false,
+   "reperes": [
+    {
+     "id": "cockpit",
+     "nom": "Poste de pilotage",
+     "x": 0.82,
+     "y": 0.52,
+     "court": "2 pilotes",
+     "explication": "Deux pilotes, un mécanicien de conduite et un chef de sécurité cabine (fiche d'époque).",
+     "termes": [],
+     "sources": [
+      "hg-aae-cp-n262"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.75,
+      "y": 0.42,
+      "l": 0.14,
+      "h": 0.12
+     },
+     "famille": "cabine"
+    },
+    {
+     "id": "helice",
+     "nom": "Turbopropulseur Bastan",
+     "x": 0.6,
+     "y": 0.36,
+     "court": "2 × 1 060 ch",
+     "explication": "Deux [[turbopropulseur|turbopropulseurs]] Turbomeca Bastan VII de 1 060 ch sur l'hélice : 440 km/h au maximum (fiche d'époque).",
+     "termes": [
+      "turbopropulseur"
+     ],
+     "sources": [
+      "hg-aae-cp-n262"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.52,
+      "y": 0.12,
+      "l": 0.14,
+      "h": 0.42
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "aile",
+     "nom": "Aile haute",
+     "x": 0.3,
+     "y": 0.28,
+     "court": "Pistes courtes",
+     "explication": "L'[[aile-haute|aile haute]] dégage la cabine ; il roulait 780 m au décollage et 710 m à l'atterrissage (fiche d'époque).",
+     "termes": [
+      "aile-haute"
+     ],
+     "sources": [
+      "hg-aae-cp-n262"
+     ],
+     "cadre": {
+      "x": 0.03,
+      "y": 0.15,
+      "l": 0.45,
+      "h": 0.2
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "cabine",
+     "nom": "Cabine",
+     "x": 0.42,
+     "y": 0.5,
+     "court": "24 passagers",
+     "explication": "24 passagers en liaison ; sur la version AEN, 6 élèves navigateurs avec leurs postes de travail (fiches d'époque).",
+     "termes": [],
+     "sources": [
+      "hg-aae-cp-n262",
+      "hg-aae-cp-n262-aen"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.25,
+      "y": 0.45,
+      "l": 0.35,
+      "h": 0.1
+     },
+     "famille": "cabine"
+    },
+    {
+     "id": "train",
+     "nom": "Carénage de train",
+     "x": 0.45,
+     "y": 0.64,
+     "court": "Sous le fuselage",
+     "explication": "Le train principal se range dans un carénage sous le fuselage, comme sur la plupart des avions à aile haute.",
+     "termes": [],
+     "sources": [
+      "hg-aae-cp-n262"
+     ],
+     "cadre": {
+      "x": 0.35,
+      "y": 0.56,
+      "l": 0.2,
+      "h": 0.16
+     }
+    }
+   ]
+  }
+ ]
+}
