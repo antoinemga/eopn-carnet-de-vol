@@ -43,9 +43,16 @@ export const SIGLES: Record<string, string> = {
   EC: 'escadron de chasse',
   ECE: 'escadron de chasse et d’expérimentation',
   ET: 'escadron de transport',
-  ERVTS: 'escadron de ravitaillement en vol et de transport stratégiques',
+  // Au singulier, comme dans les textes officiels (seule l'escadre EARTS est au pluriel).
+  ERVTS: 'escadron de ravitaillement en vol et de transport stratégique',
   EH: 'escadron d’hélicoptères',
   ED: 'escadron de drones',
+  ETR: 'escadron de transformation Rafale',
+  ETP: 'escadron de transformation Phénix',
+  EEA: 'escadron électronique aéroporté',
+  EIV: 'escadron d’instruction en vol',
+  EAC: 'école de l’aviation de chasse',
+  CIEH: 'centre d’instruction des équipages d’hélicoptères',
 };
 /** Désignations de tradition : à montrer comme exceptions, jamais comme règle. */
 export const TRADITION: Record<string, string> = {
@@ -203,8 +210,11 @@ export interface DesigItem {
   explication: string;
 }
 
+/** Sigles dont le « x/y » se lit sans ambiguïté escadron/escadre : les seuls qu'on fait décoder. */
+const SIGLES_DESIGNATION = new Set(['EC', 'ECE', 'ET', 'ERVTS', 'EH', 'ED']);
+
 export function poolDesig(unites: TUnite[]): TUnite[] {
-  return unites.filter((u) => estEscadron(u) && actif(u) && u.numero && SIGLES[lire(u).sigle ?? ''] && u.statut !== 'incertain');
+  return unites.filter((u) => estEscadron(u) && actif(u) && u.numero && SIGLES_DESIGNATION.has(lire(u).sigle ?? '') && u.statut !== 'incertain');
 }
 
 export function makeDesig(unites: TUnite[], echelon: number, seed: number): DesigItem {
