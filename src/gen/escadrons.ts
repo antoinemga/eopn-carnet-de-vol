@@ -15,6 +15,13 @@ export const ESC_EOPN = ['EOPN-020'];
 export const actif = (u: TUnite) => (u.etat ?? 'actif') === 'actif';
 export const estEscadron = (u: TUnite) => u.rang === 'escadron';
 export const estEscadre = (u: TUnite) => u.rang === 'escadre';
+/** Ce qui peut porter des escadrons : une escadre, ou un groupement (école de l'aviation de chasse, EAC 315). */
+export const estChef = (u: TUnite) => u.rang === 'escadre' || u.rang === 'groupement';
+/** Ordre des colonnes : les escadres par numéro, puis les groupements. */
+export const ordreChef = (a: TUnite, b: TUnite) =>
+  (a.rang === 'groupement' ? 1 : 0) - (b.rang === 'groupement' ? 1 : 0) || Number(a.designation.match(/^\d+/)?.[0] ?? 999) - Number(b.designation.match(/^\d+/)?.[0] ?? 999) || a.designation.localeCompare(b.designation, 'fr');
+/** Escadrilles qui portent une cigogne (héritage « Cigogne de … »), d'après la fiche de chaque escadron. */
+export const estCigogne = (e: { heritage?: string }) => /^« Cigogne/.test(e.heritage ?? '');
 
 export function nomBase(id: string): string {
   const b = BASES.find((x) => x.id === id);
@@ -360,12 +367,12 @@ const parNumero = (a: TUnite, b: TUnite) => {
 };
 export function organigramme(unites: TUnite[], opts: { sommeil?: boolean; type?: TUnite['type'] } = {}): Branche[] {
   const vis = (u: TUnite) => opts.sommeil || actif(u);
-  const escadres = unites.filter((u) => estEscadre(u) && vis(u));
-  const enfants = unites.filter((u) => !estEscadre(u) && vis(u) && (!opts.type || u.type === opts.type));
+  const escadres = unites.filter((u) => estChef(u) && vis(u));
+  const enfants = unites.filter((u) => !estChef(u) && vis(u) && (!opts.type || u.type === opts.type));
   const out: Branche[] = escadres
     .map((e) => ({ escadre: e, escadrons: enfants.filter((u) => u.parent === e.id).sort(parNumero) }))
     .filter((b) => b.escadrons.length > 0 || (!opts.type && opts.sommeil));
-  out.sort((a, b) => Number(a.escadre!.designation.match(/^\d+/)?.[0] ?? 999) - Number(b.escadre!.designation.match(/^\d+/)?.[0] ?? 999));
+  out.sort((a, b) => ordreChef(a.escadre!, b.escadre!));
   const seules = enfants.filter((u) => !u.parent || !escadres.some((e) => e.id === u.parent));
   if (seules.length) out.push({ escadre: null, escadrons: seules.sort((a, b) => a.base.localeCompare(b.base) || parNumero(a, b)) });
   return out;

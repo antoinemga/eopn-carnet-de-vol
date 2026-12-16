@@ -6,16 +6,29 @@ import { ConfidencePicker, Verdict } from '../../../design/stark/components';
 import { signal } from '../../../design/stark/feedback';
 import type { TUnite } from '../../content/schema';
 import type { Confiance } from '../../engine/types';
-import { actif, dateLisible, estEscadre, estEscadron, nomBase, organigramme } from '../../gen/escadrons';
+import { SourceLine } from '../ItemView';
+import { actif, dateLisible, estChef, estCigogne, estEscadron, nomBase, ordreChef, organigramme } from '../../gen/escadrons';
 import { makeRng, newSeed } from '../../lib/rng';
 import { Pastille, UNITES, nomAv, uniteDe } from './fiche';
 
+/** Bandeau d'une colonne : « 4E ESCADRE », « GROUPEMENT », ou « SANS ESCADRE ». */
+const kicker = (e: TUnite | null) => (!e ? 'SANS ESCADRE' : e.rang === 'groupement' ? 'GROUPEMENT · ÉCOLE' : `${e.designation.match(/^\d+/)?.[0] ?? ''}E ESCADRE`);
 const court = (e: TUnite) => e.designation.replace(/ escadre (de |aérienne de )?/, ' esc. ').replace(/^(\d+e) esc\. .*/, '$1 escadre');
 
 export function OrgaDecouvrir({ seule, sommeil = false, selected, onSelect }: { seule?: string; sommeil?: boolean; selected?: string | null; onSelect?: (id: string) => void }) {
   const branches = organigramme(UNITES, { sommeil }).filter((b) => !seule || b.escadre?.id === seule);
   const [ouvertes, setOuvertes] = useState<Set<string>>(() => new Set(seule ? [] : []));
   const [esc, setEsc] = useState<string | null>(null);
+  const [cigognes, setCigognes] = useState(false);
+  const aCigogne = (u: TUnite) => (u.escadrilles ?? []).some(estCigogne);
+  const nCig = branches.flatMap((b) => b.escadrons).flatMap((u) => (u.escadrilles ?? []).filter(estCigogne));
+  const basculeCigognes = () => {
+    const on = !cigognes;
+    setCigognes(on);
+    setEsc(null);
+    setOuvertes(on ? new Set(branches.filter((b) => b.escadrons.some(aCigogne)).map((b) => b.escadre?.id ?? 'sans')) : new Set());
+    signal(on ? 'projeter' : 'tick');
+  };
   const bascule = (id: string) => {
     setOuvertes((s) => {
       const n = new Set(s);
@@ -34,19 +47,32 @@ export function OrgaDecouvrir({ seule, sommeil = false, selected, onSelect }: { 
           <button type="button" className="ob-chip" onClick={tout}>
             Tout éclater
           </button>
-          <button type="button" className="ob-chip" onClick={() => setOuvertes(new Set())}>
+          <button type="button" className="ob-chip" onClick={() => (setOuvertes(new Set()), setCigognes(false))}>
             Tout replier
           </button>
+          {nCig.length > 0 && (
+            <button type="button" className={`ob-chip ob-chip-cig${cigognes ? ' on' : ''}`} aria-pressed={cigognes} onClick={basculeCigognes}>
+              Escadrilles à la cigogne
+            </button>
+          )}
         </div>
       )}
-      <div className={`ob-orga-grid${seule ? ' seule' : ''}`}>
+      {cigognes && !seule && (
+        <div className="ob-cig-note">
+          <p>
+            <b>{nCig.length} escadrilles portent une cigogne</b>, réparties dans {new Set(branches.flatMap((b) => b.escadrons).filter(aCigogne).map((u) => u.id)).size} escadrons : la cigogne n’est pas réservée au 1/2 Cigognes. Chacune a la sienne (Guynemer, Fonck, Navarre…), écrite sous son nom.
+          </p>
+          <SourceLine ids={['es-aae-cigonex-2025']} statut="officiel" />
+        </div>
+      )}
+      <div className={`ob-orga-grid${seule ? ' seule' : ''}${cigognes ? ' cig' : ''}`}>
         {branches.map((b) => {
           const id = b.escadre?.id ?? 'sans';
           const ouverte = ouvertes.has(id);
           return (
             <section key={id} className={`ob-br${ouverte ? ' ouverte' : ''}${b.escadre && !actif(b.escadre) ? ' dort' : ''}`}>
               <button type="button" className={`ob-esc-card lock-hover${selected === id ? ' on' : ''}`} aria-expanded={ouverte} onClick={() => bascule(id)}>
-                <span className="mono accent ob-esc-k">{b.escadre ? `${b.escadre.designation.match(/^\d+/)?.[0] ?? ''}E ESCADRE` : 'SANS ESCADRE'}</span>
+                <span className="mono accent ob-esc-k">{kicker(b.escadre)}</span>
                 <span className="serif ob-esc-t">{b.escadre ? b.escadre.designation : 'Rattachées à leur base'}</span>
                 <span className="mono faint ob-esc-m">
                   {b.escadre ? `${nomBase(b.escadre.base)} · ` : ''}
@@ -58,8 +84,10 @@ export function OrgaDecouvrir({ seule, sommeil = false, selected, onSelect }: { 
                 <div className="ob-fan">
                   <span className="ob-tronc" aria-hidden="true" />
                   <ul className="ob-fan-l">
-                    {b.escadrons.map((u, i) => (
-                      <li key={u.id} style={{ animationDelay: `${i * 90}ms` }} className={`${actif(u) ? '' : 'dort'}${esc === u.id && u.escadrilles?.length ? ' ouvert' : ''}`}>
+                    {b.escadrons.map((u, i) => {
+                      const montre = (esc === u.id || (cigognes && aCigogne(u))) && (u.escadrilles?.length ?? 0) > 0;
+                      return (
+                      <li key={u.id} style={{ animationDelay: `${i * 90}ms` }} className={`${actif(u) ? '' : 'dort'}${montre ? ' ouvert' : ''}${cigognes ? (aCigogne(u) ? ' cig-on' : ' cig-off') : ''}`}>
                         <button
                           type="button"
                           className={`ob-u lock-hover${selected === u.id ? ' on' : ''}`}
@@ -77,10 +105,10 @@ export function OrgaDecouvrir({ seule, sommeil = false, selected, onSelect }: { 
                           </span>
                           {!actif(u) && <span className="mono ob-u-s">EN SOMMEIL{u.fin ? ` · ${dateLisible(u.fin)}` : ''}</span>}
                         </button>
-                        {esc === u.id && u.escadrilles && u.escadrilles.length > 0 && (
+                        {montre && (
                           <ul className="ob-escl">
-                            {u.escadrilles.map((e, k) => (
-                              <li key={e.id} style={{ animationDelay: `${k * 70}ms` }}>
+                            {u.escadrilles!.map((e, k) => (
+                              <li key={e.id} style={{ animationDelay: `${k * 70}ms` }} className={cigognes ? (estCigogne(e) ? 'cig' : 'pas-cig') : undefined}>
                                 <span className="mono ob-esc-n">{e.nom}</span>
                                 {e.heritage && <span className="ob-esc-h">{e.heritage}</span>}
                                 <Pastille statut={e.statut} />
@@ -89,7 +117,8 @@ export function OrgaDecouvrir({ seule, sommeil = false, selected, onSelect }: { 
                           </ul>
                         )}
                       </li>
-                    ))}
+                      );
+                    })}
                   </ul>
                 </div>
               )}
@@ -114,15 +143,16 @@ export interface ResultatOrga {
 
 const SANS = 'sans';
 
-export function OrgaReconstituer({ types, seed, onFini, onSuite, suiteLabel }: { types: TUnite['type'][]; seed?: number; onFini?: (r: ResultatOrga) => void; onSuite?: () => void; suiteLabel?: string }) {
+export function OrgaReconstituer({ types = [], base, seed, onFini, onSuite, suiteLabel }: { types?: TUnite['type'][]; base?: string; seed?: number; onFini?: (r: ResultatOrga) => void; onSuite?: () => void; suiteLabel?: string }) {
   const graine = useRef(seed ?? newSeed()).current;
   const { jetons, colonnes } = useMemo(() => {
     const rng = makeRng(graine);
-    const jetons = rng.shuffle(UNITES.filter((u) => estEscadron(u) && actif(u) && types.includes(u.type) && u.statut !== 'incertain'));
+    const jetons = rng.shuffle(UNITES.filter((u) => estEscadron(u) && actif(u) && (base ? u.base === base : types.includes(u.type)) && u.statut !== 'incertain'));
     const ids = new Set(jetons.map((u) => u.parent).filter(Boolean));
-    const colonnes = UNITES.filter((e) => estEscadre(e) && actif(e) && ids.has(e.id)).sort((a, b) => Number(a.designation.match(/^\d+/)?.[0]) - Number(b.designation.match(/^\d+/)?.[0]));
+    const colonnes = UNITES.filter((e) => estChef(e) && actif(e) && ids.has(e.id)).sort(ordreChef);
     return { jetons, colonnes };
-  }, [graine, types]);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [graine, base, types.join('+')]);
   const vraie = (u: TUnite) => (u.parent && colonnes.some((c) => c.id === u.parent) ? u.parent : SANS);
   const [place, setPlace] = useState<Record<string, string>>({});
   const [sel, setSel] = useState<string | null>(null);
@@ -174,7 +204,7 @@ export function OrgaReconstituer({ types, seed, onFini, onSuite, suiteLabel }: {
               Range <b>{nom(jetons.find((u) => u.id === sel)!)}</b> : touche sa colonne.
             </>
           ) : reste.length ? (
-            'Touche un escadron, puis la colonne de son escadre.'
+            base ? 'Touche une unité, puis la colonne de son chef : escadre, école, ou personne.' : 'Touche un escadron, puis la colonne de son escadre.'
           ) : fini ? (
             `${justes} sur ${jetons.length} bien rangés.`
           ) : (
@@ -195,7 +225,7 @@ export function OrgaReconstituer({ types, seed, onFini, onSuite, suiteLabel }: {
         </div>
       )}
       <div className="ob-cols">
-        {[...colonnes.map((c) => ({ id: c.id, t: c.designation, b: nomBase(c.base) })), { id: SANS, t: 'Sans escadre', b: 'rattachés à leur base' }].map((c) => (
+        {[...colonnes.map((c) => ({ id: c.id, t: c.designation, b: nomBase(c.base) })), { id: SANS, t: 'Sans escadre', b: base ? 'rattachés à la base' : 'rattachés à leur base' }].map((c) => (
           <div
             key={c.id}
             role="button"
@@ -229,13 +259,18 @@ export function OrgaReconstituer({ types, seed, onFini, onSuite, suiteLabel }: {
         <Verdict
           issue={justes === jetons.length ? 'juste' : justes >= jetons.length * 0.75 ? 'proche' : 'faux'}
           attendu={`${justes} / ${jetons.length}`}
-          pourquoi={
+          pourquoi={[
             fautes.length === 0
               ? 'Ordre de bataille reconstitué sans faute.'
               : [...new Set(fautes.map(vraie))]
-                  .map((id) => (id === SANS ? 'Sans escadre : ces escadrons gardent un numéro d’origine mais dépendent directement de leur base.' : `${uniteDe(id)!.designation} : ${uniteDe(id)!.reperes?.[0] ?? nomBase(uniteDe(id)!.base)}`))
-                  .join(' ')
-          }
+                  .map((id) => (id === SANS ? 'Sans escadre : ces escadrons gardent un numéro d’origine mais dépendent directement de leur base.' : `${uniteDe(id)!.designation} : ${(uniteDe(id)!.reperes?.[0] ?? nomBase(uniteDe(id)!.base)).replace(/([^.!?])$/, '$1.')}`))
+                  .join(' '),
+            base
+              ? `À retenir : une base n’est pas une escadre. Sur la ${nomBase(base)} : ${[...colonnes.map((c) => `${jetons.filter((u) => vraie(u) === c.id).length} sous ${c.rang === 'escadre' ? 'la ' : 'l’'}${court(c)}`), ...(jetons.some((u) => vraie(u) === SANS) ? [`${jetons.filter((u) => vraie(u) === SANS).length} sans escadre`] : [])].join(', ')}.`
+              : '',
+          ]
+            .filter(Boolean)
+            .join(' ')}
           actions={
             onSuite && (
               <button type="button" className="btn" onClick={onSuite}>

@@ -18,7 +18,7 @@ import { marquer } from '../engine/decouverte';
 import { Picker } from '../engine/mission';
 import { dueRevisions } from '../engine/state';
 import type { Confiance } from '../engine/types';
-import { actif, DESIGNATION_SKILL, ESC_EOPN, estEscadre, makeDesig, makeQsj, pointsQsj, QSJ_SKILL, type DesigItem, type QsjItem } from '../gen/escadrons';
+import { actif, DESIGNATION_SKILL, ESC_EOPN, estEscadre, makeDesig, nomBase, makeQsj, pointsQsj, QSJ_SKILL, type DesigItem, type QsjItem } from '../gen/escadrons';
 import { localDay } from '../lib/day';
 import { newSeed } from '../lib/rng';
 import { consumeParam, go, type Route } from '../lib/router';
@@ -38,7 +38,7 @@ const ROUTE: Route = 'escadrons';
 const COMPETENCES = ['esc-ordre-de-bataille', 'esc-organisation', 'esc-traditions', 'esc-actualite', 'esc-mission', 'esc-parcours'];
 const LECONS = () => [...REGISTRE.lecons.values()].filter((l) => l.id.startsWith('lecon-esc-'));
 
-type Run = { k: 'qsj' } | { k: 'desig' } | { k: 'perime' } | { k: 'sigles' } | { k: 'parcours' } | { k: 'orga'; types: TUnite['type'][] } | { k: 'frise' } | { k: 'banque'; competences: string[] };
+type Run = { k: 'qsj' } | { k: 'desig' } | { k: 'perime' } | { k: 'sigles' } | { k: 'parcours' } | { k: 'orga'; types: TUnite['type'][]; base?: string } | { k: 'frise' } | { k: 'banque'; competences: string[] };
 
 export function Escadrons() {
   const { mode, setMode } = useCarnet();
@@ -48,7 +48,7 @@ export function Escadrons() {
   });
   const [run, setRun] = useState<Run | null>(() => {
     const t = consumeParam('train');
-    return t === 'perime' ? { k: 'perime' } : t === 'sigles' ? { k: 'sigles' } : t === 'parcours' ? { k: 'parcours' } : t === 'qsj' ? { k: 'qsj' } : t === 'desig' ? { k: 'desig' } : t === 'frise' ? { k: 'frise' } : t === 'orga' ? { k: 'orga', types: ['chasse'] } : null;
+    return t === 'perime' ? { k: 'perime' } : t === 'sigles' ? { k: 'sigles' } : t === 'parcours' ? { k: 'parcours' } : t === 'qsj' ? { k: 'qsj' } : t === 'desig' ? { k: 'desig' } : t === 'frise' ? { k: 'frise' } : t === 'orga' ? { k: 'orga', types: ['chasse'] } : t === 'orga-cognac' ? { k: 'orga', types: [], base: 'ba709' } : null;
   });
   const [unite, setUnite] = useState<string | null>(() => {
     const u = consumeParam('unite');
@@ -65,7 +65,7 @@ export function Escadrons() {
   if (run?.k === 'sigles') return <SiglesRun onExit={() => setRun(null)} />;
   if (run?.k === 'parcours') return <ParcoursRun onExit={() => setRun(null)} />;
   if (run?.k === 'desig') return <DesigRun onExit={() => setRun(null)} />;
-  if (run?.k === 'orga') return <OrgaRun types={run.types} onExit={() => setRun(null)} />;
+  if (run?.k === 'orga') return <OrgaRun types={run.types} base={run.base} onExit={() => setRun(null)} />;
   if (run?.k === 'frise') return <FriseRun onExit={() => setRun(null)} />;
   const quiz = mode === 'entrainer';
   return (
@@ -236,6 +236,9 @@ function Entrainer({ onRun }: { onRun: (r: Run) => void }) {
             <button type="button" className="btn" onClick={() => onRun({ k: 'orga', types: familles === 'chasse' ? ['chasse'] : ['transport', 'ravitaillement'] })}>
               Reconstituer
               <Icon d={ICON_PATHS.fleche} size={20} width={2} />
+            </button>
+            <button type="button" className="btn ghost" onClick={() => onRun({ k: 'orga', types: [], base: 'ba709' })}>
+              Variante : une base, Cognac
             </button>
           </div>
         </section>
@@ -595,19 +598,20 @@ function DesigQuestion({ it, review, onAnswer, onNext, last }: { it: DesigItem; 
 
 // ---------- Reconstituer, frise ----------
 
-function OrgaRun({ types, onExit }: { types: TUnite['type'][]; onExit: () => void }) {
+function OrgaRun({ types, base, onExit }: { types: TUnite['type'][]; base?: string; onExit: () => void }) {
   const { record } = useCarnet();
   const fin = useRun(onExit);
   const [seed] = useState(newSeed);
   return (
     <Shell route={ROUTE} focus>
       <div className="vol labo-run ob-run-large">
-        <RunHead label={`RECONSTITUER · ${types.includes('chasse') ? 'CHASSE' : 'TRANSPORT ET RAVITAILLEMENT'}`} onFin={fin} />
+        <RunHead label={`RECONSTITUER · ${base ? `UNE BASE : ${nomBase(base).toUpperCase()}` : types.includes('chasse') ? 'CHASSE' : 'TRANSPORT ET RAVITAILLEMENT'}`} onFin={fin} />
         <OrgaReconstituer
           types={types}
+          base={base}
           seed={seed}
           onFini={(r) =>
-            record({ module: 'banque', skill: QSJ_SKILL, itemKey: `esc-organigramme:${types.join('+')}:${seed}`, eopn: ESC_EOPN, format: 'association', echelon: r.aide ? 1 : 3, seed, reponse: `${r.justes}/${r.total}${r.aide ? ' avec numéros' : ''}`, resultat: r.justes === r.total ? 'juste' : 'faux', tempsMs: r.ms, revision: false, confiance: r.confiance, ecart: r.total - r.justes })
+            record({ module: 'banque', skill: QSJ_SKILL, itemKey: `esc-organigramme:${base ? `base-${base}` : types.join('+')}:${seed}`, eopn: ESC_EOPN, format: 'association', echelon: r.aide ? 1 : 3, seed, reponse: `${r.justes}/${r.total}${r.aide ? ' avec numéros' : ''}`, resultat: r.justes === r.total ? 'juste' : 'faux', tempsMs: r.ms, revision: false, confiance: r.confiance, ecart: r.total - r.justes })
           }
           onSuite={() => void fin()}
           suiteLabel="Terminer"
