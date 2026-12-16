@@ -990,6 +990,26 @@
    "consulte": "2026-12-15"
   },
   {
+   "id": "hg-wiki-king-air-en",
+   "titre": "Beechcraft Super King Air",
+   "editeur": "Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Beechcraft_Super_King_Air",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-15",
+   "note": "Model 200 : nouvel empennage en T ; B300 (350) : fuselage allongé et winglets"
+  },
+  {
+   "id": "hg-wiki-mc12w-en",
+   "titre": "Beechcraft MC-12W Liberty",
+   "editeur": "Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Beechcraft_MC-12W_Liberty",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-15",
+   "note": "MC-12W : King Air 350 et 350ER modifiés pour le renseignement (ISR) par l’US Air Force"
+  },
+  {
    "id": "hg-chaviation-falcon",
    "titre": "France begins Falcon government jet fleet rollover",
    "editeur": "ch-aviation",
