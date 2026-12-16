@@ -14,6 +14,7 @@ import { MATRICES_SKILL } from '../gen/matrices';
 import { MULTI_SKILL } from '../gen/multitache';
 import { PALONNIER_SKILL } from '../gen/palonnier';
 import { PATRONS_SKILL } from '../gen/patrons';
+import { PANNES_SKILL } from '../gen/pannes';
 import { PILOTAGE_SKILL } from '../gen/pilotage';
 import { POURSUITE_SKILL } from '../gen/poursuite';
 import { ROTATION_SKILL } from '../gen/rotation';
@@ -34,6 +35,7 @@ const GENERATEURS: Record<string, string> = {
   [SALLEOPS_SKILL]: 'Salle d’opérations',
   [ATTITUDE_SKILL]: 'Attitude inverse',
   [PILOTAGE_SKILL]: 'Pilotage tête haute',
+  [PANNES_SKILL]: 'Diagnostic de panne',
   [COMPARAISON_SKILL]: 'Comparaison de chaînes',
   [ROTATION_SKILL]: 'Rotation mentale',
   [MATRICES_SKILL]: 'Matrices',
@@ -71,7 +73,7 @@ export const CALIBRAGE: Record<string, string[]> = {
 export function lancerCle(cle: string): void {
   const [m, s] = cle.split(':') as [Module, string];
   const route: Route =
-    m === 'maths' ? 'calcul' : m === 'instruments' || s === ATTITUDE_SKILL || s === PILOTAGE_SKILL ? 'cockpit' : m === 'carte' ? 'carte' : 'epreuves';
+    m === 'maths' ? 'calcul' : m === 'instruments' || s === ATTITUDE_SKILL || s === PILOTAGE_SKILL || s === PANNES_SKILL ? 'cockpit' : m === 'carte' ? 'carte' : 'epreuves';
   go(route, { train: s });
 }
 

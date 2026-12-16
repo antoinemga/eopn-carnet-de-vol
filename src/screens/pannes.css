@@ -1,0 +1,34 @@
+/* Diagnostic de panne. Préfixe pn-. */
+.pn { display: grid; gap: 16px; max-width: 980px; margin: 0 auto; padding: 4px 0 32px; }
+.pn-tete { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.pn-kick, .pn-temps { font-size: 10.5px; letter-spacing: .16em; }
+.pn-kick { color: var(--accent); }
+.pn-temps { color: var(--muted); }
+.pn-tableau { display: grid; gap: 8px; transition: filter .3s; }
+.pn-tableau.fige { filter: saturate(.75); }
+.pn-barre { position: relative; display: block; height: 2px; background: var(--rule); }
+.pn-barre > span { display: block; height: 100%; background: var(--holo); }
+.pn-barre i { position: absolute; top: -4px; width: 2px; height: 10px; background: var(--bad); }
+.pn-consigne { margin: 0; font-size: 10.5px; letter-spacing: .14em; text-align: center; }
+.pn-q { display: grid; gap: 12px; justify-items: start; }
+.pn-h { margin: 0; font-size: 28px; font-weight: 400; font-style: italic; }
+.pn-choix { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr)); gap: 8px; width: 100%; }
+.pn-b { min-height: 52px; padding: 10px 14px; border: 1px solid var(--rule2); background: var(--panel); color: var(--text); text-align: left; font-size: 15px; cursor: pointer; }
+.pn-b:hover:not(:disabled) { border-color: var(--accent); }
+.pn-b:disabled { opacity: .45; cursor: not-allowed; }
+.pn-courbes { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 10px 16px; padding: 14px 16px; border: 1px solid var(--holo-edge); background: var(--panel); }
+.pn-leg { grid-column: 1 / -1; display: flex; align-items: center; gap: 8px; font-size: 10px; letter-spacing: .14em; }
+.pn-leg i { display: inline-block; width: 22px; height: 0; border-top: 2px solid var(--holo); }
+.pn-leg i.pn-l-aff { border-top: 2px dashed var(--bad); margin-left: 10px; }
+.pn-courbe { margin: 0; display: grid; gap: 4px; }
+.pn-courbe figcaption { display: flex; justify-content: space-between; gap: 8px; flex-wrap: wrap; font-size: 13px; }
+.pn-courbe figcaption .mono { font-size: 10.5px; }
+.pn-courbe figcaption b { color: var(--bad); font-weight: 500; }
+.pn-courbe svg { width: 100%; height: 70px; border-bottom: 1px solid var(--rule); }
+.pn-vrai { fill: none; stroke: var(--holo); stroke-width: 2; vector-effect: non-scaling-stroke; }
+.pn-aff { fill: none; stroke: var(--bad); stroke-width: 2; stroke-dasharray: 5 4; vector-effect: non-scaling-stroke; }
+.pn-cur { stroke: var(--text); stroke-width: 1; opacity: .7; vector-effect: non-scaling-stroke; }
+.pn-inj { stroke: var(--bad); stroke-width: 1; opacity: .5; stroke-dasharray: 2 3; vector-effect: non-scaling-stroke; }
+.inst.is-faux .inst-face { outline: 2px dashed var(--bad); outline-offset: 3px; border-radius: 50%; }
+.inst.is-faux .inst-label { color: var(--bad); }
+.pn-tableau { max-width: 720px; width: 100%; margin: 0 auto; }

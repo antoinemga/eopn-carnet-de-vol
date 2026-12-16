@@ -14,6 +14,7 @@ import { MATRICES_SKILLS } from '../gen/matrices';
 import { MULTI, MULTI_SKILL } from '../gen/multitache';
 import { PALONNIER, PALONNIER_SKILL } from '../gen/palonnier';
 import { PATRONS_SKILLS } from '../gen/patrons';
+import { PANNES, PANNES_SKILL } from '../gen/pannes';
 import { PILOTAGE, PILOTAGE_SKILL } from '../gen/pilotage';
 import { POURSUITE, POURSUITE_SKILL } from '../gen/poursuite';
 import { ROTATION_SKILLS } from '../gen/rotation';
@@ -73,6 +74,7 @@ const QUOI: Record<string, string> = {
   [POURSUITE_SKILL]: '8 essais de 50 s : manche, bille, calcul, alarme.',
   'attitude-inverse': 'Retrouver l’attitude de l’avion vue de l’extérieur.',
   [PILOTAGE_SKILL]: 'Tenir palier, virage, couloir de portes au collimateur.',
+  [PANNES_SKILL]: 'Pitot, statique ou dépression : lire la panne sur un tableau qui vit.',
 };
 
 const gen = (route: Route, table: Record<string, { name: string; eopn: string[] }>): Exercice[] =>
@@ -83,6 +85,7 @@ const GENERATEURS: Exercice[] = [
   ...gen('cockpit', INST_SKILLS),
   ...gen('cockpit', ATTITUDE_SKILLS),
   ...gen('cockpit', { [PILOTAGE_SKILL]: { name: PILOTAGE.nom, eopn: PILOTAGE.eopn } }),
+  ...gen('cockpit', { [PANNES_SKILL]: { name: PANNES.nom, eopn: PANNES.eopn } }),
   ...gen('carte', CARTE_SKILLS),
   ...gen('epreuves', SUITE_SKILLS),
   ...gen('epreuves', MATRICES_SKILLS),

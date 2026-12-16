@@ -10,6 +10,8 @@ import { INST_SKILLS, fmtAlt, pad3, turnRate, type FlightState, type InstSkill }
 import type { GaugeKind } from '../instruments/Gauge';
 import { INFO } from '../instruments/geometry';
 import { Panel } from '../instruments/Panel';
+import { PANNES_SKILL } from '../gen/pannes';
+import { PannesRun } from './Pannes';
 import { Shell, SectionHead } from '../shell/Shell';
 import { Icon, ICON_PATHS } from '../shell/icons';
 import { FreeRun } from './FreeRun';
@@ -58,6 +60,7 @@ export function Cockpit() {
   const [run, setRun] = useState<{ skills: InstSkill[]; budget: number } | null>(() => (train && train in INST_SKILLS ? { skills: [train as InstSkill], budget: 10 } : null));
   const [att, setAtt] = useState(() => train === ATTITUDE_SKILL);
   const [pil, setPil] = useState(() => train === PILOTAGE_SKILL);
+  const [pan, setPan] = useState(() => train === PANNES_SKILL);
   const [banque, setBanque] = useState<string[] | null>(() => (train && REGISTRE.competences.has(train) ? [train] : null));
   const [lecon, setLecon] = useState<string | null>(() => {
     const l = consumeParam('lecon');
@@ -65,6 +68,7 @@ export function Cockpit() {
   });
   if (att) return <AttitudeRun route="cockpit" onExit={() => setAtt(false)} />;
   if (pil) return <PilotageRun route="cockpit" onExit={() => setPil(false)} />;
+  if (pan) return <PannesRun route="cockpit" onExit={() => setPan(false)} />;
   if (run) return <FreeRun kind="cadrans" skills={run.skills} budget={run.budget} route="cockpit" onExit={() => setRun(null)} />;
   if (banque) return <BanqueRun competences={banque} route="cockpit" onExit={() => setBanque(null)} />;
   if (lecon) return <LeconRun id={lecon} route="cockpit" onExit={() => setLecon(null)} />;
@@ -78,7 +82,7 @@ export function Cockpit() {
       }
     >
       {quiz ? (
-        <Entrainer onRun={setRun} onAttitude={() => setAtt(true)} onPilotage={() => setPil(true)} onBanque={setBanque} />
+        <Entrainer onRun={setRun} onAttitude={() => setAtt(true)} onPilotage={() => setPil(true)} onPannes={() => setPan(true)} onBanque={setBanque} />
       ) : (
         <>
           <Decouvrir />
@@ -310,7 +314,7 @@ function FicheCadran({ sel, name, tip, sim, stdBank }: { sel: string; name: stri
   );
 }
 
-function Entrainer({ onRun, onAttitude, onPilotage, onBanque }: { onRun: (r: { skills: InstSkill[]; budget: number }) => void; onAttitude: () => void; onPilotage: () => void; onBanque: (c: string[]) => void }) {
+function Entrainer({ onRun, onAttitude, onPilotage, onPannes, onBanque }: { onRun: (r: { skills: InstSkill[]; budget: number }) => void; onAttitude: () => void; onPilotage: () => void; onPannes: () => void; onBanque: (c: string[]) => void }) {
   const { etats } = useCarnet();
   const [skill, setSkill] = useState<string | null>(null);
   const [n, setN] = useState(10);
@@ -364,6 +368,20 @@ function Entrainer({ onRun, onAttitude, onPilotage, onBanque }: { onRun: (r: { s
           <div className="launch-row">
             <button type="button" className="btn" onClick={onPilotage}>
               Lancer 4 missions
+              <Icon d={ICON_PATHS.fleche} size={20} width={2} />
+            </button>
+          </div>
+        </section>
+        <section className="launch panel rise d2">
+          <span className="mono accent launch-eopn">EOPN-011 · GÉNÉRATEUR · ÉCH. {Math.floor(etats.banque.skills[PANNES_SKILL]?.echelon ?? 1)}</span>
+          <h2 className="serif launch-h">Diagnostic de panne</h2>
+          <p className="launch-p">
+            Le tableau vit : montée, descente, palier. Une prise Pitot ou statique se bouche, la dépression faiblit, ou rien. Le tableau se fige : quelle panne ? La correction
+            rejoue le vol avec, sous chaque cadran faux, la valeur vraie et la valeur affichée.
+          </p>
+          <div className="launch-row">
+            <button type="button" className="btn" onClick={onPannes}>
+              Lancer 8 vols
               <Icon d={ICON_PATHS.fleche} size={20} width={2} />
             </button>
           </div>
