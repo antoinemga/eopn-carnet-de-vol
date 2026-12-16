@@ -21,6 +21,7 @@ import { Icon, ICON_PATHS } from '../shell/icons';
 import './perime.css';
 
 const BUDGET = 8;
+const LIB: Record<Reponse, string> = { 'a-jour': 'encore à jour', perime: 'périmée', jamais: 'jamais vraie' };
 
 export function PerimeRun({ onExit }: { onExit: () => void }) {
   const { etats, record, startSeance, closeSeance } = useCarnet();
@@ -81,7 +82,7 @@ export function PerimeRun({ onExit }: { onExit: () => void }) {
               tempsMs: ms,
               revision: cur.review,
               confiance: conf,
-              ...(ok ? {} : { piege: piegePerime(cur.it) }),
+              ...(ok ? {} : { piege: piegePerime(cur.it, reponse) }),
               ...(ecart !== undefined ? { ecart } : {}),
             });
             picker.update(PERIME_SKILL, ok, cur.review);
@@ -97,7 +98,7 @@ export function PerimeRun({ onExit }: { onExit: () => void }) {
   );
 }
 
-type Reponse = 'a-jour' | 'perime';
+type Reponse = 'a-jour' | 'perime' | 'jamais';
 
 function Carte({
   it,
@@ -142,12 +143,12 @@ function Carte({
 
   const pourquoi = () =>
     ouvrirJarvis({
-      question: `Pourquoi l’affirmation « ${it.affirmation} » est-elle ${it.attendu === 'perime' ? 'périmée' : 'encore à jour'} ? Cite la décision ou l’article.`,
+      question: `Pourquoi l’affirmation « ${it.affirmation} » est-elle ${LIB[it.attendu]} ? Cite la décision ou l’article.`,
       contexte: {
         sujet: `l’exercice Vrai ou périmé ? (escadres et escadrons)`,
         faits: [
           `Fiche de révision de ${moisLisible(it.fiche)} : « ${it.affirmation} ».`,
-          `Réponse de l’élève : ${rep === 'perime' ? 'périmée' : 'encore à jour'} ; attendu : ${it.attendu === 'perime' ? 'périmée' : 'encore à jour'}.`,
+          `Réponse de l’élève : ${rep ? LIB[rep] : '?'} ; attendu : ${LIB[it.attendu]}.`,
           `Avant le ${dateLisible(it.c.date)} : ${it.c.avant}`,
           `Depuis le ${dateLisible(it.c.date)} : ${it.c.apres}`,
           `Sources : ${it.c.sources.map((s) => { const x = REGISTRE.sources.get(s); return x ? `[${s}] ${x.editeur}, « ${x.titre} »${x.publie ? `, ${x.publie}` : ''}` : s; }).join(' ; ')}.`,
@@ -182,6 +183,10 @@ function Carte({
               <span className="serif">Périmée</span>
               <span className="mono faint">UN CHANGEMENT OFFICIEL EST PASSÉ</span>
             </button>
+            <button type="button" className="pe-b press" disabled={!conf} onClick={() => repondre('jamais')}>
+              <span className="serif">Jamais vraie</span>
+              <span className="mono faint">NI AVANT NI APRÈS</span>
+            </button>
           </div>
           {!conf && <p className="mono faint ob-hint">DÉCLARE TA CONFIANCE POUR RÉPONDRE</p>}
         </div>
@@ -209,7 +214,13 @@ function Carte({
           {bonusFini && (
             <Verdict
               issue={ok ? 'juste' : 'faux'}
-              attendu={it.attendu === 'perime' ? `Périmée depuis le ${dateLisible(it.c.date)}` : `À jour : changement du ${dateLisible(it.c.date)}`}
+              attendu={
+                it.attendu === 'perime'
+                  ? `Périmée depuis le ${dateLisible(it.c.date)}`
+                  : it.attendu === 'a-jour'
+                    ? `À jour : changement du ${dateLisible(it.c.date)}`
+                    : 'Jamais vraie'
+              }
               ecart={
                 bonus
                   ? annee === anneeChg && (it.dater === 'annee' || moisChoisi === moisChg)
@@ -217,9 +228,13 @@ function Carte({
                     : `Tu as daté ${moisChoisi ? moisLisible(`${annee}-${String(moisChoisi).padStart(2, '0')}`) : annee}`
                   : ok
                     ? undefined
-                    : it.attendu === 'perime'
-                      ? 'Information périmée prise pour vraie'
-                      : 'Fait à jour cru périmé'
+                    : it.attendu === 'jamais'
+                      ? 'Affirmation fausse prise pour un fait'
+                      : rep === 'jamais'
+                        ? 'C’était un vrai fait, daté'
+                        : it.attendu === 'perime'
+                          ? 'Information périmée prise pour vraie'
+                          : 'Fait à jour cru périmé'
               }
               pourquoi={`Avant : ${it.c.avant} Depuis : ${it.c.apres}`}
               source={<SourceLine ids={it.c.sources} statut={it.c.statut} date={it.c.date} />}

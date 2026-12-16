@@ -15,9 +15,13 @@ describe('Vrai ou périmé ?', () => {
       const it = makePerime(1 + (seed % 5), seed);
       const d = it.c.date.slice(0, 7);
       if (it.cote === 'avant') expect(it.fiche < d).toBe(true);
-      else expect(it.fiche >= d).toBe(true);
+      else if (it.cote === 'apres') expect(it.fiche >= d).toBe(true);
+      else expect(it.affirmation).toBe(it.c.leurre);
       expect(it.fiche <= VERIFIE_AU.slice(0, 7)).toBe(true);
     }
+  });
+  test('un leurre n’est jamais l’avant ni l’après', () => {
+    for (const c of CHANGEMENTS) if (c.leurre) expect([c.avant, c.apres]).not.toContain(c.leurre);
   });
   test('échelon 1 : seulement sommeil et création ; reproductible', () => {
     for (let seed = 1; seed < 100; seed++) expect(['sommeil', 'creation']).toContain(makePerime(1, seed).c.nature);

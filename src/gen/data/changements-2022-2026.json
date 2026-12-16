@@ -1,6 +1,6 @@
 {
  "version": "2026-12-15",
- "note": "Avant/après datés et sourcés (ids de content/escadrons/sources.json ou du fil Épreuves). « unite » = id de content/escadrons/unites.json, sauf ba110/ba928 (bases).",
+ "note": "« leurre » (facultatif) = phrase jamais vraie, contredite par la source du changement. Avant/après datés et sourcés (ids de content/escadrons/sources.json ou du fil Épreuves). « unite » = id de content/escadrons/unites.json, sauf ba110/ba928 (bases).",
  "changements": [
   {
    "date": "2022-06-03",
@@ -24,7 +24,8 @@
    "statut": "officiel",
    "sources": [
     "es-aae-62e-2022"
-   ]
+   ],
+   "leurre": "L'ETO 2/61 Franche-Comté a été dissous le 03/06/2022."
   },
   {
    "date": "2024-07-18",
@@ -36,14 +37,15 @@
    "statut": "officiel",
    "sources": [
     "es-aae-orange-2024"
-   ]
+   ],
+   "leurre": "L'EC 1/5 Vendée vole sur Mirage 2000-5F à Orange."
   },
   {
    "date": "2024-08-01",
    "unite": "ba110",
    "nature": "base",
    "avant": "La BA 110 de Creil est une base de l'AAE.",
-   "apres": "La BA 110 de Creil est dissoute ; la BA 921 de Taverny est créée.",
+   "apres": "La BA 110 de Creil est dissoute depuis le 01/08/2024 ; la BA 921 de Taverny a été créée le même jour.",
    "tolerance": "jour",
    "statut": "officiel",
    "sources": [
@@ -67,7 +69,7 @@
    "unite": "61e-escadre-de-transport",
    "nature": "capacite",
    "avant": "L'A400M n'a pas encore sa pleine capacité opérationnelle.",
-   "apres": "Pleine capacité opérationnelle de l'A400M annoncée.",
+   "apres": "La pleine capacité opérationnelle de l'A400M a été annoncée le 19/06/2025.",
    "tolerance": "jour",
    "statut": "officiel",
    "sources": [
@@ -79,13 +81,14 @@
    "unite": "erv-4-31-sologne",
    "nature": "sommeil",
    "avant": "L'ERV 4/31 Sologne ravitaille sur C-135.",
-   "apres": "Le C-135 est retiré ; l'ERV 4/31 Sologne est en sommeil.",
+   "apres": "Le C-135 est retiré du service et l'ERV 4/31 Sologne est en sommeil.",
    "tolerance": "jour",
    "statut": "officiel",
    "sources": [
     "es-note-kc135-2025",
     "es-aae-c135-2025"
-   ]
+   ],
+   "leurre": "L'ERV 4/31 Sologne a été dissous le 30/06/2025."
   },
   {
    "date": "2025-08",
@@ -97,7 +100,8 @@
    "statut": "officiel",
    "sources": [
     "es-aae-m2000d-djibouti-2025"
-   ]
+   ],
+   "leurre": "L'EC 3/11 Corse vole sur Rafale à Djibouti."
   },
   {
    "date": "2025-09-25",
@@ -121,7 +125,8 @@
    "statut": "officiel",
    "sources": [
     "es-bo-2958-2025"
-   ]
+   ],
+   "leurre": "Le 3/8 Côte d'Or est l'escadron de chasse 3/8, basé à Dijon."
   },
   {
    "date": "2026-01-01",
@@ -133,7 +138,8 @@
    "statut": "officiel",
    "sources": [
     "es-bo-72-2026"
-   ]
+   ],
+   "leurre": "Le Vercors est l'ET 2/64."
   },
   {
    "date": "2026-01-01",
@@ -145,7 +151,8 @@
    "statut": "officiel",
    "sources": [
     "es-bo-72-2026"
-   ]
+   ],
+   "leurre": "Le Ventoux est l'ET 1/64."
   },
   {
    "date": "2026-01-01",
@@ -157,7 +164,8 @@
    "statut": "officiel",
    "sources": [
     "es-bo-72-2026"
-   ]
+   ],
+   "leurre": "Le Dunkerque est l'EEA 05.064, rattaché à la 33e escadre."
   },
   {
    "date": "2026-02-12",
@@ -169,26 +177,28 @@
    "statut": "officiel",
    "sources": [
     "es-bo-156-2026"
-   ]
+   ],
+   "leurre": "Les escadrilles de l'EH 3/67 Parisis héritent des cigognes de Guynemer et de Fonck."
   },
   {
    "date": "2026-04-02",
    "unite": "33e-esra",
    "nature": "capacite",
    "avant": "Aucun tir anti-drone depuis un Reaper.",
-   "apres": "Premiers tirs anti-drone de Hellfire depuis un Reaper.",
+   "apres": "Des Reaper de l'AAE ont déjà tiré des Hellfire contre des drones (premiers tirs le 02/04/2026).",
    "tolerance": "jour",
    "statut": "officiel",
    "sources": [
     "es-aae-reaper-hellfire-2026"
-   ]
+   ],
+   "leurre": "L'AAE a tiré ses premiers Hellfire anti-drone depuis un Rafale."
   },
   {
    "date": "2026-06-10",
    "unite": "33e-esra",
    "nature": "base",
    "avant": "Pas de plot Reaper en Corse.",
-   "apres": "Un plot Reaper est inauguré à Solenzara.",
+   "apres": "Solenzara dispose d'un plot Reaper, inauguré le 10/06/2026.",
    "tolerance": "jour",
    "statut": "officiel",
    "sources": [
@@ -200,7 +210,7 @@
    "unite": "et-68-antilles-guyane",
    "nature": "appareil",
    "avant": "L'ET 68 vole sur Puma en Guyane.",
-   "apres": "Dernier vol du Puma en Guyane ; le Caracal le remplace.",
+   "apres": "Le Puma ne vole plus en Guyane (dernier vol le 31/07/2026) ; le Caracal le remplace.",
    "tolerance": "jour",
    "statut": "officiel",
    "sources": [
@@ -212,7 +222,7 @@
    "unite": "et-52-tontouta",
    "nature": "appareil",
    "avant": "L'ET 52 vole sur Puma.",
-   "apres": "Dernier vol du Puma en Nouvelle-Calédonie ; l'ET 52 a deux Caracal depuis le 13/07/2026.",
+   "apres": "Le Puma ne vole plus en Nouvelle-Calédonie (dernier vol le 13/08/2026) ; l'ET 52 a deux Caracal depuis le 13/07/2026.",
    "tolerance": "jour",
    "statut": "officiel",
    "sources": [
@@ -229,31 +239,34 @@
    "statut": "officiel",
    "sources": [
     "es-bo-455-2026"
-   ]
+   ],
+   "leurre": "L'escadron de très haute altitude est créé à Istres."
   },
   {
    "date": "2026-09-03",
    "unite": "et-3-61-poitou",
    "nature": "appareil",
    "avant": "Le Poitou vole sur C-130H.",
-   "apres": "Le Poitou annonce son passage à l'A400M.",
+   "apres": "Le Poitou passe du C-130H à l'A400M (annonce du 03/09/2026).",
    "tolerance": "jour",
    "statut": "officiel",
    "sources": [
     "es-aae-poitou-2026"
-   ]
+   ],
+   "leurre": "Le Poitou passe du C-130H à l'A330 MRTT Phénix."
   },
   {
    "date": "2026-11-18",
    "unite": "et-4-61-bearn",
    "nature": "appareil",
    "avant": "L'AAE a réceptionné 26 A400M.",
-   "apres": "L'AAE réceptionne son 27e A400M, affecté au Béarn.",
+   "apres": "Le 27e A400M de l'AAE, réceptionné le 18/11/2026, est affecté au Béarn.",
    "tolerance": "jour",
    "statut": "officiel",
    "sources": [
     "es-aae-a400m-27e-2026"
-   ]
+   ],
+   "leurre": "Le 27e A400M de l'AAE est affecté au Touraine."
   }
  ]
 }

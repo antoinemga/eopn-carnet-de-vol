@@ -1,7 +1,8 @@
 // « Vrai ou périmé ? » (spec du fil 09, 15/12/2026) : le réflexe du jury, « votre information date de quand ? ».
 // Une affirmation tirée d'une fiche de révision datée : encore à jour, ou périmée par un changement officiel depuis ?
 // Données : 21 changements 2022-2026, tous officiels et sourcés (fil 09), copiés dans src/gen/data/.
-// Aucun leurre inventé : on ne montre que des affirmations réelles, l'« avant » ou l'« après » d'un changement.
+// Aucun leurre fabriqué par l'appli : les affirmations « jamais vraies » sont rédigées et relues par le fil 09 (champ leurre),
+// chacune contredite par la source du changement lui-même.
 
 import data from './data/changements-2022-2026.json';
 import { makeRng } from '../lib/rng';
@@ -19,6 +20,7 @@ export interface Changement {
   tolerance: 'jour' | 'mois' | string;
   statut: string;
   sources: string[];
+  leurre?: string;
 }
 export const CHANGEMENTS: Changement[] = data.changements;
 
@@ -30,7 +32,7 @@ const NATURES: Record<number, string[]> = {
 };
 export const naturesDe = (echelon: number): string[] | null => (echelon >= 4 ? null : NATURES[Math.max(1, Math.floor(echelon))]);
 
-export type Cote = 'avant' | 'apres';
+export type Cote = 'avant' | 'apres' | 'leurre';
 export interface PerimeItem {
   key: string;
   seed: number;
@@ -41,7 +43,7 @@ export interface PerimeItem {
   affirmation: string;
   /** Mois de la fiche de révision fictive, AAAA-MM. */
   fiche: string;
-  attendu: 'a-jour' | 'perime';
+  attendu: 'a-jour' | 'perime' | 'jamais';
   /** Bonus « dater » après un « Périmé » juste : à l'année (échelon 3-4), au mois (échelon 5). */
   dater: null | 'annee' | 'mois';
 }
@@ -61,11 +63,14 @@ export function makePerime(echelon: number, seed: number): PerimeItem {
   const natures = naturesDe(e);
   const pool = CHANGEMENTS.map((c, i) => ({ c, i })).filter(({ c }) => !natures || natures.includes(c.nature));
   const { c, i } = r.pick(pool);
-  const cote: Cote = r.chance(0.5) ? 'avant' : 'apres';
+  const x = r.next();
+  const cote: Cote = c.leurre && x < 0.3 ? 'leurre' : x < 0.65 ? 'avant' : 'apres';
   const m = mois(c.date);
   const fin = mois(VERIFIE_AU);
   // Fiche d'avant : écrite dans les deux ans qui précèdent le changement ; fiche d'après : entre le changement et aujourd'hui.
-  const fiche = cote === 'avant' ? r.int(Math.max(mois('2021-09'), m - 24), m - 1) : r.int(Math.min(m + 1, fin), fin);
+  // Leurre : fiche de n'importe quand, l'affirmation n'a jamais été vraie.
+  const fiche =
+    cote === 'avant' ? r.int(Math.max(mois('2021-09'), m - 24), m - 1) : cote === 'apres' ? r.int(Math.min(m + 1, fin), fin) : r.int(mois('2021-09'), fin);
   return {
     key: `esc-perime:${i}:${cote}:${seed}`,
     seed,
@@ -73,15 +78,16 @@ export function makePerime(echelon: number, seed: number): PerimeItem {
     c,
     index: i,
     cote,
-    affirmation: cote === 'avant' ? c.avant : c.apres,
+    affirmation: cote === 'avant' ? c.avant : cote === 'apres' ? c.apres : c.leurre!,
     fiche: versAm(fiche),
-    attendu: cote === 'avant' ? 'perime' : 'a-jour',
+    attendu: cote === 'avant' ? 'perime' : cote === 'apres' ? 'a-jour' : 'jamais',
     dater: cote === 'avant' && e >= 3 ? (e >= 5 && c.date.length >= 7 ? 'mois' : 'annee') : null,
   };
 }
 
 /** Étiquette du piège quand la réponse est fausse. */
-export const piegePerime = (it: PerimeItem): string => (it.attendu === 'perime' ? 'info-perimee' : 'sur-correction');
+export const piegePerime = (it: PerimeItem, reponse: string): string =>
+  it.attendu === 'jamais' ? 'leurre-cru' : reponse === 'jamais' ? 'jamais-a-tort' : it.attendu === 'perime' ? 'info-perimee' : 'sur-correction';
 
 /** Position (0 à 1) d'une date AAAA-MM(-JJ) sur la frise qui va de la fiche à aujourd'hui (bornes élargies au changement). */
 export function frise(it: PerimeItem): { debut: number; fin: number; pos: (d: string) => number } {
