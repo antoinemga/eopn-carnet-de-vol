@@ -1,0 +1,105 @@
+{
+ "version": "2026-12-16",
+ "note": "Liens de l'arbre « Qui forme qui », tous officiels. de/vers = ids de content/escadrons/unites.json. Ne rien relier d'autre.",
+ "liens": [
+  {
+   "de": "cfami-5-312",
+   "vers": "eiv-2-12-picardie",
+   "appareilVers": "Grob 120",
+   "texte": "Formation initiale à Salon, puis tronc commun à Cognac.",
+   "statut": "officiel",
+   "sources": [
+    "es-aae-parcours-transport-2025"
+   ]
+  },
+  {
+   "de": "eiv-2-12-picardie",
+   "vers": "eat-319-capitaine-jean-dartigues",
+   "appareilVers": "Xingu",
+   "texte": "Filière transport : école de l'aviation de transport à Avord.",
+   "statut": "officiel",
+   "sources": [
+    "es-aae-parcours-transport-2025"
+   ]
+  },
+  {
+   "de": "eat-319-capitaine-jean-dartigues",
+   "vers": "et-1-61-touraine",
+   "appareilVers": "A400M Atlas",
+   "texte": "Macaron à Avord, puis escadron de transport.",
+   "statut": "officiel",
+   "sources": [
+    "es-aae-parcours-transport-2025",
+    "es-aae-eat-2026"
+   ]
+  },
+  {
+   "de": "eiv-2-12-picardie",
+   "vers": "eac-315-christian-martell",
+   "appareilVers": "PC-21",
+   "texte": "Filière chasse : école de l'aviation de chasse à Cognac.",
+   "statut": "officiel",
+   "sources": [
+    "es-aae-parcours-chasse-2025"
+   ]
+  },
+  {
+   "de": "cfami-5-312",
+   "vers": "eac-315-christian-martell",
+   "appareilVers": "PC-21",
+   "texte": "Navigateurs officiers systèmes d'armes : SR22 à Salon, puis PC-21 à Cognac.",
+   "statut": "officiel",
+   "sources": [
+    "es-aae-parcours-nosa-2025"
+   ]
+  },
+  {
+   "de": "eac-315-christian-martell",
+   "vers": "etr-3-4-aquitaine",
+   "appareilVers": "Rafale",
+   "texte": "Macaron à Cognac, puis transformation Rafale à Saint-Dizier.",
+   "statut": "officiel",
+   "sources": [
+    "es-aae-parcours-nosa-2025",
+    "es-aae-macaronnage-cognac-2025"
+   ]
+  },
+  {
+   "de": "eac-315-christian-martell",
+   "vers": "ec-1-4-gascogne",
+   "appareilVers": "Rafale",
+   "texte": "Parcours publié d'un pilote : PC-21 à Cognac puis EC 1/4 Gascogne.",
+   "statut": "officiel",
+   "sources": [
+    "es-aae-parcours-chasse-2025"
+   ]
+  },
+  {
+   "de": "eac-315-christian-martell",
+   "vers": "ec-2-3-champagne",
+   "appareilVers": "Mirage 2000",
+   "texte": "Le 2/3 Champagne qualifie les jeunes pilotes de combat sur Mirage 2000D.",
+   "statut": "officiel",
+   "sources": [
+    "es-aae-m2000d-accident-2026",
+    "es-aae-3e-cazaux-2024"
+   ]
+  }
+ ],
+ "noeudsSansLien": [
+  {
+   "id": "cieh-341-colonel-alexis-santini",
+   "texte": "Forme tous les pilotes d'hélicoptères de l'AAE, sur Fennec ; aucune source lue ne décrit l'étape d'avant ni les affectations d'après : nœud sans lien.",
+   "sources": [
+    "es-aae-orange-50ans-2025"
+   ]
+  },
+  {
+   "id": "etp-3-31-landes",
+   "texte": "Transformation sur A330 MRTT Phénix à Istres ; pas de lien sourcé vers un escadron précis.",
+   "sources": [
+    "es-aae-etr-etp-2026"
+   ]
+  }
+ ]
+}

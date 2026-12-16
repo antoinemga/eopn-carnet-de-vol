@@ -8,6 +8,7 @@ import { signal } from '../../design/stark/feedback';
 import { SkillTable } from '../components/Skills';
 import { Chronologie, CarteUnites } from '../components/escadrons/Carte';
 import { FrisePlacer } from '../components/escadrons/Frise';
+import { QuiFormeQui } from '../components/escadrons/QuiFormeQui';
 import { OrgaDecouvrir, OrgaReconstituer } from '../components/escadrons/Organigramme';
 import { UNITES, UniteFiche, nomAv } from '../components/escadrons/fiche';
 import '../components/escadrons/escadrons.css';
@@ -84,10 +85,11 @@ export function Escadrons() {
 
 // ---------- Découvrir ----------
 
-type Vue = 'carte' | 'organigramme' | 'chronologie';
+type Vue = 'carte' | 'organigramme' | 'formation' | 'chronologie';
 const VUES: { id: Vue; label: string; k: string }[] = [
   { id: 'carte', label: 'Carte des bases', k: 'OÙ' },
   { id: 'organigramme', label: 'Organigramme', k: 'QUI DÉPEND DE QUI' },
+  { id: 'formation', label: 'Qui forme qui', k: 'DE SALON À L’ESCADRON' },
   { id: 'chronologie', label: 'Depuis 2022', k: 'CE QUI A BOUGÉ' },
 ];
 
@@ -135,7 +137,7 @@ function Decouvrir({ unite, setUnite, onLecon }: { unite: string | null; setUnit
             </button>
           ))}
         </div>
-        {vue !== 'chronologie' && (
+        {(vue === 'carte' || vue === 'organigramme') && (
           <label className="ob-aide mono">
             <input type="checkbox" checked={sommeil} onChange={(e) => setSommeil(e.target.checked)} /> UNITÉS EN SOMMEIL
           </label>
@@ -145,6 +147,7 @@ function Decouvrir({ unite, setUnite, onLecon }: { unite: string | null; setUnit
         <section className="ob-main" key={vue}>
           {vue === 'carte' && <CarteUnites sommeil={sommeil} selected={unite} onSelect={choisir} />}
           {vue === 'organigramme' && <OrgaDecouvrir sommeil={sommeil} selected={unite} onSelect={choisir} />}
+          {vue === 'formation' && <QuiFormeQui selected={unite} onSelect={choisir} />}
           {vue === 'chronologie' && <Chronologie onSelect={choisir} />}
         </section>
         <aside className="ob-side">{u ? <UniteFiche u={u} onSelect={choisir} key={u.id} /> : null}</aside>
@@ -171,7 +174,7 @@ function Entrainer({ onRun }: { onRun: (r: Run) => void }) {
   const { etats } = useCarnet();
   const count = (c: string) => [...REGISTRE.items.values()].filter((i) => i.competence === c).length;
   const opts = COMPETENCES.filter((c) => REGISTRE.competences.has(c)).map((c) => ({ id: c, name: REGISTRE.competences.get(c)!.nom }));
-  const [familles, setFamilles] = useState<'chasse' | 'transport'>('chasse');
+  const [familles, setFamilles] = useState<'chasse' | 'transport' | 'cognac'>('chasse');
   const nItems = COMPETENCES.reduce((s, c) => s + count(c), 0);
   return (
     <div className="page">
@@ -179,7 +182,7 @@ function Entrainer({ onRun }: { onRun: (r: Run) => void }) {
         <section className="launch panel rise d1 ob-launch">
           <span className="mono accent launch-eopn">GÉNÉRÉ · ADAPTATIF · {QSJ_SKILL.toUpperCase()}</span>
           <h2 className="serif launch-h">Qui suis-je ?</h2>
-          <p className="launch-p">Cinq indices, du plus rare au plus évident : une escadrille, une date, une base. Moins tu en ouvres, plus tu marques. Une erreur coûte un indice, deux perdent l’unité.</p>
+          <p className="launch-p">Cinq indices, du plus rare au plus évident. Moins tu en ouvres, plus tu marques.</p>
           <div className="launch-row">
             <button type="button" className="btn" onClick={() => onRun({ k: 'qsj' })}>
               8 unités
@@ -190,7 +193,7 @@ function Entrainer({ onRun }: { onRun: (r: Run) => void }) {
         <section className="launch panel rise d1 ob-launch">
           <span className="mono accent launch-eopn">GÉNÉRÉ · ADAPTATIF · {DESIGNATION_SKILL.toUpperCase()}</span>
           <h2 className="serif launch-h">Lire une désignation</h2>
-          <p className="launch-p">EC 2/4, ET 2/64, EH 1/67 : décoder le sigle, le rang, l’escadre et la base, puis composer la désignation et sa forme administrative (02.064).</p>
+          <p className="launch-p">EC 2/4, ET 2/64 : ce que dit chaque chiffre, puis la forme administrative (02.064).</p>
           <div className="launch-row">
             <button type="button" className="btn" onClick={() => onRun({ k: 'desig' })}>
               10 désignations
@@ -201,7 +204,7 @@ function Entrainer({ onRun }: { onRun: (r: Run) => void }) {
         <section className="launch panel rise d1 ob-launch">
           <span className="mono accent launch-eopn">CARTE · ESC-PARCOURS</span>
           <h2 className="serif launch-h">Trace ton parcours</h2>
-          <p className="launch-p">Transport, chasse, navigatrice de Rafale : touche les bases dans l’ordre, de Salon à l’escadron. Chaque étape s’ouvre (avion, unité), puis place le macaron et récite le parcours en 15 secondes.</p>
+          <p className="launch-p">De Salon à l’escadron : touche les bases dans l’ordre, place le macaron, récite en 15 secondes.</p>
           <div className="launch-row">
             <button type="button" className="btn" onClick={() => onRun({ k: 'parcours' })}>
               3 parcours
@@ -212,7 +215,7 @@ function Entrainer({ onRun }: { onRun: (r: Run) => void }) {
         <section className="launch panel rise d1 ob-launch">
           <span className="mono accent launch-eopn">GÉNÉRÉ · CHRONOMÉTRÉ · {SIGLES_SKILL.toUpperCase()}</span>
           <h2 className="serif launch-h">Décodeur de sigles</h2>
-          <p className="launch-p">ERVTS, EDCA, CIEH : un mot sous chaque lettre, validé lettre par lettre, puis le développement et une unité d’exemple. Dix sigles contre la montre.</p>
+          <p className="launch-p">ERVTS, EDCA, CIEH : un mot sous chaque lettre, dix sigles contre la montre.</p>
           <div className="launch-row">
             <button type="button" className="btn" onClick={() => onRun({ k: 'sigles' })}>
               10 sigles
@@ -223,7 +226,7 @@ function Entrainer({ onRun }: { onRun: (r: Run) => void }) {
         <section className="launch panel rise d2 ob-launch">
           <span className="mono accent launch-eopn">ORDRE DE BATAILLE · ESC-ORDRE-DE-BATAILLE</span>
           <h2 className="serif launch-h">Reconstituer les escadres</h2>
-          <p className="launch-p">Range chaque escadron actif sous son escadre, ou dans « sans escadre ». Les jetons montrent le nom de tradition : le numéro est une aide que tu peux afficher.</p>
+          <p className="launch-p">Range chaque unité sous son escadre, ou dans « sans escadre ». Le numéro est une aide.</p>
           <div className="va-fams">
             <button type="button" className={`va-fam${familles === 'chasse' ? ' on' : ''}`} onClick={() => setFamilles('chasse')}>
               Chasse
@@ -231,21 +234,21 @@ function Entrainer({ onRun }: { onRun: (r: Run) => void }) {
             <button type="button" className={`va-fam${familles === 'transport' ? ' on' : ''}`} onClick={() => setFamilles('transport')}>
               Transport et ravitaillement
             </button>
+            <button type="button" className={`va-fam${familles === 'cognac' ? ' on' : ''}`} onClick={() => setFamilles('cognac')}>
+              Une base : Cognac
+            </button>
           </div>
           <div className="launch-row">
-            <button type="button" className="btn" onClick={() => onRun({ k: 'orga', types: familles === 'chasse' ? ['chasse'] : ['transport', 'ravitaillement'] })}>
+            <button type="button" className="btn" onClick={() => onRun(familles === 'cognac' ? { k: 'orga', types: [], base: 'ba709' } : { k: 'orga', types: familles === 'chasse' ? ['chasse'] : ['transport', 'ravitaillement'] })}>
               Reconstituer
               <Icon d={ICON_PATHS.fleche} size={20} width={2} />
-            </button>
-            <button type="button" className="btn ghost" onClick={() => onRun({ k: 'orga', types: [], base: 'ba709' })}>
-              Variante : une base, Cognac
             </button>
           </div>
         </section>
         <section className="launch panel rise d2 ob-launch">
           <span className="mono accent launch-eopn">« VOTRE INFO DATE DE QUAND ? » · ESC-ACTUALITE</span>
           <h2 className="serif launch-h">Vrai ou périmé ?</h2>
-          <p className="launch-p">Une fiche de révision datée, une affirmation : encore à jour, ou périmée par un changement officiel ? La frise se déroule jusqu’à aujourd’hui et montre ce qui a changé, avec sa source.</p>
+          <p className="launch-p">Une affirmation datée : encore vraie aujourd’hui, ou périmée par un changement officiel ?</p>
           <div className="launch-row">
             <button type="button" className="btn" onClick={() => onRun({ k: 'perime' })}>
               8 fiches
@@ -256,7 +259,7 @@ function Entrainer({ onRun }: { onRun: (r: Run) => void }) {
         <section className="launch panel rise d2 ob-launch">
           <span className="mono accent launch-eopn">DEPUIS 2022 · ESC-ACTUALITE</span>
           <h2 className="serif launch-h">Replacer sur la frise</h2>
-          <p className="launch-p">Six événements datés et sourcés : créations, mises en sommeil, changements de code. Place-les à la bonne date ; l’écart s’affiche en mois.</p>
+          <p className="launch-p">Six événements depuis 2022 : place chacun à sa date, l’écart s’affiche en mois.</p>
           <div className="launch-row">
             <button type="button" className="btn" onClick={() => onRun({ k: 'frise' })}>
               6 événements
@@ -267,7 +270,7 @@ function Entrainer({ onRun }: { onRun: (r: Run) => void }) {
         <section className="launch panel rise d3 ob-launch ob-launch-large">
           <span className="mono accent launch-eopn">BANQUE · EOPN-020 · EOPN-017</span>
           <h2 className="serif launch-h">Questions du fil Escadres</h2>
-          <p className="launch-p">Organisation, ordre de bataille, traditions, actualité, composer une mission : QCM, cartes, associations, avec la correction sourcée.</p>
+          <p className="launch-p">Organisation, traditions, actualité, mission : questions corrigées avec leur source.</p>
           <div className="launch-row">
             <button type="button" className="btn" onClick={() => onRun({ k: 'banque', competences: COMPETENCES })}>
               Lancer
