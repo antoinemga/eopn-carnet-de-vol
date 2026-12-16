@@ -20,6 +20,8 @@ import {
 import { Poste } from './screens/Poste';
 import { Preparation } from './screens/Preparation';
 import { Blanche } from './screens/Blanche';
+import { EpreuvesSel } from './screens/EpreuvesSel';
+import { Savoir } from './screens/Savoir';
 import rafaleB from '../../content/hangar/appareils/rafale-b.json';
 import sourcesHangar from '../../content/hangar/sources.json';
 import unitesEsc from '../../content/escadrons/unites.json';
@@ -34,7 +36,7 @@ import { Entrainement, type ExoId } from './screens/Entrainement';
 import { Patrons } from './screens/Patrons';
 import { Systeme } from './screens/Systeme';
 
-export type Vue = 'ouverture' | 'mission' | 'hangar' | 'escadrons' | 'decouverte' | 'entrainement' | 'patrons' | 'systeme' | 'poste' | 'preparation' | 'blanche';
+export type Vue = 'ouverture' | 'mission' | 'hangar' | 'escadrons' | 'decouverte' | 'entrainement' | 'patrons' | 'systeme' | 'poste' | 'preparation' | 'blanche' | 'epreuvessel' | 'savoir';
 
 const VUES: { id: Vue; num: string; label: string; titre: string; aide: string; icon: string }[] = [
   { id: 'ouverture', num: '00', label: 'Cockpit', titre: 'Système Stark', aide: '', icon: ICON_PATHS.cockpit },
@@ -118,6 +120,22 @@ const VUES: { id: Vue; num: string; label: string; titre: string; aide: string; 
     aide: 'Les conditions du jour J : tests enchaînés, un chrono par test, aucune correction avant la fin, puis un débriefing noté et « Pourquoi ? » sur chaque raté.',
     icon: ICON_PATHS.epreuves,
   },
+  {
+    id: 'epreuvessel',
+    num: '11',
+    label: 'Épreuves',
+    titre: 'Épreuves, une à la fois',
+    aide: 'Choisis une épreuve sur le rail : ce qui est officiel, ta jauge, les leçons qui la servent, les exercices qui l’entraînent et son épreuve blanche.',
+    icon: ICON_PATHS.epreuves,
+  },
+  {
+    id: 'savoir',
+    num: '12',
+    label: 'Savoir',
+    titre: 'Carte du contenu',
+    aide: 'L’accueil Découvrir : un point par leçon, appareil ou unité. Plein = lu. Ouvre un secteur pour reprendre là où tu t’es arrêté.',
+    icon: ICON_PATHS.decouvrir,
+  },
 ];
 
 /* ---------- JARVIS dans la maquette ---------- */
@@ -137,6 +155,8 @@ const DOMAINE: Record<Vue, string> = {
   poste: 'PRÉPARATION',
   preparation: 'PRÉPARATION',
   blanche: 'ÉPREUVE BLANCHE',
+  epreuvessel: 'ÉPREUVES EOPN',
+  savoir: 'DÉCOUVRIR',
 };
 const unitesActives = (unitesEsc as unknown as { unites: { rang: string; etat?: string }[] }).unites.filter((u) => !u.etat);
 function contexteDe(v: Vue): { sujet: string; faits: FaitJarvis[] } {
@@ -467,6 +487,8 @@ export function App() {
           {vue === 'poste' && <Poste ouvrirJarvis={(q) => ouvrirJarvis(q)} />}
           {vue === 'preparation' && <Preparation ouvrirJarvis={(q) => ouvrirJarvis(q)} />}
           {vue === 'blanche' && <Blanche />}
+          {vue === 'epreuvessel' && <EpreuvesSel />}
+          {vue === 'savoir' && <Savoir />}
         </TransitionPlanche>
       </main>
 

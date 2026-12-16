@@ -24,7 +24,30 @@ export interface EpreuveRef {
   suivi: 'appli' | 'hors-appli';
   /** Seuil rapporté, affiché comme repère, jamais comme verdict. */
   seuil?: { texte: string; statut: 'officiel' | 'secondaire' };
+  /** Format, en une ligne, d'après le référentiel (colonne « format ») ; ce qui n'est que rapporté le dit. */
+  format?: string;
 }
+
+/** Une ligne de format par épreuve, reprise du référentiel vérifié le 10/12/2026. */
+export const FORMATS: Record<string, string> = {
+  'EOPN-001': 'Sur ordinateur, 6 tests : raisonnement, spatial, arithmétique, verbal, attention, vitesse de codage. Contenu exact non publié.',
+  'EOPN-002': 'QCM sur ordinateur, 150 questions en 55 min ; rattrapage possible.',
+  'EOPN-004': 'Navette de 20 m, paliers d’une minute.',
+  'EOPN-005': 'Tractions en pronation, menton au-dessus de la barre (hommes) ; poulie haute (femmes).',
+  'EOPN-006': 'Dos au mur, jambes à 90°, sans les mains ; 4 min au plus.',
+  'EOPN-009': 'Coordination jambes et stimuli visuels. Ses résultats orientent vers pilote, navigateur ou pilote à distance.',
+  'EOPN-010': 'CSSA, jours 1-2 : interpréter l’attitude de l’avion à partir des instruments.',
+  'EOPN-011': 'CSSA, jours 1-2 : repérer vite des indications d’instruments.',
+  'EOPN-012': 'CSSA, jours 1-2 : problèmes arithmétiques. « 25 questions en 40 min » n’est que rapporté.',
+  'EOPN-013': 'CSSA, jours 1-2 : attention en multitâche.',
+  'EOPN-014': 'CSSA, jours 1-2 : structurer rapidement des informations.',
+  'EOPN-015': 'SECPIL : 20 min sur un appareil spécifique, éliminatoire.',
+  'EOPN-016': 'Même jour que le SECPIL ; au moins 4 candidats, sinon report.',
+  'EOPN-017': 'Jury de deux pilotes ou navigateurs : motivation et aptitude au métier.',
+  'EOPN-018': 'Entretien individuel avec un officier psychologue du CERPAir.',
+  'EOPN-019': 'Présentation d’environ 5 min, puis questions.',
+  'EOPN-020': 'Absent des pages officielles ; cité par plusieurs préparateurs. Sert les entretiens.',
+};
 
 /**
  * Les 20 identifiants sont définitifs. EOPN-003 (seuil d'anglais), 007 (seuil sportif) et 008 (personnalité)

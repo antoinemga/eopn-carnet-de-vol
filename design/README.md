@@ -164,3 +164,13 @@ Le détail est dans la planche 03 de la maquette (`playground/data/patrons.ts`).
 - **Rafale** : envergure 10,90 m, masse maximale au décollage 24,5 t (page « Specifications » de Dassault Aviation).
 - **Escadrons ↔ bases** : *Synthèse AAE 2025*, données au 1er janvier 2025, traditions-air.fr. C'est une source secondaire ; le fil Épreuves doit la confirmer avant usage réel.
 - **Bases et distances** : `src/geo/carte-data.ts` du fil Plateforme. Les distances sont calculées sur la carte Lambert-93.
+
+
+## Révision S-4 (15-16/12/2026) : « passer un cap »
+Plan du fil Plateforme : `/mnt/project-files/plateforme/sprint-cap/plan.md`. Une spec par morceau, dans l'ordre d'intégration :
+1. `specs/S-4-1-preparation.md` : tableau de préparation (planche 09), calcul pur `stark/preparation.ts` + tests.
+2. `specs/S-4-2-jarvis.md` : JARVIS 2 (dock non modal, états, réponse sourcée, dictée, lecture, « Pourquoi ? »).
+3. `specs/S-4-3-epreuve-blanche.md` : épreuve blanche (planche 10), d'après la composition du fil 08.
+4. `specs/S-4-4-epreuves-et-decouvrir.md` : planche Épreuves à sélecteur (11) et carte du contenu (12).
+Aussi : planche 08 « Poste » (briefing par règles fixes, pupitre vivant), micro-interactions `.press`, `.tilt`, `Readout`, `Telemetrie`.
+Tests du design : `npx vitest run --config <config qui inclut design/**/*.test.ts>` (10 tests).
