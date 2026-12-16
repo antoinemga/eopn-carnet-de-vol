@@ -6,6 +6,7 @@ import {
   DecodeTexte,
   JarvisCore,
   JarvisDock,
+  ecouterDemandesJarvis,
   JarvisSelection,
   PreVol,
   Telemetrie,
@@ -19,6 +20,7 @@ import {
 import { Poste } from './screens/Poste';
 import { Preparation } from './screens/Preparation';
 import rafaleB from '../../content/hangar/appareils/rafale-b.json';
+import sourcesHangar from '../../content/hangar/sources.json';
 import unitesEsc from '../../content/escadrons/unites.json';
 import { BASES, FRANCE_PATH } from '../../src/geo/carte-data';
 import { Hangar } from './screens/Hangar';
@@ -111,7 +113,9 @@ const VUES: { id: Vue; num: string; label: string; titre: string; aide: string; 
 
 /* ---------- JARVIS dans la maquette ---------- */
 // Ce que chaque planche montre à JARVIS (dans l'appli : useContexteJarvis de chaque écran).
-type Spec = { libelle: string; valeur: number; unite: string; statut: string };
+type Spec = { libelle: string; valeur: number; unite: string; statut: string; sources?: string[] };
+type SourceHg = { id: string; titre: string; editeur: string; url?: string; publie?: string | null; consulte: string };
+const SOURCES_HG = new Map((sourcesHangar as unknown as { sources: SourceHg[] }).sources.map((x) => [x.id, x]));
 const DOMAINE: Record<Vue, string> = {
   ouverture: 'PILOTAGE',
   mission: 'NAVIGATION',
@@ -129,13 +133,18 @@ function contexteDe(v: Vue): { sujet: string; faits: FaitJarvis[] } {
   if (v === 'hangar')
     return {
       sujet: 'La planche technique du Rafale B',
-      faits: Object.values(rafaleB.specs as unknown as Record<string, Spec>)
-        .filter((x) => typeof x.valeur === 'number' && x.unite)
+      faits: Object.entries(rafaleB.specs as unknown as Record<string, Spec>)
+        .filter(([, x]) => typeof x.valeur === 'number' && x.unite)
         .slice(0, 6)
-        .map((x) => ({
-          texte: `${x.libelle} : ${x.unite === 'Mach' ? `Mach ${x.valeur.toLocaleString('fr-FR')}` : `${x.valeur.toLocaleString('fr-FR')} ${x.unite}`}`,
-          statut: x.statut,
-        })),
+        .map(([k, x]) => {
+          const src = SOURCES_HG.get(x.sources?.[0] ?? '');
+          return {
+            id: `hg:rafale-b:${k}`,
+            texte: `${x.libelle} : ${x.unite === 'Mach' ? `Mach ${x.valeur.toLocaleString('fr-FR')}` : `${x.valeur.toLocaleString('fr-FR')} ${x.unite}`}`,
+            statut: x.statut,
+            source: src && { titre: src.titre, editeur: src.editeur, date: `consulté le ${src.consulte.split('-').reverse().join('/')}`, url: src.url },
+          };
+        }),
     };
   if (v === 'escadrons')
     return {
@@ -185,15 +194,19 @@ const RACCOURCIS = [
 // Maquette : aucune IA n'est appelée. La réponse de démonstration montre le rendu, rien d'autre.
 const demanderDemo = (question: string, faits: FaitJarvis[], signal: AbortSignal) =>
   new Promise<string>((ok, ko) => {
-    const t = setTimeout(
-      () =>
-        ok(
-          `Réponse de démonstration : la maquette n’appelle aucune IA. Dans l’appli, JARVIS répond ici, à partir des faits cochés et de sa connaissance générale, et dit quand un fait daté mérite une vérification.\n\nTa question : « ${question} »\n\nFaits transmis : ${faits.map((f) => f.texte).join(' ; ') || 'aucun'}.`,
-        ),
-      1500,
-    );
+    const t = setTimeout(() => ok(reponseDemo(question, faits)), 1500);
     signal.addEventListener('abort', () => (clearTimeout(t), ko(new Error('annulé'))));
   });
+/** Réponse de démonstration : elle cite les faits envoyés comme le ferait le modèle, et garde une phrase sans source pour montrer le marquage. */
+function reponseDemo(question: string, faits: FaitJarvis[]): string {
+  const cites = faits.filter((f) => f.id).slice(0, 3);
+  const corps = cites.map((f) => `${f.texte.replace(/[.\s]+$/, '')} [${f.id}].`).join(' ');
+  return [
+    `Démonstration de la maquette, aucune IA n’est appelée. Ta question : « ${question} »`,
+    cites.length ? `D’après les faits de l’écran : ${corps}` : 'Aucun fait identifié n’a été transmis : dans l’appli, JARVIS le dit et propose Claude.',
+    'Dans l’appli, chaque phrase de JARVIS renvoie ainsi à un fait vérifié, et une phrase écrite de mémoire reste signalée comme celle-ci.',
+  ].join('\n\n');
+}
 const lienClaudeDemo = (question: string, faits: FaitJarvis[]) =>
   `https://claude.ai/new?q=${encodeURIComponent(`Tu es JARVIS, instructeur EOPN.\nFaits de l’écran :\n${faits.map((f) => `- ${f.texte} (${f.statut ?? 'secondaire'})`).join('\n')}\n\nQuestion : ${question}`)}`;
 
@@ -237,7 +250,14 @@ export function App() {
     else setVue(v);
   };
 
-  const [jv, setJv] = useState<{ open: boolean; q?: string }>({ open: false });
+  const [jv, setJv] = useState<{ open: boolean; q?: string; sujet?: string; faits?: FaitJarvis[]; envoyer?: boolean; n?: number }>({ open: false });
+  useEffect(
+    () =>
+      ecouterDemandesJarvis(
+        (d) => (setJv((x) => ({ open: true, q: d.question, sujet: d.sujet, faits: d.faits, envoyer: d.envoyer, n: (x.n ?? 0) + 1 })), signal('projeter')),
+      ),
+    [],
+  );
   const [branche, setBranche] = useState(true);
   const ouvrirJarvis = (q?: string) => (setJv({ open: true, q }), signal('projeter'));
   useEffect(() => {
@@ -460,12 +480,13 @@ export function App() {
       </svg>
       <CommandPalette commandes={commandes} open={cmd} setOpen={setCmd} />
       <JarvisDock
-        key={`${vue}-${branche}`}
+        key={`${vue}-${branche}-${jv.n ?? 0}`}
         open={jv.open}
         onClose={() => setJv({ open: false })}
         domaine={DOMAINE[vue]}
-        sujet={contexteDe(vue).sujet}
-        faits={contexteDe(vue).faits}
+        sujet={jv.sujet ?? contexteDe(vue).sujet}
+        faits={jv.faits ?? contexteDe(vue).faits}
+        envoyerDesOuverture={jv.envoyer}
         raccourcis={RACCOURCIS}
         questionInitiale={jv.q}
         demander={branche ? demanderDemo : undefined}

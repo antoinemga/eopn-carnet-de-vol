@@ -1,6 +1,6 @@
 import { useEffect, useLayoutEffect, useRef, useState, type ReactNode } from 'react';
 import { BASES, CARTE, FRANCE_PATH, VOISINS_PATH } from '../../../src/geo/carte-data';
-import { ConfidencePicker, HoloPanel, HoloRange, Reticle, RingGauge, SourceTag, Verdict, type Confiance, type Issue } from '../../stark/components';
+import { ConfidencePicker, HoloPanel, HoloRange, Pourquoi, Reticle, RingGauge, SourceTag, Verdict, type Confiance, type Issue } from '../../stark/components';
 import { signal } from '../../stark/feedback';
 import { SRC } from '../data/sources';
 
@@ -25,7 +25,14 @@ export function Entrainement({ exo, setExo }: { exo: ExoId; setExo: (e: ExoId) =
     <div className="page entr">
       <div className="seg" role="tablist" aria-label="Exercice">
         {EXOS.map((e) => (
-          <button key={e.id} type="button" role="tab" aria-selected={exo === e.id} className={exo === e.id ? 'on' : ''} onClick={() => (setExo(e.id), signal('tick'))}>
+          <button
+            key={e.id}
+            type="button"
+            role="tab"
+            aria-selected={exo === e.id}
+            className={exo === e.id ? 'on' : ''}
+            onClick={() => (setExo(e.id), signal('tick'))}
+          >
             <span>{e.label}</span>
             <span className="mono seg-f">{e.format}</span>
           </button>
@@ -183,7 +190,14 @@ function ExoCarte() {
     <div className="split exo">
       <div className="split-fig carte-fig">
         <div className="carte-box">
-          <svg ref={svg} viewBox={`0 0 ${CARTE.w} ${CARTE.h}`} className="carte-svg" onPointerDown={tap} role="img" aria-label="Carte de France sans noms. Touche pour poser la base.">
+          <svg
+            ref={svg}
+            viewBox={`0 0 ${CARTE.w} ${CARTE.h}`}
+            className="carte-svg"
+            onPointerDown={tap}
+            role="img"
+            aria-label="Carte de France sans noms. Touche pour poser la base."
+          >
             <path d={GRID} className="c-grid" />
             <path d={VOISINS_PATH} className="c-voisins" />
             <path d={FRANCE_PATH} className="c-france" />
@@ -231,6 +245,22 @@ function ExoCarte() {
                 <button type="button" className="btn" onClick={suivant}>
                   {i + 1 < CARTE_ITEMS.length ? 'Suivant' : 'Débriefing'}
                 </button>
+                {issue !== 'juste' && (
+                  <Pourquoi
+                    sujet={`Correction : BA ${b.num} ${b.nom}`}
+                    question={`Pourquoi ma position est-elle à ${Math.round(ecart)} km de la BA ${b.num} ${b.nom}, et comment la placer sans hésiter ?`}
+                    faits={[
+                      { id: 'item', texte: `Consigne : poser la BA ${b.num} ${b.nom} sur la carte, tolérance ${TOL_KM} km`, statut: 'calcule' },
+                      { id: 'ecart', texte: `Ta position est à ${Math.round(ecart)} km de la base`, statut: 'calcule' },
+                      {
+                        id: 'repere',
+                        texte: REPERES[b.id],
+                        statut: 'secondaire',
+                        source: { titre: SRC.zcard.titre, editeur: SRC.zcard.editeur, date: SRC.zcard.consulte, url: SRC.zcard.url ?? undefined },
+                      },
+                    ]}
+                  />
+                )}
               </>
             }
           />
@@ -343,7 +373,12 @@ function ExoAssoc() {
           <ul className="assoc-col r">
             {DROITE.map((d, r) => (
               <li key={d}>
-                <button type="button" className={`node${g !== null ? ' target' : ''}${Object.values(liens).includes(r) ? ' linked' : ''}`} onClick={() => lier(r)} disabled={valide}>
+                <button
+                  type="button"
+                  className={`node${g !== null ? ' target' : ''}${Object.values(liens).includes(r) ? ' linked' : ''}`}
+                  onClick={() => lier(r)}
+                  disabled={valide}
+                >
                   <i className="dot dot-r" />
                   <span>{d}</span>
                 </button>

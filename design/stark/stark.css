@@ -753,3 +753,89 @@
 @media (prefers-reduced-motion: reduce) {
   .prep-rempli, .prep-avant, .prep-tend-l, .prep-tend-p, .prep-barre-v, .prep-jour li, .prep-detail { animation: none; }
 }
+
+/* ==========================================================================
+   S-4 · JARVIS 2 : dictée, réflexion, réponse sourcée, lecture, « Pourquoi ? »
+   ========================================================================== */
+.jc-dictee .jc-noyau { fill: var(--accent); }
+.jc-dictee .jc-seg.fort { stroke: var(--accent); }
+.jc-dictee .jc-mid { stroke: var(--accent); stroke-dasharray: none; opacity: .5; }
+.jc-lecture .jc-mid { stroke: var(--holo); stroke-dasharray: 2 4; animation: jc-defile 1.6s linear infinite; }
+.jc-lecture .jc-noyau { fill: var(--holo); }
+@keyframes jc-defile { to { stroke-dashoffset: -24; } }
+.jd-dictee .jd-led, .jd-lecture .jd-led { background: var(--accent); }
+
+.jd-q { position: relative; }
+.jd-q textarea { padding-right: 52px; }
+.jd-micro {
+  position: absolute; top: 8px; right: 8px; width: 36px; height: 36px; display: grid; place-items: center; border-radius: 50%;
+  border: 1px solid var(--rule2); background: var(--bg); color: var(--muted); cursor: pointer;
+}
+.jd-micro:hover { color: var(--text); border-color: var(--accent); }
+.jd-micro.on { border-color: var(--accent); color: var(--accent); background: var(--accent-soft); }
+.jd-onde { display: flex; align-items: center; gap: 2px; height: 16px; }
+.jd-onde i { width: 2px; height: 30%; background: currentColor; animation: jd-onde .5s ease-out both; }
+.jd-onde i:nth-child(2) { animation-delay: 60ms; } .jd-onde i:nth-child(3) { animation-delay: 120ms; } .jd-onde i:nth-child(4) { animation-delay: 30ms; }
+@keyframes jd-onde { 40% { height: 100%; } }
+.jd-micro-err { margin: -4px 0 0; font-size: 10.5px; color: var(--bad); letter-spacing: .06em; }
+
+.jd-etapes { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; font-size: 13px; color: var(--muted); }
+.jd-etapes li { display: grid; grid-template-columns: 14px 1fr; gap: 4px 8px; animation: rise .35s var(--ease) both; }
+.jd-etapes li.ok { color: var(--text); }
+.jd-etapes li.ok .mono { color: var(--ok); }
+.jd-etapes li.encours { animation-delay: 160ms; }
+.jd-etapes li.encours .mono { color: var(--accent); }
+.jd-etapes .jd-scan { grid-column: 2; margin-top: 4px; }
+
+.jr { display: grid; gap: 12px; }
+.jr-texte { font-size: 15px; line-height: 1.6; color: var(--text); }
+.jr-texte p { margin: 0 0 10px; }
+.jr-texte p:last-child { margin-bottom: 0; }
+.jr-ph { animation: jr-ph .38s var(--ease) both; border-radius: 2px; transition: background .2s; }
+.jr.tout .jr-ph { animation: none; }
+@keyframes jr-ph { from { opacity: 0; filter: blur(3px); } }
+.jr-ph.ns { text-decoration: underline dotted var(--faint); text-underline-offset: 4px; }
+.jr-ph.lue { background: var(--accent-soft); box-shadow: 0 0 0 2px var(--accent-soft); }
+.jr-cite {
+  display: inline-grid; place-items: center; min-width: 17px; height: 17px; padding: 0 4px; margin-left: 3px; vertical-align: 2px;
+  border: 1px solid var(--holo-edge); border-radius: 9px; background: none !important; color: var(--holo); font: 500 10px var(--mono); cursor: pointer;
+}
+.jr-cite.src-officiel { border-color: var(--ok); color: var(--ok); }
+.jr-cite.src-constructeur { border-color: var(--steel); color: var(--steel); }
+.jr-cite.src-secondaire { border-color: var(--accent); color: var(--accent); }
+.jr-cite.src-incertain { border-color: var(--bad); color: var(--bad); border-style: dashed; }
+.jr-cite.src-calcule { border-color: var(--holo-edge); color: var(--holo); }
+.jr-cite:hover, .jr-cite.on { background: var(--accent-soft) !important; }
+.jr-alerte { margin: 0; font-size: 10.5px; line-height: 1.5; color: var(--muted); letter-spacing: .04em; }
+.jr-sources { list-style: none; margin: 0; padding: 10px 0 0; border-top: 1px solid var(--rule); display: grid; gap: 2px; }
+.jr-src { width: 100%; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 2px 8px; padding: 6px 6px; border: 0; background: none; color: var(--text); text-align: left; cursor: pointer; }
+.jr-src:hover, .jr-sources li.on .jr-src { background: var(--holo-fill); }
+.jr-src .jr-cite { grid-row: span 2; margin: 2px 0 0; }
+.jr-src-t { font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.jr-src-d { font-size: 10px; letter-spacing: .06em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.jr-src-x { display: grid; gap: 4px; padding: 4px 8px 10px 33px; font-size: 13px; animation: rise .25s var(--ease) both; }
+.jr-src-x p { margin: 0; color: var(--muted); font-style: italic; }
+.jr-src-x .mono { font-size: 10px; letter-spacing: .1em; }
+.jr-src-x a { color: var(--accent); text-decoration: none; }
+.jr-lire { display: flex; }
+.jr-lire .jd-r { display: inline-flex; align-items: center; gap: 6px; }
+.jr-lire .jd-r.on { color: var(--accent); border-color: var(--accent); }
+
+.jv-pq {
+  display: inline-flex; align-items: center; gap: 8px; height: 40px; padding: 0 14px 0 8px; border: 1px solid var(--holo-edge); border-radius: 20px;
+  background: var(--holo-fill); color: var(--holo); font: 500 11px var(--sans); letter-spacing: .18em; text-transform: uppercase; cursor: pointer;
+}
+.jv-pq:hover { border-color: var(--holo); background: var(--holo-fill-strong); }
+.jv-pq .jc { width: 22px; height: 22px; }
+.chrono .jv-pq { display: none; }
+
+.jd-voit-r { display: flex; align-items: center; gap: 5px; padding: 6px 8px; border: 1px dashed var(--rule2); background: none; color: var(--muted); cursor: pointer; }
+.jd-voit-r .mono { margin-left: auto; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; }
+.jd-voit-r:hover { color: var(--text); border-color: var(--accent); }
+.jd-voit-r .src-dot.off { opacity: .25; }
+.jd-racc.replie { display: none; }
+.jd-rep { scroll-margin-top: 12px; }
+
+@media (prefers-reduced-motion: reduce) {
+  .jr-ph, .jd-etapes li, .jd-onde i, .jr-src-x, .jc-lecture .jc-mid { animation: none !important; }
+}

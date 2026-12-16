@@ -1,13 +1,15 @@
 // Le « cœur » de JARVIS : un petit instrument, pas une mascotte. Ses anneaux disent l'état, rien d'autre.
 // Repos = immobile. Seul l'état « analyse » tourne, et il s'arrête dès que la réponse arrive.
 
-export type EtatJarvis = 'veille' | 'ecoute' | 'analyse' | 'reponse' | 'erreur' | 'horsligne';
+export type EtatJarvis = 'veille' | 'ecoute' | 'dictee' | 'analyse' | 'reponse' | 'lecture' | 'erreur' | 'horsligne';
 
 export const LIBELLE_ETAT: Record<EtatJarvis, string> = {
   veille: 'EN VEILLE',
   ecoute: 'À L’ÉCOUTE',
-  analyse: 'ANALYSE',
+  dictee: 'DICTÉE · JE T’ÉCOUTE',
+  analyse: 'RÉFLEXION',
   reponse: 'RÉPONSE',
+  lecture: 'LECTURE À VOIX HAUTE',
   erreur: 'INJOIGNABLE',
   horsligne: 'VIA CLAUDE',
 };
