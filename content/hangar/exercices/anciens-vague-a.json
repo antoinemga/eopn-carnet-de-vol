@@ -816,6 +816,437 @@
     "date": "2026-12-16",
     "statut": "officiel"
    }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [
+    {
+     "image": {
+      "fichier": "assets/vues/c-160-transall/trois-quarts.webp",
+      "alt": "Transall gris au roulage vu de trois quarts avant gauche, nez à gauche : nez noir, cockpit vitré, inscription « Armée de l'air », hélice en mouvement devant le moteur, aile haute au-dessus, carénage de train et roues.",
+      "legende": "Transall C-160R de l'armée de l'Air au roulage, 13 juillet 2014. Recadré.",
+      "auteur": "Ronnie Macdonald",
+      "licence": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Transall_C-160R_04_(14705407564).jpg",
+      "largeur": 2400,
+      "hauteur": 1184
+     },
+     "appareil": "c-160-transall"
+    }
+   ],
+   "pieges": [],
+   "sources": [
+    "hg-aae-cp-c160-transall",
+    "hg-sirpa-avions-hommes-1992",
+    "hg-aerotime-transall-2022",
+    "hg-sirpa-a400m-2019"
+   ],
+   "termes": [
+    "aile-haute",
+    "turbopropulseur"
+   ],
+   "competence": "hangar-anciens",
+   "id": "hg-anc-id-transall",
+   "format": "qcm",
+   "niveau": 1,
+   "tempsCible": 10,
+   "enonce": "Cet avion de transport tactique a quitté le service de l'armée de l'Air en 2022. Lequel était-ce ?",
+   "choix": [
+    {
+     "texte": "Transall C-160",
+     "juste": true,
+     "pourquoi": "Deux turbopropulseurs seulement, aile haute, carénages de train sur les flancs : le bimoteur franco-allemand."
+    },
+    {
+     "texte": "C-130H Hercules",
+     "juste": false,
+     "pourquoi": "Le Hercules a quatre turbopropulseurs ; et il est toujours en service."
+    },
+    {
+     "texte": "A400M Atlas",
+     "juste": false,
+     "pourquoi": "L'A400M, son successeur, a quatre turbopropulseurs à hélices à huit pales."
+    },
+    {
+     "texte": "CN-235",
+     "juste": false,
+     "pourquoi": "Bimoteur à aile haute lui aussi, mais bien plus petit, et toujours en service."
+    }
+   ],
+   "explication": "Un bimoteur à aile haute de 40 m d'envergure avec rampe arrière : c'était le Transall, remplacé par l'A400M.",
+   "verifie": {
+    "date": "2026-12-16",
+    "statut": "secondaire"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-wiki-transall-en",
+    "hg-sirpa-avions-hommes-1992"
+   ],
+   "termes": [
+    "largage"
+   ],
+   "competence": "hangar-anciens",
+   "id": "hg-anc-transall-kolwezi",
+   "format": "qcm",
+   "niveau": 2,
+   "tempsCible": 15,
+   "enonce": "En mai 1978, des Transall ont participé à une opération aéroportée restée célèbre. Laquelle ?",
+   "choix": [
+    {
+     "texte": "Le largage des légionnaires sur Kolwezi, au Zaïre",
+     "juste": true
+    },
+    {
+     "texte": "Le pont aérien de Berlin",
+     "juste": false,
+     "pourquoi": "1948-1949 : le Transall n'existait pas encore ; c'étaient des C-47 et des Ju 52 côté français."
+    },
+    {
+     "texte": "Le ravitaillement de Diên Biên Phû",
+     "juste": false,
+     "pourquoi": "1954, en Indochine, avec des C-47 Dakota : treize ans avant le premier Transall."
+    },
+    {
+     "texte": "Le débarquement de Provence",
+     "juste": false,
+     "pourquoi": "1944 : bien avant le Transall."
+    }
+   ],
+   "explication": "Kolwezi (mai 1978) est l'une des opérations aéroportées les plus connues de l'armée française ; le Transall en était l'avion de largage.",
+   "verifie": {
+    "date": "2026-12-16",
+    "statut": "secondaire"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-aae-cp-c160-transall",
+    "hg-sirpa-avions-hommes-1992"
+   ],
+   "termes": [
+    "tuyau-panier",
+    "ravitaillement-en-vol"
+   ],
+   "competence": "hangar-anciens",
+   "id": "hg-anc-transall-ravitailleur",
+   "format": "vrai-faux",
+   "niveau": 2,
+   "tempsCible": 12,
+   "enonce": "Certains Transall pouvaient ravitailler d'autres avions en vol.",
+   "reponse": true,
+   "justification": "Vrai : d'après la plaquette d'époque, 10 des 25 C-160NG de la 64e escadre avaient un système de ravitailleur à tuyau et panier, et tous pouvaient eux-mêmes être ravitaillés.",
+   "explication": "Un avion de transport qui ravitaille : l'A400M, son successeur, a repris cette double capacité.",
+   "verifie": {
+    "date": "2026-12-16",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-aae-cp-c160-transall",
+    "hg-sirpa-a400m-2019"
+   ],
+   "termes": [],
+   "competence": "hangar-anciens",
+   "id": "hg-anc-transall-passagers",
+   "format": "nombre",
+   "niveau": 2,
+   "tempsCible": 15,
+   "unite": "personnes",
+   "reponse": 91,
+   "tolerance": 5,
+   "enonce": "D'après sa plaquette d'époque, combien de passagers un Transall C-160NG pouvait-il emporter ?",
+   "explication": "91 passagers, ou 14 t de fret (plaquette). Son successeur, l'A400M, largue jusqu'à 116 parachutistes.",
+   "verifie": {
+    "date": "2026-12-16",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-sirpa-avions-hommes-1992",
+    "hg-aae-cp-c135fr"
+   ],
+   "termes": [],
+   "competence": "hangar-anciens",
+   "id": "hg-anc-c135-pourquoi",
+   "format": "qcm",
+   "niveau": 1,
+   "tempsCible": 12,
+   "enonce": "Pourquoi l'armée de l'Air avait-elle acheté des ravitailleurs C-135F en 1964 ?",
+   "choix": [
+    {
+     "texte": "Pour que les Mirage IV de la dissuasion nucléaire atteignent leurs objectifs",
+     "juste": true
+    },
+    {
+     "texte": "Pour transporter le président de la République",
+     "juste": false,
+     "pourquoi": "Il pouvait transporter des passagers, mais ce n'était pas sa raison d'être ; le transport présidentiel avait ses propres avions."
+    },
+    {
+     "texte": "Pour la détection aérienne",
+     "juste": false,
+     "pourquoi": "C'est le rôle de l'E-3F et de son radôme, pas d'un ravitailleur."
+    },
+    {
+     "texte": "Pour remplacer le Transall",
+     "juste": false,
+     "pourquoi": "Le Transall n'est arrivé qu'en 1967, et c'était un avion de transport tactique."
+    }
+   ],
+   "explication": "Le premier C-135F est arrivé à Istres le 3 février 1964, l'année de la mise en service du Mirage IV ; chaque escadre de Mirage IV a eu son escadron de ravitaillement (Sirpa Air, 1992).",
+   "verifie": {
+    "date": "2026-12-16",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [
+    {
+     "image": {
+      "fichier": "assets/vues/c-135fr/defile.webp",
+      "alt": "Vu de dessous dans un ciel bleu : un C-135 en tête, nez à droite, sa perche rigide tendue vers l'arrière avec le panier au bout, puis quatre Rafale en formation derrière lui.",
+      "legende": "C-135FR du groupe de ravitaillement en vol 2/91 Bretagne avec 2 Rafale C et 2 Rafale B, défilé aérien du 14 juillet 2018 à Paris. Photo pivotée d'un quart de tour (prise de dessous) et recadrée.",
+      "auteur": "Ibex73",
+      "licence": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:C135_GRV_2-91_Bretagne,_2_Rafale_C,_1_Rafafale_B_30e_escadre_de_chasse,_1_Rafale_B_4é_escadre_de_chasse_(1).jpg",
+      "largeur": 3220,
+      "hauteur": 1600
+     },
+     "appareil": "c-135fr"
+    }
+   ],
+   "pieges": [],
+   "sources": [
+    "hg-sirpa-avions-hommes-1992"
+   ],
+   "termes": [
+    "tuyau-panier",
+    "perche-rigide"
+   ],
+   "competence": "hangar-anciens",
+   "id": "hg-anc-reperer-panier",
+   "format": "reperer",
+   "niveau": 1,
+   "tempsCible": 12,
+   "enonce": "Touchez le panier dans lequel le Rafale venait planter sa perche.",
+   "cible": {
+    "x": 0.51,
+    "y": 0.505,
+    "rayon": 0.05
+   },
+   "repere": "panier",
+   "explication": "Au bout de la perche rigide de 14 m, un tuyau souple de 2,40 m et un panier : l'adaptation française du ravitailleur américain (Sirpa Air, 1992).",
+   "verifie": {
+    "date": "2026-12-16",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [
+    {
+     "image": {
+      "fichier": "assets/vues/c-135fr/vol.webp",
+      "alt": "C-135FR gris en virage vu de dessous et de côté, nez à gauche : inscription « Armée de l'air », quatre réacteurs sous les ailes en flèche, dérive avec insigne, perche rigide sous la queue terminée par un tuyau et un panier.",
+      "legende": "C-135FR (code 31-CF) de l'armée de l'Air au Royal International Air Tattoo, Fairford (Royaume-Uni), 20 juillet 2019. Recadré.",
+      "auteur": "wallycacsabre",
+      "licence": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:2019_Royal_International_Air_Tattoo_1P4A1339_(48389993957).jpg",
+      "largeur": 2400,
+      "hauteur": 1306
+     },
+     "appareil": "c-135fr"
+    }
+   ],
+   "pieges": [],
+   "sources": [
+    "hg-sirpa-avions-hommes-1992"
+   ],
+   "termes": [
+    "perche-rigide",
+    "tuyau-panier"
+   ],
+   "competence": "hangar-anciens",
+   "id": "hg-anc-c135-perche",
+   "format": "vrai-faux",
+   "niveau": 2,
+   "tempsCible": 12,
+   "enonce": "Le C-135FR ravitaillait les avions français directement avec sa perche rigide, sans adaptateur.",
+   "reponse": false,
+   "justification": "Faux : les avions français ont une perche et se ravitaillent dans un panier. La perche rigide de 14 m du C-135FR se prolongeait donc par un tuyau souple de 2,40 m et un panier (Sirpa Air, 1992).",
+   "explication": "Perche rigide (« boom ») = système américain, pour des avions à réceptacle ; tuyau et panier = système des avions à perche.",
+   "verifie": {
+    "date": "2026-12-16",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-minarm-kc135-2025",
+    "hg-aerotime-c135fr-2023",
+    "hg-sirpa-phenix-2018",
+    "hg-aae-cp-c135fr"
+   ],
+   "termes": [
+    "mrtt"
+   ],
+   "competence": "hangar-anciens",
+   "id": "hg-anc-c135-successeur",
+   "format": "qcm",
+   "niveau": 1,
+   "tempsCible": 10,
+   "enonce": "Quel avion a remplacé les C-135FR et les derniers KC-135 de l'armée de l'Air ?",
+   "choix": [
+    {
+     "texte": "A330 MRTT Phénix",
+     "juste": true,
+     "pourquoi": "Les 3 derniers KC-135 ont été retirés le 30 juin 2025 : le Phénix assure désormais seul le ravitaillement en vol stratégique."
+    },
+    {
+     "texte": "A400M Atlas",
+     "juste": false,
+     "pourquoi": "L'A400M sait ravitailler, mais il a remplacé le Transall, pas les C-135."
+    },
+    {
+     "texte": "KC-130J",
+     "juste": false,
+     "pourquoi": "Ravitailleur tactique à hélices, il ne remplace pas un quadriréacteur de 146 t."
+    },
+    {
+     "texte": "E-3F SDCA",
+     "juste": false,
+     "pourquoi": "Avion de détection et de commandement, pas un ravitailleur."
+    }
+   ],
+   "explication": "Le Phénix emporte 110 t de carburant, contre 83 à 89 t pour le C-135FR, et fait aussi transport et évacuation sanitaire.",
+   "verifie": {
+    "date": "2026-12-16",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-sirpa-avions-hommes-1992",
+    "hg-aae-cp-c160-transall",
+    "hg-aae-cp-c135fr",
+    "hg-aae-cp-mirage-ivp"
+   ],
+   "termes": [],
+   "competence": "hangar-anciens",
+   "id": "hg-anc-escadres-transport",
+   "format": "association",
+   "niveau": 2,
+   "tempsCible": 30,
+   "enonce": "Associe chaque appareil retiré à l'escadre qui le mettait en œuvre en 1992, d'après le livre du Sirpa Air.",
+   "paires": [
+    [
+     "Transall C-160NG",
+     "64e escadre de transport (Évreux)"
+    ],
+    [
+     "Transall C-160F (première série)",
+     "61e escadre de transport (Orléans)"
+    ],
+    [
+     "C-135FR",
+     "93e escadre de ravitaillement en vol (Istres)"
+    ],
+    [
+     "Mirage IV P",
+     "91e escadre de bombardement (Mont-de-Marsan)"
+    ]
+   ],
+   "explication": "Transport à Orléans et Évreux, ravitaillement à Istres, bombardement à Mont-de-Marsan : en 1992, l'escadre disait le métier.",
+   "verifie": {
+    "date": "2026-12-16",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-sirpa-avions-hommes-1992",
+    "hg-aae-cp-c160-transall",
+    "hg-aerotime-transall-2022",
+    "hg-aerotime-c135fr-2023",
+    "hg-minarm-kc135-2025"
+   ],
+   "termes": [],
+   "competence": "hangar-anciens",
+   "id": "hg-anc-frise-transport",
+   "format": "ordre",
+   "niveau": 2,
+   "tempsCible": 30,
+   "enonce": "Range ces événements du plus ancien au plus récent.",
+   "ordre": [
+    "Arrivée du premier C-135F à Istres",
+    "Livraison du premier Transall",
+    "Mise en service du Transall Nouvelle Génération",
+    "Toute la flotte de C-135 remotorisée en C-135FR",
+    "Retrait des derniers Transall de transport",
+    "Retrait des derniers C-135FR",
+    "Retrait des 3 derniers KC-135"
+   ],
+   "explication": "1964, 1967, 1982, 1988 (15 avril), puis 2022, 2023 et 30 juin 2025.",
+   "verifie": {
+    "date": "2026-12-16",
+    "statut": "secondaire"
+   }
   }
  ]
 }

@@ -1238,6 +1238,76 @@
    "publie": null,
    "consulte": "2026-12-16",
    "note": "Mirage IIIE d'octobre 1966 au 1er novembre 1988, remplacé par le Mirage 2000N (Luxeuil)"
+  },
+  {
+   "id": "hg-aae-cp-c160-transall",
+   "titre": "C 160 Transall NG : caractéristiques et performances",
+   "editeur": "Armée de l'air, 64e escadre de transport (Évreux)",
+   "url": "https://www.traditions-air.fr/texte/documents_pdf/CP_C160Transall.pdf",
+   "type": "primaire",
+   "publie": null,
+   "consulte": "2026-12-16",
+   "note": "Plaquette d'époque non datée (version NG, vers 1990), copie hébergée par traditions-air.fr ; masse maximale peu lisible (« 511 », lire 51 t)"
+  },
+  {
+   "id": "hg-wiki-transall-en",
+   "titre": "Transall C-160",
+   "editeur": "Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Transall_C-160",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-16",
+   "note": "50 C-160F (livrés dès 1967) et 25 ou 29 C-160NG selon les passages ; 2 C-160G Gabriel, 4 C-160H Astarté ; derniers retirés en mai 2022 ; Kolwezi 1978"
+  },
+  {
+   "id": "hg-aerotime-transall-2022",
+   "titre": "French Air Force retires last Transall transport aircraft",
+   "editeur": "AeroTime",
+   "url": "https://www.aerotime.aero/articles/30482-french-air-force-retires-transall",
+   "type": "secondaire",
+   "publie": "2022-03-15",
+   "consulte": "2026-12-16",
+   "note": "Tournée d'adieu du dernier Transall de transport, au départ d'Évreux (64e escadre de transport)"
+  },
+  {
+   "id": "hg-aae-cp-c135fr",
+   "titre": "C 135 FR : caractéristiques et performances",
+   "editeur": "Armée de l'air, 93e escadre de ravitaillement en vol (Istres)",
+   "url": "https://www.traditions-air.fr/texte/documents_pdf/CP_C135FR.pdf",
+   "type": "primaire",
+   "publie": null,
+   "consulte": "2026-12-16",
+   "note": "Plaquette d'époque non datée (époque du Mirage IV P, avant 1996), copie hébergée par traditions-air.fr ; masses en livres et en tonnes"
+  },
+  {
+   "id": "hg-aerotime-c135fr-2023",
+   "titre": "French Air and Space Force bids adieu to last Boeing C135FR tanker",
+   "editeur": "AeroTime",
+   "url": "https://www.aerotime.aero/articles/french-air-and-space-force-bids-adieu-to-last-boeing-c135fr-tanker",
+   "type": "secondaire",
+   "publie": "2023-12-22",
+   "consulte": "2026-12-16",
+   "note": "Retrait des derniers C-135FR à Istres fin 2023, à la livraison du 12e MRTT ; premier C-135F arrivé à Istres le 5 février 1964 ; 12 commandés ; 3 KC-135RG jusqu'en 2025"
+  },
+  {
+   "id": "hg-minarm-kc135-2025",
+   "titre": "Note aux rédactions : modernisation des avions de ravitaillement en vol, retrait du service des KC-135",
+   "editeur": "Ministère des Armées",
+   "url": "https://prod-site-internet-minarm-admin.cloud.defense.gouv.fr/sites/default/files/ministere-armees/Note%20aux%20r%C3%A9dactions_Modernisation%20des%20avions%20de%20ravitaillement%20en%20vol%20%E2%80%93%20retrait%20du%20service%20des%20KC-135.pdf",
+   "type": "primaire",
+   "publie": "2025-06-26",
+   "consulte": "2026-12-16",
+   "note": "Retrait des 3 derniers KC-135 le lundi 30 juin 2025 à la BA 125 d'Istres ; mise en sommeil de l'escadron de ravitaillement en vol 4/31 Sologne ; remplacés par les A330 MRTT Phénix"
+  },
+  {
+   "id": "hg-sirpa-avions-hommes-1992",
+   "titre": "L'Armée de l'air, des avions et des hommes",
+   "editeur": "Sirpa Air et magazine Air Actualités (lieutenant-colonel Henri Guyot), septembre 1992",
+   "url": "https://www.traditions-air.fr/texte/documents_pdf/l-armee-de-l-air-des-avions-et-des-hommes-septembre-1992.pdf",
+   "type": "primaire",
+   "publie": null,
+   "consulte": "2026-12-16",
+   "note": "Livre officiel à jour au 1er septembre 1992, tiré de la rubrique « Un avion, une unité » d'Air Actualités ; contient les mêmes fiches « caractéristiques et performances » que les plaquettes CP_* et l'historique de chaque escadre (dates d'arrivée des appareils). Copie hébergée par traditions-air.fr"
   }
  ]
 }
