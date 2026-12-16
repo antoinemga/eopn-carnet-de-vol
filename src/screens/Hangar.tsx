@@ -14,6 +14,7 @@ import { BanqueDomaine, LeconsDomaine } from '../components/ContenuDomaine';
 import { sourcesTexte } from '../jarvis/faits';
 import type { TAppareil, TValeur } from '../content/schema';
 import { useCarnet } from '../engine/carnet';
+import { marquer } from '../engine/decouverte';
 import { consumeParam } from '../lib/router';
 import { Shell, SectionHead } from '../shell/Shell';
 import { Icon, ICON_PATHS } from '../shell/icons';
@@ -153,6 +154,11 @@ function Fiche({ a, b, cmp, setCmp, others, onOpen, onOral }: { a: TAppareil; b?
   const t = terme ? REGISTRE.termes.get(terme) : undefined;
   const keys = useMemo(() => [...new Set([...Object.keys(a.specs), ...(b ? Object.keys(b.specs) : [])])], [a, b]);
   useContexteJarvis(useMemo(() => contexteAppareil(a), [a]));
+  // Fiche regardée 8 s = découverte (la fiche ouverte par défaut ne compte pas d'office).
+  useEffect(() => {
+    const t = window.setTimeout(() => marquer(`appareil:${a.id}`, 'lu'), 8000);
+    return () => window.clearTimeout(t);
+  }, [a.id]);
 
   return (
     <article className="fiche">

@@ -14,6 +14,7 @@ import '../components/escadrons/escadrons.css';
 import { REGISTRE } from '../content/registry';
 import type { TUnite } from '../content/schema';
 import { useCarnet } from '../engine/carnet';
+import { marquer } from '../engine/decouverte';
 import { Picker } from '../engine/mission';
 import { dueRevisions } from '../engine/state';
 import type { Confiance } from '../engine/types';
@@ -91,6 +92,12 @@ function Decouvrir({ unite, setUnite, onLecon }: { unite: string | null; setUnit
   const nEscadres = actives.filter(estEscadre).length;
   const nUnites = actives.length - nEscadres;
   const nBases = new Set(actives.map((x) => x.base)).size;
+  // Fiche regardée 8 s = unité découverte.
+  useEffect(() => {
+    if (!unite) return;
+    const t = window.setTimeout(() => marquer(`unite:${unite}`, 'lu'), 8000);
+    return () => window.clearTimeout(t);
+  }, [unite]);
   const choisir = (id: string) => {
     setUnite(id);
     // au téléphone, la fiche est sous la vue : on la fait venir

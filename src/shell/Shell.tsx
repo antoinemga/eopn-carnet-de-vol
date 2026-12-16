@@ -143,7 +143,7 @@ export function Shell({ route, children, focus = false, hint, showBand = true }:
       )}
       <main className="main">
         <div className={`tp${sens === 'aucun' ? '' : ` tp-${sens}`}`}>
-          {!focus && showBand && mode === 'entrainer' && <PreparationPlanche route={route} />}
+          {!focus && showBand && mode === 'entrainer' && route !== 'epreuves' && <PreparationPlanche route={route} />}
           {children}
         </div>
       </main>

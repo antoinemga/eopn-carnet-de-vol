@@ -2,7 +2,8 @@
 // Les questions « predis » engagent avant l'explication ; les « check » sont notés comme en entraînement.
 
 import { brut, useContexteJarvis } from '../jarvis/contexte';
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
+import { marquer } from '../engine/decouverte';
 import { REGISTRE, imageUrl } from '../content/registry';
 import type { TEtape, TLecon } from '../content/schema';
 import { useCarnet } from '../engine/carnet';
@@ -85,6 +86,8 @@ export function LeconView({ lecon, onExit }: { lecon: TLecon; onExit: () => void
   const bloquante = e && (e.type === 'predis' || e.type === 'check' || e.type === 'exemple');
   const canNext = !bloquante || ready[k];
   const done = () => setReady((r) => ({ ...r, [k]: true }));
+  // Carte du contenu : ouverte = entamée, menée au bout = lue.
+  useEffect(() => marquer(`lecon:${lecon.id}`, fin ? 'lu' : 'entame'), [lecon.id, fin]);
   useContexteJarvis({
     sujet: `la leçon « ${lecon.titre} », étape ${Math.min(k + 1, etapes.length)} sur ${etapes.length}`,
     faits: etapes
