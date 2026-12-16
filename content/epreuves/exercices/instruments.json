@@ -1324,7 +1324,7 @@
    ],
    "niveau": 3,
    "enonce": "À 150 kt, quelle inclinaison faut-il, en ordre de grandeur, pour un virage au taux standard (règle : vitesse ÷ 10 + 7) ?",
-   "explication": "150 ÷ 10 + 7 = 22°. Le calcul exact (tan φ = taux × vitesse ÷ g) donne 22,4°. La règle est bonne de 100 à 200 kt, moins au-delà.",
+   "explication": "150 ÷ 10 + 7 = 22°. Le calcul exact (tan φ = taux × vitesse ÷ g) donne 22,4°. La règle reste à moins de 8 % de l’exact entre 110 et 250 kt ; en dessous, elle surestime (100 kt : 17° contre 15,4°).",
    "tempsCible": 25,
    "pieges": [
     "taux-inclinaison"
