@@ -30,7 +30,7 @@ import './labo.css';
 import './vol.css';
 
 const ROUTE: Route = 'escadrons';
-const COMPETENCES = ['esc-ordre-de-bataille', 'esc-organisation', 'esc-traditions', 'esc-actualite', 'esc-mission'];
+const COMPETENCES = ['esc-ordre-de-bataille', 'esc-organisation', 'esc-traditions', 'esc-actualite', 'esc-mission', 'esc-parcours'];
 const LECONS = () => [...REGISTRE.lecons.values()].filter((l) => l.id.startsWith('lecon-esc-'));
 
 type Run = { k: 'qsj' } | { k: 'desig' } | { k: 'orga'; types: TUnite['type'][] } | { k: 'frise' } | { k: 'banque'; competences: string[] };
