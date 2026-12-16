@@ -983,3 +983,8 @@ body { overflow-x: clip; }
   .pc-ex, .pc-regle { margin-left: 0; }
 }
 @media (prefers-reduced-motion: reduce) { .pc-phrase p, .pc-ech path.on, .pc-t .apx-aig, .pc-t .apx-route, .pc-t .apx-res, .pc-t .apx-echelle, .pc-t .pc-spark path { animation: none !important; } }
+
+/* S-4 : 13 planches dans la barre ; sous 1 600 px, seule la planche courante garde son libellé. */
+@media (max-width: 1600px) {
+  .nav .navi:not([aria-current='page']) .navi-label { display: none; }
+}
