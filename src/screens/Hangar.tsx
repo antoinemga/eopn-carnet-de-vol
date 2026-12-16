@@ -370,7 +370,7 @@ function contexteAppareil(a: TAppareil) {
     sujet: `la fiche du ${a.nom} dans le Hangar`,
     faits: [
       `${a.nom} (${a.constructeur}, ${a.pays}) : ${brut(a.resume)}`,
-      `En service depuis ${fmt(a.service.depuis, true)} ; effectif : ${fmt(a.service.effectif)}${a.service.effectif.date ? ` au ${a.service.effectif.date}` : ''}.`,
+      `En service depuis ${fmt(a.service.depuis, true)} ; effectif : ${a.service.effectif.valeur === null ? `non publié${a.service.effectif.note ? ` (${a.service.effectif.note})` : ''}` : fmt(a.service.effectif)}${a.service.effectif.date ? ` au ${a.service.effectif.date}` : ''}.`,
       'Caractéristiques :',
       ...lignes,
       sourcesTexte(ids),

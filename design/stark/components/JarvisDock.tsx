@@ -4,7 +4,7 @@
 // Ce que le composant ne fait pas : il n'appelle aucun service. L'appli lui passe `demander` (Worker JARVIS)
 // et `lienClaude` (discussion Claude neuve préremplie). Sans `demander`, il passe en mode « via Claude ».
 
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { JarvisCore, LIBELLE_ETAT, type EtatJarvis } from './JarvisCore';
 import { JarvisReponse } from './JarvisReponse';
 
@@ -29,13 +29,18 @@ export interface JarvisDockProps {
   raccourcis: string[];
   /** Question préremplie (sélection de texte, « Explique-moi ce chiffre »…). */
   questionInitiale?: string;
-  /** Appel au Worker. Absent = JARVIS non branché : tout passe par Claude. */
-  demander?: (question: string, faits: FaitJarvis[], signal: AbortSignal) => Promise<string>;
+  /**
+   * Appel au Worker. Absent = JARVIS non branché : tout passe par Claude.
+   * Peut renvoyer, avec le texte, les faits du corpus transmis au modèle (citables en plus de ceux de l'écran).
+   */
+  demander?: (question: string, faits: FaitJarvis[], signal: AbortSignal) => Promise<string | { texte: string; faits: FaitJarvis[] }>;
   lienClaude: (question: string, faits: FaitJarvis[]) => string;
   /** Mention sous la réponse (modèle, limites). */
   mention?: string;
   /** Envoyer la question dès l'ouverture (bouton « Pourquoi ? »). */
   envoyerDesOuverture?: boolean;
+  /** Bas du panneau (réglages du branchement, etc.). */
+  pied?: ReactNode;
 }
 
 type Reco = {
@@ -70,6 +75,7 @@ export function JarvisDock({
   lienClaude,
   mention,
   envoyerDesOuverture,
+  pied,
 }: JarvisDockProps) {
   const [q, setQ] = useState(questionInitiale ?? '');
   const [exclus, setExclus] = useState<Set<number>>(new Set());
@@ -150,7 +156,11 @@ export function JarvisDock({
     setEnvoyes(retenus);
     try {
       const t = await demander(question.trim() || DEFAUT, retenus, ac.signal);
-      setReponse(t);
+      if (typeof t === 'string') setReponse(t);
+      else {
+        setEnvoyes([...retenus, ...t.faits]);
+        setReponse(t.texte);
+      }
       setEtat('reponse');
     } catch (e) {
       if (ac.signal.aborted) return;
@@ -335,6 +345,7 @@ export function JarvisDock({
           les faits cochés.
         </p>
       )}
+      {pied}
     </aside>
   );
 }

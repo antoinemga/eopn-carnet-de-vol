@@ -44,7 +44,8 @@
 }
 @media (prefers-reduced-motion: reduce) { .jv-fond, .jv { animation: none; } }
 .jv-b { border-color: color-mix(in srgb, var(--accent) 45%, var(--rule)); }
-@media (max-width: 1700px) { .jv-b span { display: none; } .jv-b { width: 36px; padding: 0; justify-content: center; } }
+@media (max-width: 1700px) { .jv-b > .mono { display: none; } .jv-b { width: 40px; padding: 0; justify-content: center; } .jv-b2 .jv-pt { position: absolute; top: 6px; right: 6px; } }
+.jv-b2 { position: relative; }
 @media (max-width: 640px) { .jv-actions > * { flex: 1 1 100%; justify-content: center; text-align: center; } }
 .jv-rep { margin: 14px 0 4px; padding: 12px 14px; border-left: 2px solid var(--accent); background: var(--accent-soft); font-size: 14.5px; line-height: 1.55; color: var(--text); max-height: 46svh; overflow: auto; }
 .jv-rep.err { border-left-color: var(--bad); background: var(--bad-bg); }
@@ -87,3 +88,15 @@
 
 .jv-pourquoi { border-color: color-mix(in srgb, var(--accent) 55%, var(--rule2)); }
 @media (prefers-reduced-motion: reduce) { .jv-iris, .jv-micro.on { animation: none !important; } }
+
+/* Panneau ancré (JarvisDock) : les faits de l'écran ont un point neutre ; la page se décale pour rester lisible à côté. */
+.src-ecran { background: transparent; border: 1px solid var(--holo-dim); }
+.jr-cite.src-primaire, .jr-cite.src-ecran { border-color: var(--holo-dim); }
+.jd .jv-brancher, .jd .jv-branche { margin-top: auto; }
+@media (min-width: 1200px) {
+  body[data-jarvis] .main { padding-right: 452px; transition: padding-right .3s var(--ease, ease-out); }
+}
+.jd-voit-r { flex-wrap: wrap; row-gap: 6px; }
+.jd-voit-r .mono { white-space: nowrap; }
+.jd-voit-t .mono { white-space: nowrap; }
+.jd-sujet::first-letter { text-transform: uppercase; }

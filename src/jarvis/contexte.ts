@@ -60,6 +60,8 @@ export interface OuvertureJarvis {
 
 let ouverture: OuvertureJarvis | null = null;
 const abonnesO = new Set<() => void>();
+/** L'ouverture en cours, lue hors React (raccourci ⌘J). */
+export const ouverture_ = () => ouverture;
 export function ouvrirJarvis(o: OuvertureJarvis | null) {
   ouverture = o;
   abonnesO.forEach((f) => f());
