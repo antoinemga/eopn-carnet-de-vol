@@ -1,7 +1,25 @@
 import { useEffect, useMemo, useState } from 'react';
 import { applyTheme, type ThemeName } from '../../src/theme/tokens';
 import { Icon, ICON_PATHS } from '../../src/shell/icons';
-import { CommandPalette, DecodeTexte, PreVol, TransitionPlanche, type CartePreVol, type Commande, type LignePreVol } from '../stark/components';
+import {
+  CommandPalette,
+  DecodeTexte,
+  JarvisCore,
+  JarvisDock,
+  JarvisSelection,
+  PreVol,
+  Telemetrie,
+  TransitionPlanche,
+  telemetrie,
+  type CartePreVol,
+  type Commande,
+  type FaitJarvis,
+  type LignePreVol,
+} from '../stark/components';
+import { Poste } from './screens/Poste';
+import { Preparation } from './screens/Preparation';
+import rafaleB from '../../content/hangar/appareils/rafale-b.json';
+import unitesEsc from '../../content/escadrons/unites.json';
 import { BASES, FRANCE_PATH } from '../../src/geo/carte-data';
 import { Hangar } from './screens/Hangar';
 import { Escadrons } from './screens/Escadrons';
@@ -13,7 +31,7 @@ import { Entrainement, type ExoId } from './screens/Entrainement';
 import { Patrons } from './screens/Patrons';
 import { Systeme } from './screens/Systeme';
 
-export type Vue = 'ouverture' | 'mission' | 'hangar' | 'escadrons' | 'decouverte' | 'entrainement' | 'patrons' | 'systeme';
+export type Vue = 'ouverture' | 'mission' | 'hangar' | 'escadrons' | 'decouverte' | 'entrainement' | 'patrons' | 'systeme' | 'poste' | 'preparation';
 
 const VUES: { id: Vue; num: string; label: string; titre: string; aide: string; icon: string }[] = [
   { id: 'ouverture', num: '00', label: 'Cockpit', titre: 'Système Stark', aide: '', icon: ICON_PATHS.cockpit },
@@ -73,7 +91,111 @@ const VUES: { id: Vue; num: string; label: string; titre: string; aide: string; 
     aide: 'Matières, mouvement, son, composants. Tout ce que le fil Plateforme intègre.',
     icon: ICON_PATHS.calcul,
   },
+  {
+    id: 'poste',
+    num: '08',
+    label: 'Poste',
+    titre: 'Poste de commandement',
+    aide: 'Révision S-4 : le briefing de JARVIS et le pupitre d’entraînement vivant. Sélectionne un passage n’importe où : JARVIS te l’explique.',
+    icon: ICON_PATHS.accueil,
+  },
+  {
+    id: 'preparation',
+    num: '09',
+    label: 'Préparation',
+    titre: 'Tableau de préparation',
+    aide: 'Une jauge par épreuve EOPN : échelon, tendance sur 14 jours, points faibles et ce qu’il faut faire aujourd’hui. Flèches pour parcourir, 1 à 3 pour lancer.',
+    icon: ICON_PATHS.carnet,
+  },
 ];
+
+/* ---------- JARVIS dans la maquette ---------- */
+// Ce que chaque planche montre à JARVIS (dans l'appli : useContexteJarvis de chaque écran).
+type Spec = { libelle: string; valeur: number; unite: string; statut: string };
+const DOMAINE: Record<Vue, string> = {
+  ouverture: 'PILOTAGE',
+  mission: 'NAVIGATION',
+  hangar: 'AÉRONEFS DE L’AAE',
+  escadrons: 'ORDRE DE BATAILLE',
+  decouverte: 'INSTRUMENTS',
+  entrainement: 'ENTRAÎNEMENT',
+  patrons: 'SYSTÈME',
+  systeme: 'SYSTÈME',
+  poste: 'PRÉPARATION',
+  preparation: 'PRÉPARATION',
+};
+const unitesActives = (unitesEsc as unknown as { unites: { rang: string; etat?: string }[] }).unites.filter((u) => !u.etat);
+function contexteDe(v: Vue): { sujet: string; faits: FaitJarvis[] } {
+  if (v === 'hangar')
+    return {
+      sujet: 'La planche technique du Rafale B',
+      faits: Object.values(rafaleB.specs as unknown as Record<string, Spec>)
+        .filter((x) => typeof x.valeur === 'number' && x.unite)
+        .slice(0, 6)
+        .map((x) => ({
+          texte: `${x.libelle} : ${x.unite === 'Mach' ? `Mach ${x.valeur.toLocaleString('fr-FR')}` : `${x.valeur.toLocaleString('fr-FR')} ${x.unite}`}`,
+          statut: x.statut,
+        })),
+    };
+  if (v === 'escadrons')
+    return {
+      sujet: 'L’ordre de bataille de l’armée de l’Air et de l’Espace',
+      faits: [
+        { texte: `${unitesActives.filter((u) => u.rang === 'escadre').length} escadres actives dans les données`, statut: 'secondaire' },
+        { texte: `${unitesActives.filter((u) => u.rang !== 'escadre').length} unités actives (escadrons et autres)`, statut: 'secondaire' },
+        { texte: 'EC 2/4 La Fayette : 2e escadron de la 4e escadre de chasse, BA 113 Saint-Dizier', statut: 'secondaire' },
+      ],
+    };
+  if (v === 'mission')
+    return {
+      sujet: 'La table de mission en Lambert-93',
+      faits: [
+        { texte: 'Projection Lambert-93 (EPSG:2154), haut de carte ≠ nord vrai', statut: 'officiel' },
+        { texte: 'Route vraie initiale par orthodromie, retour = route vraie de B vers A', statut: 'calcule' },
+        { texte: '1 NM = 1 852 m', statut: 'officiel' },
+      ],
+    };
+  if (v === 'poste')
+    return {
+      sujet: 'Le briefing du jour (données d’exemple)',
+      faits: [
+        { texte: 'Série de 4 jours, 7 révisions dues', statut: 'calcule' },
+        { texte: 'Point faible : temps de vol, 58 % de réussite', statut: 'calcule' },
+        { texte: 'Navigation : échelon 2 sur 5', statut: 'calcule' },
+      ],
+    };
+  if (v === 'preparation')
+    return {
+      sujet: 'Le tableau de préparation (données d’exemple)',
+      faits: [
+        { texte: 'Échelon d’entraînement de 1 à 5 par épreuve, calculé sur le journal', statut: 'calcule' },
+        { texte: 'Cible 4 : convention de l’appli, aucun seuil officiel publié', statut: 'calcule' },
+        { texte: 'Référentiel EOPN-001 à 020 vérifié le 10/12/2026', statut: 'officiel' },
+      ],
+    };
+  const cur = VUES.find((x) => x.id === v)!;
+  return { sujet: cur.titre, faits: cur.aide ? [{ texte: cur.aide, statut: 'calcule' }] : [] };
+}
+const RACCOURCIS = [
+  'Explique-moi ça plus simplement, avec une image concrète.',
+  'Donne-moi un exemple chiffré, résolu pas à pas.',
+  'Quels pièges peut-on me tendre là-dessus en sélection ?',
+  'Pose-moi 3 questions pour vérifier que j’ai compris.',
+];
+// Maquette : aucune IA n'est appelée. La réponse de démonstration montre le rendu, rien d'autre.
+const demanderDemo = (question: string, faits: FaitJarvis[], signal: AbortSignal) =>
+  new Promise<string>((ok, ko) => {
+    const t = setTimeout(
+      () =>
+        ok(
+          `Réponse de démonstration : la maquette n’appelle aucune IA. Dans l’appli, JARVIS répond ici, à partir des faits cochés et de sa connaissance générale, et dit quand un fait daté mérite une vérification.\n\nTa question : « ${question} »\n\nFaits transmis : ${faits.map((f) => f.texte).join(' ; ') || 'aucun'}.`,
+        ),
+      1500,
+    );
+    signal.addEventListener('abort', () => (clearTimeout(t), ko(new Error('annulé'))));
+  });
+const lienClaudeDemo = (question: string, faits: FaitJarvis[]) =>
+  `https://claude.ai/new?q=${encodeURIComponent(`Tu es JARVIS, instructeur EOPN.\nFaits de l’écran :\n${faits.map((f) => `- ${f.texte} (${f.statut ?? 'secondaire'})`).join('\n')}\n\nQuestion : ${question}`)}`;
 
 const lireVue = (): Vue => {
   const h = location.hash.replace('#', '');
@@ -115,24 +237,106 @@ export function App() {
     else setVue(v);
   };
 
+  const [jv, setJv] = useState<{ open: boolean; q?: string }>({ open: false });
+  const [branche, setBranche] = useState(true);
+  const ouvrirJarvis = (q?: string) => (setJv({ open: true, q }), signal('projeter'));
+  useEffect(() => {
+    const f = (e: KeyboardEvent) => {
+      if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'j') {
+        e.preventDefault();
+        setJv((j) => ({ open: !j.open }));
+      }
+    };
+    window.addEventListener('keydown', f);
+    return () => window.removeEventListener('keydown', f);
+  }, []);
   const commandes: Commande[] = useMemo(
     () => [
-      { id: 'm-hud', groupe: 'Cockpit', label: 'Piloter le HUD', mots: 'collimateur tete haute hud symbologie chasseur', hint: 'cockpit', run: () => aller('ouverture') },
-      { id: 'm-table', groupe: 'Cockpit', label: 'Table de mission : tracer une route', mots: 'carte route cap distance temps navigation', hint: 'mission', run: () => aller('mission') },
+      {
+        id: 'm-hud',
+        groupe: 'Cockpit',
+        label: 'Piloter le HUD',
+        mots: 'collimateur tete haute hud symbologie chasseur',
+        hint: 'cockpit',
+        run: () => aller('ouverture'),
+      },
+      {
+        id: 'm-table',
+        groupe: 'Cockpit',
+        label: 'Table de mission : tracer une route',
+        mots: 'carte route cap distance temps navigation',
+        hint: 'mission',
+        run: () => aller('mission'),
+      },
       { id: 'l-alti', groupe: 'Leçons', label: 'L’altimètre, éclaté', mots: 'instrument calage qnh qfe pieds', hint: '6 min', run: () => aller('decouverte') },
-      { id: 'e-carte', groupe: 'Exercices', label: 'Pose la base sur la carte', mots: 'france base aerienne localisation', hint: 'carte', run: () => (setExo('carte'), aller('entrainement')) },
-      { id: 'e-assoc', groupe: 'Exercices', label: 'Relie l’escadron à sa base', mots: 'escadron chasse association rafale mirage', hint: 'association', run: () => (setExo('assoc'), aller('entrainement')) },
-      { id: 'e-estim', groupe: 'Exercices', label: 'Estime : ordres de grandeur', mots: 'rafale envergure masse distance nombre', hint: 'nombre', run: () => (setExo('estim'), aller('entrainement')) },
+      {
+        id: 'e-carte',
+        groupe: 'Exercices',
+        label: 'Pose la base sur la carte',
+        mots: 'france base aerienne localisation',
+        hint: 'carte',
+        run: () => (setExo('carte'), aller('entrainement')),
+      },
+      {
+        id: 'e-assoc',
+        groupe: 'Exercices',
+        label: 'Relie l’escadron à sa base',
+        mots: 'escadron chasse association rafale mirage',
+        hint: 'association',
+        run: () => (setExo('assoc'), aller('entrainement')),
+      },
+      {
+        id: 'e-estim',
+        groupe: 'Exercices',
+        label: 'Estime : ordres de grandeur',
+        mots: 'rafale envergure masse distance nombre',
+        hint: 'nombre',
+        run: () => (setExo('estim'), aller('entrainement')),
+      },
       { id: 'p-cat', groupe: 'Système', label: 'Catalogue des patrons', mots: 'patron format etape', run: () => aller('patrons') },
       { id: 's-sys', groupe: 'Système', label: 'Matières, mouvement et composants', mots: 'design jetons tokens couleurs', run: () => aller('systeme') },
-      { id: 'r-init', groupe: 'Réglages', label: 'Rejouer la mise en route', mots: 'demarrage initialisation boot prevol', run: () => setRejouer((n) => n + 1) },
+      {
+        id: 'r-init',
+        groupe: 'Réglages',
+        label: 'Rejouer la mise en route',
+        mots: 'demarrage initialisation boot prevol',
+        run: () => setRejouer((n) => n + 1),
+      },
       { id: 'h-raf', groupe: 'Hangar', label: 'Rafale B : planche technique', mots: 'rafale avion chasse hangar', run: () => aller('hangar') },
       { id: 'u-dec', groupe: 'Escadrons', label: 'Décoder un nom d’escadron', mots: 'escadre escadron unite base', run: () => aller('escadrons') },
-      { id: 'r-theme', groupe: 'Réglages', label: theme === 'nuit' ? 'Passer en thème jour' : 'Passer en thème nuit', mots: 'theme nuit jour clair sombre', run: () => setTheme((t) => (t === 'nuit' ? 'jour' : 'nuit')) },
+      {
+        id: 'r-theme',
+        groupe: 'Réglages',
+        label: theme === 'nuit' ? 'Passer en thème jour' : 'Passer en thème nuit',
+        mots: 'theme nuit jour clair sombre',
+        run: () => setTheme((t) => (t === 'nuit' ? 'jour' : 'nuit')),
+      },
       { id: 'r-son', groupe: 'Réglages', label: son ? 'Couper le son' : 'Activer le son', mots: 'son audio volume', run: () => setPrefs({ son: !son }) },
-      { id: 'r-hap', groupe: 'Réglages', label: getPrefs().haptique ? 'Couper les vibrations' : 'Activer les vibrations', mots: 'haptique vibration iphone', run: () => setPrefs({ haptique: !getPrefs().haptique }) },
+      { id: 'j-open', groupe: 'JARVIS', label: 'Demander à JARVIS', mots: 'ia question instructeur aide expliquer', hint: '⌘J', run: () => ouvrirJarvis() },
+      {
+        id: 'j-branche',
+        groupe: 'JARVIS',
+        label: branche ? 'Simuler JARVIS non branché' : 'Simuler JARVIS branché',
+        mots: 'worker hors ligne claude',
+        run: () => (setBranche((b) => !b), telemetrie(branche ? 'JARVIS · passage par Claude' : 'JARVIS · branché', 'alerte')),
+      },
+      {
+        id: 'j-telem',
+        groupe: 'Système',
+        label: 'Émettre une ligne de télémétrie',
+        mots: 'journal toast notification',
+        run: () => telemetrie('Séance enregistrée · 12 réponses · échelon 3 → 3,5', 'ok'),
+      },
+      {
+        id: 'r-hap',
+        groupe: 'Réglages',
+        label: getPrefs().haptique ? 'Couper les vibrations' : 'Activer les vibrations',
+        mots: 'haptique vibration iphone',
+        run: () => setPrefs({ haptique: !getPrefs().haptique }),
+      },
     ],
-    [theme, son],
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [theme, son, branche],
   );
 
   const [preVol] = useState(() => lignesPreVol(getPrefs().son, getPrefs().haptique));
@@ -157,6 +361,17 @@ export function App() {
           ))}
         </nav>
         <div className="head-tools">
+          <button
+            type="button"
+            className="theme-toggle jv-b2 press"
+            aria-expanded={jv.open}
+            onClick={() => (jv.open ? setJv({ open: false }) : ouvrirJarvis())}
+            aria-label="JARVIS (⌘J)"
+          >
+            <JarvisCore etat={branche ? 'veille' : 'horsligne'} size={24} />
+            <span className="mono">JARVIS</span>
+            <i className={`jv-pt${branche ? '' : ' off'}`} aria-hidden="true" />
+          </button>
           <button type="button" className="theme-toggle cmdk-open" onClick={() => setCmd(true)} aria-label="Ouvrir la commande (⌘K)">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" aria-hidden="true">
               <circle cx="10.5" cy="10.5" r="6.5" />
@@ -181,7 +396,12 @@ export function App() {
             </svg>
             <span>{son ? 'Son' : 'Muet'}</span>
           </button>
-          <button type="button" className="theme-toggle" onClick={() => setTheme((t) => (t === 'nuit' ? 'jour' : 'nuit'))} aria-label={`Passer en thème ${theme === 'nuit' ? 'jour' : 'nuit'}`}>
+          <button
+            type="button"
+            className="theme-toggle"
+            onClick={() => setTheme((t) => (t === 'nuit' ? 'jour' : 'nuit'))}
+            aria-label={`Passer en thème ${theme === 'nuit' ? 'jour' : 'nuit'}`}
+          >
             <Icon d={theme === 'nuit' ? ICON_PATHS.nuit : ICON_PATHS.jour} size={14} width={1.6} />
             <span>{theme === 'nuit' ? 'Nuit' : 'Jour'}</span>
           </button>
@@ -206,14 +426,16 @@ export function App() {
 
       <main className="main">
         <TransitionPlanche cle={vue} rang={VUES.findIndex((v) => v.id === vue)}>
-        {vue === 'ouverture' && <Ouverture aller={aller} />}
-        {vue === 'mission' && <Mission />}
-        {vue === 'decouverte' && <Decouverte allerEntrainement={() => (setExo('estim'), aller('entrainement'))} />}
-        {vue === 'entrainement' && <Entrainement exo={exo} setExo={setExo} />}
-        {vue === 'patrons' && <Patrons />}
-        {vue === 'hangar' && <Hangar />}
-        {vue === 'escadrons' && <Escadrons />}
-        {vue === 'systeme' && <Systeme ouvrirCmd={() => setCmd(true)} />}
+          {vue === 'ouverture' && <Ouverture aller={aller} />}
+          {vue === 'mission' && <Mission />}
+          {vue === 'decouverte' && <Decouverte allerEntrainement={() => (setExo('estim'), aller('entrainement'))} />}
+          {vue === 'entrainement' && <Entrainement exo={exo} setExo={setExo} />}
+          {vue === 'patrons' && <Patrons />}
+          {vue === 'hangar' && <Hangar />}
+          {vue === 'escadrons' && <Escadrons />}
+          {vue === 'systeme' && <Systeme ouvrirCmd={() => setCmd(true)} />}
+          {vue === 'poste' && <Poste ouvrirJarvis={(q) => ouvrirJarvis(q)} />}
+          {vue === 'preparation' && <Preparation ouvrirJarvis={(q) => ouvrirJarvis(q)} />}
         </TransitionPlanche>
       </main>
 
@@ -228,15 +450,30 @@ export function App() {
 
       <footer className="foot mono">
         <span>
-          <span className="accent">■</span>&nbsp; PLANCHE {cur.num} / 07 · {cur.label.toUpperCase()}
+          <span className="accent">■</span>&nbsp; PLANCHE {cur.num} / {String(VUES.length - 1).padStart(2, '0')} · {cur.label.toUpperCase()}
         </span>
         <span className="foot-mid">EOPN · SYSTÈME STARK · MAQUETTE DE DESIGN, NON OFFICIELLE</span>
-        <span className="foot-right">RÉV. S-3 · DA V4 + COUCHE HOLO</span>
+        <span className="foot-right">RÉV. S-4 · DA V4 + COUCHE HOLO</span>
       </footer>
       <svg className="corners" aria-hidden="true" viewBox="0 0 100 100" preserveAspectRatio="none">
         <path d="M0.8 2.4 V0.8 H2.4 M97.6 0.8 H99.2 V2.4 M0.8 97.6 V99.2 H2.4 M97.6 99.2 H99.2 V97.6" vectorEffect="non-scaling-stroke" />
       </svg>
       <CommandPalette commandes={commandes} open={cmd} setOpen={setCmd} />
+      <JarvisDock
+        key={`${vue}-${branche}`}
+        open={jv.open}
+        onClose={() => setJv({ open: false })}
+        domaine={DOMAINE[vue]}
+        sujet={contexteDe(vue).sujet}
+        faits={contexteDe(vue).faits}
+        raccourcis={RACCOURCIS}
+        questionInitiale={jv.q}
+        demander={branche ? demanderDemo : undefined}
+        lienClaude={lienClaudeDemo}
+        mention="MAQUETTE · AUCUNE IA APPELÉE · DANS L’APPLI : MODÈLE ET LIMITES ICI"
+      />
+      <JarvisSelection zone=".main" onDemander={(t) => ouvrirJarvis(`Explique-moi : « ${t} »`)} />
+      <Telemetrie />
       <PreVol key={rejouer} titre="Mise en route" lignes={preVol} carte={CARTE_PREVOL} force={rejouer ? 'longue' : undefined} />
     </div>
   );
