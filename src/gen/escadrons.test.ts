@@ -39,7 +39,7 @@ describe('escadrons', () => {
   });
 
   it('Désignation : une seule bonne réponse, pièges étiquetés, composer cohérent', () => {
-    expect(poolDesig(U).every((u) => ['EC', 'ECE', 'ET', 'ERVTS', 'EH', 'ED'].includes(lire(u).sigle!))).toBe(true);
+    expect(poolDesig(U).every((u) => ['EC', 'ECE', 'ET', 'ERVTS', 'EH', 'ED', 'EEA'].includes(lire(u).sigle!))).toBe(true);
     for (let e = 1; e <= 5; e++)
       for (let s = 1; s <= 80; s++) {
         const it = makeDesig(U, e, s * 104729);

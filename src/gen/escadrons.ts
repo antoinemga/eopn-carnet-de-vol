@@ -211,7 +211,7 @@ export interface DesigItem {
 }
 
 /** Sigles dont le « x/y » se lit sans ambiguïté escadron/escadre : les seuls qu'on fait décoder. */
-const SIGLES_DESIGNATION = new Set(['EC', 'ECE', 'ET', 'ERVTS', 'EH', 'ED']);
+const SIGLES_DESIGNATION = new Set(['EC', 'ECE', 'ET', 'ERVTS', 'EH', 'ED', 'EEA']);
 
 export function poolDesig(unites: TUnite[]): TUnite[] {
   return unites.filter((u) => estEscadron(u) && actif(u) && u.numero && SIGLES_DESIGNATION.has(lire(u).sigle ?? '') && u.statut !== 'incertain');
