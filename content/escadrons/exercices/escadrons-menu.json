@@ -47,6 +47,16 @@
     "EOPN-020"
    ],
    "description": "Choisir les unités à engager pour une mission donnée : raisonner par capacités plutôt que réciter une liste."
+  },
+  {
+   "id": "esc-parcours",
+   "nom": "Le parcours du navigant",
+   "domaine": "culture-aae",
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "description": "De Salon au macaron puis à l'escadron : écoles, avions d'école, bases et sigles du parcours de formation, d'après les portraits publiés par l'AAE."
   }
  ],
  "items": [
@@ -452,7 +462,7 @@
      "Djibouti"
     ]
    ],
-   "explication": "Piège classique : le Maine est à Tahiti. Leurs moyens : CN-235 partout, plus des hélicoptères (Caracal en Guyane et en Nouvelle-Calédonie depuis 2026, Puma à Djibouti).",
+   "explication": "Piège classique : le Maine est à Tahiti. Leurs moyens : CN-235 partout, plus des Caracal en Guyane, à Djibouti et, depuis juillet 2026, en Nouvelle-Calédonie.",
    "tempsCible": 30,
    "pieges": [
     "escadron-nom-trompeur"
@@ -462,10 +472,11 @@
     "es-aae-et52-2026",
     "es-aae-guyane-2025",
     "es-aae-casa-tahiti-2026",
-    "es-wp-et-88"
+    "es-wp-et-88",
+    "es-aae-caracal-nc-2026"
    ],
    "verifie": {
-    "date": "2026-12-12",
+    "date": "2026-12-15",
     "statut": "secondaire"
    }
   },
@@ -522,7 +533,7 @@
    ],
    "niveau": 2,
    "enonce": "Parmi ces escadrons, lesquels volent sur Rafale ?",
-   "explication": "Bases Rafale : Saint-Dizier, Mont-de-Marsan, Orange en métropole, plus Al Dhafra. Mirage 2000 : Nancy (D), Luxeuil et Djibouti (-5F).",
+   "explication": "Bases Rafale : Saint-Dizier, Mont-de-Marsan, Orange en métropole, plus Al Dhafra. Mirage 2000 : Nancy (D), Luxeuil (-5F) et Djibouti (-5F et, depuis août 2025, D).",
    "tempsCible": 20,
    "choix": [
     {
@@ -538,7 +549,7 @@
     {
      "texte": "EC 3/11 Corse",
      "juste": false,
-     "pourquoi": "Mirage 2000-5F à Djibouti."
+     "pourquoi": "Mirage 2000-5F, rejoints en août 2025 par deux Mirage 2000D, à Djibouti."
     },
     {
      "texte": "EC 1/7 Provence",
@@ -563,10 +574,11 @@
     "es-wp-ec-1-7",
     "es-wp-ec-1-2",
     "es-wp-ec-1-3",
-    "es-wp-ec-3-11"
+    "es-wp-ec-3-11",
+    "es-aae-m2000d-djibouti-2025"
    ],
    "verifie": {
-    "date": "2026-12-12",
+    "date": "2026-12-15",
     "statut": "secondaire"
    }
   },
@@ -712,7 +724,7 @@
    "niveau": 2,
    "enonce": "L'escadron de chasse 3/11 Corse est basé à Solenzara, en Corse.",
    "reponse": false,
-   "justification": "Faux : il vole sur Mirage 2000-5F à Djibouti (BA 188). Solenzara accueille l'escadron d'hélicoptères 1/44.",
+   "justification": "Faux : il est à Djibouti (BA 188), sur Mirage 2000-5F rejoints en août 2025 par deux Mirage 2000D. Solenzara accueille l'escadron d'hélicoptères 1/44.",
    "explication": "Le nom d'un escadron est un nom de tradition, jamais une adresse.",
    "tempsCible": 12,
    "pieges": [
@@ -720,10 +732,11 @@
    ],
    "sources": [
     "es-wp-ec-3-11",
-    "es-wp-eh-1-44"
+    "es-wp-eh-1-44",
+    "es-aae-m2000d-djibouti-2025"
    ],
    "verifie": {
-    "date": "2026-12-12",
+    "date": "2026-12-15",
     "statut": "secondaire"
    }
   },
@@ -1719,7 +1732,7 @@
    ],
    "niveau": 2,
    "enonce": "Il faut détecter un raid à très longue distance et coordonner les chasseurs depuis le ciel. Quelle unité ?",
-   "explication": "E-3F = détection et contrôle aéroportés (AWACS).",
+   "explication": "EDCA = escadron de détection et de contrôle aéroportés : le 36e EDCA Berry vole sur E-3F (AWACS) à Avord.",
    "tempsCible": 15,
    "choix": [
     {
@@ -1745,11 +1758,982 @@
    "pieges": [],
    "sources": [
     "es-wp-edca-36",
-    "ep-synthese-aae-2025"
+    "ep-synthese-aae-2025",
+    "es-aae-edca-japon-2025"
    ],
    "verifie": {
-    "date": "2026-12-12",
+    "date": "2026-12-15",
     "statut": "secondaire"
+   }
+  },
+  {
+   "id": "ese-sig-eto",
+   "format": "qcm",
+   "competence": "esc-organisation",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 3,
+   "enonce": "Que veut dire le sigle « ETO » ?",
+   "explication": "Deux ETO, tous deux mis en sommeil en 2022. Un sigle se décode avec l'unité, jamais seul.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "Escadron de transport opérationnel",
+     "juste": false,
+     "pourquoi": "Aucun escadron ne porte ce nom ; les escadrons de transport sont des ET.",
+     "piege": "sigle-devine"
+    },
+    {
+     "texte": "Escadron de transformation outre-mer",
+     "juste": false,
+     "pourquoi": "Les escadrons d'outre-mer sont des ET (50, 52, 68, 82, 88).",
+     "piege": "sigle-devine"
+    },
+    {
+     "texte": "Cela dépend de l'unité : transformation opérationnelle (2/61 Franche-Comté) ou transition opérationnelle (2/8 Nice)",
+     "juste": true
+    },
+    {
+     "texte": "Toujours « escadron de transformation opérationnelle »",
+     "juste": false,
+     "pourquoi": "Vrai pour le Franche-Comté, faux pour le 2/8 Nice.",
+     "piege": "sigle-un-seul-sens"
+    }
+   ],
+   "pieges": [
+    "sigle-devine",
+    "sigle-un-seul-sens"
+   ],
+   "sources": [
+    "es-aae-62e-2022",
+    "es-wp-eto-2-8"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "secondaire"
+   }
+  },
+  {
+   "id": "ese-sig-edca",
+   "format": "vrai-faux",
+   "competence": "esc-organisation",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 2,
+   "enonce": "Dans « 36e EDCA Berry », le nombre 36 est le numéro d'une escadre.",
+   "reponse": false,
+   "justification": "Faux : EDCA = escadron de détection et de contrôle aéroportés ; 36 est le numéro de l'escadron, qui n'appartient à aucune 36e escadre.",
+   "explication": "Le Berry vole sur E-3F (AWACS) à Avord.",
+   "tempsCible": 12,
+   "pieges": [
+    "sigle-escadre-escadron"
+   ],
+   "sources": [
+    "es-aae-edca-japon-2025"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "officiel"
+   }
+  },
+  {
+   "id": "ese-sig-asso",
+   "format": "association",
+   "competence": "esc-organisation",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 2,
+   "enonce": "Relie chaque sigle à son développement officiel.",
+   "paires": [
+    [
+     "ETR",
+     "Escadron de transformation Rafale"
+    ],
+    [
+     "ETP",
+     "Escadron de transformation Phénix"
+    ],
+    [
+     "ECE",
+     "Escadron de chasse et d'expérimentation"
+    ],
+    [
+     "EAC",
+     "École de l'aviation de chasse"
+    ],
+    [
+     "CIEH",
+     "Centre d'instruction des équipages d'hélicoptères"
+    ],
+    [
+     "EEA",
+     "Escadron électronique aéroporté"
+    ]
+   ],
+   "explication": "Transformation = apprendre un nouvel avion quand on est déjà breveté ; école = avant le macaron.",
+   "tempsCible": 35,
+   "pieges": [],
+   "sources": [
+    "es-aae-etr-etp-2026",
+    "es-aae-ramstein-2025",
+    "es-aae-macaronnage-cognac-2025",
+    "es-aae-orange-50ans-2025",
+    "es-aae-er-4-33-2023"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "officiel"
+   }
+  },
+  {
+   "id": "ese-sig-ervts",
+   "format": "qcm",
+   "competence": "esc-organisation",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 2,
+   "enonce": "Que signifie ERVTS, sigle des escadrons Bretagne et Estérel ?",
+   "explication": "Les deux escadrons d'A330 MRTT Phénix de la 31e escadre, à Istres.",
+   "tempsCible": 15,
+   "choix": [
+    {
+     "texte": "Escadron de ravitaillement en vol et de transport stratégique",
+     "juste": true
+    },
+    {
+     "texte": "Escadron de ravitaillement en vol et de transport sanitaire",
+     "juste": false,
+     "pourquoi": "Le Phénix fait des évacuations sanitaires, mais le « S » veut dire stratégique."
+    },
+    {
+     "texte": "Escadron de ravitaillement en vol tactique et stratégique",
+     "juste": false,
+     "pourquoi": "Le « T » est celui de transport."
+    },
+    {
+     "texte": "Escadron de reconnaissance et de veille tactique spatiale",
+     "juste": false,
+     "pourquoi": "Aucun rapport : ce sont des A330 MRTT Phénix.",
+     "piege": "sigle-devine"
+    }
+   ],
+   "pieges": [
+    "sigle-devine"
+   ],
+   "sources": [
+    "es-aae-turquie-2023",
+    "es-aae-mrtt-2023"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "officiel"
+   }
+  },
+  {
+   "id": "ese-sig-coquille",
+   "format": "qcm",
+   "competence": "esc-organisation",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 3,
+   "enonce": "Un article officiel de 2024 cite « l'escadron de drones 2/33 Belfort ». Qu'en conclure ?",
+   "explication": "Même une source officielle peut contenir une erreur : on la recoupe avec d'autres textes officiels datés.",
+   "tempsCible": 20,
+   "choix": [
+    {
+     "texte": "Belfort a changé de numéro en 2024",
+     "juste": false,
+     "pourquoi": "Aucune décision ne le dit ; les autres textes officiels écrivent 1/33 Belfort et 2/33 Savoie.",
+     "piege": "source-officielle-infaillible"
+    },
+    {
+     "texte": "C'est une coquille : Belfort est le 1/33, le 2/33 est Savoie",
+     "juste": true
+    },
+    {
+     "texte": "Le 2/33 est un escadron d'hélicoptères",
+     "juste": false,
+     "pourquoi": "La 33e escadre met en œuvre drones et avions légers, pas d'hélicoptères."
+    },
+    {
+     "texte": "Belfort et Savoie ont fusionné",
+     "juste": false,
+     "pourquoi": "Les deux escadrons existent toujours."
+    }
+   ],
+   "pieges": [
+    "source-officielle-infaillible"
+   ],
+   "sources": [
+    "es-aae-athena-2024",
+    "es-aae-savoie-2024",
+    "es-aae-page-reaper"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "officiel"
+   }
+  },
+  {
+   "id": "ese-oob-cigognes",
+   "format": "multi",
+   "competence": "esc-ordre-de-bataille",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 2,
+   "enonce": "Quels escadrons portent une escadrille à la cigogne ?",
+   "explication": "Six escadrilles à la cigogne, réunies en 2025 pour l'exercice « Cigonex » : trois au 1/2, une au 2/3, au 1/5 et au 2/4.",
+   "tempsCible": 25,
+   "choix": [
+    {
+     "texte": "EC 2/4 La Fayette",
+     "juste": true,
+     "pourquoi": "SPA 167."
+    },
+    {
+     "texte": "EC 1/5 Vendée",
+     "juste": true,
+     "pourquoi": "SPA 26."
+    },
+    {
+     "texte": "EC 3/3 Ardennes",
+     "juste": false,
+     "pourquoi": "Son insigne est un sanglier."
+    },
+    {
+     "texte": "GC 1/2 Cigognes",
+     "juste": true,
+     "pourquoi": "SPA 3, SPA 73 et SPA 103."
+    },
+    {
+     "texte": "EC 2/3 Champagne",
+     "juste": true,
+     "pourquoi": "SPA 67."
+    },
+    {
+     "texte": "EC 1/4 Gascogne",
+     "juste": false,
+     "pourquoi": "Pas d'escadrille à la cigogne."
+    }
+   ],
+   "pieges": [],
+   "sources": [
+    "es-aae-cigonex-2025"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "officiel"
+   }
+  },
+  {
+   "id": "ese-oob-lorraine",
+   "format": "qcm",
+   "competence": "esc-ordre-de-bataille",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 2,
+   "enonce": "Sur quel avion vole l'EC 3/30 Lorraine, à Mont-de-Marsan ?",
+   "explication": "Installé à Mont-de-Marsan en 2016 sur Rafale monoplace ; escadron référent du combat air-air.",
+   "tempsCible": 15,
+   "choix": [
+    {
+     "texte": "Mirage 2000D",
+     "juste": false,
+     "pourquoi": "C'est l'avion de la 3e escadre de Nancy."
+    },
+    {
+     "texte": "Rafale monoplace (Rafale C) uniquement",
+     "juste": true
+    },
+    {
+     "texte": "Mirage 2000-5F",
+     "juste": false,
+     "pourquoi": "C'est l'avion des Cigognes à Luxeuil et du 3/11 à Djibouti."
+    },
+    {
+     "texte": "Rafale B et Rafale C",
+     "juste": false,
+     "pourquoi": "Le Lorraine est sur monoplace exclusivement depuis 2016."
+    }
+   ],
+   "pieges": [],
+   "sources": [
+    "es-aae-mont-de-marsan-2024",
+    "es-aae-lorraine-2025"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "officiel"
+   }
+  },
+  {
+   "id": "ese-oob-corse-2000d",
+   "format": "vrai-faux",
+   "competence": "esc-ordre-de-bataille",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 2,
+   "enonce": "Depuis août 2025, l'EC 3/11 Corse met en œuvre des Mirage 2000D à Djibouti.",
+   "reponse": true,
+   "justification": "Vrai : deux Mirage 2000D rénovés à mi-vie ont rejoint les trois Mirage 2000-5F de l'escadron à la BA 188.",
+   "explication": "En octobre 2026, deux Mirage 2000-5 et deux Mirage 2000D de l'escadron ont été ravitaillés en vol au Qatar pendant Pégase 26.",
+   "tempsCible": 12,
+   "pieges": [
+    "info-perimee"
+   ],
+   "sources": [
+    "es-aae-m2000d-djibouti-2025",
+    "es-aae-pegase26-qatar-2026"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "officiel"
+   }
+  },
+  {
+   "id": "ese-oob-caracal",
+   "format": "multi",
+   "competence": "esc-ordre-de-bataille",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 3,
+   "enonce": "D'après l'AAE (juillet 2026), quelles unités volaient déjà sur Caracal avant l'ET 52 de Nouvelle-Calédonie ?",
+   "explication": "L'ET 52 devient la quatrième unité de l'AAE dotée du Caracal.",
+   "tempsCible": 25,
+   "choix": [
+    {
+     "texte": "EH 1/44 Solenzara",
+     "juste": false,
+     "pourquoi": "Puma, en Corse."
+    },
+    {
+     "texte": "EH 1/67 Pyrénées",
+     "juste": true,
+     "pourquoi": "Cazaux, recherche et sauvetage au combat."
+    },
+    {
+     "texte": "ET 50 Réunion",
+     "juste": false,
+     "pourquoi": "CN-235."
+    },
+    {
+     "texte": "ET 88 Larzac",
+     "juste": true,
+     "pourquoi": "Djibouti."
+    },
+    {
+     "texte": "EH 3/67 Parisis",
+     "juste": false,
+     "pourquoi": "Fennec, à Villacoublay."
+    },
+    {
+     "texte": "ET 68 Antilles-Guyane",
+     "juste": true,
+     "pourquoi": "Cayenne."
+    }
+   ],
+   "pieges": [],
+   "sources": [
+    "es-aae-caracal-nc-2026"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "officiel"
+   }
+  },
+  {
+   "id": "ese-oob-ravito-helico",
+   "format": "qcm",
+   "competence": "esc-ordre-de-bataille",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 3,
+   "enonce": "Quelle unité est la seule d'Europe à ravitailler des hélicoptères en vol en opérations ?",
+   "explication": "Le Caracal se ravitaille derrière un KC-130J ou un A400M ; ravitaillement par A400M opérationnel depuis 2024.",
+   "tempsCible": 15,
+   "choix": [
+    {
+     "texte": "EH 1/67 Pyrénées, sur Caracal, à Cazaux",
+     "juste": true
+    },
+    {
+     "texte": "EH 1/44 Solenzara",
+     "juste": false,
+     "pourquoi": "Puma d'alerte de recherche et sauvetage en Corse."
+    },
+    {
+     "texte": "EH 3/67 Parisis",
+     "juste": false,
+     "pourquoi": "Fennec de sûreté aérienne à Villacoublay."
+    },
+    {
+     "texte": "ERVTS 1/31 Bretagne",
+     "juste": false,
+     "pourquoi": "Il ravitaille des avions, pas des hélicoptères."
+    }
+   ],
+   "pieges": [],
+   "sources": [
+    "es-aae-page-caracal",
+    "es-aae-a400m-pco-2025"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "officiel"
+   }
+  },
+  {
+   "id": "ese-mis-sar-corse",
+   "format": "qcm",
+   "competence": "esc-mission",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 2,
+   "enonce": "Un voilier est en détresse de nuit au large de la Corse. Quel escadron tient l'alerte de recherche et sauvetage sur l'île, 24 h sur 24 ?",
+   "explication": "Alerte SAR tenue 365 jours par an à la BA 126 de Solenzara.",
+   "tempsCible": 15,
+   "choix": [
+    {
+     "texte": "CIEH 341",
+     "juste": false,
+     "pourquoi": "Centre de formation à Orange."
+    },
+    {
+     "texte": "EH 1/44 Solenzara, sur Puma",
+     "juste": true
+    },
+    {
+     "texte": "EC 3/11 Corse",
+     "juste": false,
+     "pourquoi": "Escadron de chasse à Djibouti, malgré son nom.",
+     "piege": "escadron-nom-trompeur"
+    },
+    {
+     "texte": "EH 1/67 Pyrénées",
+     "juste": false,
+     "pourquoi": "Recherche et sauvetage depuis Cazaux, en métropole continentale."
+    }
+   ],
+   "pieges": [
+    "escadron-nom-trompeur"
+   ],
+   "sources": [
+    "es-aae-solenzara-sar-2025"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "officiel"
+   }
+  },
+  {
+   "id": "ese-carte-eac",
+   "format": "carte",
+   "mode": "placer",
+   "base": "ba709",
+   "toleranceKm": 50,
+   "competence": "esc-parcours",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 2,
+   "enonce": "Place sur la carte la base de : l'École de l'aviation de chasse (EAC 315).",
+   "explication": "l'École de l'aviation de chasse (EAC 315) : Cognac-Châteaubernard (BA 709), depuis 2020.",
+   "tempsCible": 10,
+   "pieges": [],
+   "sources": [
+    "es-aae-macaronnage-cognac-2025"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "officiel"
+   }
+  },
+  {
+   "id": "ese-carte-cieh",
+   "format": "carte",
+   "mode": "placer",
+   "base": "ba115",
+   "toleranceKm": 50,
+   "competence": "esc-parcours",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 2,
+   "enonce": "Place sur la carte la base de : le centre d'instruction des équipages d'hélicoptères (CIEH 341).",
+   "explication": "le centre d'instruction des équipages d'hélicoptères (CIEH 341) : Orange-Caritat (BA 115), depuis 1975.",
+   "tempsCible": 10,
+   "pieges": [],
+   "sources": [
+    "es-aae-orange-50ans-2025"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "officiel"
+   }
+  },
+  {
+   "id": "ese-carte-eat",
+   "format": "carte",
+   "mode": "placer",
+   "base": "ba702",
+   "toleranceKm": 50,
+   "competence": "esc-parcours",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 2,
+   "enonce": "Place sur la carte la base de : l'École de l'aviation de transport (EAT 319).",
+   "explication": "l'École de l'aviation de transport (EAT 319) : Avord (BA 702).",
+   "tempsCible": 10,
+   "pieges": [],
+   "sources": [
+    "es-aae-eat-2026",
+    "es-aae-parcours-transport-2025"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "officiel"
+   }
+  },
+  {
+   "id": "ese-parc-transport",
+   "format": "ordre",
+   "competence": "esc-parcours",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 1,
+   "enonce": "Remets dans l'ordre le parcours d'un élève pilote de transport, tel que l'AAE le décrit en 2025.",
+   "ordre": [
+    "Salon-de-Provence : théorie, planeur, Cirrus SR20",
+    "Cognac : tronc commun sur Grob 120",
+    "Avord : École de l'aviation de transport, sur Xingu",
+    "Macaron",
+    "Orléans : ET 1/61 Touraine, sur A400M"
+   ],
+   "explication": "Portrait du capitaine Jason (août 2025) ; les macarons de l'EAT sont remis à Avord.",
+   "tempsCible": 35,
+   "pieges": [],
+   "sources": [
+    "es-aae-parcours-transport-2025",
+    "es-aae-eat-2026"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "officiel"
+   }
+  },
+  {
+   "id": "ese-parc-macaron-chasse",
+   "format": "qcm",
+   "competence": "esc-parcours",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 2,
+   "enonce": "Où un futur pilote ou navigateur de chasse reçoit-il son macaron ?",
+   "explication": "Parcours d'une navigatrice de Rafale (2025) : École de l'air, SR22 à Salon, PC-21 à Cognac, macaron, puis ETR.",
+   "tempsCible": 15,
+   "choix": [
+    {
+     "texte": "À Cognac, à l'issue de l'École de l'aviation de chasse, sur PC-21",
+     "juste": true
+    },
+    {
+     "texte": "À Nancy, à l'escadron 2/3 Champagne",
+     "juste": false,
+     "pourquoi": "Le Champagne qualifie sur Mirage 2000 des pilotes déjà macaronnés.",
+     "piege": "ecole-transformation"
+    },
+    {
+     "texte": "À Salon-de-Provence",
+     "juste": false,
+     "pourquoi": "Salon, c'est la formation initiale, avant Cognac."
+    },
+    {
+     "texte": "À Saint-Dizier, après la transformation Rafale",
+     "juste": false,
+     "pourquoi": "L'ETR 3/4 transforme des navigants déjà macaronnés.",
+     "piege": "ecole-transformation"
+    }
+   ],
+   "pieges": [
+    "ecole-transformation"
+   ],
+   "sources": [
+    "es-aae-macaronnage-cognac-2025",
+    "es-aae-parcours-nosa-2025",
+    "es-aae-eac-pc21-2022"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "officiel"
+   }
+  },
+  {
+   "id": "ese-parc-mentor2",
+   "format": "qcm",
+   "competence": "esc-parcours",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 3,
+   "enonce": "Programme Mentor 2 : quel avion doit remplacer les Grob 120A de Cognac et les Cirrus SR20 de Salon ?",
+   "explication": "Le PC-7 MKX, dont la livrée a été dévoilée en juin 2025, s'implante à Salon.",
+   "tempsCible": 15,
+   "choix": [
+    {
+     "texte": "Le Pilatus PC-7 MKX",
+     "juste": true
+    },
+    {
+     "texte": "Le TBM 700",
+     "juste": false,
+     "pourquoi": "Avion de liaison."
+    },
+    {
+     "texte": "L'Alphajet",
+     "juste": false,
+     "pourquoi": "En fin de carrière, à Cazaux et à la Patrouille de France."
+    },
+    {
+     "texte": "Le Pilatus PC-21",
+     "juste": false,
+     "pourquoi": "Il équipe déjà l'École de l'aviation de chasse."
+    }
+   ],
+   "pieges": [],
+   "sources": [
+    "es-aae-pc7-mkx-2025"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "officiel"
+   }
+  },
+  {
+   "id": "ese-parc-cognac",
+   "format": "association",
+   "competence": "esc-parcours",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 2,
+   "enonce": "Cognac (BA 709) abrite des unités très différentes : relie chacune à ce qu'elle fait.",
+   "paires": [
+    [
+     "EAC 315 Christian Martell",
+     "Forme les pilotes et navigateurs de chasse sur PC-21"
+    ],
+    [
+     "Escadron 2/12 Picardie",
+     "Tronc commun de tout le personnel navigant"
+    ],
+    [
+     "ED 1/33 Belfort",
+     "Drones MQ-9 Reaper"
+    ],
+    [
+     "ER 4/33 Périgord",
+     "Avion léger de surveillance Vador"
+    ]
+   ],
+   "explication": "Cognac = école (EAC, tronc commun) + 33e escadre (drones et renseignement).",
+   "tempsCible": 30,
+   "pieges": [],
+   "sources": [
+    "es-aae-macaronnage-cognac-2025",
+    "es-aae-cognac-90-2024",
+    "es-aae-page-reaper",
+    "es-aae-er-4-33-2023"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "officiel"
+   }
+  },
+  {
+   "id": "ese-parc-cieh",
+   "format": "qcm",
+   "competence": "esc-parcours",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 2,
+   "enonce": "Où sont formés tous les pilotes d'hélicoptères de l'armée de l'Air et de l'Espace ?",
+   "explication": "Le CIEH Colonel Alexis Santini a fêté ses 50 ans en 2025, avec l'EH 1/65 Alpilles né le même jour.",
+   "tempsCible": 15,
+   "choix": [
+    {
+     "texte": "Au CIEH 341, à Orange, sur Fennec",
+     "juste": true
+    },
+    {
+     "texte": "À l'EH 1/67 Pyrénées, à Cazaux",
+     "juste": false,
+     "pourquoi": "Escadron opérationnel de recherche et sauvetage au combat."
+    },
+    {
+     "texte": "À Salon-de-Provence",
+     "juste": false,
+     "pourquoi": "Formation initiale, sur avion."
+    },
+    {
+     "texte": "À Cognac",
+     "juste": false,
+     "pourquoi": "Cognac forme sur Grob 120 et PC-21."
+    }
+   ],
+   "pieges": [],
+   "sources": [
+    "es-aae-orange-50ans-2025"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "officiel"
+   }
+  },
+  {
+   "id": "ese-actu-ba928",
+   "format": "qcm",
+   "competence": "esc-actualite",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 3,
+   "enonce": "Le 25 septembre 2025, la Bretagne accueille sa première base aérienne. Laquelle ?",
+   "explication": "Un détachement air devient base aérienne : le DA 928 est devenu la BA 928.",
+   "tempsCible": 15,
+   "choix": [
+    {
+     "texte": "La BA 928, à Brest-Loperhet (ex-détachement air 928)",
+     "juste": true
+    },
+    {
+     "texte": "La BA 106",
+     "juste": false,
+     "pourquoi": "Bordeaux-Mérignac, en Nouvelle-Aquitaine."
+    },
+    {
+     "texte": "La BA 709",
+     "juste": false,
+     "pourquoi": "Cognac, en Charente."
+    },
+    {
+     "texte": "La BA 105",
+     "juste": false,
+     "pourquoi": "Évreux, en Normandie."
+    }
+   ],
+   "pieges": [],
+   "sources": [
+    "es-aae-ba928-2025"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "officiel"
+   }
+  },
+  {
+   "id": "ese-actu-hellfire",
+   "format": "qcm",
+   "competence": "esc-actualite",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 3,
+   "enonce": "2 avril 2026 : l'AAE réalise ses premiers tirs anti-drone avec un missile Hellfire. Depuis quel appareil ?",
+   "explication": "Tirs sur le champ de tir de l'île du Levant ; en juin 2026, un plot Reaper est inauguré à Solenzara.",
+   "tempsCible": 15,
+   "choix": [
+    {
+     "texte": "Un Rafale",
+     "juste": false,
+     "pourquoi": "Le Rafale ne tire pas de Hellfire."
+    },
+    {
+     "texte": "Un Mirage 2000D",
+     "juste": false,
+     "pourquoi": "Il emporte d'autres armements."
+    },
+    {
+     "texte": "Un Fennec",
+     "juste": false,
+     "pourquoi": "Les Fennec font de la sûreté aérienne, mais pas ce tir."
+    },
+    {
+     "texte": "Un drone MQ-9 Reaper de la 33e escadre",
+     "juste": true
+    }
+   ],
+   "pieges": [],
+   "sources": [
+    "es-aae-reaper-hellfire-2026",
+    "es-aae-reaper-solenzara-2026"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "officiel"
+   }
+  },
+  {
+   "id": "ese-actu-dunkerque",
+   "format": "qcm",
+   "competence": "esc-actualite",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 3,
+   "enonce": "Depuis le 1er janvier 2026, l'escadron électronique aéroporté Dunkerque est rattaché à…",
+   "explication": "Décision du 8 janvier 2026 : EEA 01.054 devient EEA 05.064, en même temps que Vercors et Ventoux passent à la 64e.",
+   "tempsCible": 15,
+   "choix": [
+    {
+     "texte": "La 54e escadre",
+     "juste": false,
+     "pourquoi": "Le Dunkerque s'appelait 01.054, mais il change de code.",
+     "piege": "info-perimee"
+    },
+    {
+     "texte": "La 64e escadre de transport d'Évreux (EEA 5/64)",
+     "juste": true
+    },
+    {
+     "texte": "La 31e escadre d'Istres",
+     "juste": false,
+     "pourquoi": "Ravitaillement et transport stratégiques."
+    },
+    {
+     "texte": "La 33e escadre de Cognac",
+     "juste": false,
+     "pourquoi": "Elle regroupe drones et avions légers de reconnaissance."
+    }
+   ],
+   "pieges": [
+    "info-perimee"
+   ],
+   "sources": [
+    "es-bo-72-2026"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "officiel"
+   }
+  },
+  {
+   "id": "ese-actu-27e-a400m",
+   "format": "qcm",
+   "competence": "esc-actualite",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 2,
+   "enonce": "Le 18 novembre 2026, la BA 123 d'Orléans réceptionne le 27e A400M Atlas. Quel escadron le reçoit ?",
+   "explication": "La 61e escadre regroupe le Touraine et le Béarn ; le Poitou, escadron des forces spéciales, passe lui aussi à l'A400M.",
+   "tempsCible": 15,
+   "choix": [
+    {
+     "texte": "ET 1/61 Touraine",
+     "juste": false,
+     "pourquoi": "L'autre escadron d'A400M de la 61e escadre."
+    },
+    {
+     "texte": "ET 1/64 Vercors",
+     "juste": false,
+     "pourquoi": "CN-235, à Évreux."
+    },
+    {
+     "texte": "ET 60",
+     "juste": false,
+     "pourquoi": "Transport gouvernemental, à Villacoublay."
+    },
+    {
+     "texte": "ET 4/61 Béarn",
+     "juste": true
+    }
+   ],
+   "pieges": [],
+   "sources": [
+    "es-aae-a400m-27e-2026",
+    "es-aae-ba123-90ans-2026"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "officiel"
+   }
+  },
+  {
+   "id": "ese-actu-ia-2000d",
+   "format": "vrai-faux",
+   "competence": "esc-actualite",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 3,
+   "enonce": "Le premier vol expérimental avec intelligence artificielle embarquée annoncé par l'AAE en décembre 2026 a eu lieu sur un Rafale de l'ETR 3/4 Aquitaine.",
+   "reponse": false,
+   "justification": "Faux : c'était un Mirage 2000D de l'ECE 1/30 Côte d'Argent, le 8 décembre 2026.",
+   "explication": "L'escadron d'expérimentation essaie en unité ce qui équipera ensuite les escadrons de combat.",
+   "tempsCible": 12,
+   "pieges": [],
+   "sources": [
+    "es-aae-ia-m2000d-2026"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "officiel"
+   }
+  },
+  {
+   "id": "ese-actu-provence",
+   "format": "qcm",
+   "competence": "esc-actualite",
+   "eopn": [
+    "EOPN-020"
+   ],
+   "niveau": 3,
+   "enonce": "28 février 2026, premier jour du conflit au Moyen-Orient : quel escadron de chasse est en première ligne depuis les Émirats arabes unis ?",
+   "explication": "Les Rafale du Provence, à la BA 104 d'Al Dhafra, ont été renforcés ensuite par des avions venus de métropole.",
+   "tempsCible": 15,
+   "choix": [
+    {
+     "texte": "RC 2/30 Normandie-Niémen",
+     "juste": false,
+     "pourquoi": "Mont-de-Marsan."
+    },
+    {
+     "texte": "EC 3/11 Corse",
+     "juste": false,
+     "pourquoi": "Il est à Djibouti."
+    },
+    {
+     "texte": "EC 1/4 Gascogne",
+     "juste": false,
+     "pourquoi": "Saint-Dizier ; des avions de métropole sont venus en renfort ensuite."
+    },
+    {
+     "texte": "EC 1/7 Provence",
+     "juste": true
+    }
+   ],
+   "pieges": [],
+   "sources": [
+    "es-aae-moyen-orient-2026"
+   ],
+   "verifie": {
+    "date": "2026-12-15",
+    "statut": "officiel"
    }
   }
  ]

@@ -148,11 +148,16 @@
   },
   {
    "type": "texte",
-   "texte": "**Hors métropole**, deux escadrons de chasse : l'EC 1/7 Provence sur Rafale à Al Dhafra (Émirats arabes unis) et l'EC 3/11 Corse sur Mirage 2000-5F à Djibouti.",
+   "texte": "**Hors métropole**, deux escadrons de chasse : l'EC 1/7 Provence sur Rafale à Al Dhafra (Émirats arabes unis), en première ligne dès le 28 février 2026 ; l'EC 3/11 Corse à Djibouti, sur Mirage 2000-5F rejoints en août 2025 par deux Mirage 2000D.",
    "sources": [
-    "es-wp-ec-1-7",
-    "es-wp-ec-3-11"
+    "es-aae-pegase26-2026",
+    "es-aae-moyen-orient-2026",
+    "es-aae-m2000d-djibouti-2025"
    ]
+  },
+  {
+   "type": "check",
+   "item": "ese-oob-corse-2000d"
   },
   {
    "type": "check",
@@ -174,14 +179,14 @@
    "type": "resume",
    "points": [
     "Rafale : Saint-Dizier (4e), Mont-de-Marsan (30e), Orange (5e, depuis 2024).",
-    "Mirage 2000D : Nancy (3e) ; Mirage 2000-5F : Luxeuil (2e) et Djibouti.",
+    "Mirage 2000D : Nancy (3e) ; Mirage 2000-5F : Luxeuil (2e).",
     "Dissuasion : Gascogne et La Fayette, à Saint-Dizier.",
-    "Hors métropole : Provence (Émirats), Corse (Djibouti)."
+    "Hors métropole : Provence (Émirats, Rafale), Corse (Djibouti, 2000-5F et 2000D)."
    ]
   }
  ],
  "verifie": {
-  "date": "2026-12-12",
+  "date": "2026-12-15",
   "par": "fil Escadres et escadrons",
   "pointsOuverts": []
  }

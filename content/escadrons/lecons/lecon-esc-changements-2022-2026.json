@@ -70,6 +70,20 @@
      ]
     },
     {
+     "date": "2025-08",
+     "titre": "Deux Mirage 2000D rejoignent l'EC 3/11 Corse à Djibouti",
+     "sources": [
+      "es-aae-m2000d-djibouti-2025"
+     ]
+    },
+    {
+     "date": "2025-09-25",
+     "titre": "Le détachement air 928 devient la BA 928, première base aérienne de Bretagne",
+     "sources": [
+      "es-aae-ba928-2025"
+     ]
+    },
+    {
      "date": "2025-11-18",
      "titre": "Le 3/8 Côte d'Or devient escadron de chasse",
      "sources": [
@@ -81,6 +95,27 @@
      "titre": "Vercors et Ventoux deviennent 1/64 et 2/64",
      "sources": [
       "es-bo-72-2026"
+     ]
+    },
+    {
+     "date": "2026-01-01",
+     "titre": "Le Dunkerque devient EEA 5/64 et rejoint la 64e escadre",
+     "sources": [
+      "es-bo-72-2026"
+     ]
+    },
+    {
+     "date": "2026-04-02",
+     "titre": "Premiers tirs anti-drone de Hellfire depuis un Reaper",
+     "sources": [
+      "es-aae-reaper-hellfire-2026"
+     ]
+    },
+    {
+     "date": "2026-06-10",
+     "titre": "Plot Reaper inauguré à Solenzara",
+     "sources": [
+      "es-aae-reaper-solenzara-2026"
      ]
     },
     {
@@ -102,6 +137,20 @@
      "titre": "Le 3/61 Poitou annonce son passage du C-130H à l'A400M",
      "sources": [
       "es-aae-poitou-2026"
+     ]
+    },
+    {
+     "date": "2026-11-18",
+     "titre": "27e A400M, pour le Béarn",
+     "sources": [
+      "es-aae-a400m-27e-2026"
+     ]
+    },
+    {
+     "date": "2026-12-08",
+     "titre": "Premier vol expérimental d'un Mirage 2000D avec IA embarquée (ECE 1/30)",
+     "sources": [
+      "es-aae-ia-m2000d-2026"
      ]
     }
    ],
@@ -145,6 +194,14 @@
    "item": "ese-actu-cote-dor"
   },
   {
+   "type": "check",
+   "item": "ese-actu-dunkerque"
+  },
+  {
+   "type": "check",
+   "item": "ese-actu-hellfire"
+  },
+  {
    "type": "piege",
    "texte": "Devant un jury, date ton information et cite sa source : « d'après le Bulletin officiel du 16 janvier 2026… ». Une liste d'escadrons d'avant 2022 est fausse sur au moins cinq points."
   },
@@ -153,13 +210,13 @@
    "points": [
     "2022 : la 62e escadre, le Franche-Comté et le 2/8 Nice s'endorment.",
     "2024 : Orange devient base Rafale ; Creil disparaît.",
-    "2025 : fin du C-135 ; le 3/8 devient escadron de chasse.",
-    "2026 : Vercors 1/64, Ventoux 2/64 ; Caracal outre-mer ; ETHA à Cazaux ; Poitou vers l'A400M."
+    "2025 : fin du C-135 ; Mirage 2000D à Djibouti ; BA 928 en Bretagne ; le 3/8 devient escadron de chasse.",
+    "2026 : Vercors 1/64, Ventoux 2/64, Dunkerque 5/64 ; Caracal outre-mer ; Reaper armé anti-drone ; ETHA ; Poitou et Béarn sur A400M."
    ]
   }
  ],
  "verifie": {
-  "date": "2026-12-12",
+  "date": "2026-12-15",
   "par": "fil Escadres et escadrons",
   "pointsOuverts": []
  }

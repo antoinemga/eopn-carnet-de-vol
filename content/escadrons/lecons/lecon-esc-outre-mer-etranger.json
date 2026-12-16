@@ -1,0 +1,148 @@
+{
+ "contenu": "eopn-contenu/1",
+ "id": "lecon-esc-outre-mer-etranger",
+ "titre": "Outre-mer et étranger : les aviateurs prépositionnés",
+ "domaine": "culture-aae",
+ "eopn": [
+  "EOPN-020",
+  "EOPN-017"
+ ],
+ "niveau": 2,
+ "dureeMin": 8,
+ "objectifs": [
+  "Associer chaque base hors métropole à ses escadrons et à ses appareils",
+  "Citer un fait daté récent pour chaque territoire",
+  "Éviter le piège des noms d'escadrons"
+ ],
+ "prerequis": [],
+ "competences": [
+  "esc-ordre-de-bataille",
+  "esc-actualite"
+ ],
+ "etapes": [
+  {
+   "type": "predis",
+   "question": "Où est basé l'escadron de chasse 3/11 Corse ?",
+   "choix": [
+    "En Corse",
+    "À Djibouti",
+    "Aux Émirats arabes unis"
+   ],
+   "revelation": "**À Djibouti**, à la BA 188. Le nom d'un escadron est un nom de tradition, jamais une adresse.",
+   "sources": [
+    "es-aae-m2000d-djibouti-2025"
+   ]
+  },
+  {
+   "type": "texte",
+   "texte": "**Hors métropole.** Al Dhafra, Émirats (BA 104, EC 1/7 Provence), Djibouti (BA 188 : EC 3/11 Corse et ET 88 Larzac), La Réunion (BA 181, ET 50), Nouvelle-Calédonie (BA 186, ET 52), Guyane (BA 367, ET 68). Polynésie : détachement air 190 de Tahiti-Faa'a (ET 82 Maine).",
+   "sources": [
+    "es-aae-pegase26-2026",
+    "es-aae-m2000d-djibouti-2025",
+    "es-aae-et88-2024",
+    "es-aae-reunion-2024",
+    "es-aae-caracal-nc-2026",
+    "es-aae-balbuzard-2026",
+    "es-aae-casa-tahiti-2026"
+   ]
+  },
+  {
+   "type": "comparaison",
+   "titre": "Un fait daté par territoire",
+   "colonnes": [
+    "Territoire",
+    "Unité",
+    "Fait récent"
+   ],
+   "lignes": [
+    {
+     "libelle": "Émirats",
+     "cellules": [
+      "EC 1/7 Provence (Rafale)",
+      "En première ligne dès le 28/02/2026, premier jour du conflit au Moyen-Orient ; Pégase 26 en octobre 2026."
+     ]
+    },
+    {
+     "libelle": "Djibouti",
+     "cellules": [
+      "EC 3/11 Corse, ET 88 Larzac",
+      "Retour du Mirage 2000D en août 2025 ; l'ET 88 vole sur CN-235 et Caracal."
+     ]
+    },
+    {
+     "libelle": "Guyane",
+     "cellules": [
+      "ET 68 Antilles-Guyane",
+      "Dernier vol du Puma le 31/07/2026, remplacé par le Caracal ; exercice Balbuzard en novembre 2026."
+     ]
+    },
+    {
+     "libelle": "Nouvelle-Calédonie",
+     "cellules": [
+      "ET 52 Tontouta",
+      "Deux Caracal arrivés le 13/07/2026 ; dernier vol du Puma le 13/08/2026."
+     ]
+    },
+    {
+     "libelle": "Polynésie",
+     "cellules": [
+      "ET 82 Maine",
+      "30 ans de CN-235 en 2026 ; 34 évacuations sanitaires en 2025."
+     ]
+    },
+    {
+     "libelle": "La Réunion",
+     "cellules": [
+      "ET 50 Réunion",
+      "Arme la BA 181 sur CN-235."
+     ]
+    }
+   ],
+   "sources": [
+    "es-aae-moyen-orient-2026",
+    "es-aae-pegase26-2026",
+    "es-aae-m2000d-djibouti-2025",
+    "es-aae-caracal-nc-2026",
+    "es-aae-puma-guyane-2026",
+    "es-aae-balbuzard-2026",
+    "es-aae-puma-nc-2026",
+    "es-aae-casa-tahiti-2026",
+    "es-aae-reunion-2024"
+   ]
+  },
+  {
+   "type": "check",
+   "item": "ese-oob-outre-mer"
+  },
+  {
+   "type": "check",
+   "item": "ese-oob-caracal"
+  },
+  {
+   "type": "check",
+   "item": "ese-actu-provence"
+  },
+  {
+   "type": "check",
+   "item": "ese-oob-maine"
+  },
+  {
+   "type": "piege",
+   "texte": "Provence aux Émirats, Corse à Djibouti, Maine à Tahiti, Larzac à Djibouti : aucun de ces noms ne donne la base."
+  },
+  {
+   "type": "resume",
+   "points": [
+    "Émirats : Provence (Rafale).",
+    "Djibouti : Corse (Mirage 2000-5F et 2000D) et Larzac (CN-235, Caracal).",
+    "Caracal en 2026 : Guyane (ET 68), Nouvelle-Calédonie (ET 52), Djibouti (ET 88).",
+    "CN-235 partout outre-mer : 50, 52, 68, 82, 88."
+   ]
+  }
+ ],
+ "verifie": {
+  "date": "2026-12-15",
+  "par": "fil Escadres et escadrons",
+  "pointsOuverts": []
+ }
+}

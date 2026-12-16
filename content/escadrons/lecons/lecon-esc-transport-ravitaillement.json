@@ -97,7 +97,7 @@
      "cellules": [
       "ET 88 Larzac",
       "BA 188",
-      "Puma, CN-235"
+      "CN-235, Caracal"
      ]
     }
    ],
@@ -107,7 +107,9 @@
     "es-aae-puma-guyane-2026",
     "es-aae-casa-tahiti-2026",
     "es-wp-et-88",
-    "ep-synthese-aae-2025"
+    "ep-synthese-aae-2025",
+    "es-aae-caracal-nc-2026",
+    "es-aae-et88-2024"
    ]
   },
   {
@@ -174,6 +176,20 @@
    "item": "ese-actu-c135"
   },
   {
+   "type": "texte",
+   "texte": "**Orléans en 2026.** La 61e escadre regroupe le Touraine et le Béarn, qui a reçu le 18 novembre 2026 le 27e A400M de l'AAE ; le 3/61 Poitou, escadron des forces spéciales, passe lui aussi du C-130H à l'A400M. Pleine capacité opérationnelle de l'A400M annoncée le 19 juin 2025.",
+   "sources": [
+    "es-aae-ba123-90ans-2026",
+    "es-aae-a400m-27e-2026",
+    "es-aae-poitou-2026",
+    "es-aae-a400m-pco-2025"
+   ]
+  },
+  {
+   "type": "check",
+   "item": "ese-actu-27e-a400m"
+  },
+  {
    "type": "piege",
    "texte": "Vercors et Ventoux ont changé de numéro au 1er janvier 2026 (1/64 et 2/64) : une fiche de révision antérieure donne encore 1/62 et 3/62."
   },
@@ -188,7 +204,7 @@
   }
  ],
  "verifie": {
-  "date": "2026-12-12",
+  "date": "2026-12-15",
   "par": "fil Escadres et escadrons",
   "pointsOuverts": []
  }

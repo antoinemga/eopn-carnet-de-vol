@@ -1,0 +1,203 @@
+{
+ "contenu": "eopn-contenu/1",
+ "id": "lecon-esc-helicos-drones-renseignement",
+ "titre": "Hélicoptères, drones et renseignement",
+ "domaine": "culture-aae",
+ "eopn": [
+  "EOPN-020"
+ ],
+ "niveau": 2,
+ "dureeMin": 9,
+ "objectifs": [
+  "Associer chaque escadron d'hélicoptères à sa base et à sa mission",
+  "Décrire la 33e escadre de Cognac",
+  "Citer les unités qui voient loin : AWACS, renseignement électromagnétique"
+ ],
+ "prerequis": [],
+ "competences": [
+  "esc-ordre-de-bataille",
+  "esc-organisation"
+ ],
+ "etapes": [
+  {
+   "type": "predis",
+   "question": "Quelle unité est la seule d'Europe à ravitailler des hélicoptères en vol en opérations ?",
+   "choix": [
+    "EH 1/67 Pyrénées",
+    "EH 3/67 Parisis",
+    "EH 1/44 Solenzara"
+   ],
+   "revelation": "**L'EH 1/67 Pyrénées**, à Cazaux : ses Caracal de recherche et de sauvetage au combat se ravitaillent derrière un KC-130J ou un A400M.",
+   "sources": [
+    "es-aae-page-caracal",
+    "es-aae-a400m-pco-2025"
+   ]
+  },
+  {
+   "type": "carte",
+   "bases": [
+    "ba120",
+    "ba107",
+    "ba115",
+    "ba126",
+    "ba709",
+    "ba702",
+    "ba105"
+   ],
+   "legende": "**Qui est où.** Cazaux (EH 1/67, Caracal), Villacoublay (EH 3/67 Parisis, Fennec), Orange (EH 1/65 Alpilles et CIEH, Fennec), Solenzara (EH 1/44, Puma), Cognac (33e escadre : drones Reaper et avions Vador), Avord (36e EDCA, E-3F), Évreux (EEA 5/64 Dunkerque).",
+   "sources": [
+    "es-aae-page-caracal",
+    "es-aae-parisis-60-2024",
+    "es-aae-orange-50ans-2025",
+    "es-aae-solenzara-sar-2025",
+    "es-aae-page-reaper",
+    "es-aae-edca-japon-2025",
+    "es-bo-72-2026"
+   ]
+  },
+  {
+   "type": "comparaison",
+   "titre": "Les hélicoptères de l'AAE en métropole",
+   "colonnes": [
+    "Escadron",
+    "Base",
+    "Appareil",
+    "Mission"
+   ],
+   "lignes": [
+    {
+     "libelle": "1/67 Pyrénées",
+     "cellules": [
+      "EH 1/67 Pyrénées",
+      "Cazaux",
+      "Caracal",
+      "Recherche et sauvetage, y compris au combat"
+     ]
+    },
+    {
+     "libelle": "3/67 Parisis",
+     "cellules": [
+      "EH 3/67 Parisis",
+      "Villacoublay",
+      "Fennec",
+      "Sûreté aérienne, recherche et sauvetage"
+     ]
+    },
+    {
+     "libelle": "1/65 Alpilles",
+     "cellules": [
+      "EH 1/65 Alpilles",
+      "Orange",
+      "Fennec",
+      "Sûreté aérienne, sauvetage, appui, lutte antidrone"
+     ]
+    },
+    {
+     "libelle": "1/44 Solenzara",
+     "cellules": [
+      "EH 1/44 Solenzara",
+      "Solenzara",
+      "Puma",
+      "Alerte de recherche et sauvetage 24 h sur 24"
+     ]
+    },
+    {
+     "libelle": "CIEH 341",
+     "cellules": [
+      "CIEH 341",
+      "Orange",
+      "Fennec",
+      "Formation de tous les pilotes d'hélicoptères"
+     ]
+    }
+   ],
+   "sources": [
+    "es-aae-page-caracal",
+    "es-aae-parisis-60-2024",
+    "es-aae-orange-50ans-2025",
+    "es-aae-solenzara-sar-2025"
+   ]
+  },
+  {
+   "type": "texte",
+   "texte": "**La 33e escadre de Cognac** (surveillance, reconnaissance et attaque) réunit les escadrons de drones **1/33 Belfort** et **2/33 Savoie** sur MQ-9 Reaper, l'escadron de reconnaissance **4/33 Périgord** sur avion léger Vador et un escadron de transformation des équipages de drones.",
+   "sources": [
+    "es-aae-page-reaper",
+    "es-aae-savoie-2024",
+    "es-aae-er-4-33-2023",
+    "es-aae-14juillet-2025"
+   ]
+  },
+  {
+   "type": "chronologie",
+   "evenements": [
+    {
+     "date": "2024-12-19",
+     "titre": "Le Reaper passe au standard Block 5 ER",
+     "sources": [
+      "es-aae-page-reaper"
+     ]
+    },
+    {
+     "date": "2026-04-02",
+     "titre": "Premiers tirs anti-drone de Hellfire depuis un Reaper, île du Levant",
+     "sources": [
+      "es-aae-reaper-hellfire-2026"
+     ]
+    },
+    {
+     "date": "2026-06-10",
+     "titre": "Plot Reaper inauguré à Solenzara",
+     "sources": [
+      "es-aae-reaper-solenzara-2026"
+     ]
+    }
+   ],
+   "sources": [
+    "es-aae-page-reaper"
+   ]
+  },
+  {
+   "type": "texte",
+   "texte": "**Voir loin.** Le **36e EDCA Berry** (escadron de détection et de contrôle aéroportés), à Avord, met en œuvre l'E-3F, l'AWACS français. L'**EEA 5/64 Dunkerque** (escadron électronique aéroporté), à Évreux, fait du renseignement d'origine électromagnétique ; il s'appelait 01.054 jusqu'au 1er janvier 2026.",
+   "sources": [
+    "es-aae-edca-japon-2025",
+    "es-bo-72-2026"
+   ]
+  },
+  {
+   "type": "check",
+   "item": "ese-oob-ravito-helico"
+  },
+  {
+   "type": "check",
+   "item": "ese-mis-sar-corse"
+  },
+  {
+   "type": "check",
+   "item": "ese-sig-edca"
+  },
+  {
+   "type": "check",
+   "item": "ese-sig-coquille"
+  },
+  {
+   "type": "piege",
+   "texte": "« 36e EDCA » : 36 est le numéro de l'**escadron**, pas d'une escadre. Et un article officiel de 2024 écrit « 2/33 Belfort » par erreur : Belfort est le 1/33."
+  },
+  {
+   "type": "resume",
+   "points": [
+    "Caracal : 1/67 Pyrénées (Cazaux), seule unité d'Europe ravitaillée en vol.",
+    "Fennec : Parisis (Villacoublay), Alpilles et CIEH (Orange) ; Puma : Solenzara.",
+    "Cognac : 33e escadre, Reaper (1/33, 2/33) et Vador (4/33).",
+    "E-3F : 36e EDCA à Avord ; renseignement électromagnétique : EEA 5/64 à Évreux."
+   ]
+  }
+ ],
+ "verifie": {
+  "date": "2026-12-15",
+  "par": "fil Escadres et escadrons",
+  "pointsOuverts": []
+ }
+}

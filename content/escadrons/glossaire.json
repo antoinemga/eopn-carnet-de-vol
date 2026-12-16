@@ -1,0 +1,325 @@
+{
+ "contenu": "eopn-contenu/1",
+ "termes": [
+  {
+   "id": "sigle-escadre",
+   "terme": "Escadre",
+   "definition": "Grande unité qui regroupe plusieurs escadrons sous un même chef, en général sur une même base. Exemple : la 61e escadre de transport regroupe à Orléans les escadrons 1/61 Touraine et 4/61 Béarn.",
+   "sources": [
+    "es-aae-ba123-90ans-2026",
+    "es-wp-2e",
+    "es-wp-31e"
+   ],
+   "utile": "L'échelon escadre a été supprimé en 1994 puis rétabli à partir de 2014 (31e escadre d'Istres en premier) : toutes les unités n'ont pas d'escadre."
+  },
+  {
+   "id": "sigle-escadron",
+   "terme": "Escadron",
+   "definition": "Unité navigante de base : ses équipages, ses avions et ses mécaniciens. Il porte un numéro et un nom de tradition, par exemple l'escadron de chasse 1/4 Gascogne.",
+   "sources": [
+    "es-aae-gascogne-cvm-2026",
+    "es-aae-parcours-chasse-2025"
+   ],
+   "utile": "C'est l'unité où l'on est affecté après l'école ; à l'oral, nommer son escadron visé avec son numéro et sa base montre qu'on connaît le terrain."
+  },
+  {
+   "id": "sigle-escadrille",
+   "terme": "Escadrille",
+   "definition": "Subdivision d'un escadron qui garde les traditions d'une unité plus ancienne, souvent de la Première Guerre mondiale. Exemple : la SPA 3, « cigogne de Guynemer », au groupe de chasse 1/2 Cigognes.",
+   "sources": [
+    "es-aae-cigonex-2025"
+   ],
+   "utile": "Six escadrilles portent aujourd'hui une cigogne : SPA 3, SPA 73 et SPA 103 (1/2), SPA 67 (2/3), SPA 26 (1/5), SPA 167 (2/4)."
+  },
+  {
+   "id": "sigle-prefixe-escadrille",
+   "terme": "SPA, N, BR, SAL, SOP",
+   "definition": "Préfixes des escadrilles de 1914-1918 : l'initiale de l'avion qu'elles volaient (SPAD, Nieuport, Breguet, Salmson, Sopwith). Une escadrille changeait de préfixe en changeant d'avion.",
+   "sources": [
+    "es-wp-ec-1-4"
+   ],
+   "utile": "SPA 3 se lit « escadrille SPAD numéro 3 » ; le préfixe ne dit rien de l'avion d'aujourd'hui."
+  },
+  {
+   "id": "sigle-designation",
+   "terme": "1/4 ou 01.004",
+   "definition": "Lecture d'un numéro d'escadron : le premier nombre est son rang dans l'escadre, le second le numéro de l'escadre. EC 1/4 Gascogne = escadron 1 de la 4e escadre ; l'écriture administrative « EC 01.004 » dit la même chose.",
+   "sources": [
+    "es-aae-parcours-chasse-2025",
+    "es-aae-gascogne-cvm-2026",
+    "es-bo-72-2026"
+   ],
+   "utile": "Les numéros changent : au 1er janvier 2026, le Vercors est passé de 01.062 à 01.064 et le Ventoux de 03.062 à 02.064. Toujours dater une désignation."
+  },
+  {
+   "id": "sigle-ec",
+   "terme": "EC",
+   "definition": "Escadron de chasse. Exemples : EC 1/4 Gascogne (Saint-Dizier, Rafale), EC 3/3 Ardennes (Nancy, Mirage 2000D).",
+   "sources": [
+    "es-aae-gascogne-cvm-2026",
+    "es-aae-la-fayette-110-2026",
+    "es-aae-ardennes-ader-2025"
+   ]
+  },
+  {
+   "id": "sigle-gc",
+   "terme": "GC",
+   "definition": "Groupe de chasse : appellation historique gardée par le 1/2 Cigognes, « groupe de chasse 01.002 », à Luxeuil sur Mirage 2000-5F.",
+   "sources": [
+    "es-aae-jep-2025",
+    "es-aae-cigognes-2022"
+   ],
+   "utile": "L'AAE écrit aussi « EC 1/2 » : les deux désignent la même unité."
+  },
+  {
+   "id": "sigle-rc",
+   "terme": "RC",
+   "definition": "Régiment de chasse : appellation propre au 2/30 Normandie-Niémen, à Mont-de-Marsan sur Rafale, héritée de son engagement sur le front de l'Est pendant la Seconde Guerre mondiale.",
+   "sources": [
+    "es-aae-normandie-niemen-2026",
+    "es-wp-rc-2-30"
+   ]
+  },
+  {
+   "id": "sigle-ece",
+   "terme": "ECE",
+   "definition": "Escadron de chasse et d'expérimentation : le 1/30 Côte d'Argent, à Mont-de-Marsan, essaie en unité les nouveaux équipements du Rafale et du Mirage 2000D avant les escadrons de combat.",
+   "sources": [
+    "es-aae-ramstein-2025",
+    "es-aae-ia-m2000d-2026"
+   ],
+   "utile": "Exemple daté : le 08/12/2026, un de ses Mirage 2000D effectue un premier vol expérimental avec une intelligence artificielle embarquée."
+  },
+  {
+   "id": "sigle-etr",
+   "terme": "ETR",
+   "definition": "Escadron de transformation Rafale : le 3/4 Aquitaine, à Saint-Dizier, apprend le Rafale aux pilotes et navigateurs qui viennent d'obtenir leur macaron.",
+   "sources": [
+    "es-aae-etr-etp-2026",
+    "es-aae-parcours-nosa-2025",
+    "es-aae-anti-g-2026"
+   ],
+   "utile": "« Transformation » = apprendre un nouvel avion quand on est déjà breveté. Ne pas confondre avec l'école (avant le macaron)."
+  },
+  {
+   "id": "sigle-ee",
+   "terme": "Escadron d'entraînement",
+   "definition": "Ancienne appellation du 3/8 Côte d'Or, à Cazaux, sur Alphajet (il tracte notamment les cibles des campagnes de tir des Rafale). Une décision du 18/11/2025 en fait l'escadron de chasse 3/8 Côte d'Or.",
+   "sources": [
+    "es-aae-tir-corse-2025",
+    "es-bo-2958-2025",
+    "es-aae-4e-corse-2026"
+   ],
+   "utile": "Piège d'actualité : un article de septembre 2025 dit encore « escadron d'entraînement » ; depuis, l'AAE écrit « escadron de chasse 3/8 »."
+  },
+  {
+   "id": "sigle-et",
+   "terme": "ET",
+   "definition": "Escadron de transport. Les escadrons d'outre-mer et de liaison n'ont qu'un numéro, sans escadre : ET 50 Réunion, ET 43 Médoc, ET 88 Larzac.",
+   "sources": [
+    "es-aae-medoc-80-2024",
+    "es-aae-reunion-2024",
+    "es-aae-et88-2024"
+   ]
+  },
+  {
+   "id": "sigle-eto",
+   "terme": "ETO",
+   "definition": "Sigle à deux sens : « escadron de transformation opérationnelle » pour le 2/61 Franche-Comté (C-130H, Orléans) et « escadron de transition opérationnelle » pour le 2/8 Nice (Alphajet, Cazaux). Les deux sont en sommeil depuis 2022.",
+   "sources": [
+    "es-aae-62e-2022",
+    "es-wp-eto-2-8"
+   ],
+   "utile": "Piège classique : un même sigle, deux développements ; toujours préciser l'unité."
+  },
+  {
+   "id": "sigle-ervts",
+   "terme": "ERVTS",
+   "definition": "Escadron de ravitaillement en vol et de transport stratégique : 1/31 Bretagne et 2/31 Esterel, à Istres, sur A330 MRTT Phénix.",
+   "sources": [
+    "es-aae-turquie-2023",
+    "es-aae-mrtt-2023"
+   ],
+   "utile": "« Stratégique » au singulier dans le nom de l'escadron ; au pluriel dans celui de l'escadre (EARTS)."
+  },
+  {
+   "id": "sigle-erv",
+   "terme": "ERV",
+   "definition": "Escadron de ravitaillement en vol : le 4/31 Sologne, dernier escadron de C-135, mis en sommeil le 30/06/2025.",
+   "sources": [
+    "es-note-kc135-2025",
+    "es-aae-sologne-avord-2025"
+   ],
+   "utile": "L'AAE annonce qu'il renaîtra avec la flotte A330 MRTT."
+  },
+  {
+   "id": "sigle-earts",
+   "terme": "EARTS",
+   "definition": "Escadre aérienne de ravitaillement et de transport stratégiques : la 31e escadre d'Istres, sur A330 MRTT Phénix.",
+   "sources": [
+    "es-wp-31e",
+    "es-aae-c135-2025"
+   ]
+  },
+  {
+   "id": "sigle-etp",
+   "terme": "ETP",
+   "definition": "Escadron de transformation Phénix : le 3/31 Landes, à Istres, forme les équipages de l'A330 MRTT Phénix.",
+   "sources": [
+    "es-aae-etr-etp-2026",
+    "es-aae-landes-2024"
+   ]
+  },
+  {
+   "id": "sigle-cos",
+   "terme": "COS",
+   "definition": "Commandement des opérations spéciales : il emploie l'escadron de transport 3/61 Poitou, unité des forces spéciales Air (infiltration de commandos, posé d'assaut de nuit).",
+   "sources": [
+    "es-aae-poitou-2026",
+    "es-aae-poitou-80-2025"
+   ]
+  },
+  {
+   "id": "sigle-eh",
+   "terme": "EH",
+   "definition": "Escadron d'hélicoptères. Exemples : EH 1/44 Solenzara (Puma, alerte de recherche et sauvetage), EH 1/67 Pyrénées (Caracal, Cazaux).",
+   "sources": [
+    "es-aae-solenzara-sar-2025",
+    "es-aae-page-caracal",
+    "es-aae-parisis-60-2024"
+   ]
+  },
+  {
+   "id": "sigle-esra",
+   "terme": "ESRA",
+   "definition": "Escadre de surveillance, de reconnaissance et d'attaque : la 33e escadre de Cognac, qui met en œuvre les drones MQ-9 Reaper et les avions légers Vador.",
+   "sources": [
+    "es-aae-page-reaper",
+    "es-aae-14juillet-2025",
+    "es-wp-33e"
+   ]
+  },
+  {
+   "id": "sigle-ed",
+   "terme": "ED",
+   "definition": "Escadron de drones : 1/33 Belfort et 2/33 Savoie, sur MQ-9 Reaper, à Cognac.",
+   "sources": [
+    "es-aae-page-reaper",
+    "es-aae-savoie-2024"
+   ],
+   "utile": "Un article officiel de 2024 écrit par erreur « escadron drones 2/33 Belfort » : Belfort est le 1/33, Savoie le 2/33."
+  },
+  {
+   "id": "sigle-er",
+   "terme": "ER",
+   "definition": "Escadron de reconnaissance : le 4/33 Périgord, à Cognac, sur avion léger de surveillance et de reconnaissance (ALSR) Vador.",
+   "sources": [
+    "es-aae-er-4-33-2023"
+   ]
+  },
+  {
+   "id": "sigle-eea",
+   "terme": "EEA",
+   "definition": "Escadron électronique aéroporté : le 5/64 Dunkerque, à Évreux, spécialiste du renseignement d'origine électromagnétique ; il s'appelait EEA 01.054 jusqu'au 1er janvier 2026.",
+   "sources": [
+    "es-bo-72-2026",
+    "es-aae-er-4-33-2023"
+   ]
+  },
+  {
+   "id": "sigle-edca",
+   "terme": "EDCA",
+   "definition": "Escadron de détection et de contrôle aéroportés : le 36e EDCA Berry, à Avord, sur E-3F (AWACS).",
+   "sources": [
+    "es-aae-edca-japon-2025"
+   ],
+   "utile": "Piège : « 36 » est le numéro de l'escadron, pas d'une escadre ; un texte de 2022 écrivait à tort « 36e escadre »."
+  },
+  {
+   "id": "sigle-cfami",
+   "terme": "CFAMI",
+   "definition": "Centre de formation aéronautique militaire initiale, à Salon-de-Provence : théorie, vol à voile et premières heures sur Cirrus SR20 (SR22 pour les navigateurs).",
+   "sources": [
+    "es-aae-parcours-transport-2025",
+    "es-aae-parcours-nosa-2025",
+    "es-aae-pc7-mkx-2025"
+   ],
+   "utile": "Programme Mentor 2 : le Pilatus PC-7 MKX doit y remplacer les Cirrus SR20, et à Cognac les Grob 120A."
+  },
+  {
+   "id": "sigle-eiv",
+   "terme": "EIV",
+   "definition": "Escadron d'instruction en vol : escadron d'une école qui fait voler les élèves. Exemple : l'EIV 3/13 Auvergne, sur PC-21, à l'École de l'aviation de chasse de Cognac.",
+   "sources": [
+    "es-aae-mustang-2025",
+    "es-bo-373-2025"
+   ]
+  },
+  {
+   "id": "sigle-eivv",
+   "terme": "Escadron d'instruction au vol à voile",
+   "definition": "Escadron consacré au vol à voile (planeur) ; l'escadron 25.535 met aussi en œuvre le Jodel D140, doyen des avions en service (60 ans en 2026).",
+   "sources": [
+    "es-aae-jodel-2026",
+    "ep-synthese-aae-2025"
+   ]
+  },
+  {
+   "id": "sigle-eac",
+   "terme": "EAC",
+   "definition": "École de l'aviation de chasse 315 Christian Martell, à Cognac depuis 2020 : formation sur PC-21 des futurs pilotes de chasse et navigateurs officiers systèmes d'armes, jusqu'au macaron.",
+   "sources": [
+    "es-aae-macaronnage-cognac-2025",
+    "es-aae-eac-pc21-2022",
+    "es-aae-page-pc21"
+   ],
+   "utile": "Elle a pris la suite de la formation de chasse tenue pendant plus de 60 ans par la 8e escadre de Cazaux."
+  },
+  {
+   "id": "sigle-eat",
+   "terme": "EAT",
+   "definition": "École de l'aviation de transport 319 Capitaine Jean Dartigues, à Avord : formation des élèves pilotes de transport sur Xingu jusqu'au macaron.",
+   "sources": [
+    "es-aae-eat-2026",
+    "es-aae-parcours-transport-2025"
+   ]
+  },
+  {
+   "id": "sigle-cieh",
+   "terme": "CIEH",
+   "definition": "Centre d'instruction des équipages d'hélicoptères 341 Colonel Alexis Santini, à Orange depuis 1975 : il forme tous les pilotes d'hélicoptères de l'armée de l'Air et de l'Espace, sur Fennec.",
+   "sources": [
+    "es-aae-orange-50ans-2025"
+   ]
+  },
+  {
+   "id": "sigle-ciet",
+   "terme": "CIET",
+   "definition": "Centre d'instruction des équipages de transport 340, à Orléans.",
+   "sources": [
+    "ep-synthese-aae-2025",
+    "ep-wikipedia-en-escadrons-aae"
+   ]
+  },
+  {
+   "id": "sigle-macaron",
+   "terme": "Macaron",
+   "definition": "Insigne de pilote, remis en fin d'école lors du « macaronnage » ; il existe depuis 1916.",
+   "sources": [
+    "es-aae-macaronnage-cognac-2025",
+    "es-aae-eat-2026"
+   ],
+   "utile": "Parcours décrit par l'AAE en 2025 : Salon (formation initiale), Cognac (tronc commun sur Grob 120), puis école de spécialité (chasse sur PC-21 à Cognac, transport sur Xingu à Avord), macaron, puis transformation sur l'avion d'arme. Les pilotes d'hélicoptères sont formés au CIEH d'Orange."
+  },
+  {
+   "id": "sigle-ba-da",
+   "terme": "BA et DA",
+   "definition": "Base aérienne et détachement air. Un détachement est une emprise plus petite ; le détachement air 928 de Brest-Loperhet est devenu la base aérienne 928 le 25/09/2025.",
+   "sources": [
+    "es-aae-ba928-2025",
+    "es-aae-casa-tahiti-2026"
+   ],
+   "utile": "Exemple outre-mer : le détachement air 190 de Tahiti-Faa'a, où vole l'ET 82 Maine."
+  }
+ ]
+}
