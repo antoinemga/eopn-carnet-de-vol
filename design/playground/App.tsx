@@ -19,6 +19,7 @@ import {
 } from '../stark/components';
 import { Poste } from './screens/Poste';
 import { Preparation } from './screens/Preparation';
+import { Blanche } from './screens/Blanche';
 import rafaleB from '../../content/hangar/appareils/rafale-b.json';
 import sourcesHangar from '../../content/hangar/sources.json';
 import unitesEsc from '../../content/escadrons/unites.json';
@@ -33,7 +34,7 @@ import { Entrainement, type ExoId } from './screens/Entrainement';
 import { Patrons } from './screens/Patrons';
 import { Systeme } from './screens/Systeme';
 
-export type Vue = 'ouverture' | 'mission' | 'hangar' | 'escadrons' | 'decouverte' | 'entrainement' | 'patrons' | 'systeme' | 'poste' | 'preparation';
+export type Vue = 'ouverture' | 'mission' | 'hangar' | 'escadrons' | 'decouverte' | 'entrainement' | 'patrons' | 'systeme' | 'poste' | 'preparation' | 'blanche';
 
 const VUES: { id: Vue; num: string; label: string; titre: string; aide: string; icon: string }[] = [
   { id: 'ouverture', num: '00', label: 'Cockpit', titre: 'Système Stark', aide: '', icon: ICON_PATHS.cockpit },
@@ -109,6 +110,14 @@ const VUES: { id: Vue; num: string; label: string; titre: string; aide: string; 
     aide: 'Une jauge par épreuve EOPN : échelon, tendance sur 14 jours, points faibles et ce qu’il faut faire aujourd’hui. Flèches pour parcourir, 1 à 3 pour lancer.',
     icon: ICON_PATHS.carnet,
   },
+  {
+    id: 'blanche',
+    num: '10',
+    label: 'Blanche',
+    titre: 'Épreuve blanche',
+    aide: 'Les conditions du jour J : tests enchaînés, un chrono par test, aucune correction avant la fin, puis un débriefing noté et « Pourquoi ? » sur chaque raté.',
+    icon: ICON_PATHS.epreuves,
+  },
 ];
 
 /* ---------- JARVIS dans la maquette ---------- */
@@ -127,6 +136,7 @@ const DOMAINE: Record<Vue, string> = {
   systeme: 'SYSTÈME',
   poste: 'PRÉPARATION',
   preparation: 'PRÉPARATION',
+  blanche: 'ÉPREUVE BLANCHE',
 };
 const unitesActives = (unitesEsc as unknown as { unites: { rang: string; etat?: string }[] }).unites.filter((u) => !u.etat);
 function contexteDe(v: Vue): { sujet: string; faits: FaitJarvis[] } {
@@ -456,6 +466,7 @@ export function App() {
           {vue === 'systeme' && <Systeme ouvrirCmd={() => setCmd(true)} />}
           {vue === 'poste' && <Poste ouvrirJarvis={(q) => ouvrirJarvis(q)} />}
           {vue === 'preparation' && <Preparation ouvrirJarvis={(q) => ouvrirJarvis(q)} />}
+          {vue === 'blanche' && <Blanche />}
         </TransitionPlanche>
       </main>
 
