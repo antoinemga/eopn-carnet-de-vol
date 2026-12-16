@@ -99,6 +99,7 @@ const GENERATEURS: Exercice[] = [
   { cle: 'banque:esc-ordre-de-bataille', nom: 'Qui suis-je ?', quoi: 'Retrouver une unité à partir d’indices de plus en plus nets.', eopn: ['EOPN-020'], genre: 'generateur', route: 'escadrons', train: 'qsj' },
   { cle: 'banque:esc-organisation', nom: 'Lire une désignation', quoi: 'EC 2/4, ET 3/61… : ce que dit chaque chiffre.', eopn: ['EOPN-020'], genre: 'generateur', route: 'escadrons', train: 'desig' },
   { cle: 'banque:esc-ordre-de-bataille', nom: 'Reconstituer une escadre', quoi: 'Replacer les escadrons sous leur escadre.', eopn: ['EOPN-020'], genre: 'generateur', route: 'escadrons', train: 'orga' },
+  { cle: 'banque:esc-actualite', nom: 'Vrai ou périmé ?', quoi: 'Une fiche datée : encore à jour, ou périmée depuis ?', eopn: ['EOPN-020', 'EOPN-017'], genre: 'generateur', route: 'escadrons', train: 'perime' },
   { cle: 'banque:esc-actualite', nom: 'Replacer sur la frise', quoi: 'Dater les changements 2022-2026 de l’AAE.', eopn: ['EOPN-020', 'EOPN-017'], genre: 'generateur', route: 'escadrons', train: 'frise' },
 ];
 

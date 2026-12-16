@@ -25,6 +25,7 @@ import { consumeParam, go, type Route } from '../lib/router';
 import { Shell, SectionHead } from '../shell/Shell';
 import { Icon, ICON_PATHS } from '../shell/icons';
 import { BanqueRun, LeconRun } from './Labo';
+import { PerimeRun } from './Perime';
 import './calcul.css';
 import './comparaison.css';
 import './labo.css';
@@ -34,7 +35,7 @@ const ROUTE: Route = 'escadrons';
 const COMPETENCES = ['esc-ordre-de-bataille', 'esc-organisation', 'esc-traditions', 'esc-actualite', 'esc-mission', 'esc-parcours'];
 const LECONS = () => [...REGISTRE.lecons.values()].filter((l) => l.id.startsWith('lecon-esc-'));
 
-type Run = { k: 'qsj' } | { k: 'desig' } | { k: 'orga'; types: TUnite['type'][] } | { k: 'frise' } | { k: 'banque'; competences: string[] };
+type Run = { k: 'qsj' } | { k: 'desig' } | { k: 'perime' } | { k: 'orga'; types: TUnite['type'][] } | { k: 'frise' } | { k: 'banque'; competences: string[] };
 
 export function Escadrons() {
   const { mode, setMode } = useCarnet();
@@ -44,7 +45,7 @@ export function Escadrons() {
   });
   const [run, setRun] = useState<Run | null>(() => {
     const t = consumeParam('train');
-    return t === 'qsj' ? { k: 'qsj' } : t === 'desig' ? { k: 'desig' } : t === 'frise' ? { k: 'frise' } : t === 'orga' ? { k: 'orga', types: ['chasse'] } : null;
+    return t === 'perime' ? { k: 'perime' } : t === 'qsj' ? { k: 'qsj' } : t === 'desig' ? { k: 'desig' } : t === 'frise' ? { k: 'frise' } : t === 'orga' ? { k: 'orga', types: ['chasse'] } : null;
   });
   const [unite, setUnite] = useState<string | null>(() => {
     const u = consumeParam('unite');
@@ -57,6 +58,7 @@ export function Escadrons() {
   if (lecon) return <LeconRun id={lecon} route={ROUTE} onExit={() => setLecon(null)} />;
   if (run?.k === 'banque') return <BanqueRun competences={run.competences} route={ROUTE} onExit={() => setRun(null)} />;
   if (run?.k === 'qsj') return <QsjRun onExit={() => setRun(null)} />;
+  if (run?.k === 'perime') return <PerimeRun onExit={() => setRun(null)} />;
   if (run?.k === 'desig') return <DesigRun onExit={() => setRun(null)} />;
   if (run?.k === 'orga') return <OrgaRun types={run.types} onExit={() => setRun(null)} />;
   if (run?.k === 'frise') return <FriseRun onExit={() => setRun(null)} />;
@@ -206,6 +208,17 @@ function Entrainer({ onRun }: { onRun: (r: Run) => void }) {
           <div className="launch-row">
             <button type="button" className="btn" onClick={() => onRun({ k: 'orga', types: familles === 'chasse' ? ['chasse'] : ['transport', 'ravitaillement'] })}>
               Reconstituer
+              <Icon d={ICON_PATHS.fleche} size={20} width={2} />
+            </button>
+          </div>
+        </section>
+        <section className="launch panel rise d2 ob-launch">
+          <span className="mono accent launch-eopn">« VOTRE INFO DATE DE QUAND ? » · ESC-ACTUALITE</span>
+          <h2 className="serif launch-h">Vrai ou périmé ?</h2>
+          <p className="launch-p">Une fiche de révision datée, une affirmation : encore à jour, ou périmée par un changement officiel ? La frise se déroule jusqu’à aujourd’hui et montre ce qui a changé, avec sa source.</p>
+          <div className="launch-row">
+            <button type="button" className="btn" onClick={() => onRun({ k: 'perime' })}>
+              8 fiches
               <Icon d={ICON_PATHS.fleche} size={20} width={2} />
             </button>
           </div>

@@ -1,0 +1,49 @@
+/* Vrai ou périmé ? Préfixe pe-. */
+.pe { display: grid; gap: 18px; max-width: 860px; margin: 0 auto; padding: 8px 0 32px; }
+.pe-fiche {
+  position: relative; display: grid; gap: 10px; padding: 22px 24px 20px; border: 1px solid var(--rule2); border-left: 3px solid var(--accent);
+  background: linear-gradient(180deg, var(--accent-soft), transparent 70%), var(--panel); animation: rise .4s var(--ease) both;
+}
+.pe-fiche.tournee { border-left-color: var(--holo); animation: pe-tourne .45s var(--ease) both; }
+@keyframes pe-tourne { from { transform: perspective(900px) rotateX(10deg); opacity: .6; } }
+.pe-kick { font-size: 10.5px; letter-spacing: .16em; color: var(--accent); }
+.pe-aff { margin: 0; font-size: 27px; line-height: 1.3; font-style: italic; }
+.pe-q { margin: 0; color: var(--muted); font-size: 15px; }
+.pe-rep { display: grid; gap: 14px; }
+.pe-choix { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 10px; }
+.pe-b { display: grid; gap: 6px; justify-items: start; padding: 18px 18px 16px; border: 1px solid var(--rule2); background: var(--panel); color: var(--text); cursor: pointer; text-align: left; }
+.pe-b .serif { font-size: 22px; font-style: italic; }
+.pe-b .mono { font-size: 9.5px; letter-spacing: .14em; }
+.pe-b:hover:not(:disabled) { border-color: var(--accent); }
+.pe-b:disabled { opacity: .45; cursor: not-allowed; }
+
+.pe-frise { display: grid; gap: 14px; padding: 18px 20px 16px; border: 1px solid var(--holo-edge); background: var(--panel); }
+.pe-ligne { position: relative; height: 54px; margin: 0 34px 0 8px; border-bottom: 1px solid var(--rule2); }
+.pe-parcours { position: absolute; bottom: -1px; height: 3px; background: var(--holo); }
+.pe-an { position: absolute; bottom: -18px; transform: translateX(-50%); font-size: 10px; color: var(--faint); }
+.pe-an::before { content: ''; position: absolute; left: 50%; bottom: 16px; width: 1px; height: 6px; background: var(--rule2); }
+.pe-m { position: absolute; bottom: 0; width: 0; }
+.pe-m .mono { position: absolute; bottom: 14px; transform: translateX(-50%); white-space: nowrap; font-size: 9.5px; letter-spacing: .12em; color: var(--muted); }
+.pe-m::after { content: ''; position: absolute; left: -5px; bottom: -5px; width: 9px; height: 9px; border-radius: 50%; border: 1.5px solid var(--muted); background: var(--bg); }
+.pe-m-fiche::after { border-color: var(--accent); }
+.pe-m-fiche .mono { color: var(--accent); bottom: 30px; }
+.pe-m-chg::after { transform: rotate(45deg); border-radius: 1px; border-color: var(--holo); }
+.pe-m-chg.on::after { background: var(--holo); }
+.pe-m-chg .mono { color: var(--holo); }
+.pe-m-auj .mono { transform: translateX(-85%); }
+.pe-curseur { position: absolute; bottom: -9px; width: 2px; height: 18px; margin-left: -1px; background: var(--text); box-shadow: 0 0 10px var(--holo); }
+.pe-etat { display: grid; gap: 4px; margin: 10px 0 0; font-size: 16px; line-height: 1.45; }
+.pe-etat .mono { font-size: 9.5px; letter-spacing: .14em; }
+.pe-etat.apres { color: var(--text); }
+.pe-dater { display: grid; gap: 10px; padding: 14px 16px; border: 1px dashed var(--accent); }
+.pe-dater-b { display: flex; flex-wrap: wrap; gap: 6px; }
+
+@media (max-width: 640px) {
+  .pe-aff { font-size: 22px; }
+  .pe-fiche { padding: 18px 16px 16px; }
+  .pe-choix { grid-template-columns: minmax(0, 1fr); }
+  .pe-m .mono { font-size: 8.5px; letter-spacing: .06em; }
+  .pe-ligne { margin-right: 40px; }
+}
+@media (prefers-reduced-motion: reduce) { .pe-fiche, .pe-fiche.tournee { animation: none; } }
+.pe-m-auj .mono { bottom: auto; top: 10px; }
