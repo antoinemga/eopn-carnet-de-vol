@@ -1138,6 +1138,36 @@
    "publie": "2014-06-18",
    "consulte": "2026-12-16",
    "note": "Cérémonie du 13 juin 2014 à Mont-de-Marsan (escadron 2/33 Savoie) ; 11 F1 CR et 3 F1 B ; défilé du 14 juillet 2014"
+  },
+  {
+   "id": "hg-aae-cp-mirage-2000c",
+   "titre": "Mirage 2000 C RDI : caractéristiques et performances",
+   "editeur": "Armée de l'air, 5e escadre de chasse (Orange)",
+   "url": "https://www.traditions-air.fr/texte/documents_pdf/CP_Mirage2000C.pdf",
+   "type": "primaire",
+   "publie": null,
+   "consulte": "2026-12-16",
+   "note": "Plaquette d'époque non datée (après 1990 : liste les escadrons équipés en 1988, 1989 et 1990), copie hébergée par traditions-air.fr"
+  },
+  {
+   "id": "hg-aviationist-2000c-2022",
+   "titre": "France retires legacy Mirage 2000C",
+   "editeur": "The Aviationist",
+   "url": "https://theaviationist.com/2022/06/26/france-retires-legacy-mirage-2000c/",
+   "type": "secondaire",
+   "publie": "2022-06-26",
+   "consulte": "2026-12-16",
+   "note": "Cérémonie du 23 juin 2022 à la base aérienne 115 d'Orange, dissolution de l'escadron 2/5 Île-de-France ; en service depuis 1984, version RDI depuis 1988"
+  },
+  {
+   "id": "hg-wiki-mirage-2000-en",
+   "titre": "Dassault Mirage 2000",
+   "editeur": "Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Dassault_Mirage_2000",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-16",
+   "note": "Environ 124 Mirage 2000C pour l'armée de l'Air, dont les 37 premiers à radar RDM ; premiers en service en juillet 1984 ; derniers retirés en juin 2022"
   }
  ]
 }
