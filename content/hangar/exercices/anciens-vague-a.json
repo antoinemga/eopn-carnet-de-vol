@@ -1247,6 +1247,230 @@
     "date": "2026-12-16",
     "statut": "secondaire"
    }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-sirpa-avions-hommes-1992"
+   ],
+   "termes": [],
+   "competence": "hangar-anciens",
+   "id": "hg-anc-dc8-pourquoi",
+   "format": "qcm",
+   "niveau": 2,
+   "tempsCible": 15,
+   "enonce": "Pour quelle raison principale l'armée de l'Air avait-elle acheté son premier DC-8 en 1966 ?",
+   "choix": [
+    {
+     "texte": "Soutenir les bases très éloignées du centre d'essais du Pacifique",
+     "juste": true
+    },
+    {
+     "texte": "Ravitailler en vol les Mirage IV",
+     "juste": false,
+     "pourquoi": "C'était le rôle des C-135F, arrivés en 1964."
+    },
+    {
+     "texte": "Larguer des parachutistes",
+     "juste": false,
+     "pourquoi": "Un long-courrier quadriréacteur n'est pas fait pour le largage ; c'était le métier du Transall."
+    },
+    {
+     "texte": "Former les navigateurs",
+     "juste": false,
+     "pourquoi": "Au groupement école 316, c'était le Noratlas puis le Nord 262 AEN."
+    }
+   ],
+   "explication": "Le centre d'essais du Pacifique a ouvert en 1964 ; la ligne France-Polynésie est restée la mission principale de l'Esterel (Sirpa Air, 1992). Le DC-8 assurait aussi les voyages présidentiels.",
+   "verifie": {
+    "date": "2026-12-16",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [
+    {
+     "image": {
+      "fichier": "assets/vues/dc-8/profil.webp",
+      "alt": "DC-8 blanc à bande bleue de l'armée de l'Air au roulage, vu de profil, nez à droite : long fuselage à hublots, aile basse en flèche, nacelles de réacteurs sous l'aile, dérive tricolore.",
+      "legende": "DC-8 72 CF F-RAFG de l'escadron Esterel à Roissy-Charles-de-Gaulle, 6 septembre 2004, l'année du retrait. Recadré.",
+      "auteur": "Aero Icarus",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:316ce_-_Armée_de_l'Air_DC-8-72F,_F-RAFG@CDG,06.09.2004_-_Flickr_-_Aero_Icarus.jpg",
+      "largeur": 1920,
+      "hauteur": 710
+     },
+     "appareil": "dc-8"
+    }
+   ],
+   "pieges": [],
+   "sources": [
+    "hg-sirpa-avions-hommes-1992",
+    "hg-aae-cp-dc8-72cf"
+   ],
+   "termes": [
+    "double-flux"
+   ],
+   "competence": "hangar-anciens",
+   "id": "hg-anc-reperer-cfm56-dc8",
+   "format": "reperer",
+   "niveau": 1,
+   "tempsCible": 12,
+   "enonce": "Touchez ce qui a fait d'un DC-8 62 CF un DC-8 72 CF.",
+   "cible": {
+    "x": 0.61,
+    "y": 0.74,
+    "rayon": 0.09
+   },
+   "repere": "reacteurs",
+   "explication": "Les réacteurs à double flux CFM56 : plus puissants et plus sobres, ils permettaient 12 000 km sans escale (Sirpa Air, 1992).",
+   "verifie": {
+    "date": "2026-12-16",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-sirpa-avions-hommes-1992"
+   ],
+   "termes": [
+    "allonge"
+   ],
+   "competence": "hangar-anciens",
+   "id": "hg-anc-dc8-polynesie",
+   "format": "vrai-faux",
+   "niveau": 2,
+   "tempsCible": 12,
+   "enonce": "Grâce aux DC-8 72 CF remotorisés, la ligne France-Polynésie de l'armée de l'Air n'avait plus qu'une seule escale, à Los Angeles.",
+   "reponse": true,
+   "justification": "Vrai : avant, l'escale technique de Montréal était aussi indispensable ; avec les CFM56, une seule escale suffisait (Sirpa Air, 1992).",
+   "explication": "Moins d'escales = plus d'allonge : c'est ce que la remotorisation a apporté.",
+   "verifie": {
+    "date": "2026-12-16",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [
+    {
+     "image": {
+      "fichier": "assets/vues/nord-262/profil.webp",
+      "alt": "Nord 262 blanc à extrémités orange, au sol, vu de trois quarts avant droit, nez à droite : nez orange, cockpit vitré, aile haute avec moteur et hélice, carénage de train sous le fuselage, hublots ronds.",
+      "legende": "Nord 262 n° 110 (code AS) de l'escadron de transport et d'entraînement 41 Verdun sur la base aérienne 112 de Reims, septembre 1997. Recadré.",
+      "auteur": "Mike-tango",
+      "licence": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:N262_ETE41.jpg",
+      "largeur": 1920,
+      "hauteur": 873
+     },
+     "appareil": "nord-262"
+    }
+   ],
+   "pieges": [],
+   "sources": [
+    "hg-sirpa-avions-hommes-1992",
+    "hg-aae-cp-n262-aen",
+    "hg-aae-cp-n262"
+   ],
+   "termes": [],
+   "competence": "hangar-anciens",
+   "id": "hg-anc-n262-aen",
+   "format": "qcm",
+   "niveau": 2,
+   "tempsCible": 15,
+   "enonce": "À partir de 1986, la version AEN de cet avion servait au groupement école 316 de Toulouse. À quoi ?",
+   "choix": [
+    {
+     "texte": "À former les navigateurs de l'armée de l'Air",
+     "juste": true,
+     "pourquoi": "Avec 6 élèves navigateurs à bord, en plus de 2 pilotes et d'un mécanicien."
+    },
+    {
+     "texte": "À former les pilotes de chasse",
+     "juste": false,
+     "pourquoi": "Les élèves pilotes de chasse volaient sur Fouga Magister, Epsilon et Alphajet."
+    },
+    {
+     "texte": "À larguer des parachutistes",
+     "juste": false,
+     "pourquoi": "Le largage, c'était le Transall ; à la 65e escadre, les parachutages se faisaient sur Twin Otter."
+    },
+    {
+     "texte": "À calibrer les aides radio des aéroports",
+     "juste": false,
+     "pourquoi": "À la 65e escadre, la calibration se faisait sur Mystère XX."
+    }
+   ],
+   "explication": "AEN = avion école de navigation. Il a remplacé le Noratlas en 1986 ; les élèves étaient ensuite orientés navigateurs de combat ou de transport-ravitaillement (Sirpa Air, 1992).",
+   "verifie": {
+    "date": "2026-12-16",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-aae-cp-n262",
+    "hg-technoscience-n262",
+    "hg-sirpa-avions-hommes-1992"
+   ],
+   "termes": [],
+   "competence": "hangar-anciens",
+   "id": "hg-anc-n262-retrait",
+   "format": "qcm",
+   "niveau": 1,
+   "tempsCible": 10,
+   "enonce": "Pendant combien de temps environ le Nord 262 a-t-il servi dans l'armée de l'Air ?",
+   "choix": [
+    {
+     "texte": "Environ 36 ans (1968-2004)",
+     "juste": true
+    },
+    {
+     "texte": "Environ 10 ans",
+     "juste": false,
+     "pourquoi": "Bien plus : de 1968 à 2004."
+    },
+    {
+     "texte": "Environ 60 ans",
+     "juste": false,
+     "pourquoi": "C'est l'ordre de grandeur du Transall (1967-2022) ou du C-135 (1964-2023), pas du Nord 262."
+    },
+    {
+     "texte": "Il est toujours en service",
+     "juste": false,
+     "pourquoi": "Non : les derniers ont été réformés en 2004."
+    }
+   ],
+   "explication": "En service en 1968 (fiche d'époque), derniers appareils réformés le 1er juillet 2004 (source secondaire).",
+   "verifie": {
+    "date": "2026-12-16",
+    "statut": "secondaire"
+   }
   }
  ]
 }

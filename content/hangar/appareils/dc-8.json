@@ -1,0 +1,652 @@
+{
+ "contenu": "eopn-contenu/1",
+ "id": "dc-8",
+ "nom": "McDonnell Douglas DC-8 (DC-8 72 CF)",
+ "nomCourt": "DC-8",
+ "famille": "transport",
+ "constructeur": "Douglas, puis McDonnell Douglas",
+ "pays": "États-Unis",
+ "enService": false,
+ "service": {
+  "depuis": {
+   "valeur": 1966,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-avions-hommes-1992"
+   ],
+   "note": "Premier DC-8 (un DC-8 55 F acheté à UTA) pris en compte le 30 janvier 1966 ; version remotorisée DC-8 72 CF en service le 21 octobre 1982, sur Paris-Djibouti (Sirpa Air, 1992, et plaquette)."
+  },
+  "retrait": {
+   "valeur": 2004,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-wiki-esterel-fr"
+   ],
+   "note": "Flotte éteinte en 2004 (source secondaire). Des Airbus A310 avaient commencé à la relever dès 1993, puis des A340 en 2006."
+  },
+  "effectif": {
+   "valeur": 6,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-avions-hommes-1992"
+   ],
+   "unite": "unités",
+   "note": "Décompte d'après le livre du Sirpa Air (1992) : 3 DC-8 55 F (reçus en 1966, 1969 et 1972) et 3 DC-8 62 CF (1976 et 1981), ces derniers remotorisés en DC-8 72 CF. Le DC-8 Sarigue de renseignement électronique n'est pas compté. Plus en service."
+  },
+  "unites": [],
+  "remarques": "Escadron de transport 3/60 Esterel, créé le 1er mai 1968 à Villacoublay ; les avions étaient basés au Bourget, puis à Roissy à partir du 18 mars 1974, près des services techniques d'UTA qui les entretenaient (Sirpa Air, 1992)."
+ },
+ "resume": "Le long-courrier quadriréacteur de l'armée de l'Air de 1966 à 2004 : ponts aériens vers la Polynésie et les essais nucléaires, voyages présidentiels, missions au profit des armées. Remotorisé avec des CFM56, il emportait 178 passagers ou 47 t de fret.",
+ "roles": [
+  "Transport stratégique de passagers et de fret",
+  "Liaisons avec l’outre-mer (Polynésie, Antilles, Djibouti, Réunion)",
+  "Voyages officiels du président de la République et des autorités"
+ ],
+ "specs": {
+  "envergure": {
+   "valeur": 45.22,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-dc8-72cf"
+   ],
+   "unite": "m",
+   "libelle": "Envergure"
+  },
+  "longueur": {
+   "valeur": 47.96,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-dc8-72cf"
+   ],
+   "unite": "m",
+   "libelle": "Longueur"
+  },
+  "hauteur": {
+   "valeur": 13.23,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-dc8-72cf"
+   ],
+   "unite": "m",
+   "libelle": "Hauteur"
+  },
+  "masseVide": {
+   "valeur": 73,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-dc8-72cf"
+   ],
+   "unite": "t",
+   "libelle": "Masse à vide équipé"
+  },
+  "masseMax": {
+   "valeur": 152,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-dc8-72cf"
+   ],
+   "unite": "t",
+   "note": "La copie de la fiche porte « 1521 » : lire 152 t.",
+   "libelle": "Masse maximale au décollage"
+  },
+  "carburant": {
+   "valeur": 91800,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-dc8-72cf"
+   ],
+   "unite": "L",
+   "note": "« 91 8001 » sur la copie : lire 91 800 L.",
+   "libelle": "Carburant maximal"
+  },
+  "moteurs": {
+   "valeur": 4,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-dc8-72cf"
+   ],
+   "unite": "unités",
+   "note": "Réacteurs à double flux CFM56.",
+   "libelle": "Nombre de moteurs"
+  },
+  "pousseeUnitaire": {
+   "valeur": 10680,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-dc8-72cf"
+   ],
+   "unite": "daN",
+   "libelle": "Poussée par moteur"
+  },
+  "plafond": {
+   "valeur": 42000,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-dc8-72cf"
+   ],
+   "unite": "ft",
+   "libelle": "Plafond opérationnel"
+  },
+  "roulageDecollage": {
+   "valeur": 2500,
+   "precision": "jusqua",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-dc8-72cf"
+   ],
+   "unite": "m",
+   "note": "De 1 500 à 2 500 m selon la masse.",
+   "libelle": "Roulage au décollage"
+  },
+  "roulageAtterrissage": {
+   "valeur": 1800,
+   "precision": "jusqua",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-dc8-72cf"
+   ],
+   "unite": "m",
+   "note": "De 1 100 à 1 800 m.",
+   "libelle": "Roulage à l'atterrissage"
+  },
+  "passagers": {
+   "valeur": 178,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-dc8-72cf"
+   ],
+   "unite": "personnes",
+   "libelle": "Passagers"
+  },
+  "fret": {
+   "valeur": 47,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-dc8-72cf"
+   ],
+   "unite": "t",
+   "libelle": "Fret maximal"
+  },
+  "equipage": {
+   "valeur": 4,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-dc8-72cf"
+   ],
+   "unite": "personnes",
+   "note": "2 pilotes, 1 mécanicien de conduite, 1 navigateur ; plus 5 personnels navigants de cabine.",
+   "libelle": "Équipage technique"
+  }
+ },
+ "sections": [
+  {
+   "titre": "Né des essais du Pacifique",
+   "blocs": [
+    {
+     "texte": "Avec l'ouverture du centre d'essais du Pacifique en 1964, l'armée de l'Air devait soutenir des bases très éloignées. Elle a choisi un quadriréacteur long-courrier : le premier DC-8, acheté à la compagnie UTA, a été pris en compte le 30 janvier 1966 (Sirpa Air, 1992).",
+     "termes": [],
+     "sources": [
+      "hg-sirpa-avions-hommes-1992"
+     ]
+    },
+    {
+     "texte": "La même année, il a emmené le général de Gaulle pour un tour du monde ; en deux ans, cet avion a volé 7 000 heures (Sirpa Air, 1992).",
+     "termes": [],
+     "sources": [
+      "hg-sirpa-avions-hommes-1992"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Quatre missions",
+   "blocs": [
+    {
+     "texte": "L'escadron 3/60 Esterel, créé le 1er mai 1968, avait quatre missions : la ligne France-Polynésie, les transports au profit des armées, les voyages officiels du président et des autorités, et l'instruction des équipages (Sirpa Air, 1992).",
+     "termes": [],
+     "sources": [
+      "hg-sirpa-avions-hommes-1992"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Remotorisé en DC-8 72 CF",
+   "blocs": [
+    {
+     "texte": "Au début des années 1980, les DC-8 62 CF ont reçu des réacteurs [[double-flux|à double flux]] CFM56, plus puissants, plus sobres et moins bruyants : ce sont les DC-8 72 CF. Le premier vol sur ce type a été un Paris-Djibouti, les 21 et 22 octobre 1982 (Sirpa Air, 1992).",
+     "termes": [
+      "double-flux"
+     ],
+     "sources": [
+      "hg-sirpa-avions-hommes-1992",
+      "hg-aae-cp-dc8-72cf"
+     ]
+    },
+    {
+     "texte": "Avec eux, la ligne France-Polynésie n'avait plus qu'une escale, à Los Angeles, au lieu de deux ; et seuls ces DC-8 pouvaient alors faire 12 000 km sans escale dans l'armée de l'Air (Sirpa Air, 1992).",
+     "termes": [
+      "allonge"
+     ],
+     "sources": [
+      "hg-sirpa-avions-hommes-1992"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "La relève",
+   "blocs": [
+    {
+     "texte": "Des Airbus A310 sont arrivés à l'Esterel à partir de 1993 et la flotte de DC-8 s'est éteinte en 2004 ; des A340 ont suivi en 2006, puis des A330 (source secondaire).",
+     "termes": [],
+     "sources": [
+      "hg-wiki-esterel-fr"
+     ]
+    }
+   ]
+  }
+ ],
+ "differences": [
+  {
+   "avec": "a330-200",
+   "sujet": "Le long-courrier de l’État, hier et aujourd’hui",
+   "ici": "4 réacteurs, 178 passagers, 12 000 km sans escale (le seul à le faire en 1992).",
+   "laBas": "2 réacteurs, 260 passagers, autonomie de 12 000 km.",
+   "pourquoi": "Trente ans plus tard, deux réacteurs suffisent à faire la même distance avec plus de passagers.",
+   "sources": [
+    "hg-sirpa-avions-hommes-1992",
+    "hg-aae-cp-dc8-72cf",
+    "hg-airbus-a330-200",
+    "hg-an-qe-93266"
+   ]
+  }
+ ],
+ "reperes": [
+  {
+   "id": "cockpit",
+   "nom": "Poste de pilotage",
+   "x": 0.935,
+   "y": 0.63,
+   "court": "4 navigants",
+   "explication": "Deux pilotes, un mécanicien de conduite et un navigateur ; en cabine, cinq personnels navigants s'occupaient des passagers (fiche d'époque).",
+   "termes": [],
+   "sources": [
+    "hg-aae-cp-dc8-72cf"
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.9,
+    "y": 0.58,
+    "l": 0.07,
+    "h": 0.1
+   },
+   "famille": "cabine"
+  },
+  {
+   "id": "cabine",
+   "nom": "Long fuselage",
+   "x": 0.3,
+   "y": 0.62,
+   "court": "178 passagers",
+   "explication": "Près de 48 m de long : 178 passagers, ou 47 t de fret pour la version cargo (CF) (fiche d'époque).",
+   "termes": [],
+   "sources": [
+    "hg-aae-cp-dc8-72cf"
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.2,
+    "y": 0.57,
+    "l": 0.5,
+    "h": 0.08
+   },
+   "famille": "cabine"
+  },
+  {
+   "id": "reacteurs",
+   "nom": "Réacteurs CFM56",
+   "x": 0.61,
+   "y": 0.74,
+   "court": "4 × 10 680 daN",
+   "explication": "Des réacteurs [[double-flux|à double flux]] CFM56, montés à partir de 1982 : avec eux, le DC-8 devenait DC-8 72 et pouvait faire 12 000 km sans escale (fiche et Sirpa Air, 1992).",
+   "termes": [
+    "double-flux"
+   ],
+   "sources": [
+    "hg-aae-cp-dc8-72cf",
+    "hg-sirpa-avions-hommes-1992"
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.53,
+    "y": 0.66,
+    "l": 0.17,
+    "h": 0.17
+   },
+   "famille": "motorisation"
+  },
+  {
+   "id": "aile",
+   "nom": "Aile en flèche",
+   "x": 0.43,
+   "y": 0.64,
+   "court": "45 m d’envergure",
+   "explication": "Une aile basse en flèche de 45,22 m d'envergure, typique des premiers long-courriers à réaction (fiche d'époque).",
+   "termes": [],
+   "sources": [
+    "hg-aae-cp-dc8-72cf"
+   ],
+   "cadre": {
+    "x": 0.36,
+    "y": 0.58,
+    "l": 0.2,
+    "h": 0.1
+   },
+   "famille": "voilure"
+  },
+  {
+   "id": "derive",
+   "nom": "Dérive",
+   "x": 0.12,
+   "y": 0.35,
+   "court": "13,23 m de haut",
+   "explication": "La dérive porte l'avion à 13,23 m de haut (fiche d'époque).",
+   "termes": [],
+   "sources": [
+    "hg-aae-cp-dc8-72cf"
+   ],
+   "cadre": {
+    "x": 0.05,
+    "y": 0.15,
+    "l": 0.15,
+    "h": 0.4
+   },
+   "famille": "voilure"
+  }
+ ],
+ "anecdotes": [],
+ "entretien": [
+  {
+   "texte": "Long-courrier quadriréacteur de l'armée de l'Air de 1966 à 2004, acheté pour soutenir les essais nucléaires du Pacifique ; il assurait aussi les voyages présidentiels.",
+   "type": "role",
+   "statut": "secondaire",
+   "sources": [
+    "hg-sirpa-avions-hommes-1992",
+    "hg-wiki-esterel-fr"
+   ]
+  },
+  {
+   "texte": "Remotorisé en DC-8 72 CF avec des CFM56, il emportait 178 passagers ou 47 t de fret (fiche d'époque).",
+   "type": "chiffre",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-dc8-72cf"
+   ]
+  },
+  {
+   "texte": "En 1966, le premier DC-8 de l'armée de l'Air a emmené le général de Gaulle pour un tour du monde.",
+   "type": "histoire",
+   "statut": "officiel",
+   "sources": [
+    "hg-sirpa-avions-hommes-1992"
+   ]
+  }
+ ],
+ "photo": {
+  "fichier": "assets/vues/dc-8/profil.webp",
+  "alt": "DC-8 blanc à bande bleue de l'armée de l'Air au roulage, vu de profil, nez à droite : long fuselage à hublots, aile basse en flèche, nacelles de réacteurs sous l'aile, dérive tricolore.",
+  "legende": "DC-8 72 CF F-RAFG de l'escadron Esterel à Roissy-Charles-de-Gaulle, 6 septembre 2004, l'année du retrait. Recadré.",
+  "auteur": "Aero Icarus",
+  "licence": "CC BY-SA 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:316ce_-_Armée_de_l'Air_DC-8-72F,_F-RAFG@CDG,06.09.2004_-_Flickr_-_Aero_Icarus.jpg",
+  "largeur": 1920,
+  "hauteur": 710
+ },
+ "photos": [],
+ "verifie": {
+  "date": "2026-12-16",
+  "par": "fil Hangar",
+  "pointsOuverts": [
+   "Date de retrait (2004) d'après Wikipédia (secondaire).",
+   "Fiche d'époque mal lisible : masse maximale « 1521 », carburant « 91 8001 », rayon d'action « 750 km » (non repris).",
+   "Effectif de 6 : décompte d'après le Sirpa Air 1992, sans le DC-8 Sarigue.",
+   "Aucun plan libre du DC-8 de l'armée de l'Air ; une seule série de photos libres (F-RAFG, 2004)."
+  ]
+ },
+ "vues": [
+  {
+   "id": "profil",
+   "type": "profil",
+   "titre": "Profil",
+   "image": {
+    "fichier": "assets/vues/dc-8/profil.webp",
+    "alt": "DC-8 blanc à bande bleue de l'armée de l'Air au roulage, vu de profil, nez à droite : long fuselage à hublots, aile basse en flèche, nacelles de réacteurs sous l'aile, dérive tricolore.",
+    "legende": "DC-8 72 CF F-RAFG de l'escadron Esterel à Roissy-Charles-de-Gaulle, 6 septembre 2004, l'année du retrait. Recadré.",
+    "auteur": "Aero Icarus",
+    "licence": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:316ce_-_Armée_de_l'Air_DC-8-72F,_F-RAFG@CDG,06.09.2004_-_Flickr_-_Aero_Icarus.jpg",
+    "largeur": 1920,
+    "hauteur": 710
+   },
+   "detoure": false,
+   "reperes": [
+    {
+     "id": "cockpit",
+     "nom": "Poste de pilotage",
+     "x": 0.935,
+     "y": 0.63,
+     "court": "4 navigants",
+     "explication": "Deux pilotes, un mécanicien de conduite et un navigateur ; en cabine, cinq personnels navigants s'occupaient des passagers (fiche d'époque).",
+     "termes": [],
+     "sources": [
+      "hg-aae-cp-dc8-72cf"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.9,
+      "y": 0.58,
+      "l": 0.07,
+      "h": 0.1
+     },
+     "famille": "cabine"
+    },
+    {
+     "id": "cabine",
+     "nom": "Long fuselage",
+     "x": 0.3,
+     "y": 0.62,
+     "court": "178 passagers",
+     "explication": "Près de 48 m de long : 178 passagers, ou 47 t de fret pour la version cargo (CF) (fiche d'époque).",
+     "termes": [],
+     "sources": [
+      "hg-aae-cp-dc8-72cf"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.2,
+      "y": 0.57,
+      "l": 0.5,
+      "h": 0.08
+     },
+     "famille": "cabine"
+    },
+    {
+     "id": "reacteurs",
+     "nom": "Réacteurs CFM56",
+     "x": 0.61,
+     "y": 0.74,
+     "court": "4 × 10 680 daN",
+     "explication": "Des réacteurs [[double-flux|à double flux]] CFM56, montés à partir de 1982 : avec eux, le DC-8 devenait DC-8 72 et pouvait faire 12 000 km sans escale (fiche et Sirpa Air, 1992).",
+     "termes": [
+      "double-flux"
+     ],
+     "sources": [
+      "hg-aae-cp-dc8-72cf",
+      "hg-sirpa-avions-hommes-1992"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.53,
+      "y": 0.66,
+      "l": 0.17,
+      "h": 0.17
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "aile",
+     "nom": "Aile en flèche",
+     "x": 0.43,
+     "y": 0.64,
+     "court": "45 m d’envergure",
+     "explication": "Une aile basse en flèche de 45,22 m d'envergure, typique des premiers long-courriers à réaction (fiche d'époque).",
+     "termes": [],
+     "sources": [
+      "hg-aae-cp-dc8-72cf"
+     ],
+     "cadre": {
+      "x": 0.36,
+      "y": 0.58,
+      "l": 0.2,
+      "h": 0.1
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "derive",
+     "nom": "Dérive",
+     "x": 0.12,
+     "y": 0.35,
+     "court": "13,23 m de haut",
+     "explication": "La dérive porte l'avion à 13,23 m de haut (fiche d'époque).",
+     "termes": [],
+     "sources": [
+      "hg-aae-cp-dc8-72cf"
+     ],
+     "cadre": {
+      "x": 0.05,
+      "y": 0.15,
+      "l": 0.15,
+      "h": 0.4
+     },
+     "famille": "voilure"
+    }
+   ]
+  },
+  {
+   "id": "trois-quarts",
+   "type": "trois-quarts",
+   "titre": "De trois quarts avant",
+   "image": {
+    "fichier": "assets/vues/dc-8/trois-quarts.webp",
+    "alt": "DC-8 blanc de l'armée de l'Air au roulage, vu de trois quarts avant, nez à droite : cockpit, quatre nacelles de réacteurs sous l'aile en flèche, dérive tricolore.",
+    "legende": "Le même DC-8 72 CF F-RAFG à Roissy-Charles-de-Gaulle, 6 septembre 2004. Recadré.",
+    "auteur": "Aero Icarus",
+    "licence": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:316ca_-_Armée_de_l'Air_DC-8-72F,_F-RAFG@CDG,6.9.2004_-_Flickr_-_Aero_Icarus.jpg",
+    "largeur": 1920,
+    "hauteur": 791
+   },
+   "detoure": false,
+   "reperes": [
+    {
+     "id": "reacteurs",
+     "nom": "Réacteurs CFM56",
+     "x": 0.35,
+     "y": 0.73,
+     "court": "4 × 10 680 daN",
+     "explication": "Des réacteurs [[double-flux|à double flux]] CFM56, montés à partir de 1982 : avec eux, le DC-8 devenait DC-8 72 et pouvait faire 12 000 km sans escale (fiche et Sirpa Air, 1992).",
+     "termes": [
+      "double-flux"
+     ],
+     "sources": [
+      "hg-aae-cp-dc8-72cf",
+      "hg-sirpa-avions-hommes-1992"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.3,
+      "y": 0.63,
+      "l": 0.1,
+      "h": 0.15
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "cockpit",
+     "nom": "Poste de pilotage",
+     "x": 0.84,
+     "y": 0.57,
+     "court": "4 navigants",
+     "explication": "Deux pilotes, un mécanicien de conduite et un navigateur ; en cabine, cinq personnels navigants s'occupaient des passagers (fiche d'époque).",
+     "termes": [],
+     "sources": [
+      "hg-aae-cp-dc8-72cf"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.81,
+      "y": 0.53,
+      "l": 0.07,
+      "h": 0.08
+     },
+     "famille": "cabine"
+    },
+    {
+     "id": "derive",
+     "nom": "Dérive",
+     "x": 0.37,
+     "y": 0.32,
+     "court": "13,23 m de haut",
+     "explication": "La dérive porte l'avion à 13,23 m de haut (fiche d'époque).",
+     "termes": [],
+     "sources": [
+      "hg-aae-cp-dc8-72cf"
+     ],
+     "cadre": {
+      "x": 0.34,
+      "y": 0.13,
+      "l": 0.1,
+      "h": 0.35
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "aile",
+     "nom": "Aile en flèche",
+     "x": 0.17,
+     "y": 0.6,
+     "court": "45 m d’envergure",
+     "explication": "Une aile basse en flèche de 45,22 m d'envergure, typique des premiers long-courriers à réaction (fiche d'époque).",
+     "termes": [],
+     "sources": [
+      "hg-aae-cp-dc8-72cf"
+     ],
+     "cadre": {
+      "x": 0.04,
+      "y": 0.54,
+      "l": 0.3,
+      "h": 0.1
+     },
+     "famille": "voilure"
+    }
+   ]
+  }
+ ]
+}
