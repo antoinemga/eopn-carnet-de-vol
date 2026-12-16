@@ -753,3 +753,172 @@
 @media (prefers-reduced-motion: reduce) {
   .prep-rempli, .prep-avant, .prep-tend-l, .prep-tend-p, .prep-barre-v, .prep-jour li, .prep-detail { animation: none; }
 }
+
+/* ==========================================================================
+   S-4 · JARVIS 2 : dictée, réflexion, réponse sourcée, lecture, « Pourquoi ? »
+   ========================================================================== */
+.jc-dictee .jc-noyau { fill: var(--accent); }
+.jc-dictee .jc-seg.fort { stroke: var(--accent); }
+.jc-dictee .jc-mid { stroke: var(--accent); stroke-dasharray: none; opacity: .5; }
+.jc-lecture .jc-mid { stroke: var(--holo); stroke-dasharray: 2 4; animation: jc-defile 1.6s linear infinite; }
+.jc-lecture .jc-noyau { fill: var(--holo); }
+@keyframes jc-defile { to { stroke-dashoffset: -24; } }
+.jd-dictee .jd-led, .jd-lecture .jd-led { background: var(--accent); }
+
+.jd-q { position: relative; }
+.jd-q textarea { padding-right: 52px; }
+.jd-micro {
+  position: absolute; top: 8px; right: 8px; width: 36px; height: 36px; display: grid; place-items: center; border-radius: 50%;
+  border: 1px solid var(--rule2); background: var(--bg); color: var(--muted); cursor: pointer;
+}
+.jd-micro:hover { color: var(--text); border-color: var(--accent); }
+.jd-micro.on { border-color: var(--accent); color: var(--accent); background: var(--accent-soft); }
+.jd-onde { display: flex; align-items: center; gap: 2px; height: 16px; }
+.jd-onde i { width: 2px; height: 30%; background: currentColor; animation: jd-onde .5s ease-out both; }
+.jd-onde i:nth-child(2) { animation-delay: 60ms; } .jd-onde i:nth-child(3) { animation-delay: 120ms; } .jd-onde i:nth-child(4) { animation-delay: 30ms; }
+@keyframes jd-onde { 40% { height: 100%; } }
+.jd-micro-err { margin: -4px 0 0; font-size: 10.5px; color: var(--bad); letter-spacing: .06em; }
+
+.jd-etapes { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; font-size: 13px; color: var(--muted); }
+.jd-etapes li { display: grid; grid-template-columns: 14px 1fr; gap: 4px 8px; animation: rise .35s var(--ease) both; }
+.jd-etapes li.ok { color: var(--text); }
+.jd-etapes li.ok .mono { color: var(--ok); }
+.jd-etapes li.encours { animation-delay: 160ms; }
+.jd-etapes li.encours .mono { color: var(--accent); }
+.jd-etapes .jd-scan { grid-column: 2; margin-top: 4px; }
+
+.jr { display: grid; gap: 12px; }
+.jr-texte { font-size: 15px; line-height: 1.6; color: var(--text); }
+.jr-texte p { margin: 0 0 10px; }
+.jr-texte p:last-child { margin-bottom: 0; }
+.jr-ph { animation: jr-ph .38s var(--ease) both; border-radius: 2px; transition: background .2s; }
+.jr.tout .jr-ph { animation: none; }
+@keyframes jr-ph { from { opacity: 0; filter: blur(3px); } }
+.jr-ph.ns { text-decoration: underline dotted var(--faint); text-underline-offset: 4px; }
+.jr-ph.lue { background: var(--accent-soft); box-shadow: 0 0 0 2px var(--accent-soft); }
+.jr-cite {
+  display: inline-grid; place-items: center; min-width: 17px; height: 17px; padding: 0 4px; margin-left: 3px; vertical-align: 2px;
+  border: 1px solid var(--holo-edge); border-radius: 9px; background: none !important; color: var(--holo); font: 500 10px var(--mono); cursor: pointer;
+}
+.jr-cite.src-officiel { border-color: var(--ok); color: var(--ok); }
+.jr-cite.src-constructeur { border-color: var(--steel); color: var(--steel); }
+.jr-cite.src-secondaire { border-color: var(--accent); color: var(--accent); }
+.jr-cite.src-incertain { border-color: var(--bad); color: var(--bad); border-style: dashed; }
+.jr-cite.src-calcule { border-color: var(--holo-edge); color: var(--holo); }
+.jr-cite:hover, .jr-cite.on { background: var(--accent-soft) !important; }
+.jr-alerte { margin: 0; font-size: 10.5px; line-height: 1.5; color: var(--muted); letter-spacing: .04em; }
+.jr-sources { list-style: none; margin: 0; padding: 10px 0 0; border-top: 1px solid var(--rule); display: grid; gap: 2px; }
+.jr-src { width: 100%; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 2px 8px; padding: 6px 6px; border: 0; background: none; color: var(--text); text-align: left; cursor: pointer; }
+.jr-src:hover, .jr-sources li.on .jr-src { background: var(--holo-fill); }
+.jr-src .jr-cite { grid-row: span 2; margin: 2px 0 0; }
+.jr-src-t { font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.jr-src-d { font-size: 10px; letter-spacing: .06em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.jr-src-x { display: grid; gap: 4px; padding: 4px 8px 10px 33px; font-size: 13px; animation: rise .25s var(--ease) both; }
+.jr-src-x p { margin: 0; color: var(--muted); font-style: italic; }
+.jr-src-x .mono { font-size: 10px; letter-spacing: .1em; }
+.jr-src-x a { color: var(--accent); text-decoration: none; }
+.jr-lire { display: flex; }
+.jr-lire .jd-r { display: inline-flex; align-items: center; gap: 6px; }
+.jr-lire .jd-r.on { color: var(--accent); border-color: var(--accent); }
+
+.jv-pq {
+  display: inline-flex; align-items: center; gap: 8px; height: 40px; padding: 0 14px 0 8px; border: 1px solid var(--holo-edge); border-radius: 20px;
+  background: var(--holo-fill); color: var(--holo); font: 500 11px var(--sans); letter-spacing: .18em; text-transform: uppercase; cursor: pointer;
+}
+.jv-pq:hover { border-color: var(--holo); background: var(--holo-fill-strong); }
+.jv-pq .jc { width: 22px; height: 22px; }
+.chrono .jv-pq { display: none; }
+
+.jd-voit-r { display: flex; align-items: center; gap: 5px; padding: 6px 8px; border: 1px dashed var(--rule2); background: none; color: var(--muted); cursor: pointer; }
+.jd-voit-r .mono { margin-left: auto; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; }
+.jd-voit-r:hover { color: var(--text); border-color: var(--accent); }
+.jd-voit-r .src-dot.off { opacity: .25; }
+.jd-racc.replie { display: none; }
+.jd-rep { scroll-margin-top: 12px; }
+
+@media (prefers-reduced-motion: reduce) {
+  .jr-ph, .jd-etapes li, .jd-onde i, .jr-src-x, .jc-lecture .jc-mid { animation: none !important; }
+}
+
+/* ==========================================================================
+   S-4 · Épreuve blanche (préfixe bl-) : sobre pendant l'effort, riche au débriefing
+   ========================================================================== */
+body[data-epreuve] .jv-b2, body[data-epreuve] .jd, body[data-epreuve] .jsel, body[data-epreuve] .telem { display: none !important; }
+.bl { max-width: 1080px; margin: 0 auto; padding: 30px 30px 64px; display: grid; gap: 24px; }
+.bl-tete { display: grid; gap: 8px; }
+.bl-h { margin: 0; font-size: 36px; font-weight: 400; line-height: 1.1; }
+.bl-p { margin: 0; max-width: 680px; font-size: 14.5px; line-height: 1.55; }
+.bl-cartes { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 10px; }
+.bl-carte { display: grid; gap: 6px; text-align: left; padding: 14px 16px; border: 1px solid var(--rule2); background: var(--panel); color: var(--text); cursor: pointer; }
+.bl-carte:hover { border-color: var(--holo-edge); }
+.bl-carte.on { border-color: var(--accent); background: linear-gradient(180deg, var(--accent-soft), transparent), var(--panel); }
+.bl-carte .mono { font-size: 10.5px; }
+.bl-carte-t { font: italic 400 19px/1.2 var(--serif); }
+.bl-carte-d { color: var(--accent); font-size: 13px !important; }
+.bl-compo { display: grid; gap: 10px; padding: 16px 18px; border: 1px solid var(--rule2); background: var(--panel); }
+.bl-compo-t { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; align-items: baseline; }
+.bl-compo-t .mono { font-size: 10px; letter-spacing: .14em; }
+.bl-parties { list-style: none; margin: 0; padding: 0; display: grid; }
+.bl-parties li { display: grid; grid-template-columns: 24px minmax(0, 1fr) minmax(60px, auto) 60px; gap: 10px; align-items: baseline; padding: 7px 0; border-top: 1px solid var(--rule); font-size: 14px; }
+.bl-parties li .mono:nth-child(3) { text-align: right; }
+.bl-note { margin: 0; font-size: 10.5px; line-height: 1.6; letter-spacing: .04em; }
+.bl-go { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; }
+.bl-go .mono { font-size: 10.5px; max-width: 460px; line-height: 1.5; }
+
+/* Pendant l'épreuve : aucune animation, aucune couleur de verdict, un seul chiffre qui bouge (le temps). */
+.bl-epreuve { max-width: 860px; gap: 0; padding-top: 22px; }
+.bl-epreuve *, .bl-epreuve *::before, .bl-epreuve *::after { animation: none !important; transition: none !important; }
+.bl-barre { display: grid; grid-template-columns: 1fr auto auto; gap: 24px; align-items: baseline; padding-bottom: 10px; border-bottom: 1px solid var(--rule2); }
+.bl-barre .mono { font-size: 11px; letter-spacing: .16em; color: var(--muted); }
+.bl-barre .bl-temps { font-size: 26px; letter-spacing: .04em; color: var(--text); min-width: 4.2ch; text-align: right; }
+.bl-temps.fin { color: var(--accent); }
+.bl-jauge { height: 2px; background: var(--rule); }
+.bl-jauge span { display: block; height: 100%; background: var(--holo-dim); }
+.bl-item { display: grid; gap: 26px; padding: 56px 0 0; justify-items: center; text-align: center; }
+.bl-enonce { margin: 0; font-size: clamp(28px, 5vw, 44px); letter-spacing: .02em; color: var(--text); }
+.bl-choix { display: grid; grid-template-columns: repeat(2, minmax(0, 220px)); gap: 12px; width: 100%; justify-content: center; }
+.bl-c { display: flex; align-items: center; gap: 14px; height: 64px; padding: 0 18px; border: 1px solid var(--rule2); background: var(--panel); color: var(--text); cursor: pointer; font-size: 22px; }
+.bl-c:hover { border-color: var(--holo-edge); }
+.bl-c:active { border-color: var(--accent); }
+.bl-c kbd { font-size: 11px; color: var(--faint); border: 1px solid var(--rule2); border-radius: 3px; padding: 1px 6px; }
+.bl-regle { margin: 0; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; }
+.bl-consigne { justify-items: start; text-align: left; padding-top: 40px; }
+.bl-consigne-p { margin: 0; font: italic 400 26px/1.35 var(--serif); max-width: 640px; }
+
+.bl-scores { display: grid; gap: 14px; }
+.bl-score { display: grid; gap: 10px; padding: 16px 18px; border: 1px solid var(--rule2); background: var(--panel); animation: rise .5s var(--ease) calc(var(--i, 0) * 110ms) both; }
+.bl-score-t { display: flex; justify-content: space-between; align-items: baseline; font-size: 17px; }
+.bl-score-v { font-size: 30px; color: var(--text); }
+.bl-score-b { height: 6px; background: var(--rule); }
+.bl-score-b span { display: block; height: 100%; background: var(--holo); transform-origin: left; animation: prep-large .7s var(--ease) .2s both; }
+.bl-dl { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin: 0; font-size: 12px; }
+.bl-dl dt { font-size: 9.5px; letter-spacing: .16em; text-transform: uppercase; color: var(--faint); margin-bottom: 3px; }
+.bl-dl dd { margin: 0; }
+.bl-dl dd.lent { color: var(--accent); }
+.bl-pieges, .bl-rates { display: grid; gap: 10px; }
+.bl-pieges ol { margin: 0; padding: 0; list-style: none; display: grid; }
+.bl-pieges li { display: flex; justify-content: space-between; padding: 8px 0; border-top: 1px solid var(--rule); font-size: 14px; }
+.bl-pieges li .mono { color: var(--accent); }
+.bl-rates ul { margin: 0; padding: 0; list-style: none; display: grid; }
+.bl-rates li { display: grid; grid-template-columns: minmax(0, 1.2fr) 90px 90px minmax(0, 2fr) auto; gap: 14px; align-items: center; padding: 10px 0; border-top: 1px solid var(--rule); font-size: 13.5px; }
+.bl-r-e { font-size: 14px; }
+.bl-r-f { color: var(--bad); text-decoration: line-through; text-decoration-thickness: 1px; }
+.bl-r-j { color: var(--ok); }
+.bl-r-x { font-size: 12.5px; line-height: 1.45; }
+
+@media (max-width: 820px) {
+  .bl { padding: 18px 16px 48px; gap: 18px; }
+  .bl-h { font-size: 27px; }
+  .bl-barre { gap: 12px; }
+  .bl-barre .mono { font-size: 9.5px; letter-spacing: .1em; }
+  .bl-barre .bl-temps { font-size: 22px; }
+  .bl-item { padding-top: 32px; }
+  .bl-choix { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .bl-dl { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .bl-parties li { grid-template-columns: 20px minmax(0, 1fr) minmax(40px, auto) 44px; }
+  .bl-rates li { grid-template-columns: minmax(0, 1fr) auto auto; }
+  .bl-r-x { grid-column: 1 / -1; }
+  .bl-rates .jv-pq { grid-column: 1 / -1; justify-self: start; }
+}
+@media (prefers-reduced-motion: reduce) { .bl-score, .bl-score-b span { animation: none; } }
+.bl-tete > .mono { font-size: 11px; letter-spacing: .14em; line-height: 1.6; margin: 0; }

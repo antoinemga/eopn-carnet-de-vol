@@ -6,9 +6,13 @@
 
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { JarvisCore, LIBELLE_ETAT, type EtatJarvis } from './JarvisCore';
+import { JarvisReponse } from './JarvisReponse';
 
 export interface FaitJarvis {
+  /** Identifiant stable que le modèle cite entre crochets : « [hg:rafale-b:envergure] ». */
+  id?: string;
   texte: string;
+  source?: { titre: string; editeur?: string; date?: string; url?: string };
   /** officiel | constructeur | secondaire | incertain | calcule : la pastille de couleur du fait */
   statut?: string;
 }
@@ -30,11 +34,43 @@ export interface JarvisDockProps {
   lienClaude: (question: string, faits: FaitJarvis[]) => string;
   /** Mention sous la réponse (modèle, limites). */
   mention?: string;
+  /** Envoyer la question dès l'ouverture (bouton « Pourquoi ? »). */
+  envoyerDesOuverture?: boolean;
 }
+
+type Reco = {
+  start(): void;
+  stop(): void;
+  abort(): void;
+  lang: string;
+  interimResults: boolean;
+  continuous: boolean;
+  onresult: ((e: { results: ArrayLike<ArrayLike<{ transcript: string }> & { isFinal: boolean }> }) => void) | null;
+  onend: (() => void) | null;
+  onerror: ((e: { error: string }) => void) | null;
+};
+const Reconnaissance: (new () => Reco) | undefined =
+  typeof window !== 'undefined'
+    ? (((window as unknown as Record<string, unknown>).SpeechRecognition ?? (window as unknown as Record<string, unknown>).webkitSpeechRecognition) as
+        | (new () => Reco)
+        | undefined)
+    : undefined;
 
 const DEFAUT = 'Explique-moi ce que j’ai à l’écran, plus en profondeur.';
 
-export function JarvisDock({ open, onClose, domaine, sujet, faits, raccourcis, questionInitiale, demander, lienClaude, mention }: JarvisDockProps) {
+export function JarvisDock({
+  open,
+  onClose,
+  domaine,
+  sujet,
+  faits,
+  raccourcis,
+  questionInitiale,
+  demander,
+  lienClaude,
+  mention,
+  envoyerDesOuverture,
+}: JarvisDockProps) {
   const [q, setQ] = useState(questionInitiale ?? '');
   const [exclus, setExclus] = useState<Set<number>>(new Set());
   const [etat, setEtat] = useState<EtatJarvis>(demander ? 'veille' : 'horsligne');
@@ -43,6 +79,16 @@ export function JarvisDock({ open, onClose, domaine, sujet, faits, raccourcis, q
   const zone = useRef<HTMLTextAreaElement>(null);
   const appel = useRef<AbortController | null>(null);
   const retenus = useMemo(() => faits.filter((_, i) => !exclus.has(i)), [faits, exclus]);
+  const [envoyes, setEnvoyes] = useState<FaitJarvis[]>([]);
+  const [micro, setMicro] = useState<string | null>(null); // message d'erreur de la dictée
+  const reco = useRef<Reco | null>(null);
+  const blocRep = useRef<HTMLElement>(null);
+  const [voirFaits, setVoirFaits] = useState(false);
+  // Une fois la question partie, la liste des faits se replie en une ligne et la réponse vient à l'écran.
+  const replie = (etat === 'analyse' || etat === 'reponse' || etat === 'lecture' || etat === 'erreur') && !voirFaits;
+  useEffect(() => {
+    if (etat === 'analyse') requestAnimationFrame(() => blocRep.current?.scrollIntoView({ block: 'start', behavior: 'smooth' }));
+  }, [etat]);
 
   // une nouvelle question préremplie (sélection) remplace la précédente
   useEffect(() => {
@@ -55,7 +101,44 @@ export function JarvisDock({ open, onClose, domaine, sujet, faits, raccourcis, q
     window.addEventListener('keydown', esc);
     return () => (clearTimeout(t), window.removeEventListener('keydown', esc));
   }, [open, onClose]);
-  useEffect(() => () => appel.current?.abort(), []);
+  useEffect(() => () => (appel.current?.abort(), reco.current?.abort()), []);
+  useEffect(() => {
+    if (open && envoyerDesOuverture && questionInitiale) envoyer(questionInitiale);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [open, envoyerDesOuverture, questionInitiale]);
+
+  // Dictée : API du navigateur, gratuite. Le texte arrive dans la zone de saisie ; rien ne part sans Entrée.
+  const dicter = () => {
+    if (!Reconnaissance) return;
+    if (etat === 'dictee') return reco.current?.stop();
+    const r = new Reconnaissance();
+    r.lang = 'fr-FR';
+    r.interimResults = true;
+    r.continuous = false;
+    const base = q.trim() ? `${q.trim()} ` : '';
+    r.onresult = (e) => {
+      setQ(base + Array.from(e.results, (x) => x[0].transcript).join(''));
+      setBattement((b) => b + 1);
+    };
+    r.onerror = (e) =>
+      setMicro(
+        e.error === 'not-allowed' || e.error === 'service-not-allowed'
+          ? 'Micro refusé par le navigateur.'
+          : e.error === 'no-speech'
+            ? 'Je n’ai rien entendu.'
+            : 'Dictée indisponible ici.',
+      );
+    r.onend = () => (setEtat((x) => (x === 'dictee' ? 'ecoute' : x)), zone.current?.focus());
+    reco.current = r;
+    setMicro(null);
+    setEtat('dictee');
+    try {
+      r.start();
+    } catch {
+      setEtat('ecoute');
+      setMicro('Dictée indisponible ici.');
+    }
+  };
 
   const envoyer = async (question = q) => {
     if (!demander || etat === 'analyse') return;
@@ -64,6 +147,7 @@ export function JarvisDock({ open, onClose, domaine, sujet, faits, raccourcis, q
     appel.current = ac;
     setEtat('analyse');
     setReponse('');
+    setEnvoyes(retenus);
     try {
       const t = await demander(question.trim() || DEFAUT, retenus, ac.signal);
       setReponse(t);
@@ -102,28 +186,37 @@ export function JarvisDock({ open, onClose, domaine, sujet, faits, raccourcis, q
           </span>
         </div>
         {sujet && <p className="jd-sujet">{sujet}</p>}
-        <ul className="jd-faits">
-          {faits.map((f, i) => (
-            <li key={i} style={{ animationDelay: `${120 + i * 60}ms` }}>
-              <label className={exclus.has(i) ? 'off' : ''}>
-                <input
-                  type="checkbox"
-                  checked={!exclus.has(i)}
-                  onChange={() =>
-                    setExclus((s) => {
-                      const n = new Set(s);
-                      if (n.has(i)) n.delete(i);
-                      else n.add(i);
-                      return n;
-                    })
-                  }
-                />
-                <i className={`src-dot src-${f.statut ?? 'secondaire'}`} aria-hidden="true" />
-                <span>{f.texte}</span>
-              </label>
-            </li>
-          ))}
-        </ul>
+        {replie ? (
+          <button type="button" className="jd-voit-r" onClick={() => setVoirFaits(true)}>
+            {faits.map((f, i) => (
+              <i key={i} className={`src-dot src-${f.statut ?? 'secondaire'}${exclus.has(i) ? ' off' : ''}`} aria-hidden="true" />
+            ))}
+            <span className="mono">Revoir les faits</span>
+          </button>
+        ) : (
+          <ul className="jd-faits">
+            {faits.map((f, i) => (
+              <li key={i} style={{ animationDelay: `${120 + i * 60}ms` }}>
+                <label className={exclus.has(i) ? 'off' : ''}>
+                  <input
+                    type="checkbox"
+                    checked={!exclus.has(i)}
+                    onChange={() =>
+                      setExclus((s) => {
+                        const n = new Set(s);
+                        if (n.has(i)) n.delete(i);
+                        else n.add(i);
+                        return n;
+                      })
+                    }
+                  />
+                  <i className={`src-dot src-${f.statut ?? 'secondaire'}`} aria-hidden="true" />
+                  <span>{f.texte}</span>
+                </label>
+              </li>
+            ))}
+          </ul>
+        )}
       </section>
 
       <div className="jd-q">
@@ -146,7 +239,36 @@ export function JarvisDock({ open, onClose, domaine, sujet, faits, raccourcis, q
           }}
           aria-label="Ta question à JARVIS"
         />
-        <div className="jd-racc">
+        {Reconnaissance && (
+          <button
+            type="button"
+            className={`jd-micro press${etat === 'dictee' ? ' on' : ''}`}
+            onClick={dicter}
+            aria-pressed={etat === 'dictee'}
+            aria-label={etat === 'dictee' ? 'Arrêter la dictée' : 'Dicter la question'}
+            title="Dictée du navigateur : le son est traité par Google (Chrome) ou Apple (Safari)."
+          >
+            {etat === 'dictee' ? (
+              <span className="jd-onde" aria-hidden="true" key={battement}>
+                <i />
+                <i />
+                <i />
+                <i />
+              </span>
+            ) : (
+              <svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true">
+                <path
+                  d="M8 2a2 2 0 0 1 2 2v4a2 2 0 0 1-4 0V4a2 2 0 0 1 2-2z M4 7.5a4 4 0 0 0 8 0 M8 11.5V14"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="1.3"
+                />
+              </svg>
+            )}
+          </button>
+        )}
+        {micro && <p className="mono jd-micro-err">{micro}</p>}
+        <div className={`jd-racc${replie ? ' replie' : ''}`}>
           {raccourcis.map((r) => (
             <button key={r} type="button" className="jd-r" onClick={() => (setQ(r), setBattement((b) => b + 1), demander && envoyer(r))}>
               {r}
@@ -172,18 +294,27 @@ export function JarvisDock({ open, onClose, domaine, sujet, faits, raccourcis, q
         </div>
       </div>
 
-      {(etat === 'analyse' || etat === 'reponse' || etat === 'erreur') && (
-        <section className={`jd-rep${etat === 'erreur' ? ' err' : ''}`} aria-live="polite">
+      {(etat === 'analyse' || etat === 'reponse' || etat === 'lecture' || etat === 'erreur') && (
+        <section ref={blocRep} className={`jd-rep${etat === 'erreur' ? ' err' : ''}`} aria-live="polite">
           {etat === 'analyse' ? (
-            <div className="jd-scan" aria-label="Réponse en cours">
-              <span />
-              <span />
-              <span />
-            </div>
+            <ol className="jd-etapes" aria-label="Réflexion en cours">
+              <li className="ok">
+                <span className="mono">✓</span> Corpus vérifié : {envoyes.length} fait{envoyes.length > 1 ? 's' : ''} transmis avec leur source
+              </li>
+              <li className="encours">
+                <span className="mono">›</span> Rédaction, chaque phrase rattachée à un fait
+                <div className="jd-scan">
+                  <span />
+                  <span />
+                </div>
+              </li>
+            </ol>
+          ) : etat === 'erreur' ? (
+            <p className="jd-texte">{reponse}</p>
           ) : (
-            <Devoile texte={reponse} />
+            <JarvisReponse texte={reponse} faits={envoyes} onLecture={(on) => setEtat(on ? 'lecture' : 'reponse')} />
           )}
-          {etat === 'reponse' && (
+          {(etat === 'reponse' || etat === 'lecture') && (
             <>
               {mention && <p className="mono jd-mention">{mention}</p>}
               <div className="jd-actions">
@@ -205,36 +336,5 @@ export function JarvisDock({ open, onClose, domaine, sujet, faits, raccourcis, q
         </p>
       )}
     </aside>
-  );
-}
-
-/** La réponse est déjà là : on la dévoile mot à mot, vite (1,2 s au plus). Un clic la montre en entier. */
-function Devoile({ texte }: { texte: string }) {
-  const mots = useMemo(() => texte.split(/(\s+)/), [texte]);
-  const reduit = typeof matchMedia !== 'undefined' && matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const [n, setN] = useState(reduit ? mots.length : 0);
-  useEffect(() => {
-    if (reduit) return;
-    const duree = Math.min(1200, mots.length * 14);
-    const t0 = performance.now();
-    let raf = 0;
-    const pas = (t: number) => {
-      const k = Math.min(1, (t - t0) / duree);
-      setN(Math.ceil(k * mots.length));
-      if (k < 1) raf = requestAnimationFrame(pas);
-    };
-    raf = requestAnimationFrame(pas);
-    return () => cancelAnimationFrame(raf);
-  }, [mots, reduit]);
-  const fini = n >= mots.length;
-  return (
-    <div className={`jd-texte${fini ? '' : ' encours'}`} onClick={() => setN(mots.length)}>
-      {texte
-        .slice(0, mots.slice(0, n).join('').length)
-        .split(/\n{2,}/)
-        .map((p, i) => (
-          <p key={i}>{p}</p>
-        ))}
-    </div>
   );
 }

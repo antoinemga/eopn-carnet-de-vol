@@ -15,3 +15,6 @@ export { JarvisSelection } from './JarvisSelection';
 export { Readout } from './Readout';
 export { Telemetrie, telemetrie } from './Telemetrie';
 export { tiltHandlers } from './interactions';
+export { JarvisReponse, analyserReponse, type ReponseAnalysee } from './JarvisReponse';
+export { demanderJarvis, ecouterDemandesJarvis, type DemandeJarvis } from './JarvisBus';
+export { Pourquoi } from './Pourquoi';

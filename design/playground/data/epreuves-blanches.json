@@ -1,0 +1,347 @@
+{
+ "version": "2026-12-15",
+ "par": "fil 08 Épreuves",
+ "lire": "Chaque champ « statut » vaut « officiel » (source citée) ou « proposition » (rien n'est publié : choix d'entraînement du fil Épreuves, à afficher comme tel). Aucun barème, seuil, pénalité ni durée par test n'est publié pour aucune de ces épreuves (référentiel vérifié le 10/12/2026).",
+ "reglesCommunes": {
+  "statut": "proposition",
+  "correction": "À la fin seulement, jamais pendant l'épreuve.",
+  "confiance": "Non demandée pendant l'épreuve (temps réel) ; on peut la demander au débriefing sur les items ratés.",
+  "echelon": "Échelon courant de chaque compétence, figé pendant toute l'épreuve (pas d'adaptation en cours).",
+  "tirage": "Stratifié selon la composition ; sans répétition ; éviter les items vus dans les 7 derniers jours quand la banque le permet ; jamais un item au statut incertain.",
+  "retourArriere": "Interdit (proposition : entraîne à décider vite ; le fonctionnement réel n'est pas publié).",
+  "consigneEntreTests": "Écran de consigne de 30 s maximum entre deux tests, sautable.",
+  "journal": "Une Tentative par item avec mode « blanc », plus un résumé d'épreuve (score par test, débit, temps moyen contre tempsCible, étiquettes d'erreur).",
+  "debriefing": [
+   "Score brut et % par test, jamais une note sur 20 inventée",
+   "Débit (items par minute) et temps moyen par item contre le temps cible",
+   "Top 3 des étiquettes d'erreur (pieges)",
+   "Items ratés envoyés en révision espacée",
+   "Comparaison avec la dernière épreuve blanche du même type"
+  ]
+ },
+ "epreuves": [
+  {
+   "id": "blanc-anglais",
+   "titre": "Anglais de présélection",
+   "eopn": [
+    "EOPN-002"
+   ],
+   "officiel": {
+    "statut": "officiel",
+    "source": "devenir-aviateur-se-preparer-aux-tests",
+    "nbQuestions": 150,
+    "dureeS": 3300,
+    "format": "QCM sur ordinateur"
+   },
+   "bareme": {
+    "statut": "proposition",
+    "regle": "1 point par bonne réponse, 0 sinon (pénalité éventuelle non publiée : ne pas en appliquer, mais afficher le nombre de réponses données en moins de 5 s)."
+   },
+   "composition": {
+    "statut": "proposition",
+    "note": "Répartition non publiée. Les textes de lecture comptent pour leurs sous-questions.",
+    "parties": [
+     {
+      "competence": "anglais-temps",
+      "source": "banque",
+      "nbQuestions": 28
+     },
+     {
+      "competence": "anglais-structures",
+      "source": "banque",
+      "nbQuestions": 40
+     },
+     {
+      "competence": "anglais-prepositions",
+      "source": "banque",
+      "nbQuestions": 14
+     },
+     {
+      "competence": "anglais-vocabulaire",
+      "source": "banque",
+      "nbQuestions": 20
+     },
+     {
+      "competence": "anglais-aeronautique",
+      "source": "banque",
+      "nbQuestions": 18
+     },
+     {
+      "competence": "anglais-lecture",
+      "source": "banque",
+      "nbQuestions": 30,
+      "note": "≈ 7 textes de 4 à 5 questions"
+     }
+    ],
+    "totalQuestions": 150,
+    "disponibleAu15_12": {
+     "anglais-temps": 29,
+     "anglais-structures": 47,
+     "anglais-prepositions": 17,
+     "anglais-vocabulaire": 22,
+     "anglais-aeronautique": 22,
+     "anglais-lecture": 33
+    },
+    "dureeTotaleS": 3300,
+    "rythmeCibleS": 22
+   }
+  },
+  {
+   "id": "blanc-tami-c",
+   "titre": "TAMI-C (raisonnement et psychotechnique)",
+   "eopn": [
+    "EOPN-001"
+   ],
+   "officiel": {
+    "statut": "officiel",
+    "source": "devenir-aviateur-se-preparer-aux-tests",
+    "nbTests": 6,
+    "tests": [
+     "raisonnement",
+     "spatial",
+     "arithmétique",
+     "verbal",
+     "attention",
+     "vitesse de codage"
+    ],
+    "durees": "non publiées",
+    "contenu": "non publié"
+   },
+   "bareme": {
+    "statut": "proposition",
+    "regle": "Score en % par test, et débit ; profil sur 6 axes, pas de note globale."
+   },
+   "composition": {
+    "statut": "proposition",
+    "parties": [
+     {
+      "test": "raisonnement",
+      "generateurs": [
+       "suites-nombres",
+       "suites-lettres",
+       "matrices"
+      ],
+      "nbItems": 20,
+      "dureeS": 720
+     },
+     {
+      "test": "spatial",
+      "generateurs": [
+       "rotation-mentale",
+       "patrons-cube"
+      ],
+      "nbItems": 16,
+      "dureeS": 600
+     },
+     {
+      "test": "arithmetique",
+      "generateurs": [
+       "add",
+       "mul",
+       "div",
+       "frac",
+       "pct",
+       "conv",
+       "r3"
+      ],
+      "nbItems": 20,
+      "dureeS": 720,
+      "note": "Ids des compétences du générateur maths (src/gen/maths.ts)"
+     },
+     {
+      "test": "verbal",
+      "banques": [
+       "verbal-analogies",
+       "verbal-sens",
+       "verbal-intrus"
+      ],
+      "nbItems": 20,
+      "dureeS": 480,
+      "note": "24 items disponibles : rotation limitée tant que la banque n'a pas grossi"
+     },
+     {
+      "test": "attention",
+      "generateurs": [
+       "barrage",
+       "comparaison-chaines"
+      ],
+      "nbItems": "1 planche de barrage + 1 série de comparaison",
+      "dureeS": 300
+     },
+     {
+      "test": "vitesse-codage",
+      "generateurs": [
+       "codage-symboles"
+      ],
+      "nbItems": "1 série",
+      "dureeS": 180
+     }
+    ],
+    "dureeTotaleS": 3000
+   }
+  },
+  {
+   "id": "blanc-cssa-cognitif",
+   "titre": "Tests cognitifs du CSSA",
+   "eopn": [
+    "EOPN-010",
+    "EOPN-011",
+    "EOPN-012",
+    "EOPN-013",
+    "EOPN-014"
+   ],
+   "officiel": {
+    "statut": "officiel",
+    "source": "devenir-aviateur-se-preparer-aux-tests",
+    "tests": [
+     "orientation spatiale et attitude",
+     "lecture rapide d'instruments",
+     "problèmes arithmétiques",
+     "multitâche",
+     "structuration"
+    ],
+    "lieu": "CSSA, BA 705 Tours, jours 1 et 2",
+    "durees": "non publiées"
+   },
+   "bareme": {
+    "statut": "proposition",
+    "regle": "Score en % et débit par test ; multitâche : score composite du générateur."
+   },
+   "composition": {
+    "statut": "proposition",
+    "parties": [
+     {
+      "test": "attitude",
+      "eopn": "EOPN-010",
+      "generateurs": [
+       "attitude-inverse",
+       "att"
+      ],
+      "nbItems": 16,
+      "dureeS": 420
+     },
+     {
+      "test": "lecture-instruments",
+      "eopn": "EOPN-011",
+      "generateurs": [
+       "cadran-flash"
+      ],
+      "nbItems": 20,
+      "dureeS": 420
+     },
+     {
+      "test": "problemes",
+      "eopn": "EOPN-012",
+      "generateurs": [
+       "vdt",
+       "r3",
+       "multi",
+       "conv"
+      ],
+      "banques": [
+       "calcul-aero"
+      ],
+      "nbItems": 15,
+      "dureeS": 900
+     },
+     {
+      "test": "multitache",
+      "eopn": "EOPN-013",
+      "generateurs": [
+       "multitache"
+      ],
+      "nbItems": "1 séance",
+      "dureeS": 300
+     },
+     {
+      "test": "structuration",
+      "eopn": "EOPN-014",
+      "generateurs": [
+       "structuration"
+      ],
+      "banques": [
+       "structuration"
+      ],
+      "nbItems": 8,
+      "dureeS": 600
+     }
+    ],
+    "dureeTotaleS": 2640,
+    "option": "Contrôle palonnier (EOPN-009) en ouverture, 1 séance du générateur palonnier."
+   }
+  },
+  {
+   "id": "blanc-culture",
+   "titre": "Culture AAE pour les entretiens",
+   "eopn": [
+    "EOPN-020",
+    "EOPN-019"
+   ],
+   "officiel": {
+    "statut": "officiel",
+    "source": "devenir-aviateur-se-preparer-aux-tests",
+    "note": "Pas d'épreuve écrite de culture : elle sert les entretiens (jury de 2 PN, psychologue)."
+   },
+   "bareme": {
+    "statut": "proposition",
+    "regle": "Score en % par famille ; liste des faits ratés à relire avant l'entretien."
+   },
+   "composition": {
+    "statut": "proposition",
+    "parties": [
+     {
+      "competences": [
+       "escadrons-bases"
+      ],
+      "nbItems": 5
+     },
+     {
+      "competences": [
+       "esc-ordre-de-bataille",
+       "esc-organisation",
+       "esc-mission",
+       "esc-traditions",
+       "esc-actualite"
+      ],
+      "nbItems": 8
+     },
+     {
+      "competences": [
+       "culture-aae"
+      ],
+      "nbItems": 4
+     },
+     {
+      "competences": [
+       "culture-selection"
+      ],
+      "nbItems": 3
+     },
+     {
+      "competences": [
+       "hangar-identification",
+       "hangar-chiffres",
+       "hangar-differences"
+      ],
+      "nbItems": 7
+     },
+     {
+      "competences": [
+       "meca-vol",
+       "inst-anemobaro",
+       "inst-altimetrie"
+      ],
+      "nbItems": 3
+     }
+    ],
+    "totalItems": 30,
+    "dureeTotaleS": 900,
+    "final": {
+     "competence": "oral-entretien",
+     "nbItems": 1,
+     "note": "Une question de jury tirée au sort, préparation et parole chronométrées, grille d'auto-évaluation."
+    }
+   }
+  }
+ ]
+}
