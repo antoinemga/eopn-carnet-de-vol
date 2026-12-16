@@ -1168,6 +1168,76 @@
    "publie": null,
    "consulte": "2026-12-16",
    "note": "Environ 124 Mirage 2000C pour l'armée de l'Air, dont les 37 premiers à radar RDM ; premiers en service en juillet 1984 ; derniers retirés en juin 2022"
+  },
+  {
+   "id": "hg-aae-cp-mirage-iiie",
+   "titre": "Mirage III E : caractéristiques et performances",
+   "editeur": "Armée de l'air, 3e escadre de chasse (Nancy)",
+   "url": "https://www.traditions-air.fr/texte/documents_pdf/CP_MirageIIIE.pdf",
+   "type": "primaire",
+   "publie": null,
+   "consulte": "2026-12-16",
+   "note": "Plaquette d'époque non datée (vers 1990), copie hébergée par traditions-air.fr"
+  },
+  {
+   "id": "hg-aae-cp-mirage-5f",
+   "titre": "Mirage V F : caractéristiques et performances",
+   "editeur": "Armée de l'air, 13e escadre de chasse (Colmar)",
+   "url": "https://www.traditions-air.fr/texte/documents_pdf/CP_Mirage5F.pdf",
+   "type": "primaire",
+   "publie": null,
+   "consulte": "2026-12-16",
+   "note": "Plaquette d'époque non datée (vers 1990), copie hébergée par traditions-air.fr ; poussées en kgp"
+  },
+  {
+   "id": "hg-wiki-mirage-iii-en",
+   "titre": "Dassault Mirage III",
+   "editeur": "Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Dassault_Mirage_III",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-16",
+   "note": "Mirage IIIE : 192 livrés selon le texte, 183 selon la liste des versions ; premier IIIE de série livré le 14 janvier 1964 ; bombe nucléaire AN-52 jusqu'en 1991"
+  },
+  {
+   "id": "hg-wiki-mirage-5-en",
+   "titre": "Dassault Mirage 5",
+   "editeur": "Wikipédia (en anglais)",
+   "url": "https://en.wikipedia.org/wiki/Dassault_Mirage_5",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-16",
+   "note": "Mirage 5F : 50 Mirage 5J commandés par Israël, sous embargo français depuis le 3 juin 1967, repris par l'armée de l'Air ; 8 convertis en Mirage 50C pour le Chili et remplacés par 8 neufs"
+  },
+  {
+   "id": "hg-traditions-3ec",
+   "titre": "3e escadre de chasse (historique)",
+   "editeur": "Traditions des escadres et escadrons de l’armée de l’Air (site d’amateurs)",
+   "url": "https://www.traditions-air.fr/unit_en/escadre/003EC.htm",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-16",
+   "note": "Mirage IIIE à la 3e escadre (Nancy-Ochey) du 29 juillet 1965 au 11 mai 1994 ; Mirage 5F du 1er janvier 1974 à mai 1977"
+  },
+  {
+   "id": "hg-traditions-13ec",
+   "titre": "13e escadre de chasse (historique)",
+   "editeur": "Traditions des escadres et escadrons de l’armée de l’Air (site d’amateurs)",
+   "url": "https://www.traditions-air.fr/unit_en/escadre/013EC.htm",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-16",
+   "note": "Mirage IIIE d'avril 1965 à fin juin 1992 ; Mirage 5F du 1er mars 1972 au 3 juin 1994 (Colmar)"
+  },
+  {
+   "id": "hg-traditions-4ec",
+   "titre": "4e escadre de chasse (historique)",
+   "editeur": "Traditions des escadres et escadrons de l’armée de l’Air (site d’amateurs)",
+   "url": "https://www.traditions-air.fr/unit_en/escadre/004EC.htm",
+   "type": "secondaire",
+   "publie": null,
+   "consulte": "2026-12-16",
+   "note": "Mirage IIIE d'octobre 1966 au 1er novembre 1988, remplacé par le Mirage 2000N (Luxeuil)"
   }
  ]
 }

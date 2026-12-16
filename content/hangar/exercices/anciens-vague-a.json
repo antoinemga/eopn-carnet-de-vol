@@ -372,7 +372,8 @@
     "hg-wiki-mirage-iv-en",
     "hg-wiki-jaguar-en",
     "hg-flightglobal-f1-2014",
-    "hg-aviationist-2000c-2022"
+    "hg-aviationist-2000c-2022",
+    "hg-traditions-13ec"
    ],
    "termes": [],
    "competence": "hangar-anciens",
@@ -383,14 +384,14 @@
    "enonce": "Range ces événements du plus ancien au plus récent.",
    "ordre": [
     "Mise en service du Mirage IV A",
+    "Mise en service du Mirage 5F",
     "Mise en service du Jaguar A",
     "Mise en service du Mirage F1 CR",
-    "Fin de la mission nucléaire du Mirage IV P",
     "Retrait du Jaguar",
     "Retrait des derniers Mirage F1",
     "Retrait du Mirage 2000C"
    ],
-   "explication": "1964, 1972, 1983, puis 1996, 2005, 2014 et 2022 : une fin de service tous les huit à neuf ans environ.",
+   "explication": "1964, 1972 (mars pour le Mirage 5F, mai pour le Jaguar), 1983, puis 2005, 2014 et 2022.",
    "verifie": {
     "date": "2026-12-16",
     "statut": "secondaire"
@@ -672,6 +673,148 @@
    "verifie": {
     "date": "2026-12-16",
     "statut": "secondaire"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [
+    {
+     "image": {
+      "fichier": "assets/vues/mirage-5f/profil.webp",
+      "alt": "Mirage 5F camouflé gris et vert au parking, vu de profil, nez à gauche : long nez pointu, verrière, demi-cône dans l'entrée d'air cerclée de rouge, aile delta, deux grands réservoirs sous l'aile, dérive.",
+      "legende": "Mirage 5F n° 35 de la 13e escadre de chasse, 1987. Recadré.",
+      "auteur": "wiltshirespotter",
+      "licence": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Mirage-5F-35_(14149890102).jpg",
+      "largeur": 2400,
+      "hauteur": 858
+     },
+     "appareil": "mirage-5f"
+    }
+   ],
+   "pieges": [],
+   "sources": [
+    "hg-wiki-mirage-5-en"
+   ],
+   "termes": [],
+   "competence": "hangar-anciens",
+   "id": "hg-anc-5f-embargo",
+   "format": "qcm",
+   "niveau": 2,
+   "tempsCible": 15,
+   "enonce": "Pour qui les Mirage 5 repris par l'armée de l'Air sous le nom de Mirage 5F avaient-ils d'abord été construits ?",
+   "choix": [
+    {
+     "texte": "Israël, dont la commande a été bloquée par l’embargo français de juin 1967",
+     "juste": true
+    },
+    {
+     "texte": "La Belgique",
+     "juste": false,
+     "pourquoi": "La Belgique a eu ses propres Mirage 5, ce ne sont pas eux."
+    },
+    {
+     "texte": "L'Afrique du Sud",
+     "juste": false,
+     "pourquoi": "Aucune source consultée ne le dit."
+    },
+    {
+     "texte": "Ils avaient été commandés dès l'origine par la France",
+     "juste": false,
+     "pourquoi": "Non : la commande d'origine était israélienne (Mirage 5J)."
+    }
+   ],
+   "explication": "50 Mirage 5J pour Israël, bloqués par l'embargo du 3 juin 1967, puis remboursés : ils sont devenus des Mirage 5F.",
+   "verifie": {
+    "date": "2026-12-16",
+    "statut": "secondaire"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [
+    {
+     "image": {
+      "fichier": "assets/vues/mirage-iiie/profil.webp",
+      "alt": "Illustration en couleurs d'un Mirage III E camouflé vert et gris vu de profil, nez à gauche : nez pointu, verrière, demi-cône dans l'entrée d'air, aile delta, grand réservoir sous l'aile, dérive, tuyère.",
+      "legende": "Mirage III E (code 13-QL) de l'escadron 1/13 Artois, Colmar, 1971 : illustration de profil. Légende de l'auteur effacée de l'image et recadrage pour l'appli.",
+      "auteur": "Newresid",
+      "licence": "CC BY 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Mirage_IIIE_13-QL.jpg",
+      "largeur": 2400,
+      "hauteur": 816
+     },
+     "appareil": "mirage-iiie"
+    }
+   ],
+   "pieges": [],
+   "sources": [
+    "hg-aae-cp-mirage-iiie"
+   ],
+   "termes": [],
+   "competence": "hangar-anciens",
+   "id": "hg-anc-iiie-ravitaillement",
+   "format": "vrai-faux",
+   "niveau": 1,
+   "tempsCible": 10,
+   "enonce": "Le Mirage III E pouvait se ravitailler en vol.",
+   "reponse": false,
+   "justification": "Faux : la plaquette de la 3e escadre indique « capacité de ravitaillement en vol : non ». Il comptait sur ses réservoirs : 2 725 L en interne, 6 600 L au maximum.",
+   "explication": "Le Mirage IV, le Jaguar, le F1 CR et le 2000C se ravitaillaient en vol ; pas le Mirage III E.",
+   "verifie": {
+    "date": "2026-12-16",
+    "statut": "officiel"
+   }
+  },
+  {
+   "eopn": [
+    "EOPN-020",
+    "EOPN-017"
+   ],
+   "media": [],
+   "pieges": [],
+   "sources": [
+    "hg-aae-cp-mirage-iiie",
+    "hg-aae-cp-mirage-5f"
+   ],
+   "termes": [],
+   "competence": "hangar-anciens",
+   "id": "hg-anc-iiie-5f-carburant",
+   "format": "qcm",
+   "niveau": 2,
+   "tempsCible": 15,
+   "enonce": "D'après leurs plaquettes d'époque, lequel du Mirage III E ou du Mirage 5F emportait le plus de carburant interne ?",
+   "choix": [
+    {
+     "texte": "Le Mirage 5F (3 480 L contre 2 725 L)",
+     "juste": true
+    },
+    {
+     "texte": "Le Mirage III E",
+     "juste": false,
+     "pourquoi": "2 725 L seulement, contre 3 480 L pour le 5F."
+    },
+    {
+     "texte": "Les deux autant",
+     "juste": false,
+     "pourquoi": "Non : 755 L d'écart."
+    },
+    {
+     "texte": "Aucun des deux n’avait de carburant interne",
+     "juste": false,
+     "pourquoi": "Absurde : tous deux avaient des réservoirs internes, complétés par des réservoirs externes."
+    }
+   ],
+   "explication": "Le Mirage 5, conçu plus simple, gagnait de la place pour du carburant.",
+   "verifie": {
+    "date": "2026-12-16",
+    "statut": "officiel"
    }
   }
  ]
