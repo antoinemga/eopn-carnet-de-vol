@@ -1,0 +1,1042 @@
+{
+ "contenu": "eopn-contenu/1",
+ "id": "mirage-2000c",
+ "nom": "Dassault Mirage 2000C",
+ "nomCourt": "Mirage 2000C",
+ "famille": "combat",
+ "constructeur": "Avions Marcel Dassault-Breguet Aviation",
+ "pays": "France",
+ "enService": false,
+ "service": {
+  "depuis": {
+   "valeur": 1984,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-aviationist-2000c-2022",
+    "hg-wiki-mirage-2000-en"
+   ],
+   "note": "Premiers Mirage 2000C (radar RDM) en service en juillet 1984 (sources secondaires) ; version à radar RDI mise en service en 1988 (plaquette)."
+  },
+  "retrait": {
+   "valeur": 2022,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-aviationist-2000c-2022",
+    "hg-wiki-mirage-2000-en"
+   ],
+   "note": "Retrait le 23 juin 2022 à Orange, avec la dissolution de l'escadron 2/5 Île-de-France ; trois avions au défilé du 14 juillet 2022. Les synthèses de l'armée de l'Air et de l'Espace de 2024 et 2025 citent pourtant encore « M2000C » au groupe de chasse 1/2 Cigognes : écart non résolu."
+  },
+  "effectif": {
+   "valeur": 124,
+   "precision": "environ",
+   "statut": "secondaire",
+   "sources": [
+    "hg-wiki-mirage-2000-en"
+   ],
+   "unite": "unités",
+   "note": "Environ 124 Mirage 2000C reçus par l'armée de l'Air ; les 37 premiers avaient le radar RDM, les suivants le RDI (Wikipédia). Plus en service."
+  },
+  "unites": [],
+  "remarques": "Selon la plaquette d'époque, le Mirage 2000C RDI a équipé la 5e escadre de chasse d'Orange (escadrons 1/5 Vendée en 1988, 2/5 Île-de-France en 1989, 3/5 Comtat Venaissin en 1990), l'escadron 1/12 Cambrésis à Cambrai et l'escadron 5/330 Côte d'Argent à Mont-de-Marsan. Le dernier escadron a été le 2/5 Île-de-France, dissous à Orange le 23 juin 2022 (source secondaire)."
+ },
+ "resume": "Le chasseur de défense aérienne de l'armée de l'Air de 1984 à 2022 : monoplace à aile delta, commandes de vol électriques, Mach 2,2+. Son héritier modernisé est le Mirage 2000-5F, qui vole toujours.",
+ "roles": [
+  "Défense aérienne tout temps, toutes altitudes",
+  "Police du ciel",
+  "Protection et escorte de raids",
+  "Assaut conventionnel"
+ ],
+ "specs": {
+  "envergure": {
+   "valeur": 9.1,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-mirage-2000c"
+   ],
+   "unite": "m",
+   "libelle": "Envergure"
+  },
+  "longueur": {
+   "valeur": 14.6,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-mirage-2000c"
+   ],
+   "unite": "m",
+   "libelle": "Longueur"
+  },
+  "hauteur": {
+   "valeur": 5.2,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-mirage-2000c"
+   ],
+   "unite": "m",
+   "libelle": "Hauteur"
+  },
+  "masseVide": {
+   "valeur": 7.6,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-mirage-2000c"
+   ],
+   "unite": "t",
+   "libelle": "Masse à vide équipé"
+  },
+  "masseMax": {
+   "valeur": 16.5,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-mirage-2000c"
+   ],
+   "unite": "t",
+   "libelle": "Masse maximale au décollage"
+  },
+  "carburantInterne": {
+   "valeur": 3.16,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-mirage-2000c"
+   ],
+   "unite": "t",
+   "note": "6,46 t au maximum en version convoyage.",
+   "libelle": "Carburant interne"
+  },
+  "ravitaillement": {
+   "valeur": "oui",
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-mirage-2000c"
+   ],
+   "libelle": "Ravitaillement en vol"
+  },
+  "moteurs": {
+   "valeur": 1,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-mirage-2000c"
+   ],
+   "unite": "unités",
+   "note": "Réacteur SNECMA M53-P2.",
+   "libelle": "Nombre de moteurs"
+  },
+  "pousseeSec": {
+   "valeur": 6.5,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-mirage-2000c"
+   ],
+   "unite": "t",
+   "libelle": "Poussée à sec"
+  },
+  "pousseePC": {
+   "valeur": 9.7,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-mirage-2000c"
+   ],
+   "unite": "t",
+   "note": "La fiche actuelle du Mirage 2000-5F donne 10 t pour le même M53-P2.",
+   "libelle": "Poussée avec postcombustion"
+  },
+  "machMax": {
+   "valeur": 2.2,
+   "precision": "plus-de",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-mirage-2000c"
+   ],
+   "unite": "Mach",
+   "note": "« Mach 2,2 + » sur la plaquette.",
+   "libelle": "Vitesse maximale"
+  },
+  "facteurCharge": {
+   "valeur": "−3,2 g / +9 g",
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-mirage-2000c"
+   ],
+   "libelle": "Facteur de charge"
+  },
+  "emportMax": {
+   "valeur": 5.9,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-mirage-2000c"
+   ],
+   "unite": "t",
+   "libelle": "Masse d'emport maximale"
+  },
+  "armement": {
+   "valeur": "Super 530 D, Magic II, 2 canons de 30 mm, roquettes, bombes lisses et freinées",
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-mirage-2000c"
+   ],
+   "libelle": "Armement"
+  },
+  "radar": {
+   "valeur": "RDI (radar Doppler à impulsions), « look down-shoot down »",
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-mirage-2000c"
+   ],
+   "libelle": "Radar"
+  },
+  "equipage": {
+   "valeur": 1,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-mirage-2000c"
+   ],
+   "unite": "personnes",
+   "libelle": "Équipage"
+  }
+ },
+ "sections": [
+  {
+   "titre": "Le chasseur de défense aérienne",
+   "blocs": [
+    {
+     "texte": "Missions données par la plaquette : supériorité aérienne, défense aérienne tout temps et toutes altitudes, protection de raids, assaut conventionnel ; en temps de paix, [[police-du-ciel|police du ciel]] et assistance en vol.",
+     "termes": [
+      "police-du-ciel"
+     ],
+     "sources": [
+      "hg-aae-cp-mirage-2000c"
+     ]
+    },
+    {
+     "texte": "Premiers avions en service en juillet 1984 avec le radar RDM (37 exemplaires), puis la version RDI à partir de 1988 (plaquette et sources secondaires).",
+     "termes": [],
+     "sources": [
+      "hg-aae-cp-mirage-2000c",
+      "hg-wiki-mirage-2000-en"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Voir vers le bas et tirer",
+   "blocs": [
+    {
+     "texte": "Le radar RDI (radar Doppler à impulsions) pouvait détecter et viser une cible volant plus bas que le chasseur, sur le fond du sol : c'est la capacité « look down-shoot down ». Il guidait le missile Super 530 D ; le Magic II et deux canons de 30 mm complétaient l'armement (plaquette).",
+     "termes": [],
+     "sources": [
+      "hg-aae-cp-mirage-2000c"
+     ]
+    },
+    {
+     "texte": "[[cdve|Commandes de vol électriques]], centrale à inertie et contre-mesures électroniques intégrées (plaquette).",
+     "termes": [
+      "cdve"
+     ],
+     "sources": [
+      "hg-aae-cp-mirage-2000c"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Mach 2,2 grâce aux souris mobiles",
+   "blocs": [
+    {
+     "texte": "Un réacteur M53-P2 de 6,5 t de [[poussee|poussée]] à sec et 9,7 t avec [[postcombustion]] ; Mach 2,2+ et facteur de charge de −3,2 g à +9 g (plaquette).",
+     "termes": [
+      "poussee",
+      "postcombustion",
+      "facteur-de-charge"
+     ],
+     "sources": [
+      "hg-aae-cp-mirage-2000c"
+     ]
+    },
+    {
+     "texte": "Comme le 2000-5F, il avait des [[souris]] d'entrée d'air mobiles, qui placent les [[onde-de-choc|ondes de choc]] à haute vitesse ; le 2000D, avec des souris fixes, est limité à Mach 1,4 (sources secondaires et fiche 2000D).",
+     "termes": [
+      "souris",
+      "onde-de-choc"
+     ],
+     "sources": [
+      "hg-wiki-souris",
+      "hg-aviatechno-m2000",
+      "hg-aae-mirage-2000d"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Les adieux de 2022",
+   "blocs": [
+    {
+     "texte": "Le 23 juin 2022, à Orange, l'escadron 2/5 Île-de-France a été dissous et le Mirage 2000C a quitté le service ; trois avions ont encore défilé le 14 juillet 2022 (source secondaire). Un des derniers portait sur la dérive une décoration « RDI Mirage 2000 » (troisième photo).",
+     "termes": [],
+     "sources": [
+      "hg-aviationist-2000c-2022"
+     ]
+    }
+   ]
+  }
+ ],
+ "differences": [
+  {
+   "avec": "mirage-2000-5f",
+   "sujet": "L'héritier",
+   "ici": "Radar RDI, cadrans, missiles Super 530 D et Magic II.",
+   "laBas": "Radar RDY multicible, cinq écrans, missiles MICA, commandes HOTAS.",
+   "pourquoi": "Le 2000-5F est le 2000C repensé : même silhouette, mais un système d'armes qui suit et engage plusieurs cibles à la fois.",
+   "sources": [
+    "hg-aae-cp-mirage-2000c",
+    "hg-aae-mirage-2000-5f"
+   ]
+  },
+  {
+   "avec": "mirage-2000d",
+   "sujet": "Souris mobiles ou fixes",
+   "ici": "Souris mobiles : Mach 2,2+, défense aérienne.",
+   "laBas": "Souris fixes : Mach 1,4, attaque au sol.",
+   "pourquoi": "Des souris mobiles servent à voler très vite en altitude ; un avion d'attaque à basse altitude n'en a pas besoin.",
+   "sources": [
+    "hg-aae-cp-mirage-2000c",
+    "hg-aae-mirage-2000d",
+    "hg-wiki-souris",
+    "hg-aviatechno-m2000"
+   ]
+  }
+ ],
+ "reperes": [
+  {
+   "id": "radome",
+   "nom": "Radôme",
+   "x": 0.08,
+   "y": 0.7,
+   "court": "Radar RDI",
+   "explication": "Sous le cône du nez, le radar RDI (radar Doppler à impulsions) : il voyait une cible volant plus bas que lui, sur le fond du sol, et guidait le missile Super 530 D (plaquette).",
+   "termes": [],
+   "sources": [
+    "hg-aae-cp-mirage-2000c"
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.02,
+    "y": 0.6,
+    "l": 0.13,
+    "h": 0.2
+   },
+   "famille": "capteurs"
+  },
+  {
+   "id": "perche",
+   "nom": "Perche de ravitaillement",
+   "x": 0.15,
+   "y": 0.52,
+   "court": "Faire le plein en vol",
+   "explication": "Perche fixe devant le cockpit : 3,16 t de carburant interne, et davantage en ravitaillant en vol (plaquette).",
+   "termes": [
+    "ravitaillement-en-vol"
+   ],
+   "sources": [
+    "hg-aae-cp-mirage-2000c"
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.1,
+    "y": 0.46,
+    "l": 0.1,
+    "h": 0.12
+   },
+   "famille": "ravitaillement"
+  },
+  {
+   "id": "verriere",
+   "nom": "Cockpit monoplace",
+   "x": 0.27,
+   "y": 0.53,
+   "court": "Une seule place",
+   "explication": "Un seul pilote, des cadrans, une centrale à inertie et des [[cdve|commandes de vol électriques]] (plaquette).",
+   "termes": [
+    "cdve"
+   ],
+   "sources": [
+    "hg-aae-cp-mirage-2000c"
+   ],
+   "cadre": {
+    "x": 0.18,
+    "y": 0.45,
+    "l": 0.17,
+    "h": 0.15
+   },
+   "famille": "cabine"
+  },
+  {
+   "id": "souris",
+   "nom": "Souris mobile",
+   "x": 0.32,
+   "y": 0.66,
+   "court": "Mach 2,2+",
+   "explication": "Dans l'[[entree-d-air|entrée d'air]], la [[souris]] avance ou recule pour placer les [[onde-de-choc|ondes de choc]] : c'est ce qui permettait Mach 2,2+.",
+   "termes": [
+    "souris",
+    "entree-d-air",
+    "onde-de-choc"
+   ],
+   "sources": [
+    "hg-wiki-souris",
+    "hg-aviatechno-m2000",
+    "hg-aae-cp-mirage-2000c"
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.3,
+    "y": 0.6,
+    "l": 0.05,
+    "h": 0.1
+   },
+   "famille": "motorisation"
+  },
+  {
+   "id": "aile",
+   "nom": "Aile delta",
+   "x": 0.55,
+   "y": 0.77,
+   "court": "Delta pur",
+   "explication": "[[aile-delta|Aile delta]] sans empennage horizontal, signature de la famille Mirage, pilotée par commandes de vol électriques.",
+   "termes": [
+    "aile-delta",
+    "cdve"
+   ],
+   "sources": [
+    "hg-aviatechno-m2000",
+    "hg-aae-cp-mirage-2000c"
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.33,
+    "y": 0.7,
+    "l": 0.53,
+    "h": 0.12
+   },
+   "famille": "voilure"
+  },
+  {
+   "id": "emport",
+   "nom": "Réservoir ventral",
+   "x": 0.52,
+   "y": 0.9,
+   "court": "5,9 t d'emport",
+   "explication": "Réservoirs, missiles, roquettes ou bombes : jusqu'à 5,9 t de charges (plaquette).",
+   "termes": [
+    "point-d-emport"
+   ],
+   "sources": [
+    "hg-aae-cp-mirage-2000c"
+   ],
+   "cadre": {
+    "x": 0.37,
+    "y": 0.84,
+    "l": 0.42,
+    "h": 0.16
+   },
+   "famille": "emports"
+  },
+  {
+   "id": "derive",
+   "nom": "Dérive",
+   "x": 0.9,
+   "y": 0.3,
+   "court": "Dérive unique",
+   "explication": "Une seule dérive et pas de plan horizontal arrière : la marque des Mirage à aile delta.",
+   "termes": [],
+   "sources": [
+    "hg-aviatechno-m2000"
+   ],
+   "cadre": {
+    "x": 0.8,
+    "y": 0.0,
+    "l": 0.2,
+    "h": 0.5
+   },
+   "famille": "voilure"
+  },
+  {
+   "id": "tuyere",
+   "nom": "Tuyère",
+   "x": 0.97,
+   "y": 0.66,
+   "court": "M53-P2, 9,7 t",
+   "explication": "Un seul réacteur M53-P2 : 6,5 t de poussée à sec, 9,7 t avec [[postcombustion]] (plaquette).",
+   "termes": [
+    "postcombustion",
+    "poussee"
+   ],
+   "sources": [
+    "hg-aae-cp-mirage-2000c"
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.94,
+    "y": 0.52,
+    "l": 0.06,
+    "h": 0.25
+   },
+   "famille": "motorisation"
+  }
+ ],
+ "anecdotes": [],
+ "entretien": [
+  {
+   "texte": "Chasseur monoplace de défense aérienne, il a tenu la police du ciel et la supériorité aérienne de 1984 à 2022.",
+   "type": "role",
+   "statut": "secondaire",
+   "sources": [
+    "hg-aae-cp-mirage-2000c",
+    "hg-aviationist-2000c-2022"
+   ]
+  },
+  {
+   "texte": "Version RDI : réacteur M53-P2 de 9,7 t avec postcombustion, Mach 2,2+, facteur de charge de −3,2 g à +9 g et 5,9 t d'emport (plaquette d'époque).",
+   "type": "chiffre",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-mirage-2000c"
+   ]
+  },
+  {
+   "texte": "La 5e escadre de chasse d'Orange l'a reçu en version RDI de 1988 à 1990 : escadrons 1/5 Vendée, 2/5 Île-de-France et 3/5 Comtat Venaissin.",
+   "type": "unites",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-mirage-2000c"
+   ]
+  },
+  {
+   "texte": "Il a quitté le service le 23 juin 2022, à Orange, avec la dissolution de l'escadron 2/5 Île-de-France.",
+   "type": "histoire",
+   "statut": "secondaire",
+   "sources": [
+    "hg-aviationist-2000c-2022"
+   ]
+  },
+  {
+   "texte": "Son héritier est le Mirage 2000-5F : le radar RDY multicible y remplace le RDI et les missiles MICA succèdent aux Super 530 D et Magic II.",
+   "type": "histoire",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-mirage-2000-5f"
+   ]
+  }
+ ],
+ "photo": {
+  "fichier": "assets/vues/mirage-2000c/plan.png",
+  "alt": "Dessin au trait d'un Mirage 2000C vu de profil, nez à gauche : perche, verrière, souris devant l'entrée d'air, aile delta vue par la tranche, réservoir sous le fuselage, dérive, tuyère.",
+  "legende": "Profil du Mirage 2000C de l'armée de l'Air. Dessin simplifié converti en trait pour l'appli (couleurs retirées) ; ce n'est pas un plan coté, les proportions sont approchées.",
+  "auteur": "Six Plus by Libé",
+  "licence": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:MIRAGE_2000-C_-_illustration.svg",
+  "largeur": 3759,
+  "hauteur": 1198
+ },
+ "photos": [],
+ "verifie": {
+  "date": "2026-12-16",
+  "par": "fil Hangar",
+  "pointsOuverts": [
+   "Écart : retrait du 23/06/2022 (sources secondaires) contre mention « M2000C » au GC 1/2 dans les synthèses AAE 2024 et 2025.",
+   "Effectif reçu (environ 124) d'après Wikipédia.",
+   "M53-P2 : 9,7 t (plaquette 2000C) contre 10 t (fiche actuelle du 2000-5F).",
+   "Le trois-vues libre du 2000C sur Commons (Henrickson) ne fait que 1 000 px : le profil simplifié de Six Plus by Libé est gardé en tête."
+  ]
+ },
+ "vues": [
+  {
+   "id": "plan",
+   "type": "profil",
+   "titre": "Profil dessiné",
+   "image": {
+    "fichier": "assets/vues/mirage-2000c/plan.png",
+    "alt": "Dessin au trait d'un Mirage 2000C vu de profil, nez à gauche : perche, verrière, souris devant l'entrée d'air, aile delta vue par la tranche, réservoir sous le fuselage, dérive, tuyère.",
+    "legende": "Profil du Mirage 2000C de l'armée de l'Air. Dessin simplifié converti en trait pour l'appli (couleurs retirées) ; ce n'est pas un plan coté, les proportions sont approchées.",
+    "auteur": "Six Plus by Libé",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:MIRAGE_2000-C_-_illustration.svg",
+    "largeur": 3759,
+    "hauteur": 1198
+   },
+   "detoure": false,
+   "reperes": [
+    {
+     "id": "radome",
+     "nom": "Radôme",
+     "x": 0.08,
+     "y": 0.7,
+     "court": "Radar RDI",
+     "explication": "Sous le cône du nez, le radar RDI (radar Doppler à impulsions) : il voyait une cible volant plus bas que lui, sur le fond du sol, et guidait le missile Super 530 D (plaquette).",
+     "termes": [],
+     "sources": [
+      "hg-aae-cp-mirage-2000c"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.02,
+      "y": 0.6,
+      "l": 0.13,
+      "h": 0.2
+     },
+     "famille": "capteurs"
+    },
+    {
+     "id": "perche",
+     "nom": "Perche de ravitaillement",
+     "x": 0.15,
+     "y": 0.52,
+     "court": "Faire le plein en vol",
+     "explication": "Perche fixe devant le cockpit : 3,16 t de carburant interne, et davantage en ravitaillant en vol (plaquette).",
+     "termes": [
+      "ravitaillement-en-vol"
+     ],
+     "sources": [
+      "hg-aae-cp-mirage-2000c"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.1,
+      "y": 0.46,
+      "l": 0.1,
+      "h": 0.12
+     },
+     "famille": "ravitaillement"
+    },
+    {
+     "id": "verriere",
+     "nom": "Cockpit monoplace",
+     "x": 0.27,
+     "y": 0.53,
+     "court": "Une seule place",
+     "explication": "Un seul pilote, des cadrans, une centrale à inertie et des [[cdve|commandes de vol électriques]] (plaquette).",
+     "termes": [
+      "cdve"
+     ],
+     "sources": [
+      "hg-aae-cp-mirage-2000c"
+     ],
+     "cadre": {
+      "x": 0.18,
+      "y": 0.45,
+      "l": 0.17,
+      "h": 0.15
+     },
+     "famille": "cabine"
+    },
+    {
+     "id": "souris",
+     "nom": "Souris mobile",
+     "x": 0.32,
+     "y": 0.66,
+     "court": "Mach 2,2+",
+     "explication": "Dans l'[[entree-d-air|entrée d'air]], la [[souris]] avance ou recule pour placer les [[onde-de-choc|ondes de choc]] : c'est ce qui permettait Mach 2,2+.",
+     "termes": [
+      "souris",
+      "entree-d-air",
+      "onde-de-choc"
+     ],
+     "sources": [
+      "hg-wiki-souris",
+      "hg-aviatechno-m2000",
+      "hg-aae-cp-mirage-2000c"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.3,
+      "y": 0.6,
+      "l": 0.05,
+      "h": 0.1
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "aile",
+     "nom": "Aile delta",
+     "x": 0.55,
+     "y": 0.77,
+     "court": "Delta pur",
+     "explication": "[[aile-delta|Aile delta]] sans empennage horizontal, signature de la famille Mirage, pilotée par commandes de vol électriques.",
+     "termes": [
+      "aile-delta",
+      "cdve"
+     ],
+     "sources": [
+      "hg-aviatechno-m2000",
+      "hg-aae-cp-mirage-2000c"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.33,
+      "y": 0.7,
+      "l": 0.53,
+      "h": 0.12
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "emport",
+     "nom": "Réservoir ventral",
+     "x": 0.52,
+     "y": 0.9,
+     "court": "5,9 t d'emport",
+     "explication": "Réservoirs, missiles, roquettes ou bombes : jusqu'à 5,9 t de charges (plaquette).",
+     "termes": [
+      "point-d-emport"
+     ],
+     "sources": [
+      "hg-aae-cp-mirage-2000c"
+     ],
+     "cadre": {
+      "x": 0.37,
+      "y": 0.84,
+      "l": 0.42,
+      "h": 0.16
+     },
+     "famille": "emports"
+    },
+    {
+     "id": "derive",
+     "nom": "Dérive",
+     "x": 0.9,
+     "y": 0.3,
+     "court": "Dérive unique",
+     "explication": "Une seule dérive et pas de plan horizontal arrière : la marque des Mirage à aile delta.",
+     "termes": [],
+     "sources": [
+      "hg-aviatechno-m2000"
+     ],
+     "cadre": {
+      "x": 0.8,
+      "y": 0.0,
+      "l": 0.2,
+      "h": 0.5
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "tuyere",
+     "nom": "Tuyère",
+     "x": 0.97,
+     "y": 0.66,
+     "court": "M53-P2, 9,7 t",
+     "explication": "Un seul réacteur M53-P2 : 6,5 t de poussée à sec, 9,7 t avec [[postcombustion]] (plaquette).",
+     "termes": [
+      "postcombustion",
+      "poussee"
+     ],
+     "sources": [
+      "hg-aae-cp-mirage-2000c"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.94,
+      "y": 0.52,
+      "l": 0.06,
+      "h": 0.25
+     },
+     "famille": "motorisation"
+    }
+   ]
+  },
+  {
+   "id": "trois-quarts",
+   "type": "trois-quarts",
+   "titre": "De trois quarts avant",
+   "image": {
+    "fichier": "assets/vues/mirage-2000c/trois-quarts.webp",
+    "alt": "Mirage 2000C camouflé gris bleu au parking, vu de trois quarts avant gauche, verrière ouverte : perche, nez pointu, souris dans l'entrée d'air, aile delta, dérive.",
+    "legende": "Mirage 2000C (code 5-OZ) de la 5e escadre de chasse, meeting de Cergy-Pontoise, 14 septembre 2008. Recadré.",
+    "auteur": "bibi95",
+    "licence": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:SkyShow_2008_-_Cergy_Pontoise_-_Mirage_2000C_(17-5-OZ).jpg",
+    "largeur": 2400,
+    "hauteur": 1344
+   },
+   "detoure": false,
+   "reperes": [
+    {
+     "id": "souris",
+     "nom": "Souris mobile",
+     "x": 0.34,
+     "y": 0.52,
+     "court": "Mach 2,2+",
+     "explication": "Dans l'[[entree-d-air|entrée d'air]], la [[souris]] avance ou recule pour placer les [[onde-de-choc|ondes de choc]] : c'est ce qui permettait Mach 2,2+.",
+     "termes": [
+      "souris",
+      "entree-d-air",
+      "onde-de-choc"
+     ],
+     "sources": [
+      "hg-wiki-souris",
+      "hg-aviatechno-m2000",
+      "hg-aae-cp-mirage-2000c"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.31,
+      "y": 0.45,
+      "l": 0.06,
+      "h": 0.15
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "perche",
+     "nom": "Perche de ravitaillement",
+     "x": 0.11,
+     "y": 0.42,
+     "court": "Faire le plein en vol",
+     "explication": "Perche fixe devant le cockpit : 3,16 t de carburant interne, et davantage en ravitaillant en vol (plaquette).",
+     "termes": [
+      "ravitaillement-en-vol"
+     ],
+     "sources": [
+      "hg-aae-cp-mirage-2000c"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.06,
+      "y": 0.37,
+      "l": 0.1,
+      "h": 0.1
+     },
+     "famille": "ravitaillement"
+    },
+    {
+     "id": "radome",
+     "nom": "Radôme",
+     "x": 0.1,
+     "y": 0.56,
+     "court": "Radar RDI",
+     "explication": "Sous le cône du nez, le radar RDI (radar Doppler à impulsions) : il voyait une cible volant plus bas que lui, sur le fond du sol, et guidait le missile Super 530 D (plaquette).",
+     "termes": [],
+     "sources": [
+      "hg-aae-cp-mirage-2000c"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.01,
+      "y": 0.48,
+      "l": 0.17,
+      "h": 0.16
+     },
+     "famille": "capteurs"
+    },
+    {
+     "id": "verriere",
+     "nom": "Cockpit monoplace",
+     "x": 0.26,
+     "y": 0.3,
+     "court": "Une seule place",
+     "explication": "Un seul pilote, des cadrans, une centrale à inertie et des [[cdve|commandes de vol électriques]] (plaquette).",
+     "termes": [
+      "cdve"
+     ],
+     "sources": [
+      "hg-aae-cp-mirage-2000c"
+     ],
+     "cadre": {
+      "x": 0.17,
+      "y": 0.18,
+      "l": 0.15,
+      "h": 0.27
+     },
+     "famille": "cabine"
+    },
+    {
+     "id": "aile",
+     "nom": "Aile delta",
+     "x": 0.8,
+     "y": 0.57,
+     "court": "Delta pur",
+     "explication": "[[aile-delta|Aile delta]] sans empennage horizontal, signature de la famille Mirage, pilotée par commandes de vol électriques.",
+     "termes": [
+      "aile-delta",
+      "cdve"
+     ],
+     "sources": [
+      "hg-aviatechno-m2000",
+      "hg-aae-cp-mirage-2000c"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.45,
+      "y": 0.5,
+      "l": 0.53,
+      "h": 0.1
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "derive",
+     "nom": "Dérive",
+     "x": 0.66,
+     "y": 0.2,
+     "court": "Dérive unique",
+     "explication": "Une seule dérive et pas de plan horizontal arrière : la marque des Mirage à aile delta.",
+     "termes": [],
+     "sources": [
+      "hg-aviatechno-m2000"
+     ],
+     "cadre": {
+      "x": 0.62,
+      "y": 0.02,
+      "l": 0.1,
+      "h": 0.35
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "tuyere",
+     "nom": "Tuyère",
+     "x": 0.748,
+     "y": 0.48,
+     "court": "M53-P2, 9,7 t",
+     "explication": "Un seul réacteur M53-P2 : 6,5 t de poussée à sec, 9,7 t avec [[postcombustion]] (plaquette).",
+     "termes": [
+      "postcombustion",
+      "poussee"
+     ],
+     "sources": [
+      "hg-aae-cp-mirage-2000c"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.715,
+      "y": 0.4,
+      "l": 0.06,
+      "h": 0.15
+     },
+     "famille": "motorisation"
+    }
+   ]
+  },
+  {
+   "id": "adieux",
+   "type": "trois-quarts",
+   "titre": "La dernière année (2022)",
+   "image": {
+    "fichier": "assets/vues/mirage-2000c/adieux.webp",
+    "alt": "Mirage 2000C en livrée noire et grise d'adieu au parking, vu de trois quarts avant gauche : dérive décorée « RDI Mirage 2000 », souris dans l'entrée d'air, réservoir ventral couvert d'insignes d'escadrons.",
+    "legende": "Mirage 2000C (code 115-YH) de l'escadron 2/5 Île-de-France en décoration d'adieu, 21 mai 2022, un mois avant le retrait. Recadré.",
+    "auteur": "Falcon® Photography",
+    "licence": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Mirage_2000C_109.jpg",
+    "largeur": 2074,
+    "hauteur": 1166
+   },
+   "detoure": false,
+   "reperes": [
+    {
+     "id": "derive-adieux",
+     "nom": "Dérive d'adieu",
+     "x": 0.593,
+     "y": 0.28,
+     "court": "« RDI Mirage 2000 »",
+     "explication": "Pour sa dernière année, un Mirage 2000C de l'escadron 2/5 Île-de-France portait cette décoration ; l'escadron a été dissous le 23 juin 2022 à Orange.",
+     "termes": [],
+     "sources": [
+      "hg-aviationist-2000c-2022"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.463,
+      "y": 0.05,
+      "l": 0.2,
+      "h": 0.38
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "souris",
+     "nom": "Souris mobile",
+     "x": 0.319,
+     "y": 0.6,
+     "court": "Mach 2,2+",
+     "explication": "Dans l'[[entree-d-air|entrée d'air]], la [[souris]] avance ou recule pour placer les [[onde-de-choc|ondes de choc]] : c'est ce qui permettait Mach 2,2+.",
+     "termes": [
+      "souris",
+      "entree-d-air",
+      "onde-de-choc"
+     ],
+     "sources": [
+      "hg-wiki-souris",
+      "hg-aviatechno-m2000",
+      "hg-aae-cp-mirage-2000c"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.296,
+      "y": 0.53,
+      "l": 0.06,
+      "h": 0.15
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "emport",
+     "nom": "Réservoir ventral",
+     "x": 0.417,
+     "y": 0.83,
+     "court": "5,9 t d'emport",
+     "explication": "Réservoirs, missiles, roquettes ou bombes : jusqu'à 5,9 t de charges (plaquette).",
+     "termes": [
+      "point-d-emport"
+     ],
+     "sources": [
+      "hg-aae-cp-mirage-2000c"
+     ],
+     "cadre": {
+      "x": 0.269,
+      "y": 0.75,
+      "l": 0.31,
+      "h": 0.15
+     },
+     "famille": "emports"
+    },
+    {
+     "id": "verriere",
+     "nom": "Cockpit monoplace",
+     "x": 0.222,
+     "y": 0.47,
+     "court": "Une seule place",
+     "explication": "Un seul pilote, des cadrans, une centrale à inertie et des [[cdve|commandes de vol électriques]] (plaquette).",
+     "termes": [
+      "cdve"
+     ],
+     "sources": [
+      "hg-aae-cp-mirage-2000c"
+     ],
+     "cadre": {
+      "x": 0.148,
+      "y": 0.42,
+      "l": 0.15,
+      "h": 0.12
+     },
+     "famille": "cabine"
+    }
+   ]
+  }
+ ]
+}

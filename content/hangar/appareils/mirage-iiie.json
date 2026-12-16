@@ -1,0 +1,677 @@
+{
+ "contenu": "eopn-contenu/1",
+ "id": "mirage-iiie",
+ "nom": "Dassault Mirage III E",
+ "nomCourt": "Mirage III E",
+ "famille": "combat",
+ "constructeur": "Avions Marcel Dassault-Breguet Aviation",
+ "pays": "France",
+ "enService": false,
+ "service": {
+  "depuis": {
+   "valeur": 1965,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-mirage-iiie"
+   ],
+   "note": "Mise en service en 1965 (plaquette) ; premier Mirage III E de série livré le 14 janvier 1964 (source secondaire)."
+  },
+  "retrait": {
+   "valeur": 1994,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-traditions-3ec",
+    "hg-traditions-13ec",
+    "hg-traditions-4ec"
+   ],
+   "note": "Retiré de la 4e escadre (Luxeuil) le 1er novembre 1988, de la 13e (Colmar) fin juin 1992 et de la 3e (Nancy-Ochey) le 11 mai 1994, la dernière date trouvée dans les historiques d'escadres consultés."
+  },
+  "effectif": {
+   "valeur": "183 à 192",
+   "precision": "exacte",
+   "statut": "incertain",
+   "sources": [
+    "hg-wiki-mirage-iii-en"
+   ],
+   "unite": "unités",
+   "note": "Wikipédia donne 192 Mirage III E livrés dans son texte et 183 dans sa liste des versions. Plus en service."
+  },
+  "unites": [],
+  "remarques": "Selon la plaquette d'époque : 3e escadre de chasse de Nancy, escadrons 1/3 Navarre et 3/3 Ardennes. Il a aussi équipé la 4e escadre (Luxeuil) et la 13e escadre (Colmar) (source secondaire)."
+ },
+ "resume": "Le Mirage III d'attaque et d'interception tout temps, de 1965 à 1994 : un monoplace à aile delta, Mach 2, sans ravitaillement en vol. Certains ont porté la bombe nucléaire tactique AN-52 jusqu'en 1991.",
+ "roles": [
+  "Assaut conventionnel",
+  "Pénétration tout temps",
+  "Interception tout temps",
+  "Frappe antiradar (AS 37 Martel)"
+ ],
+ "specs": {
+  "envergure": {
+   "valeur": 8.22,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-mirage-iiie"
+   ],
+   "unite": "m",
+   "libelle": "Envergure"
+  },
+  "longueur": {
+   "valeur": 15,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-mirage-iiie"
+   ],
+   "unite": "m",
+   "libelle": "Longueur"
+  },
+  "hauteur": {
+   "valeur": 4.45,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-mirage-iiie"
+   ],
+   "unite": "m",
+   "libelle": "Hauteur"
+  },
+  "masseVide": {
+   "valeur": 7.2,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-mirage-iiie"
+   ],
+   "unite": "t",
+   "libelle": "Masse à vide équipé"
+  },
+  "masseMax": {
+   "valeur": 13.7,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-mirage-iiie"
+   ],
+   "unite": "t",
+   "libelle": "Masse maximale au décollage"
+  },
+  "carburant": {
+   "valeur": 2725,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-mirage-iiie"
+   ],
+   "unite": "L",
+   "note": "6 600 L au maximum avec réservoirs externes.",
+   "libelle": "Carburant interne"
+  },
+  "ravitaillement": {
+   "valeur": "non",
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-mirage-iiie"
+   ],
+   "libelle": "Ravitaillement en vol"
+  },
+  "moteurs": {
+   "valeur": 1,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-mirage-iiie"
+   ],
+   "unite": "unités",
+   "note": "Réacteur SNECMA Atar 9C.",
+   "libelle": "Nombre de moteurs"
+  },
+  "pousseeSec": {
+   "valeur": 4.3,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-mirage-iiie"
+   ],
+   "unite": "t",
+   "libelle": "Poussée à sec"
+  },
+  "pousseePC": {
+   "valeur": 6,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-mirage-iiie"
+   ],
+   "unite": "t",
+   "libelle": "Poussée avec postcombustion"
+  },
+  "machMax": {
+   "valeur": 2,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-mirage-iiie"
+   ],
+   "unite": "Mach",
+   "libelle": "Vitesse maximale"
+  },
+  "facteurCharge": {
+   "valeur": "−5,5 g / +6,7 g",
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-mirage-iiie"
+   ],
+   "note": "Valeurs telles qu’imprimées sur la plaquette.",
+   "libelle": "Facteur de charge"
+  },
+  "emportMax": {
+   "valeur": 1.2,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-mirage-iiie"
+   ],
+   "unite": "t",
+   "libelle": "Masse d'emport maximale"
+  },
+  "armement": {
+   "valeur": "AS 37 Martel, AS 30, bombe d’appui tactique BAT 120, bombes lisses et freinées, canons, roquettes, Sidewinder AIM-9B ou Magic R 550",
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-mirage-iiie"
+   ],
+   "libelle": "Armement"
+  },
+  "equipage": {
+   "valeur": 1,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-mirage-iiie"
+   ],
+   "unite": "personnes",
+   "libelle": "Équipage"
+  }
+ },
+ "sections": [
+  {
+   "titre": "Le Mirage III de tout temps",
+   "blocs": [
+    {
+     "texte": "Version d'attaque et d'interception tout temps du Mirage III : assaut conventionnel, pénétration tout temps, interception tout temps et, avec le missile AS 37 Martel, frappe antiradar (plaquette).",
+     "termes": [
+      "guerre-electronique"
+     ],
+     "sources": [
+      "hg-aae-cp-mirage-iiie"
+     ]
+    },
+    {
+     "texte": "Certains Mirage III E ont pu emporter la bombe nucléaire AN-52 jusqu'en 1991 (source secondaire).",
+     "termes": [],
+     "sources": [
+      "hg-wiki-mirage-iii-en"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Delta, Mach 2 et pas de perche",
+   "blocs": [
+    {
+     "texte": "[[aile-delta|Aile delta]], un réacteur Atar 9C de 4,3 t de [[poussee|poussée]] à sec et 6 t avec [[postcombustion]], [[mach|Mach 2]] (plaquette).",
+     "termes": [
+      "aile-delta",
+      "poussee",
+      "postcombustion",
+      "mach"
+     ],
+     "sources": [
+      "hg-aae-cp-mirage-iiie"
+     ]
+    },
+    {
+     "texte": "Pas de [[ravitaillement-en-vol|ravitaillement en vol]] : 2 725 L de carburant interne, 6 600 L au maximum avec réservoirs externes. C'est une grande différence avec ses successeurs (plaquette).",
+     "termes": [
+      "ravitaillement-en-vol"
+     ],
+     "sources": [
+      "hg-aae-cp-mirage-iiie"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Trente ans dans trois escadres",
+   "blocs": [
+    {
+     "texte": "Il a volé à la 13e escadre de Colmar à partir d'avril 1965 et jusqu'à fin juin 1992, à la 3e escadre de Nancy-Ochey du 29 juillet 1965 au 11 mai 1994, et à la 4e escadre de Luxeuil d'octobre 1966 au 1er novembre 1988, où le Mirage 2000N l'a remplacé (historiques d'escadres, source secondaire).",
+     "termes": [],
+     "sources": [
+      "hg-traditions-3ec",
+      "hg-traditions-13ec",
+      "hg-traditions-4ec"
+     ]
+    }
+   ]
+  }
+ ],
+ "differences": [
+  {
+   "avec": "mirage-2000d",
+   "sujet": "L'attaque à Nancy",
+   "ici": "Monoplace, sans ravitaillement en vol, 1,2 t d’emport.",
+   "laBas": "Biplace, ravitaillable en vol, armement guidé.",
+   "pourquoi": "À Nancy, le 2000D a pris la suite du Mirage III E : la place arrière et le ravitaillement en vol ont changé le métier de l'attaque.",
+   "sources": [
+    "hg-aae-cp-mirage-iiie",
+    "hg-aae-mirage-2000d",
+    "hg-traditions-3ec"
+   ]
+  }
+ ],
+ "reperes": [
+  {
+   "id": "cockpit",
+   "nom": "Cockpit monoplace",
+   "x": 0.25,
+   "y": 0.45,
+   "court": "Un seul pilote",
+   "explication": "Un seul pilote, pour l'attaque comme pour l'interception tout temps (plaquette).",
+   "termes": [],
+   "sources": [
+    "hg-aae-cp-mirage-iiie"
+   ],
+   "cadre": {
+    "x": 0.19,
+    "y": 0.38,
+    "l": 0.14,
+    "h": 0.12
+   },
+   "famille": "cabine"
+  },
+  {
+   "id": "entree-air",
+   "nom": "Entrée d'air et demi-cône",
+   "x": 0.335,
+   "y": 0.56,
+   "court": "Ralentir l’air",
+   "explication": "Au centre de l'[[entree-d-air|entrée d'air]], un demi-cône (la [[souris]]) crée des ondes de choc qui ralentissent l'air avant le réacteur, pour voler à Mach 2.",
+   "termes": [
+    "souris",
+    "entree-d-air"
+   ],
+   "sources": [
+    "hg-nasa-inlet",
+    "hg-aae-cp-mirage-iiie"
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.31,
+    "y": 0.49,
+    "l": 0.06,
+    "h": 0.15
+   },
+   "famille": "motorisation"
+  },
+  {
+   "id": "aile",
+   "nom": "Aile delta",
+   "x": 0.6,
+   "y": 0.63,
+   "court": "Sans empennage",
+   "explication": "[[aile-delta|Aile delta]] sans empennage horizontal, comme tous les Mirage III et 5.",
+   "termes": [
+    "aile-delta"
+   ],
+   "sources": [
+    "hg-aae-cp-mirage-iiie",
+    "hg-wiki-mirage-iii-en"
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.33,
+    "y": 0.58,
+    "l": 0.55,
+    "h": 0.1
+   },
+   "famille": "voilure"
+  },
+  {
+   "id": "reservoir",
+   "nom": "Réservoir sous l’aile",
+   "x": 0.67,
+   "y": 0.72,
+   "court": "Jusqu'à 6 600 L",
+   "explication": "Sans ravitaillement en vol, le Mirage III E comptait sur ses réservoirs : 2 725 L en interne, 6 600 L au maximum (plaquette).",
+   "termes": [],
+   "sources": [
+    "hg-aae-cp-mirage-iiie"
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.44,
+    "y": 0.68,
+    "l": 0.45,
+    "h": 0.08
+   },
+   "famille": "emports"
+  },
+  {
+   "id": "tuyere",
+   "nom": "Tuyère",
+   "x": 0.96,
+   "y": 0.5,
+   "court": "Atar 9C, 6 t",
+   "explication": "Un seul réacteur Atar 9C : 4,3 t de poussée à sec, 6 t avec [[postcombustion]] (plaquette).",
+   "termes": [
+    "postcombustion"
+   ],
+   "sources": [
+    "hg-aae-cp-mirage-iiie"
+   ],
+   "cadre": {
+    "x": 0.93,
+    "y": 0.42,
+    "l": 0.05,
+    "h": 0.2
+   },
+   "famille": "motorisation"
+  },
+  {
+   "id": "derive",
+   "nom": "Dérive",
+   "x": 0.86,
+   "y": 0.27,
+   "court": "Insigne d’escadron",
+   "explication": "Une seule dérive ; elle porte ici l'insigne de l'escadron et une bande tricolore.",
+   "termes": [],
+   "sources": [
+    "hg-aae-cp-mirage-iiie"
+   ],
+   "cadre": {
+    "x": 0.7,
+    "y": 0.05,
+    "l": 0.27,
+    "h": 0.36
+   },
+   "famille": "voilure"
+  }
+ ],
+ "anecdotes": [],
+ "entretien": [
+  {
+   "texte": "Version d'attaque et d'interception tout temps du Mirage III, en service de 1965 à 1994.",
+   "type": "role",
+   "statut": "secondaire",
+   "sources": [
+    "hg-aae-cp-mirage-iiie",
+    "hg-traditions-3ec"
+   ]
+  },
+  {
+   "texte": "Aile delta, Mach 2, un Atar 9C de 6 t avec postcombustion, et pas de ravitaillement en vol (plaquette d'époque).",
+   "type": "chiffre",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-mirage-iiie"
+   ]
+  },
+  {
+   "texte": "La plaquette de la 3e escadre de Nancy cite les escadrons 1/3 Navarre et 3/3 Ardennes ; le 1/3 Navarre vole aujourd'hui sur Mirage 2000D.",
+   "type": "unites",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-mirage-iiie",
+    "hg-aae-chiffres-2025"
+   ]
+  },
+  {
+   "texte": "Certains Mirage III E ont pu emporter la bombe nucléaire AN-52 jusqu'en 1991.",
+   "type": "histoire",
+   "statut": "secondaire",
+   "sources": [
+    "hg-wiki-mirage-iii-en"
+   ]
+  }
+ ],
+ "photo": {
+  "fichier": "assets/vues/mirage-iiie/profil.webp",
+  "alt": "Illustration en couleurs d'un Mirage III E camouflé vert et gris vu de profil, nez à gauche : nez pointu, verrière, demi-cône dans l'entrée d'air, aile delta, grand réservoir sous l'aile, dérive, tuyère.",
+  "legende": "Mirage III E (code 13-QL) de l'escadron 1/13 Artois, Colmar, 1971 : illustration de profil. Légende de l'auteur effacée de l'image et recadrage pour l'appli.",
+  "auteur": "Newresid",
+  "licence": "CC BY 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Mirage_IIIE_13-QL.jpg",
+  "largeur": 2400,
+  "hauteur": 816
+ },
+ "photos": [],
+ "verifie": {
+  "date": "2026-12-16",
+  "par": "fil Hangar",
+  "pointsOuverts": [
+   "Effectif : 192 ou 183 selon deux passages de Wikipédia (statut incertain).",
+   "Date de retrait d'après les historiques d'escadres du site traditions-air (amateur, secondaire) ; autres unités non vérifiées.",
+   "Facteur de charge −5,5 g / +6,7 g recopié tel quel de la plaquette.",
+   "Aucune photo libre d'un Mirage III E en service dans l'armée de l'Air trouvée sur Commons (photos d'airliners.net sans licence libre vérifiée) : illustration de profil et monument."
+  ]
+ },
+ "vues": [
+  {
+   "id": "profil",
+   "type": "profil",
+   "titre": "Profil illustré",
+   "image": {
+    "fichier": "assets/vues/mirage-iiie/profil.webp",
+    "alt": "Illustration en couleurs d'un Mirage III E camouflé vert et gris vu de profil, nez à gauche : nez pointu, verrière, demi-cône dans l'entrée d'air, aile delta, grand réservoir sous l'aile, dérive, tuyère.",
+    "legende": "Mirage III E (code 13-QL) de l'escadron 1/13 Artois, Colmar, 1971 : illustration de profil. Légende de l'auteur effacée de l'image et recadrage pour l'appli.",
+    "auteur": "Newresid",
+    "licence": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Mirage_IIIE_13-QL.jpg",
+    "largeur": 2400,
+    "hauteur": 816
+   },
+   "detoure": false,
+   "reperes": [
+    {
+     "id": "cockpit",
+     "nom": "Cockpit monoplace",
+     "x": 0.25,
+     "y": 0.45,
+     "court": "Un seul pilote",
+     "explication": "Un seul pilote, pour l'attaque comme pour l'interception tout temps (plaquette).",
+     "termes": [],
+     "sources": [
+      "hg-aae-cp-mirage-iiie"
+     ],
+     "cadre": {
+      "x": 0.19,
+      "y": 0.38,
+      "l": 0.14,
+      "h": 0.12
+     },
+     "famille": "cabine"
+    },
+    {
+     "id": "entree-air",
+     "nom": "Entrée d'air et demi-cône",
+     "x": 0.335,
+     "y": 0.56,
+     "court": "Ralentir l’air",
+     "explication": "Au centre de l'[[entree-d-air|entrée d'air]], un demi-cône (la [[souris]]) crée des ondes de choc qui ralentissent l'air avant le réacteur, pour voler à Mach 2.",
+     "termes": [
+      "souris",
+      "entree-d-air"
+     ],
+     "sources": [
+      "hg-nasa-inlet",
+      "hg-aae-cp-mirage-iiie"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.31,
+      "y": 0.49,
+      "l": 0.06,
+      "h": 0.15
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "aile",
+     "nom": "Aile delta",
+     "x": 0.6,
+     "y": 0.63,
+     "court": "Sans empennage",
+     "explication": "[[aile-delta|Aile delta]] sans empennage horizontal, comme tous les Mirage III et 5.",
+     "termes": [
+      "aile-delta"
+     ],
+     "sources": [
+      "hg-aae-cp-mirage-iiie",
+      "hg-wiki-mirage-iii-en"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.33,
+      "y": 0.58,
+      "l": 0.55,
+      "h": 0.1
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "reservoir",
+     "nom": "Réservoir sous l’aile",
+     "x": 0.67,
+     "y": 0.72,
+     "court": "Jusqu'à 6 600 L",
+     "explication": "Sans ravitaillement en vol, le Mirage III E comptait sur ses réservoirs : 2 725 L en interne, 6 600 L au maximum (plaquette).",
+     "termes": [],
+     "sources": [
+      "hg-aae-cp-mirage-iiie"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.44,
+      "y": 0.68,
+      "l": 0.45,
+      "h": 0.08
+     },
+     "famille": "emports"
+    },
+    {
+     "id": "tuyere",
+     "nom": "Tuyère",
+     "x": 0.96,
+     "y": 0.5,
+     "court": "Atar 9C, 6 t",
+     "explication": "Un seul réacteur Atar 9C : 4,3 t de poussée à sec, 6 t avec [[postcombustion]] (plaquette).",
+     "termes": [
+      "postcombustion"
+     ],
+     "sources": [
+      "hg-aae-cp-mirage-iiie"
+     ],
+     "cadre": {
+      "x": 0.93,
+      "y": 0.42,
+      "l": 0.05,
+      "h": 0.2
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "derive",
+     "nom": "Dérive",
+     "x": 0.86,
+     "y": 0.27,
+     "court": "Insigne d’escadron",
+     "explication": "Une seule dérive ; elle porte ici l'insigne de l'escadron et une bande tricolore.",
+     "termes": [],
+     "sources": [
+      "hg-aae-cp-mirage-iiie"
+     ],
+     "cadre": {
+      "x": 0.7,
+      "y": 0.05,
+      "l": 0.27,
+      "h": 0.36
+     },
+     "famille": "voilure"
+    }
+   ]
+  },
+  {
+   "id": "monument",
+   "type": "vol",
+   "titre": "Vu de dessous (monument de Nancy-Ochey)",
+   "image": {
+    "fichier": "assets/vues/mirage-iiie/monument.webp",
+    "alt": "Mirage III E camouflé monté sur un mât, en montée vers le ciel, vu de dessous : nez pointu, entrées d'air, grande aile delta et charges accrochées sous l'aile.",
+    "legende": "Mirage III E conservé en monument sur la base aérienne 133 de Nancy-Ochey, 4 juillet 2014. Recadré (filigrane retiré).",
+    "auteur": "Jim van de Burgt",
+    "licence": "CC0 (domaine public)",
+    "url": "https://commons.wikimedia.org/wiki/File:2014NancyOchey-8541.jpg",
+    "largeur": 1600,
+    "hauteur": 2641
+   },
+   "detoure": false,
+   "reperes": [
+    {
+     "id": "aile",
+     "nom": "Aile delta",
+     "x": 0.55,
+     "y": 0.7,
+     "court": "Sans empennage",
+     "explication": "[[aile-delta|Aile delta]] sans empennage horizontal, comme tous les Mirage III et 5.",
+     "termes": [
+      "aile-delta"
+     ],
+     "sources": [
+      "hg-aae-cp-mirage-iiie",
+      "hg-wiki-mirage-iii-en"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.27,
+      "y": 0.5,
+      "l": 0.65,
+      "h": 0.35
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "entree-air",
+     "nom": "Entrée d'air et demi-cône",
+     "x": 0.41,
+     "y": 0.4,
+     "court": "Ralentir l’air",
+     "explication": "Au centre de l'[[entree-d-air|entrée d'air]], un demi-cône (la [[souris]]) crée des ondes de choc qui ralentissent l'air avant le réacteur, pour voler à Mach 2.",
+     "termes": [
+      "souris",
+      "entree-d-air"
+     ],
+     "sources": [
+      "hg-nasa-inlet",
+      "hg-aae-cp-mirage-iiie"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.36,
+      "y": 0.37,
+      "l": 0.1,
+      "h": 0.07
+     },
+     "famille": "motorisation"
+    }
+   ]
+  }
+ ]
+}

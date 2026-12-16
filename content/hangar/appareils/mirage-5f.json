@@ -1,0 +1,671 @@
+{
+ "contenu": "eopn-contenu/1",
+ "id": "mirage-5f",
+ "nom": "Dassault Mirage 5F",
+ "nomCourt": "Mirage 5F",
+ "famille": "combat",
+ "constructeur": "Avions Marcel Dassault-Breguet Aviation",
+ "pays": "France",
+ "enService": false,
+ "service": {
+  "depuis": {
+   "valeur": 1972,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-mirage-5f"
+   ],
+   "note": "Mise en service en 1972 (plaquette) ; à la 13e escadre de Colmar à partir du 1er mars 1972 (source secondaire)."
+  },
+  "retrait": {
+   "valeur": 1994,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-traditions-13ec"
+   ],
+   "note": "Retiré de la 13e escadre de Colmar le 3 juin 1994 (historique d'escadre, source secondaire)."
+  },
+  "effectif": {
+   "valeur": 58,
+   "precision": "exacte",
+   "statut": "secondaire",
+   "sources": [
+    "hg-wiki-mirage-5-en"
+   ],
+   "unite": "unités",
+   "note": "50 Mirage 5J construits pour Israël et bloqués par l'embargo, repris par l'armée de l'Air ; 8 ont ensuite été transformés pour le Chili et remplacés par 8 avions neufs, soit 58 reçus (calcul d'après Wikipédia). Plus en service."
+  },
+  "unites": [],
+  "remarques": "Selon la plaquette d'époque : 13e escadre de chasse de Colmar, escadrons 2/13 Alpes et 3/13 Auvergne. La 3e escadre de Nancy en a aussi eu de 1974 à 1977 (source secondaire)."
+ },
+ "resume": "Un Mirage III simplifié pour l'attaque et la défense aérienne de jour, construit pour Israël et resté en France après l'embargo de 1967. Il a volé à Colmar de 1972 à 1994.",
+ "roles": [
+  "Assaut conventionnel",
+  "Défense aérienne de jour",
+  "Transformation des pilotes sur Mirage III (13e escadre)"
+ ],
+ "specs": {
+  "envergure": {
+   "valeur": 8.22,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-mirage-5f"
+   ],
+   "unite": "m",
+   "libelle": "Envergure"
+  },
+  "longueur": {
+   "valeur": 15.55,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-mirage-5f"
+   ],
+   "unite": "m",
+   "libelle": "Longueur"
+  },
+  "hauteur": {
+   "valeur": 4.55,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-mirage-5f"
+   ],
+   "unite": "m",
+   "libelle": "Hauteur"
+  },
+  "masseVide": {
+   "valeur": 6.7,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-mirage-5f"
+   ],
+   "unite": "t",
+   "libelle": "Masse à vide équipé"
+  },
+  "masseMax": {
+   "valeur": 13.7,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-mirage-5f"
+   ],
+   "unite": "t",
+   "libelle": "Masse maximale au décollage"
+  },
+  "carburant": {
+   "valeur": 3480,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-mirage-5f"
+   ],
+   "unite": "L",
+   "note": "6 780 L au maximum avec réservoirs externes.",
+   "libelle": "Carburant interne"
+  },
+  "moteurs": {
+   "valeur": 1,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-mirage-5f"
+   ],
+   "unite": "unités",
+   "note": "Réacteur SNECMA Atar 9C.",
+   "libelle": "Nombre de moteurs"
+  },
+  "pousseeSec": {
+   "valeur": 4.28,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-mirage-5f"
+   ],
+   "unite": "t",
+   "note": "4 280 kgp sur la plaquette (la plaquette du Mirage III E, même réacteur, donne 4,3 t).",
+   "libelle": "Poussée à sec"
+  },
+  "pousseePC": {
+   "valeur": 6.2,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-mirage-5f"
+   ],
+   "unite": "t",
+   "note": "6 200 kgp sur la plaquette (6 t sur celle du Mirage III E, même réacteur).",
+   "libelle": "Poussée avec postcombustion"
+  },
+  "machMax": {
+   "valeur": 2,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-mirage-5f"
+   ],
+   "unite": "Mach",
+   "libelle": "Vitesse maximale"
+  },
+  "facteurCharge": {
+   "valeur": "−3,5 g / +8 g",
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-mirage-5f"
+   ],
+   "libelle": "Facteur de charge"
+  },
+  "armement": {
+   "valeur": "2 canons de 30 mm, bombes lisses et freinées",
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-mirage-5f"
+   ],
+   "libelle": "Armement"
+  },
+  "equipage": {
+   "valeur": 1,
+   "precision": "exacte",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-mirage-5f"
+   ],
+   "unite": "personnes",
+   "libelle": "Équipage"
+  }
+ },
+ "sections": [
+  {
+   "titre": "Un avion israélien resté en France",
+   "blocs": [
+    {
+     "texte": "Israël avait commandé 50 Mirage 5J. Le 3 juin 1967, la France a placé ces avions sous embargo ; Israël a fini par accepter un remboursement et l'armée de l'Air les a repris sous le nom de Mirage 5F (source secondaire).",
+     "termes": [],
+     "sources": [
+      "hg-wiki-mirage-5-en"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Un Mirage III simplifié",
+   "blocs": [
+    {
+     "texte": "Même aile delta et même réacteur Atar 9C que le Mirage III E, mais conçu pour l'assaut conventionnel et la défense aérienne de jour : 2 canons de 30 mm et des bombes (plaquette).",
+     "termes": [
+      "aile-delta"
+     ],
+     "sources": [
+      "hg-aae-cp-mirage-5f",
+      "hg-aae-cp-mirage-iiie"
+     ]
+    },
+    {
+     "texte": "Plus de carburant interne que le III E (3 480 L contre 2 725 L) et un facteur de charge de −3,5 g à +8 g ; Mach 2 (plaquettes).",
+     "termes": [
+      "facteur-de-charge",
+      "mach"
+     ],
+     "sources": [
+      "hg-aae-cp-mirage-5f",
+      "hg-aae-cp-mirage-iiie"
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "Colmar, 1972-1994",
+   "blocs": [
+    {
+     "texte": "La 13e escadre de Colmar l'a mis en œuvre du 1er mars 1972 au 3 juin 1994 avec les escadrons 2/13 Alpes et 3/13 Auvergne ; elle s'en servait aussi pour la transformation des pilotes sur Mirage III (plaquette et historique d'escadre).",
+     "termes": [],
+     "sources": [
+      "hg-aae-cp-mirage-5f",
+      "hg-traditions-13ec"
+     ]
+    }
+   ]
+  }
+ ],
+ "differences": [
+  {
+   "avec": "mirage-iiie",
+   "sujet": "Deux Mirage III cousins",
+   "ici": "Assaut et défense aérienne de jour, 3 480 L de carburant interne.",
+   "laBas": "Attaque et interception tout temps, 2 725 L, missiles antiradar.",
+   "pourquoi": "Le Mirage 5 a été conçu comme un Mirage III plus simple, pour l'attaque de jour ; le III E restait l'avion tout temps.",
+   "sources": [
+    "hg-aae-cp-mirage-5f",
+    "hg-aae-cp-mirage-iiie"
+   ]
+  }
+ ],
+ "reperes": [
+  {
+   "id": "entree-air",
+   "nom": "Entrée d'air et demi-cône",
+   "x": 0.4,
+   "y": 0.5,
+   "court": "Mach 2",
+   "explication": "Le demi-cône (la [[souris]]) au centre de l'[[entree-d-air|entrée d'air]] ralentit l'air par des ondes de choc avant le réacteur Atar 9C : Mach 2 (plaquette).",
+   "termes": [
+    "souris",
+    "entree-d-air"
+   ],
+   "sources": [
+    "hg-nasa-inlet",
+    "hg-aae-cp-mirage-5f"
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.37,
+    "y": 0.42,
+    "l": 0.06,
+    "h": 0.18
+   },
+   "famille": "motorisation"
+  },
+  {
+   "id": "cockpit",
+   "nom": "Cockpit monoplace",
+   "x": 0.3,
+   "y": 0.37,
+   "court": "Un seul pilote",
+   "explication": "Un seul pilote, pour l'assaut et la défense aérienne de jour (plaquette).",
+   "termes": [],
+   "sources": [
+    "hg-aae-cp-mirage-5f"
+   ],
+   "cadre": {
+    "x": 0.24,
+    "y": 0.3,
+    "l": 0.15,
+    "h": 0.13
+   },
+   "famille": "cabine"
+  },
+  {
+   "id": "aile",
+   "nom": "Aile delta",
+   "x": 0.6,
+   "y": 0.58,
+   "court": "Comme le Mirage III",
+   "explication": "Même [[aile-delta|aile delta]] de 8,22 m d'envergure que le Mirage III E (plaquettes).",
+   "termes": [
+    "aile-delta"
+   ],
+   "sources": [
+    "hg-aae-cp-mirage-5f",
+    "hg-aae-cp-mirage-iiie"
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.3,
+    "y": 0.54,
+    "l": 0.6,
+    "h": 0.1
+   },
+   "famille": "voilure"
+  },
+  {
+   "id": "reservoir",
+   "nom": "Réservoirs sous l’aile",
+   "x": 0.68,
+   "y": 0.7,
+   "court": "Jusqu'à 6 780 L",
+   "explication": "Deux grands réservoirs : 3 480 L en interne, 6 780 L au maximum (plaquette).",
+   "termes": [],
+   "sources": [
+    "hg-aae-cp-mirage-5f"
+   ],
+   "essentiel": true,
+   "cadre": {
+    "x": 0.55,
+    "y": 0.62,
+    "l": 0.35,
+    "h": 0.15
+   },
+   "famille": "emports"
+  },
+  {
+   "id": "tuyere",
+   "nom": "Tuyère",
+   "x": 0.88,
+   "y": 0.47,
+   "court": "Atar 9C",
+   "explication": "Un réacteur Atar 9C : 4 280 kgp à sec, 6 200 kgp avec [[postcombustion]] (plaquette).",
+   "termes": [
+    "postcombustion"
+   ],
+   "sources": [
+    "hg-aae-cp-mirage-5f"
+   ],
+   "cadre": {
+    "x": 0.85,
+    "y": 0.38,
+    "l": 0.05,
+    "h": 0.18
+   },
+   "famille": "motorisation"
+  },
+  {
+   "id": "derive",
+   "nom": "Dérive",
+   "x": 0.82,
+   "y": 0.2,
+   "court": "Dérive unique",
+   "explication": "Une seule dérive, pas d'empennage horizontal : la marque des Mirage à aile delta.",
+   "termes": [],
+   "sources": [
+    "hg-aae-cp-mirage-5f"
+   ],
+   "cadre": {
+    "x": 0.72,
+    "y": 0.05,
+    "l": 0.17,
+    "h": 0.3
+   },
+   "famille": "voilure"
+  }
+ ],
+ "anecdotes": [],
+ "entretien": [
+  {
+   "texte": "Construit pour Israël, il a été bloqué par l'embargo français de juin 1967 et repris par l'armée de l'Air sous le nom de Mirage 5F.",
+   "type": "histoire",
+   "statut": "secondaire",
+   "sources": [
+    "hg-wiki-mirage-5-en"
+   ]
+  },
+  {
+   "texte": "Mirage III simplifié pour l'assaut conventionnel et la défense aérienne de jour ; il a servi à Colmar de 1972 à 1994.",
+   "type": "role",
+   "statut": "secondaire",
+   "sources": [
+    "hg-aae-cp-mirage-5f",
+    "hg-traditions-13ec"
+   ]
+  },
+  {
+   "texte": "Aile delta, Mach 2, un Atar 9C de 6 200 kgp avec postcombustion, deux canons de 30 mm (plaquette d'époque).",
+   "type": "chiffre",
+   "statut": "officiel",
+   "sources": [
+    "hg-aae-cp-mirage-5f"
+   ]
+  }
+ ],
+ "photo": {
+  "fichier": "assets/vues/mirage-5f/profil.webp",
+  "alt": "Mirage 5F camouflé gris et vert au parking, vu de profil, nez à gauche : long nez pointu, verrière, demi-cône dans l'entrée d'air cerclée de rouge, aile delta, deux grands réservoirs sous l'aile, dérive.",
+  "legende": "Mirage 5F n° 35 de la 13e escadre de chasse, 1987. Recadré.",
+  "auteur": "wiltshirespotter",
+  "licence": "CC BY-SA 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Mirage-5F-35_(14149890102).jpg",
+  "largeur": 2400,
+  "hauteur": 858
+ },
+ "photos": [],
+ "verifie": {
+  "date": "2026-12-16",
+  "par": "fil Hangar",
+  "pointsOuverts": [
+   "Effectif de 58 calculé d'après Wikipédia (50 + 8 de remplacement) : à confirmer.",
+   "Retrait d'après l'historique de la 13e escadre (site d'amateurs, secondaire).",
+   "Poussée de l'Atar 9C : 4 280 / 6 200 kgp (plaquette 5F) contre 4,3 / 6 t (plaquette III E).",
+   "Aucun plan en trait libre du Mirage 5 vérifié sur Commons (16/12/2026)."
+  ]
+ },
+ "vues": [
+  {
+   "id": "profil",
+   "type": "profil",
+   "titre": "Profil",
+   "image": {
+    "fichier": "assets/vues/mirage-5f/profil.webp",
+    "alt": "Mirage 5F camouflé gris et vert au parking, vu de profil, nez à gauche : long nez pointu, verrière, demi-cône dans l'entrée d'air cerclée de rouge, aile delta, deux grands réservoirs sous l'aile, dérive.",
+    "legende": "Mirage 5F n° 35 de la 13e escadre de chasse, 1987. Recadré.",
+    "auteur": "wiltshirespotter",
+    "licence": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Mirage-5F-35_(14149890102).jpg",
+    "largeur": 2400,
+    "hauteur": 858
+   },
+   "detoure": false,
+   "reperes": [
+    {
+     "id": "entree-air",
+     "nom": "Entrée d'air et demi-cône",
+     "x": 0.4,
+     "y": 0.5,
+     "court": "Mach 2",
+     "explication": "Le demi-cône (la [[souris]]) au centre de l'[[entree-d-air|entrée d'air]] ralentit l'air par des ondes de choc avant le réacteur Atar 9C : Mach 2 (plaquette).",
+     "termes": [
+      "souris",
+      "entree-d-air"
+     ],
+     "sources": [
+      "hg-nasa-inlet",
+      "hg-aae-cp-mirage-5f"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.37,
+      "y": 0.42,
+      "l": 0.06,
+      "h": 0.18
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "cockpit",
+     "nom": "Cockpit monoplace",
+     "x": 0.3,
+     "y": 0.37,
+     "court": "Un seul pilote",
+     "explication": "Un seul pilote, pour l'assaut et la défense aérienne de jour (plaquette).",
+     "termes": [],
+     "sources": [
+      "hg-aae-cp-mirage-5f"
+     ],
+     "cadre": {
+      "x": 0.24,
+      "y": 0.3,
+      "l": 0.15,
+      "h": 0.13
+     },
+     "famille": "cabine"
+    },
+    {
+     "id": "aile",
+     "nom": "Aile delta",
+     "x": 0.6,
+     "y": 0.58,
+     "court": "Comme le Mirage III",
+     "explication": "Même [[aile-delta|aile delta]] de 8,22 m d'envergure que le Mirage III E (plaquettes).",
+     "termes": [
+      "aile-delta"
+     ],
+     "sources": [
+      "hg-aae-cp-mirage-5f",
+      "hg-aae-cp-mirage-iiie"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.3,
+      "y": 0.54,
+      "l": 0.6,
+      "h": 0.1
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "reservoir",
+     "nom": "Réservoirs sous l’aile",
+     "x": 0.68,
+     "y": 0.7,
+     "court": "Jusqu'à 6 780 L",
+     "explication": "Deux grands réservoirs : 3 480 L en interne, 6 780 L au maximum (plaquette).",
+     "termes": [],
+     "sources": [
+      "hg-aae-cp-mirage-5f"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.55,
+      "y": 0.62,
+      "l": 0.35,
+      "h": 0.15
+     },
+     "famille": "emports"
+    },
+    {
+     "id": "tuyere",
+     "nom": "Tuyère",
+     "x": 0.88,
+     "y": 0.47,
+     "court": "Atar 9C",
+     "explication": "Un réacteur Atar 9C : 4 280 kgp à sec, 6 200 kgp avec [[postcombustion]] (plaquette).",
+     "termes": [
+      "postcombustion"
+     ],
+     "sources": [
+      "hg-aae-cp-mirage-5f"
+     ],
+     "cadre": {
+      "x": 0.85,
+      "y": 0.38,
+      "l": 0.05,
+      "h": 0.18
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "derive",
+     "nom": "Dérive",
+     "x": 0.82,
+     "y": 0.2,
+     "court": "Dérive unique",
+     "explication": "Une seule dérive, pas d'empennage horizontal : la marque des Mirage à aile delta.",
+     "termes": [],
+     "sources": [
+      "hg-aae-cp-mirage-5f"
+     ],
+     "cadre": {
+      "x": 0.72,
+      "y": 0.05,
+      "l": 0.17,
+      "h": 0.3
+     },
+     "famille": "voilure"
+    }
+   ]
+  },
+  {
+   "id": "trois-quarts",
+   "type": "trois-quarts",
+   "titre": "En préparation au sol",
+   "image": {
+    "fichier": "assets/vues/mirage-5f/trois-quarts.webp",
+    "alt": "Mirage 5F camouflé au parking, vu de trois quarts avant gauche, verrière ouverte, pilote dans le cockpit et mécaniciens autour : demi-cône dans l'entrée d'air, réservoirs sous l'aile, dérive.",
+    "legende": "Mirage 5F n° 7 (code 13-PE) de la 13e escadre de chasse en préparation, 1987. Recadré.",
+    "auteur": "wiltshirespotter",
+    "licence": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Mirage_5F_7_(14121649252).jpg",
+    "largeur": 2400,
+    "hauteur": 1234
+   },
+   "detoure": false,
+   "reperes": [
+    {
+     "id": "entree-air",
+     "nom": "Entrée d'air et demi-cône",
+     "x": 0.42,
+     "y": 0.51,
+     "court": "Mach 2",
+     "explication": "Le demi-cône (la [[souris]]) au centre de l'[[entree-d-air|entrée d'air]] ralentit l'air par des ondes de choc avant le réacteur Atar 9C : Mach 2 (plaquette).",
+     "termes": [
+      "souris",
+      "entree-d-air"
+     ],
+     "sources": [
+      "hg-nasa-inlet",
+      "hg-aae-cp-mirage-5f"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.39,
+      "y": 0.43,
+      "l": 0.06,
+      "h": 0.17
+     },
+     "famille": "motorisation"
+    },
+    {
+     "id": "cockpit",
+     "nom": "Cockpit monoplace",
+     "x": 0.33,
+     "y": 0.35,
+     "court": "Un seul pilote",
+     "explication": "Un seul pilote, pour l'assaut et la défense aérienne de jour (plaquette).",
+     "termes": [],
+     "sources": [
+      "hg-aae-cp-mirage-5f"
+     ],
+     "cadre": {
+      "x": 0.27,
+      "y": 0.18,
+      "l": 0.13,
+      "h": 0.27
+     },
+     "famille": "cabine"
+    },
+    {
+     "id": "derive",
+     "nom": "Dérive",
+     "x": 0.72,
+     "y": 0.33,
+     "court": "Dérive unique",
+     "explication": "Une seule dérive, pas d'empennage horizontal : la marque des Mirage à aile delta.",
+     "termes": [],
+     "sources": [
+      "hg-aae-cp-mirage-5f"
+     ],
+     "cadre": {
+      "x": 0.64,
+      "y": 0.24,
+      "l": 0.12,
+      "h": 0.22
+     },
+     "famille": "voilure"
+    },
+    {
+     "id": "reservoir",
+     "nom": "Réservoirs sous l’aile",
+     "x": 0.7,
+     "y": 0.71,
+     "court": "Jusqu'à 6 780 L",
+     "explication": "Deux grands réservoirs : 3 480 L en interne, 6 780 L au maximum (plaquette).",
+     "termes": [],
+     "sources": [
+      "hg-aae-cp-mirage-5f"
+     ],
+     "essentiel": true,
+     "cadre": {
+      "x": 0.6,
+      "y": 0.63,
+      "l": 0.24,
+      "h": 0.15
+     },
+     "famille": "emports"
+    }
+   ]
+  }
+ ]
+}
