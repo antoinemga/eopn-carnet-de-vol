@@ -585,6 +585,26 @@
    "consulte": "2026-12-11"
   },
   {
+   "id": "hg-an-plf2027-air",
+   "titre": "Avis n° 3394, tome VI, sur le projet de loi de finances pour 2027 : préparation et emploi des forces aériennes (J. Limongi)",
+   "editeur": "Assemblée nationale, commission de la défense",
+   "url": "https://www.assemblee-nationale.fr/dyn/docs/AVISANR5L17B3394-tVI.raw",
+   "type": "primaire",
+   "publie": "2026-10-22",
+   "consulte": "2026-12-25",
+   "note": "« La date initialement prévue pour la livraison dans l'AAE du premier hélicoptère de la flotte d'HIL (Guépard) est 2032. »"
+  },
+  {
+   "id": "hg-fob-hil-2026",
+   "titre": "Des nouvelles du HIL",
+   "editeur": "Forces Operations Blog",
+   "url": "https://forcesoperations.com/des-nouvelles-du-hil/",
+   "type": "secondaire",
+   "publie": "2026-12-01",
+   "consulte": "2026-12-25",
+   "note": "Calendrier par armée : Terre fin 2028, Marine deux ans plus tard, armée de l'Air et de l'Espace en 2032"
+  },
+  {
    "id": "hg-an-helicopteres-2020",
    "titre": "Mission flash sur les hélicoptères des armées (J.-P. Cubertafon et J.-F. Ferrara)",
    "editeur": "Assemblée nationale, commission de la défense",

@@ -56,7 +56,6 @@ export interface EpreuveBlanche {
 
 type Json = (typeof blanches.epreuves)[number];
 const json = (id: string) => blanches.epreuves.find((e) => e.id === id) as Json;
-export const REGLES = blanches.reglesCommunes;
 
 const lettre = (v: number) => String.fromCharCode(64 + ((((v - 1) % 26) + 26) % 26) + 1);
 const nf = (n: number) => n.toLocaleString('fr-FR', { maximumFractionDigits: 3 });

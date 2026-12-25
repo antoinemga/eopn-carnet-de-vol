@@ -21,6 +21,8 @@ export const casDe = (q: number) => (q <= 0 ? 0 : 661.47 * Math.sqrt(5 * ((q / 1
 export type PanneId = 'pitot-purge-libre' | 'pitot-purge-bouches' | 'statique-bouchee' | 'statique-secours' | 'depression-faible' | 'aucune';
 export type Scenario = 'palier' | 'acceleration' | 'montee' | 'descente';
 
+export const NOMS_SCENARIOS: Record<Scenario, string> = { palier: 'palier', acceleration: 'accélération en palier', montee: 'montée', descente: 'descente' };
+
 export const NOMS_PANNES: Record<PanneId, string> = {
   'pitot-purge-libre': 'Prise Pitot bouchée, purge libre',
   'pitot-purge-bouches': 'Prise Pitot et purge bouchées',

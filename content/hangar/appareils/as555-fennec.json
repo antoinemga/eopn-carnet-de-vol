@@ -216,10 +216,13 @@
    "titre": "Le successeur : le Guépard",
    "blocs": [
     {
-     "texte": "L'hélicoptère interarmées léger (HIL) Guépard, version militaire du H160, doit remplacer cinq modèles dans les trois armées, dont le Fennec. Commande lancée en décembre 2021 ; 169 appareils au total, dont **40 pour l'armée de l'Air et de l'Espace** ; premières livraisons prévues en 2027.",
+     "texte": "L'hélicoptère interarmées léger (HIL) Guépard, version militaire du H160, doit remplacer cinq modèles dans les trois armées, dont le Fennec. Commande lancée en décembre 2021 ; 169 appareils prévus au total, dont **40 pour l'armée de l'Air et de l'Espace**. Elle attend son premier Guépard à partir de **2032**, après l'armée de Terre et la Marine ; c'est la date prévue au départ, et le calendrier du programme a déjà glissé.",
      "termes": [],
      "sources": [
-      "hg-minarm-hil-lpm"
+      "hg-minarm-hil-lpm",
+      "hg-an-plf2027-air",
+      "hg-an-cemaae-2026",
+      "hg-fob-hil-2026"
      ]
     },
     {
@@ -393,11 +396,13 @@
    ]
   },
   {
-   "texte": "Le Guépard (H160M) doit le remplacer : 40 pour l'armée de l'Air et de l'Espace, premières livraisons prévues en 2027.",
+   "texte": "Le Guépard (H160M) doit le remplacer dans l'armée de l'Air et de l'Espace à partir de 2032 ; le programme en prévoit 40 pour elle.",
    "type": "actualite",
    "statut": "officiel",
    "sources": [
-    "hg-minarm-hil-lpm"
+    "hg-minarm-hil-lpm",
+    "hg-an-plf2027-air",
+    "hg-an-cemaae-2026"
    ]
   }
  ],

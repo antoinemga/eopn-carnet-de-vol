@@ -84,14 +84,24 @@ export function Shell({ route, children, focus = false, hint, showBand = true }:
   const { mode } = useCarnet();
   const current = PLANCHES.find((p) => p.route === route) ?? PLANCHES[0];
   const sens = useSensPlanche(route, ORDRE, focus);
+  const marque = (
+    <>
+      <span className="serif brand-name">EOPN</span>
+      <span className="cap brand-sub">Carnet de vol</span>
+    </>
+  );
   return (
     <div className={`shell blueprint${focus ? ' focus' : ''}`}>
       <div className="glow" aria-hidden="true" />
       <header className="head">
-        <a className="brand" href="#accueil" onClick={() => go('accueil')}>
-          <span className="serif brand-name">EOPN</span>
-          <span className="cap brand-sub">Carnet de vol</span>
-        </a>
+        {focus ? (
+          // Exercice en cours : le logo ne navigue pas, on sort par le bouton de l'écran, qui clôt la séance.
+          <span className="brand">{marque}</span>
+        ) : (
+          <a className="brand" href="#accueil" onClick={() => go('accueil')}>
+            {marque}
+          </a>
+        )}
         {!focus && (
           <nav className="nav" aria-label="Navigation principale">
             {PLANCHES.map((p) => (

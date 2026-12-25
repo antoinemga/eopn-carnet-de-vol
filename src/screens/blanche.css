@@ -13,7 +13,19 @@
 .bl-hors { display: grid; gap: 6px; padding-top: 8px; border-top: 1px solid var(--rule); }
 .bl-hors ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 4px; font-size: 14px; }
 .bl-rates .jv-pourquoi { justify-self: start; }
+/* Abandon : sous la question, à l'écart des réponses ; cibles d'au moins 44 px. */
+.bl-sortie { margin-top: 36px; padding: 14px 0 8px; border-top: 1px solid var(--rule); }
+.bl-sortie .bl-abandon { justify-content: center; }
+.bl-abandon { display: flex; flex-wrap: wrap; gap: 12px 16px; align-items: center; }
+.bl-abandon .btn.small { height: 44px; color: var(--muted); }
+.bl-abandon .btn.bl-abandon-oui { color: var(--bad); border-color: var(--bad); }
+.bl-abandon p { margin: 0; font-size: 13.5px; line-height: 1.5; color: var(--muted); }
+.bl-coupee { display: flex; align-items: center; gap: 14px 24px; max-width: 1020px; margin: 24px auto 0; padding: 14px 18px; border: 1px solid var(--accent); background: var(--panel); }
+.bl-coupee p { margin: 0; font-size: 14.5px; line-height: 1.55; }
+.bl-coupee .btn.small { flex: none; height: 44px; }
 @media (max-width: 820px) {
+  .bl-sortie .bl-abandon:has(p) { flex-direction: column; }
+  .bl-coupee { flex-direction: column; align-items: flex-start; margin: 12px 14px 0; }
   .bl-enonce.long { font-size: 18px; }
   .bl-choix { grid-template-columns: minmax(0, 1fr); }
   .bl-dl { grid-template-columns: repeat(2, minmax(0, 1fr)); }

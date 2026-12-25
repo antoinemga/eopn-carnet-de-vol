@@ -3,6 +3,8 @@ import { Choices } from '../components/Choices';
 import { NumberEntry } from '../components/NumberEntry';
 import { useCarnet } from '../engine/carnet';
 import { allSeances } from '../engine/db';
+import { exerciceDe, legendeErreurs, trierErreurs } from '../engine/debrief';
+import { lancerExercice } from '../engine/exercices';
 import { median } from '../engine/state';
 import type { Seance, Tentative } from '../engine/types';
 import { SKILLS, isCorrect, makeMathItem, type MathSkill } from '../gen/maths';
@@ -20,8 +22,6 @@ import { REGISTRE } from '../content/registry';
 import { bonneReponse } from '../engine/banque';
 import { SUITE_SKILLS, lettre, makeSuiteItem, type SuiteSkill } from '../gen/suites';
 import { SuiteQuestion } from './Suites';
-import { CODAGE_SKILLS, type CodageSkill } from '../gen/codage';
-import { COMPARAISON_SKILLS } from '../gen/comparaison';
 import { ROTATION_SKILL, ROTATION_SKILLS, makeRotItem } from '../gen/rotation';
 import { RotationQuestion } from './Rotation';
 import { MATRICES_SKILL, MATRICES_SKILLS, makeMatItem } from '../gen/matrices';
@@ -34,7 +34,11 @@ import { makeSoItem } from '../gen/salleops';
 import { SalleOpsQuestion } from './SalleOps';
 import { go } from '../lib/router';
 import { fr as frTete, makeTete, NOMS_FAMILLES, TETE } from '../gen/calcultete';
-import { CAUSES, makePanne, NOMS_PANNES, PANNES } from '../gen/pannes';
+import { CAUSES, makePanne, NOMS_PANNES, NOMS_SCENARIOS, PANNES, type PanneId } from '../gen/pannes';
+import { makePerime, moisLisible } from '../gen/perime';
+import { PARCOURS, PARCOURS_NOM } from '../gen/parcours';
+import { lireSigles, makeSigle, SIGLES_NOM } from '../gen/sigles';
+import { localDay } from '../lib/day';
 import { Shell, SectionHead } from '../shell/Shell';
 import { Icon, ICON_PATHS } from '../shell/icons';
 import './debrief.css';
@@ -52,7 +56,11 @@ interface Regen {
   why: string;
   skillName: string;
   carte: CarteItem | null;
+  /** Exercice entier (sprint, frise…) : `answer` est un bilan, affiché seul, pas une bonne réponse. */
+  bilan?: boolean;
 }
+
+const LIB_PERIME: Record<string, string> = { 'a-jour': 'encore à jour', perime: 'périmée', jamais: 'jamais vraie' };
 
 /** Recrée l'item d'une tentative à partir de sa graine : le journal ne stocke pas les énoncés. */
 function regen(t: Tentative): Regen {
@@ -64,9 +72,10 @@ function regen(t: Tentative): Regen {
     return {
       prompt: `Sprint · échelon ${t.echelon}`,
       answer: ['palonnier', 'multitache', 'poursuite', 'pilotage-hud'].includes(t.skill) ? t.reponse : `${t.sprint.justes}/${t.sprint.tentes} justes · ${Math.round(t.sprint.debit)} par min`,
-      why: 'Débit et précision du sprint : le détail des confusions est affiché à la fin du sprint.',
-      skillName: CODAGE_SKILLS[t.skill as CodageSkill]?.name ?? COMPARAISON_SKILLS[t.skill]?.name ?? REGISTRE.competences.get(t.skill)?.nom ?? t.skill,
+      why: 'Bilan sous le seuil de réussite. Un sprint ne part pas en révision : il se refait en entier.',
+      skillName: exerciceDe(t)?.nom ?? t.skill,
       carte: null,
+      bilan: true,
     };
   }
   if (t.module === 'banque' && t.itemKey.startsWith('rotation:')) {
@@ -105,9 +114,9 @@ function regen(t: Tentative): Regen {
   }
   if (t.module === 'banque' && t.itemKey.startsWith('inst-pannes:')) {
     const it = makePanne(t.echelon, t.seed);
-    return { prompt: `Diagnostic de panne · ${it.scenario}`, answer: NOMS_PANNES[it.panne], why: CAUSES[it.panne], skillName: PANNES.nom, carte: null };
+    return { prompt: `Diagnostic de panne · ${NOMS_SCENARIOS[it.scenario]}`, answer: NOMS_PANNES[it.panne], why: CAUSES[it.panne], skillName: PANNES.nom, carte: null };
   }
-  if (t.module === 'banque' && t.itemKey.startsWith('esc-')) {
+  if (t.module === 'banque' && /^esc-[a-z-]+:/.test(t.itemKey)) {
     const skillName = REGISTRE.competences.get(t.skill)?.nom ?? t.skill;
     const unites = [...REGISTRE.unites.values()];
     if (t.itemKey.startsWith('esc-qui-suis-je:')) {
@@ -118,7 +127,23 @@ function regen(t: Tentative): Regen {
       const it = makeDesig(unites, t.echelon, t.seed);
       return { prompt: it.enonce, answer: it.choix?.find((c) => c.juste)?.texte ?? it.admin ?? it.u.designation, why: it.explication, skillName, carte: null };
     }
-    return { prompt: t.itemKey.startsWith('esc-frise:') ? 'Replacer six événements sur la frise' : 'Reconstituer l’ordre de bataille', answer: t.reponse.length > 120 ? `${t.ecart !== undefined ? `écart ${t.ecart}` : ''}` : t.reponse, why: 'Le détail de la correction était affiché à la fin de l’exercice.', skillName, carte: null };
+    if (t.itemKey.startsWith('esc-perime:')) {
+      const it = makePerime(t.echelon, t.seed);
+      return { prompt: `Fiche ${/^[aeiouyéh]/i.test(moisLisible(it.fiche)) ? 'd’' : 'de '}${moisLisible(it.fiche)} : « ${it.affirmation} »`, answer: LIB_PERIME[it.attendu], why: `Avant : ${it.c.avant} Depuis : ${it.c.apres}`, skillName, carte: null };
+    }
+    if (t.itemKey.startsWith('esc-sigles:')) {
+      const tous = lireSigles([...REGISTRE.termes.values()], unites);
+      const tire = makeSigle(tous, t.echelon, t.seed);
+      // Le glossaire a pu s'enrichir depuis : la clé dit quel sigle était posé.
+      const it = tire.key === t.itemKey ? tire : makeSigle(tous, t.echelon, t.seed, t.itemKey.split(':')[1]);
+      return { prompt: `Décoder le sigle ${it.s.sigle}`, answer: it.sens.developpe, why: it.s.definition, skillName: SIGLES_NOM, carte: null };
+    }
+    if (t.itemKey.startsWith('esc-parcours:')) {
+      const p = PARCOURS.find((x) => x.id === t.itemKey.split(':')[1]);
+      const fautes = t.ecart ?? 0;
+      return { prompt: p?.titre ?? PARCOURS_NOM, answer: `${fautes} erreur${fautes > 1 ? 's' : ''} de tracé`, why: p ? `À réciter : ${p.recit}` : '', skillName: PARCOURS_NOM, carte: null, bilan: true };
+    }
+    return { prompt: t.itemKey.startsWith('esc-frise:') ? 'Replacer six événements sur la frise' : 'Reconstituer l’ordre de bataille', answer: `Bien placés : ${t.reponse}`, why: 'Le détail de la correction était affiché à la fin de l’exercice.', skillName, carte: null, bilan: true };
   }
   if (t.module === 'banque' && t.itemKey.startsWith('suites:')) {
     const it = makeSuiteItem(t.skill as SuiteSkill, t.echelon, t.seed);
@@ -138,6 +163,18 @@ function regen(t: Tentative): Regen {
   }
   const it = makeInstItem(t.skill as InstSkill, t.echelon, t.seed);
   return { prompt: it.prompt, answer: it.answerText, why: it.why, skillName: INST_SKILLS[t.skill as InstSkill]?.name ?? t.skill, carte: null };
+}
+
+/** Quelques générateurs journalisent des ids (unités essayées, panne choisie) : on affiche leur nom. */
+function reponseLisible(t: Tentative): string {
+  if (t.itemKey.startsWith('esc-perime:')) return LIB_PERIME[t.reponse] ?? t.reponse;
+  if (t.itemKey.startsWith('inst-pannes:')) return NOMS_PANNES[t.reponse as PanneId] ?? t.reponse;
+  if (t.itemKey.startsWith('esc-qui-suis-je:'))
+    return t.reponse
+      .split(',')
+      .map((id) => REGISTRE.unites.get(id)?.designation ?? id)
+      .join(', puis ');
+  return t.reponse || '—';
 }
 
 const s1 = (ms: number) => (ms / 1000).toLocaleString('fr-FR', { maximumFractionDigits: 1 });
@@ -189,11 +226,14 @@ export function Debrief() {
 
   const all = seance.tentatives;
   const ok = all.filter((t) => t.resultat === 'juste').length;
-  // Les exercices générés à écran propre (escadrons, pannes, calcul de tête) se rejouent depuis leur planche, pas en revanche.
-  const errors = all.filter((t) => t.resultat === 'faux' && !t.sprint && !/^(esc-|inst-pannes:|tete:)/.test(t.itemKey));
+  const tri = trierErreurs(all);
+  const { montrer, rejouables, reprogrammees, ailleurs } = tri;
+  const duJour = seance.jour === localDay();
+  // Un sprint réussi contient souvent des fautes : ne pas annoncer « aucune erreur ».
+  const sprintImparfait = all.some((t) => t.sprint && t.sprint.justes < t.sprint.tentes);
   const minutes = Math.max(1, Math.round(((seance.fin ?? Date.now()) - seance.debut) / 60000));
 
-  if (revanche) return <Revanche errors={errors} onEnd={() => setRevanche(false)} />;
+  if (revanche) return <Revanche errors={rejouables} demain={duJour} onEnd={() => setRevanche(false)} />;
 
   return (
     <Shell route="accueil">
@@ -250,12 +290,12 @@ export function Debrief() {
         </div>
 
         <SectionHead
-          title={errors.length ? 'À retenir' : 'Aucune erreur'}
-          caption={errors.length ? `${errors.length} erreur${errors.length > 1 ? 's' : ''}, reprogrammée${errors.length > 1 ? 's' : ''} pour demain` : 'Rien à reprogrammer'}
-          right={errors.length ? 'RÉVISION EN JOURS RÉELS' : undefined}
+          title={montrer.length ? 'À retenir' : sprintImparfait ? 'Rien à reprendre' : 'Aucune erreur'}
+          caption={legendeErreurs(tri, duJour ? 'demain' : 'le lendemain')}
+          right={reprogrammees ? 'RÉVISION EN JOURS RÉELS' : undefined}
         />
         <ul className="errors">
-          {errors.map((t) => {
+          {montrer.map((t) => {
             const r = regen(t);
             return (
               <li key={t.id} className={`error${r.carte ? ' has-map' : ''}`}>
@@ -263,9 +303,15 @@ export function Debrief() {
                   <span className="mono faint error-skill">{r.skillName.toUpperCase()}</span>
                   <span className="error-q">{r.prompt}</span>
                   <span className="error-a">
-                    <span className="bad-txt mono">{t.reponse || '—'}</span>
-                    <Icon d={ICON_PATHS.fleche} size={14} />
-                    <span className="ok-txt mono">{r.answer}</span>
+                    {r.bilan ? (
+                      <span className="mono">{r.answer}</span>
+                    ) : (
+                      <>
+                        <span className="bad-txt mono">{reponseLisible(t)}</span>
+                        <Icon d={ICON_PATHS.fleche} size={14} />
+                        <span className="ok-txt mono">{r.answer}</span>
+                      </>
+                    )}
                   </span>
                   <span className="error-why">{r.why}</span>
                 </div>
@@ -279,8 +325,23 @@ export function Debrief() {
           })}
         </ul>
 
+        {montrer.length > rejouables.length && (
+          <div className="debrief-ailleurs">
+            <p>
+              {rejouables.length
+                ? `La revanche reprend ${rejouables.length} erreur${rejouables.length > 1 ? 's' : ''} sur ${montrer.length}. Le reste se refait dans son exercice :`
+                : 'Pas de revanche immédiate ici : ces erreurs se reprennent dans leur exercice.'}
+            </p>
+            {ailleurs.map((x) => (
+              <button key={x.train} type="button" className={`btn small${rejouables.length ? ' ghost' : ''}`} onClick={() => lancerExercice(x)}>
+                {x.nom}
+              </button>
+            ))}
+          </div>
+        )}
+
         <div className="debrief-actions">
-          {errors.length > 0 && (
+          {rejouables.length > 0 && (
             <button type="button" className="btn" onClick={() => setRevanche(true)}>
               Revanche immédiate
               <Icon d={ICON_PATHS.fleche} size={20} width={2} />
@@ -305,7 +366,7 @@ function Stat({ value, label }: { value: string; label: string }) {
 }
 
 /** Rejoue tout de suite les erreurs du vol : l'échéance du lendemain reste inchangée. */
-function Revanche({ errors, onEnd }: { errors: Tentative[]; onEnd: () => void }) {
+function Revanche({ errors, demain, onEnd }: { errors: Tentative[]; demain: boolean; onEnd: () => void }) {
   const { startSeance, record, closeSeance } = useCarnet();
   const [i, setI] = useState(0);
   const [value, setValue] = useState('');
@@ -327,7 +388,7 @@ function Revanche({ errors, onEnd }: { errors: Tentative[]; onEnd: () => void })
     return (
       <Shell route="accueil">
         <div className="debrief">
-          <SectionHead title="Revanche terminée" caption="Les erreurs restent prévues pour demain : c'est la révision espacée qui ancre." />
+          <SectionHead title="Revanche terminée" caption={demain ? "Les erreurs restent prévues pour demain : c'est la révision espacée qui ancre." : 'Tes réponses sont au carnet.'} />
           <button type="button" className="btn" style={{ marginTop: 24 }} onClick={onEnd}>
             Retour au débriefing
           </button>

@@ -10,7 +10,7 @@ import { useCarnet } from '../engine/carnet';
 import { Picker } from '../engine/mission';
 import { dueRevisions } from '../engine/state';
 import type { Confiance } from '../engine/types';
-import { ACCELERE, CAUSES, IPS, makePanne, NOMS_PANNES, PANNES, PANNES_SKILL, piegePanne, type Image, type PanneId, type PanneItem } from '../gen/pannes';
+import { ACCELERE, CAUSES, IPS, makePanne, NOMS_PANNES, NOMS_SCENARIOS, PANNES, PANNES_SKILL, piegePanne, type Image, type PanneId, type PanneItem } from '../gen/pannes';
 import { Panel } from '../instruments/Panel';
 import { ouvrirJarvis } from '../jarvis/contexte';
 import { localDay } from '../lib/day';
@@ -20,7 +20,6 @@ import { Icon, ICON_PATHS } from '../shell/icons';
 import './pannes.css';
 
 const SOURCE = 'ep-faa-phak-ch8';
-const SCENARIO: Record<string, string> = { palier: 'palier', acceleration: 'accélération en palier', montee: 'montée', descente: 'descente' };
 
 export function PannesRun({ budget = 8, route, onExit }: { budget?: number; route: Route; onExit: () => void }) {
   const { etats, record, startSeance, closeSeance } = useCarnet();
@@ -146,7 +145,7 @@ function Diagnostic({ it, review, last, onAnswer, onNext }: { it: PanneItem; rev
       contexte: {
         sujet: 'l’exercice Diagnostic de panne (circuit Pitot-statique et dépression)',
         faits: [
-          `Scénario : ${SCENARIO[it.scenario]}, vol accéléré ×${ACCELERE}.`,
+          `Scénario : ${NOMS_SCENARIOS[it.scenario]}, vol accéléré ×${ACCELERE}.`,
           `Panne réelle : ${NOMS_PANNES[it.panne]}. ${CAUSES[it.panne]}`,
           `Réponse de l’élève : ${NOMS_PANNES[rep!]}. ${CAUSES[rep!]}`,
           `Cadrans faux pendant le vol : ${it.faux.length ? it.faux.join(', ') : 'aucun'}.`,
@@ -160,7 +159,7 @@ function Diagnostic({ it, review, last, onAnswer, onNext }: { it: PanneItem; rev
     <div className="pn">
       <div className="pn-tete">
         <span className="mono pn-kick">
-          {SCENARIO[it.scenario].toUpperCase()} · VOL ACCÉLÉRÉ ×{ACCELERE}
+          {NOMS_SCENARIOS[it.scenario].toUpperCase()} · VOL ACCÉLÉRÉ ×{ACCELERE}
           {review ? ' · REVANCHE' : ''}
         </span>
         <span className="mono pn-temps">

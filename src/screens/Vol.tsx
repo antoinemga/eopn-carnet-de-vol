@@ -40,7 +40,8 @@ export function Vol() {
   const started = useRef(false);
 
   useEffect(() => {
-    if (!started.current && !seance) {
+    // Une séance d'un autre exercice restée ouverte (sortie par le bouton Retour) n'avale pas la mission.
+    if (!started.current && seance?.contexte !== 'mission') {
       started.current = true;
       startSeance('mission', pendingDuree);
     }

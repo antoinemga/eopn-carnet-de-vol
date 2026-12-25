@@ -2,6 +2,7 @@
 // et dans celle-ci l'item dont le niveau est le plus proche de l'échelon courant, jamais deux fois par séance.
 
 import type { TItem } from '../content/schema';
+import { nomBase } from '../gen/escadrons';
 import { newSeed } from '../lib/rng';
 import { DOWN, UP, weakestSkill } from './state';
 import type { Etat, Revision } from './types';
@@ -88,7 +89,7 @@ export function bonneReponse(it: TItem): string {
     case 'ordre':
       return it.ordre.join(' › ');
     case 'carte':
-      return it.base;
+      return nomBase(it.base);
     case 'reperer':
       return 'le point indiqué sur l’image';
     case 'lecture':

@@ -78,7 +78,7 @@
     {
      "libelle": "Avenir",
      "cellules": [
-      "Remplacé par le Guépard (2027 et après)",
+      "Remplacement par le Guépard à partir de 2032",
       "Flotte renforcée (8 neufs livrés 2025-2026)",
       "Remplacé par le Caracal outre-mer",
       "—"
@@ -93,6 +93,7 @@
     "hg-wiki-as332-en",
     "hg-chiffres-cles-2026",
     "hg-minarm-hil-lpm",
+    "hg-an-plf2027-air",
     "hg-airbus-h225m-2025"
    ]
   },
@@ -251,10 +252,11 @@
      ]
     },
     {
-     "date": "2027",
-     "titre": "Premières livraisons de Guépard prévues",
+     "date": "2032",
+     "titre": "Premier Guépard attendu dans l'armée de l'Air et de l'Espace",
      "sources": [
-      "hg-minarm-hil-lpm"
+      "hg-an-plf2027-air",
+      "hg-an-cemaae-2026"
      ]
     }
    ],
@@ -265,6 +267,8 @@
     "hg-sirpa-caracal-2019",
     "hg-airbus-h225m-2025",
     "hg-minarm-hil-lpm",
+    "hg-an-plf2027-air",
+    "hg-an-cemaae-2026",
     "hg-horizon-caracal-2026"
    ]
   },
@@ -287,7 +291,7 @@
   {
    "type": "resume",
    "points": [
-    "Fennec : police du ciel à basse vitesse, 40 appareils, remplacé par le Guépard.",
+    "Fennec : police du ciel à basse vitesse, 40 appareils, à remplacer par le Guépard à partir de 2032.",
     "Caracal : sauvetage au combat, ravitaillable en vol, Cazaux ; remplace le Puma outre-mer.",
     "Super Puma : transport des hautes autorités ; Puma : le doyen, en retrait progressif."
    ],
@@ -295,6 +299,7 @@
     "hg-an-helicopteres-2020",
     "hg-sirpa-caracal-2019",
     "hg-minarm-hil-lpm",
+    "hg-an-plf2027-air",
     "hg-chiffres-cles-2026",
     "hg-airbus-h225m-2025"
    ]
@@ -308,7 +313,8 @@
   "date": "2026-12-11",
   "par": "fil Hangar",
   "pointsOuverts": [
-   "Répartition actuelle des Fennec par base : données de 2020."
+   "Répartition actuelle des Fennec par base : données de 2020.",
+   "Guépard dans l'armée de l'Air et de l'Espace : 2032 est la « date initialement prévue » (avis PLF 2027) ; à revérifier avec l'avis PLF 2028."
   ]
  }
 }
