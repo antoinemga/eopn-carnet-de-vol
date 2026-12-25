@@ -1,0 +1,54 @@
+# Contrôles automatiques : rien ne doit arriver sur main (donc en ligne) sans être passé par ici.
+name: Contrôles
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: controles-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  code-et-contenu:
+    name: Code et contenu
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Règles de code
+        run: npm run lint
+      - name: Types de l'appli
+        run: npx tsc -b
+      - name: Types du design
+        run: npm run types:design
+      - name: Tests et vérificateur de contenu
+        run: npm test
+      - name: Schémas JSON à jour
+        run: |
+          npm run contenu:schema
+          git diff --exit-code content/schema
+
+  parcours:
+    name: Parcours réel (ordinateur et iPhone)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps --only-shell chromium
+      - run: npm run build
+      - run: npm run parcours

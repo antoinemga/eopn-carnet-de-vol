@@ -1,6 +1,6 @@
 # Contenu de la plateforme : format commun (eopn-contenu/1)
 
-Ce dossier reçoit les données produites par les fils de contenu. Le code (`src/`) n'est modifié que par le fil Plateforme, qui fusionne et branche le rendu.
+Ce dossier reçoit les données de l'appli. Depuis le 25/12/2026, les agents de `.claude/agents/` remplacent les fils cités plus bas : `generateur-exercices` écrit ici, `verificateur-faits` contrôle les faits, `integrateur` (ex-fil Plateforme) est le seul à modifier `src/`. Chaque dossier garde son domaine, et toute livraison passe par une pull request (voir `CLAUDE.md`).
 
 - **Schéma, source de vérité :** `src/content/schema.ts` (zod). Une copie en JSON Schema est dans `content/schema/` (régénérée par `npm run contenu:schema`).
 - **Exemple complet et valide :** `src/content/exemple/`. Il couvre une fiche, une leçon, quatre formats d'item, le glossaire, les sources et les unités. Copie-le comme point de départ.
