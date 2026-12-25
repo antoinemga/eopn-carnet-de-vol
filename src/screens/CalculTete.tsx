@@ -372,6 +372,8 @@ function SchemaVol({ s, revele }: { s: Schema; revele: boolean }) {
       const cote = s.qfu !== undefined && s.dir !== undefined ? Math.sign((((s.dir - s.qfu + 540) % 360) + 360) % 360 - 180) || 1 : 1;
       const tx = cx + cote * len * Math.sin(a);
       const ty = cy - len * Math.cos(a);
+      // Vent presque plein travers : pas la place à côté de la flèche, l'étiquette passe dessous, calée au bord du cadre.
+      const auBord = Math.abs(tx - cx) > 75;
       return (
         <Svg label="Piste et vent">
           <defs>
@@ -387,7 +389,7 @@ function SchemaVol({ s, revele }: { s: Schema; revele: boolean }) {
             </text>
           )}
           <line x1={tx} y1={ty} x2={cx} y2={cy} className="ct-vent" markerEnd="url(#ct-fl)" />
-          <text x={tx + cote * 6} y={ty + 14} className="ct-t" textAnchor={cote > 0 ? 'start' : 'end'}>
+          <text x={auBord ? cx + cote * 156 : tx + cote * 6} y={ty + (auBord ? 18 : 14)} className="ct-t" textAnchor={cote > 0 !== auBord ? 'start' : 'end'}>
             {s.v} KT · {s.theta}°
           </text>
           {revele && (

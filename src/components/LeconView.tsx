@@ -48,7 +48,7 @@ function FriseWidget({ depuis }: { depuis: string }) {
       depuis={depuis}
       seed={seed}
       onFini={(r) =>
-        record({ module: 'banque', skill: 'esc-actualite', itemKey: `esc-frise:${depuis.slice(0, 4)}:${seed}`, eopn: ['EOPN-020', 'EOPN-017'], format: 'ordre', echelon: 3, seed, reponse: `${r.justes}/${r.total} · écart moyen ${r.ecartMoyen.toFixed(1)} mois`, resultat: r.justes === r.total ? 'juste' : 'faux', tempsMs: r.ms, revision: false, confiance: r.confiance, ecart: Math.round(r.ecartMoyen * 10) / 10 })
+        record({ module: 'banque', skill: 'esc-actualite', itemKey: `esc-frise:${depuis.slice(0, 4)}:${seed}`, eopn: ['EOPN-020', 'EOPN-017'], format: 'ordre', echelon: 3, seed, reponse: `${r.justes}/${r.total} · écart moyen ${r.ecartMoyen.toFixed(1).replace('.', ',')} mois`, resultat: r.justes === r.total ? 'juste' : 'faux', tempsMs: r.ms, revision: false, confiance: r.confiance, ecart: Math.round(r.ecartMoyen * 10) / 10 })
       }
     />
   );

@@ -552,7 +552,8 @@
    "media": [],
    "pieges": [],
    "sources": [
-    "hg-minarm-hil-lpm"
+    "hg-minarm-hil-lpm",
+    "hg-an-plf2027-air"
    ],
    "termes": [],
    "id": "hg-ch-guepard",
@@ -560,13 +561,13 @@
    "competence": "hangar-chiffres",
    "niveau": 3,
    "tempsCible": 12,
-   "enonce": "Combien de Guépard (H160M) sont prévus pour l'armée de l'Air et de l'Espace ?",
+   "enonce": "Combien de Guépard (H160M) le programme prévoit-il pour l'armée de l'Air et de l'Espace ?",
    "reponse": 40,
    "unite": "hélicoptères",
    "tolerance": 0,
-   "explication": "40 sur 169 au total pour les trois armées ; ils doivent notamment remplacer les 40 Fennec. Premières livraisons prévues en 2027.",
+   "explication": "40 sur 169 prévus pour les trois armées. Dans l'armée de l'Air et de l'Espace, ils doivent remplacer les 40 Fennec à partir de 2032.",
    "verifie": {
-    "date": "2026-12-11",
+    "date": "2026-12-25",
     "statut": "officiel"
    }
   },
@@ -1140,7 +1141,8 @@
    "pieges": [],
    "sources": [
     "hg-an-helicopteres-2020",
-    "hg-minarm-hil-lpm"
+    "hg-minarm-hil-lpm",
+    "hg-an-plf2027-air"
    ],
    "termes": [
     "masa",
@@ -1164,7 +1166,7 @@
     "Les Fennec mettent en œuvre les MASA « en complément des avions de combat » (Assemblée nationale, 2020)",
     "Le Guépard est prévu pour intercepter les aéronefs lents à basse altitude, avec un tireur d'élite",
     "Fennec depuis Villacoublay, Orange, Bordeaux, Saint-Dizier (2020)",
-    "40 Guépard prévus pour l’armée de l’Air et de l’Espace, livraisons à partir de 2027"
+    "40 Guépard prévus pour l’armée de l’Air et de l’Espace, à partir de 2032"
    ],
    "explication": "Ne dis pas « le Rafale est inutile » : dis que les deux se complètent, selon la vitesse et l'altitude de l'intrus.",
    "verifie": {

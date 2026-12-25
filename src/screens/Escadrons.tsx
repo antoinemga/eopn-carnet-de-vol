@@ -49,7 +49,7 @@ export function Escadrons() {
   });
   const [run, setRun] = useState<Run | null>(() => {
     const t = consumeParam('train');
-    return t === 'perime' ? { k: 'perime' } : t === 'sigles' ? { k: 'sigles' } : t === 'parcours' ? { k: 'parcours' } : t === 'qsj' ? { k: 'qsj' } : t === 'desig' ? { k: 'desig' } : t === 'frise' ? { k: 'frise' } : t === 'orga' ? { k: 'orga', types: ['chasse'] } : t === 'orga-cognac' ? { k: 'orga', types: [], base: 'ba709' } : null;
+    return t === 'perime' ? { k: 'perime' } : t === 'sigles' ? { k: 'sigles' } : t === 'parcours' ? { k: 'parcours' } : t === 'qsj' ? { k: 'qsj' } : t === 'desig' ? { k: 'desig' } : t === 'frise' ? { k: 'frise' } : t === 'orga' ? { k: 'orga', types: ['chasse'] } : t === 'orga-transport' ? { k: 'orga', types: ['transport', 'ravitaillement'] } : t === 'orga-cognac' ? { k: 'orga', types: [], base: 'ba709' } : null;
   });
   const [unite, setUnite] = useState<string | null>(() => {
     const u = consumeParam('unite');
@@ -635,7 +635,7 @@ function FriseRun({ onExit }: { onExit: () => void }) {
         <FrisePlacer
           seed={seed}
           onFini={(r) =>
-            record({ module: 'banque', skill: 'esc-actualite', itemKey: `esc-frise:2022:${seed}`, eopn: ['EOPN-020', 'EOPN-017'], format: 'ordre', echelon: 3, seed, reponse: `${r.justes}/${r.total} · écart moyen ${r.ecartMoyen.toFixed(1)} mois`, resultat: r.justes === r.total ? 'juste' : 'faux', tempsMs: r.ms, revision: false, confiance: r.confiance, ecart: Math.round(r.ecartMoyen * 10) / 10 })
+            record({ module: 'banque', skill: 'esc-actualite', itemKey: `esc-frise:2022:${seed}`, eopn: ['EOPN-020', 'EOPN-017'], format: 'ordre', echelon: 3, seed, reponse: `${r.justes}/${r.total} · écart moyen ${r.ecartMoyen.toFixed(1).replace('.', ',')} mois`, resultat: r.justes === r.total ? 'juste' : 'faux', tempsMs: r.ms, revision: false, confiance: r.confiance, ecart: Math.round(r.ecartMoyen * 10) / 10 })
           }
           onSuite={() => void fin()}
           suiteLabel="Terminer"

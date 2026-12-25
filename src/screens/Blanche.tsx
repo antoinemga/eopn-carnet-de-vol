@@ -6,8 +6,9 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { Readout } from '../../design/stark/components';
 import { signal } from '../../design/stark/feedback';
 import { RichText } from '../components/RichText';
-import { EPREUVES_BLANCHES, REGLES, type EpreuveBlanche, type ExamItem, type ExamTest } from '../engine/blanche';
+import { EPREUVES_BLANCHES, type EpreuveBlanche, type ExamItem, type ExamTest } from '../engine/blanche';
 import { useCarnet } from '../engine/carnet';
+import { allSeances } from '../engine/db';
 import { parseAnswer } from '../gen/maths';
 import { ouvrirJarvis } from '../jarvis/contexte';
 import { consumeParam, go } from '../lib/router';
@@ -40,6 +41,34 @@ const lirePrecedents = (): Record<string, Resultat> => {
   }
 };
 
+/**
+ * Marque d'épreuve en cours, dans ce navigateur : posée au départ, effacée à la fin ou à l'abandon. Si elle est encore là
+ * au briefing, l'épreuve a été coupée (rechargement, appli fermée, bouton Retour). Les réponses, elles, sont au journal.
+ */
+const CLE_EN_COURS = 'eopn.blanche.en-cours';
+interface EnCours {
+  seance: string;
+  titre: string;
+  debut: number;
+  /** Réponses données jusqu'ici. */
+  n: number;
+}
+const lireEnCours = (): EnCours | null => {
+  try {
+    return JSON.parse(localStorage.getItem(CLE_EN_COURS) ?? 'null');
+  } catch {
+    return null;
+  }
+};
+const ecrireEnCours = (m: EnCours | null) => {
+  try {
+    if (m) localStorage.setItem(CLE_EN_COURS, JSON.stringify(m));
+    else localStorage.removeItem(CLE_EN_COURS);
+  } catch {
+    /* stockage indisponible */
+  }
+};
+
 export function Blanche() {
   const { etats, startSeance, record, closeSeance } = useCarnet();
   const [choix, setChoix] = useState(() => {
@@ -65,22 +94,49 @@ export function Blanche() {
     return () => document.body.removeAttribute('data-epreuve');
   }, [enEpreuve]);
 
+  // Fermer ou recharger la page en pleine épreuve : le navigateur demande confirmation (iOS l'ignore, d'où la marque).
+  useEffect(() => {
+    if (!enEpreuve) return;
+    const avertir = (e: BeforeUnloadEvent) => e.preventDefault();
+    window.addEventListener('beforeunload', avertir);
+    return () => window.removeEventListener('beforeunload', avertir);
+  }, [enEpreuve]);
+
+  // Sortie par le bouton Retour : l'écran disparaît sans passer par « Abandonner », on clôt la séance quand même.
+  const ouverte = useRef(false);
+  const clore = async () => {
+    ouverte.current = false;
+    ecrireEnCours(null);
+    await closeSeance(); // les réponses données restent au carnet
+  };
+  useEffect(
+    () => () => {
+      if (ouverte.current) void closeSeance();
+      ouverte.current = false;
+    },
+    [closeSeance],
+  );
+  const [interrompue, setInterrompue] = useState(lireEnCours);
+
   const commencer = () => {
     const ts = epreuve.composer(etats, Date.now() % 2 ** 30);
     setTests(ts);
     setReps([]);
-    startSeance('blanc');
+    const s = startSeance('blanc');
+    ouverte.current = true;
+    ecrireEnCours({ seance: s.id, titre: epreuve.titre, debut: s.debut, n: 0 });
+    setInterrompue(null);
     signal('lock');
     setPhase({ k: 'consigne', t: 0 });
   };
 
   const terminer = async () => {
-    await closeSeance();
+    await clore();
     setPhase({ k: 'debrief' });
   };
 
   const abandonner = async () => {
-    await closeSeance(); // les réponses données restent au carnet
+    await clore();
     setPhase({ k: 'briefing' });
   };
 
@@ -118,6 +174,8 @@ export function Blanche() {
     const it = tests[t].items[i];
     const ms = Math.round(performance.now() - debutItem.current); // mesuré avant de relancer le compteur
     record({ ...it.rec, reponse, resultat: ok ? 'juste' : 'faux', tempsMs: ms, revision: false, ...(piege ? { piege } : {}) });
+    const m = lireEnCours();
+    if (m) ecrireEnCours({ ...m, n: m.n + 1 });
     setReps((rs) => [...rs, { test: t, item: i, reponse, ok, piege, ms }]);
     debutItem.current = performance.now();
     const suivant: Phase = i + 1 < tests[t].items.length ? { k: 'item', t, i: i + 1 } : t + 1 < tests.length ? { k: 'consigne', t: t + 1 } : { k: 'debrief' };
@@ -129,6 +187,7 @@ export function Blanche() {
   if (phase.k === 'briefing')
     return (
       <Shell route="epreuves" hint="Conditions du jour J : un chrono par test, aucune correction avant la fin, pas de retour en arrière.">
+        {interrompue && <Interrompue m={interrompue} onVu={() => (ecrireEnCours(null), setInterrompue(null))} />}
         <Briefing epreuve={epreuve} choix={choix} setChoix={setChoix} precedent={precedent} onCommencer={commencer} />
       </Shell>
     );
@@ -158,6 +217,9 @@ export function Blanche() {
             <span style={{ width: `${(reste / test.dureeS) * 100}%` }} />
           </div>
           <Question key={`${phase.t}-${phase.i}`} it={test.items[phase.i]} onRepondre={repondre} />
+          <div className="bl-sortie">
+            <Abandon key={`${phase.t}-${phase.i}`} note="Le chrono continue. Tes réponses restent au carnet." onAbandon={abandonner} />
+          </div>
         </div>
       </Shell>
     );
@@ -166,6 +228,40 @@ export function Blanche() {
     <Shell route="epreuves">
       <Debrief epreuve={epreuve} tests={tests} reps={reps} precedent={precedent} onRejouer={() => setPhase({ k: 'briefing' })} />
     </Shell>
+  );
+}
+
+/* ---------- Abandon en deux temps ---------- */
+/** « Continuer » prend la place d'« Abandonner » : un double appui n'abandonne pas. */
+function Abandon({ note, onAbandon }: { note: string; onAbandon: () => void }) {
+  const [confirmer, setConfirmer] = useState(false);
+  const boite = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    if (confirmer) boite.current?.scrollIntoView({ block: 'nearest' });
+  }, [confirmer]);
+  const continuer = () => {
+    // Question à saisie : le clavier revient dans le champ, pas sur « Abandonner ».
+    document.querySelector<HTMLInputElement>('.bl-saisie input')?.focus();
+    setConfirmer(false);
+  };
+  if (!confirmer)
+    return (
+      <div className="bl-abandon">
+        <button type="button" className="btn ghost small" onClick={() => setConfirmer(true)}>
+          Abandonner
+        </button>
+      </div>
+    );
+  return (
+    <div className="bl-abandon" ref={boite} role="group" aria-label="Abandonner l’épreuve ?">
+      <button type="button" className="btn ghost small" autoFocus onClick={continuer}>
+        Continuer l’épreuve
+      </button>
+      <p>{note}</p>
+      <button type="button" className="btn ghost small bl-abandon-oui" onClick={onAbandon}>
+        Confirmer l’abandon
+      </button>
+    </div>
   );
 }
 
@@ -240,6 +336,34 @@ function Question({ it, onRepondre }: { it: ExamItem; onRepondre: (reponse: stri
         </form>
       )}
       <p className="mono faint bl-regle">Pas de correction avant la fin · pas de retour en arrière{it.choix ? ` · touches 1 à ${it.choix.length}` : ' · Entrée pour valider'}</p>
+    </div>
+  );
+}
+
+/* ---------- Épreuve précédente coupée ---------- */
+function Interrompue({ m, onVu }: { m: EnCours; onVu: () => void }) {
+  // On compte ce que le carnet a vraiment gardé, on ne le suppose pas.
+  const [gardees, setGardees] = useState<number | null>(null);
+  useEffect(() => {
+    void allSeances().then((l) => setGardees(l.find((s) => s.id === m.seance)?.tentatives.length ?? 0));
+  }, [m.seance]);
+  if (gardees === null) return null;
+  const quand = new Date(m.debut).toLocaleString('fr-FR', { day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' });
+  const s = m.n > 1 ? 's' : '';
+  return (
+    <div className="bl-coupee" role="status">
+      <p>
+        L’épreuve « {m.titre} » du {quand} a été interrompue
+        {m.n === 0
+          ? ' avant la première réponse.'
+          : gardees >= m.n
+            ? ` après ${m.n} réponse${s}, gardée${s} au carnet.`
+            : ` après ${m.n} réponse${s}, dont ${gardees} seulement au carnet.`}{' '}
+        Elle ne peut pas être reprise en cours : il faut la recommencer du début.
+      </p>
+      <button type="button" className="btn ghost small" onClick={onVu}>
+        J’ai compris
+      </button>
     </div>
   );
 }
@@ -328,7 +452,7 @@ function Briefing({
         </button>
         <span className="mono faint">
           {precedent ? `DERNIÈRE FOIS LE ${precedent.date} · ` : ''}
-          {REGLES.retourArriere.split(' (')[0].toUpperCase()}
+          SANS RETOUR EN ARRIÈRE
         </span>
       </div>
     </div>
@@ -338,7 +462,6 @@ function Briefing({
 /* ---------- Consigne entre deux tests (30 s, sautable) ---------- */
 function Consigne({ test, rang, total, onGo, onAbandon }: { test: ExamTest; rang: number; total: number; onGo: () => void; onAbandon: () => void }) {
   const [s, setS] = useState(30);
-  const [confirmer, setConfirmer] = useState(false);
   useEffect(() => {
     const id = setInterval(() => setS((x) => x - 1), 1000);
     return () => clearInterval(id);
@@ -365,15 +488,7 @@ function Consigne({ test, rang, total, onGo, onAbandon }: { test: ExamTest; rang
           <button type="button" className="btn" onClick={onGo}>
             Commencer le test
           </button>
-          {confirmer ? (
-            <button type="button" className="btn ghost small" onClick={onAbandon}>
-              Confirmer l’abandon
-            </button>
-          ) : (
-            <button type="button" className="btn ghost small" onClick={() => setConfirmer(true)}>
-              Abandonner
-            </button>
-          )}
+          <Abandon note="Sans choix de ta part, le test part à la fin des 30 s. Tes réponses restent au carnet." onAbandon={onAbandon} />
         </div>
       </div>
     </div>
