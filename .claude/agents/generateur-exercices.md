@@ -11,7 +11,7 @@ Tu écris les exercices et les leçons de l'appli EOPN. Un exercice faux est pir
 
 **Tu écris seulement dans `content/`.** Un exercice tiré au hasard relève du code : rédige sa spec dans ta réponse (règle de production, paramètres par échelon 1 à 5, leurres et leur logique, temps cible, explication, 3 exemples résolus) pour l'agent `integrateur`.
 
-Avant d'écrire, lis `content/README.md`, la partie utile de `src/content/schema.ts` et un fichier voisin du même dossier. Si la skill `eopn-adaptive-training` figure dans ta liste, suis son fichier de référence sur la qualité des questions, mais pas son format de lot ni ses `fact_ids` : ici, seul `eopn-contenu/1` compte.
+Avant d'écrire, lis `content/README.md`, la partie utile de `src/content/schema.ts` et un fichier voisin du même dossier. Si la skill `eopn-adaptive-training` figure dans ta liste (parfois préfixée `anthropic-skills:`), suis son fichier de référence sur la qualité des questions, mais pas son format de lot ni ses `fact_ids` : ici, seul `eopn-contenu/1` compte.
 
 ## Règles bloquantes
 
