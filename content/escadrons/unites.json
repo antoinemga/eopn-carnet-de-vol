@@ -2849,11 +2849,10 @@
    "base": "ba188",
    "appareils": [
     "cn-235",
-    "h225m-caracal",
-    "sa330-puma"
+    "h225m-caracal"
    ],
    "missions": [
-    "Transport et hélicoptères des forces françaises à Djibouti : CN-235 et Caracal (cité par l'AAE en juillet 2026) ; trois Puma y étaient encore signalés en 2023."
+    "Transport et hélicoptères des forces françaises à Djibouti : CN-235 et Caracal (cité par l'AAE en juillet 2026) ; trois Puma y étaient signalés en 2023, leur départ n'est pas confirmé."
    ],
    "rang": "escadron",
    "nomTradition": "Larzac",
@@ -2902,7 +2901,7 @@
     "es-aae-caracal-nc-2026",
     "es-aae-et88-2024"
    ],
-   "verifie": "2026-12-15"
+   "verifie": "2026-12-27"
   },
   {
    "id": "eh-1-44-solenzara",
@@ -2918,6 +2917,16 @@
    "rang": "escadron",
    "numero": "1/44",
    "nomTradition": "Solenzara",
+   "jalons": [
+    {
+     "date": "2026-09-09",
+     "texte": "Annonce du remplacement de ses Puma par des EC 225 LP, d'ici l'été 2027.",
+     "statut": "secondaire",
+     "sources": [
+      "hg-corsenetinfos-puma-2026"
+     ]
+    }
+   ],
    "statut": "officiel",
    "sources": [
     "es-aae-solenzara-sar-2025",
@@ -2925,7 +2934,7 @@
     "ep-synthese-aae-2025",
     "ep-wikipedia-en-escadrons-aae"
    ],
-   "verifie": "2026-12-15"
+   "verifie": "2026-12-27"
   },
   {
    "id": "eh-1-67-pyrenees",

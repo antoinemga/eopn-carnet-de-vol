@@ -20,7 +20,7 @@
    "precision": "exacte",
    "statut": "incertain",
    "sources": [],
-   "note": "Remplacement progressif par le Caracal : derniers vols en Guyane le 31 juillet 2026 ; Djibouti et Nouvelle-Calédonie en cours (2025-2026). Pas de date officielle de retrait complet trouvée."
+   "note": "Retrait par étapes : dernier vol le 31 juillet 2026 en Guyane et le 13 août 2026 en Nouvelle-Calédonie, remplacé par le Caracal. À Djibouti, le Caracal est arrivé, mais aucune source ne confirme le départ du dernier Puma. À Solenzara, des EC 225 LP doivent remplacer tous les Puma d'ici l'été 2027 (Corse Net Infos, 09/09/2026, source secondaire)."
   },
   "effectif": {
    "valeur": null,
@@ -405,14 +405,15 @@
    ]
   },
   {
-   "texte": "Escadron d'hélicoptères 1/44 Solenzara en Corse et escadrons outre-mer ; il a quitté la Guyane le 31 juillet 2026, après 47 ans.",
+   "texte": "Escadron d'hélicoptères 1/44 Solenzara en Corse et escadrons outre-mer ; il a quitté la Guyane le 31 juillet 2026, après 47 ans, et la Nouvelle-Calédonie le 13 août 2026.",
    "type": "unites",
    "statut": "secondaire",
    "sources": [
     "hg-aae-chiffres-2025",
-    "hg-aviationnews-puma-guyane-2026"
+    "hg-aviationnews-puma-guyane-2026",
+    "es-aae-puma-nc-2026"
    ],
-   "date": "2026-07-31"
+   "date": "2026-08-13"
   },
   {
    "texte": "Puma et Super Puma comptés ensemble : 15 au 31 décembre 2025 ; en 2020, les 20 Puma avaient 43 ans d'âge moyen.",
@@ -433,11 +434,12 @@
    ]
   },
   {
-   "texte": "Le Caracal le remplace outre-mer : Guyane, Djibouti et Nouvelle-Calédonie.",
+   "texte": "Le Caracal le remplace outre-mer : Guyane, Djibouti et Nouvelle-Calédonie ; à Solenzara, des EC 225 LP doivent le remplacer d'ici l'été 2027.",
    "type": "actualite",
-   "statut": "constructeur",
+   "statut": "secondaire",
    "sources": [
-    "hg-airbus-h225m-2025"
+    "hg-airbus-h225m-2025",
+    "hg-corsenetinfos-puma-2026"
    ]
   }
  ],
@@ -458,7 +460,7 @@
   "pointsOuverts": [
    "Aucune fiche officielle trouvée : caractéristiques tirées de Wikipédia (secondaire), sans version précisée.",
    "Effectif actuel inconnu : les chiffres officiels comptent Puma et Super Puma ensemble (15 au 31/12/2025).",
-   "Date de retrait complet et unités restantes (Solenzara, Djibouti, Nouvelle-Calédonie, GIH) : à vérifier.",
+   "Date de retrait complet et unités restantes : départ de Djibouti et situation au GIH de Villacoublay non confirmés ; Solenzara attendu à l'été 2027 (contrôle du 27/12/2026).",
    "Repères placés à la main : à contrôler visuellement."
   ]
  },

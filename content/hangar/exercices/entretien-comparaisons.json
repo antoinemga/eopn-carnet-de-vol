@@ -479,15 +479,15 @@
    ],
    "attendus": [
     "Petit bimoteur de transport tactique : liaisons outre-mer, largage de parachutistes, pistes courtes.",
-    "Escadrons de transport 1/62 Vercors et 3/62 Ventoux à Évreux, et escadrons outre-mer : La Réunion, Nouvelle-Calédonie, Guyane, Polynésie, Djibouti.",
+    "Escadrons de transport 1/64 Vercors et 2/64 Ventoux à Évreux (1/62 et 3/62 jusqu'à fin 2025), et escadrons outre-mer : La Réunion, Nouvelle-Calédonie, Guyane, Polynésie, Djibouti.",
     "27 CN-235 au 31 décembre 2025 : 19 de la version -200 et 8 de la version -300.",
     "Une rénovation d'avionique est prévue pour une remise en service en 2027 ; le chef d'état-major évoque un CN-235 en service jusque vers 2035.",
-    "Le capitaine Florent Oddon, double champion du monde de voltige en 2022 et 2024, est pilote de CN-235 à l'escadron 3/62 Ventoux."
+    "Le capitaine Florent Oddon, double champion du monde de voltige en 2022 et 2024, était en 2024 pilote de CN-235 à l'escadron Ventoux d'Évreux (alors 3/62, aujourd'hui 2/64)."
    ],
    "explication": "Trente secondes, c'est quatre phrases : la mission, l'unité, un chiffre daté, une actualité. Le jury retient l'exactitude et l'ordre, pas la quantité.",
    "attention": "Dites la date d'un effectif (« au 31 décembre 2025 ») : un chiffre sans date est un chiffre faux dans un an.",
    "verifie": {
-    "date": "2026-12-15",
+    "date": "2026-12-27",
     "statut": "secondaire"
    }
   },
@@ -697,15 +697,15 @@
    ],
    "attendus": [
     "Hélicoptère de manœuvre conçu dans les années 1960 : sauvetage, évacuation sanitaire, transport, appui-feu.",
-    "Escadron d'hélicoptères 1/44 Solenzara en Corse et escadrons outre-mer ; il a quitté la Guyane le 31 juillet 2026, après 47 ans.",
+    "Escadron d'hélicoptères 1/44 Solenzara en Corse et escadrons outre-mer ; il a quitté la Guyane le 31 juillet 2026, après 47 ans, et la Nouvelle-Calédonie le 13 août 2026.",
     "Puma et Super Puma comptés ensemble : 15 au 31 décembre 2025 ; en 2020, les 20 Puma avaient 43 ans d'âge moyen.",
     "Jusqu'à 18 passagers, ou 6 blessés couchés en évacuation sanitaire, et un treuil de 275 kg.",
-    "Le Caracal le remplace outre-mer : Guyane, Djibouti et Nouvelle-Calédonie."
+    "Le Caracal le remplace outre-mer : Guyane, Djibouti et Nouvelle-Calédonie ; à Solenzara, des EC 225 LP doivent le remplacer d'ici l'été 2027."
    ],
    "explication": "Trente secondes, c'est quatre phrases : la mission, l'unité, un chiffre daté, une actualité. Le jury retient l'exactitude et l'ordre, pas la quantité.",
    "attention": "Dites la date d'un effectif (« au 31 décembre 2025 ») : un chiffre sans date est un chiffre faux dans un an.",
    "verifie": {
-    "date": "2026-12-15",
+    "date": "2026-12-27",
     "statut": "secondaire"
    }
   },

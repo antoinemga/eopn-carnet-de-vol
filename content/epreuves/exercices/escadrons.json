@@ -170,15 +170,16 @@
     "EOPN-020"
    ],
    "niveau": 2,
-   "enonce": "Place sur la carte la base de l'ET 1/62 Vercors.",
-   "explication": "L'ET 1/62 Vercors est basé à Évreux-Fauville (BA 105).",
+   "enonce": "Place sur la carte la base de l'ET 1/64 Vercors.",
+   "explication": "L'ET 1/64 Vercors (1/62 jusqu'à fin 2025) est basé à Évreux-Fauville (BA 105).",
    "tempsCible": 10,
    "sources": [
+    "es-bo-72-2026",
     "ep-synthese-aae-2025",
     "ep-wikipedia-en-escadrons-aae"
    ],
    "verifie": {
-    "date": "2026-12-11",
+    "date": "2026-12-27",
     "statut": "secondaire"
    },
    "pieges": []
@@ -341,7 +342,7 @@
      "Orléans-Bricy"
     ],
     [
-     "ET 3/62 Ventoux",
+     "ET 2/64 Ventoux",
      "Évreux"
     ],
     [
@@ -357,14 +358,15 @@
      "Villacoublay"
     ]
    ],
-   "explication": "Orléans : A400M ; Évreux : CN-235 et C-130 ; Istres : A330 Phénix ; Villacoublay : transport gouvernemental, liaison et hélicoptères.",
+   "explication": "Orléans : A400M ; Évreux : CN-235 et C-130 ; Istres : A330 Phénix ; Villacoublay : transport gouvernemental, liaison et hélicoptères. Le Ventoux était l'ET 3/62 jusqu'à fin 2025.",
    "tempsCible": 25,
    "sources": [
+    "es-bo-72-2026",
     "ep-synthese-aae-2025",
     "ep-wikipedia-en-escadrons-aae"
    ],
    "verifie": {
-    "date": "2026-12-11",
+    "date": "2026-12-27",
     "statut": "secondaire"
    },
    "pieges": [
