@@ -32,7 +32,7 @@
    "et-1-62-vercors",
    "et-3-62-ventoux"
   ],
-  "remarques": "Base aérienne 105 d'Évreux (escadrons de transport 1/62 Vercors et 3/62 Ventoux), et escadrons de transport outre-mer et à l'étranger : La Réunion, Nouvelle-Calédonie, Guyane, Polynésie, Djibouti (données au 1er janvier 2025 et sources secondaires)."
+  "remarques": "Base aérienne 105 d'Évreux (escadrons de transport 1/64 Vercors et 2/64 Ventoux depuis le 1er janvier 2026, auparavant 1/62 et 3/62), et escadrons de transport outre-mer et à l'étranger : La Réunion, Nouvelle-Calédonie, Guyane, Polynésie, Djibouti (implantations au 1er janvier 2025 et sources secondaires)."
  },
  "resume": "Le petit bimoteur de transport tactique de l'armée de l'Air et de l'Espace : 27 avions, à Évreux et dans plusieurs territoires d'outre-mer. Il relie les îles, largue des parachutistes par ses portes latérales ou sa rampe, se pose sur des pistes courtes. Une rénovation doit le garder en service jusqu'en 2040 selon les industriels ; le chef d'état-major évoque plutôt 2035.",
  "roles": [
@@ -454,13 +454,14 @@
    ]
   },
   {
-   "texte": "Escadrons de transport 1/62 Vercors et 3/62 Ventoux à Évreux, et escadrons outre-mer : La Réunion, Nouvelle-Calédonie, Guyane, Polynésie, Djibouti.",
+   "texte": "Escadrons de transport 1/64 Vercors et 2/64 Ventoux à Évreux (1/62 et 3/62 jusqu'à fin 2025), et escadrons outre-mer : La Réunion, Nouvelle-Calédonie, Guyane, Polynésie, Djibouti.",
    "type": "unites",
    "statut": "officiel",
    "sources": [
+    "es-bo-72-2026",
     "hg-aae-chiffres-2025"
    ],
-   "date": "2025-01-01"
+   "date": "2026-01-01"
   },
   {
    "texte": "27 CN-235 au 31 décembre 2025 : 19 de la version -200 et 8 de la version -300.",
@@ -483,7 +484,7 @@
    "date": "2026-04-14"
   },
   {
-   "texte": "Le capitaine Florent Oddon, double champion du monde de voltige en 2022 et 2024, est pilote de CN-235 à l'escadron 3/62 Ventoux.",
+   "texte": "Le capitaine Florent Oddon, double champion du monde de voltige en 2022 et 2024, était en 2024 pilote de CN-235 à l'escadron Ventoux d'Évreux (alors 3/62, aujourd'hui 2/64).",
    "type": "histoire",
    "statut": "officiel",
    "sources": [

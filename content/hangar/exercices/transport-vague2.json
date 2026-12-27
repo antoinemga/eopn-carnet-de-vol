@@ -725,9 +725,9 @@
    "niveau": 2,
    "tempsCible": 12,
    "enonce": "Place sur la carte la base de l'escadron franco-allemand de C-130J.",
-   "explication": "Évreux (BA 105) : escadron binational Rhin-Rhein, et aussi les CN-235 des escadrons 1/62 Vercors et 3/62 Ventoux.",
+   "explication": "Évreux (BA 105) : escadron binational Rhin-Rhein, et aussi les CN-235 des escadrons 1/64 Vercors et 2/64 Ventoux (1/62 et 3/62 jusqu'à fin 2025).",
    "verifie": {
-    "date": "2026-12-11",
+    "date": "2026-12-27",
     "statut": "officiel"
    }
   },
