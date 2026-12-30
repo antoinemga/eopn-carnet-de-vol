@@ -32,16 +32,20 @@ export function useRoute(): Route {
   return useNav().route;
 }
 
-/** Route et compteur de navigation : un lien profond vers la planche courante remonte l'écran. */
-export function useNav(): { route: Route; n: number } {
+/**
+ * Route et compteur de navigation : un lien profond vers la planche courante remonte l'écran.
+ * `avant` (stable) est appelé à chaque navigation, avant que l'écran suivant ne se monte.
+ */
+export function useNav(avant?: () => void): { route: Route; n: number } {
   const [st, setSt] = useState({ route: parse(), n: 0 });
   useEffect(() => {
     const on = () => {
+      avant?.();
       setSt((s) => ({ route: parse(), n: s.n + 1 }));
       window.scrollTo(0, 0);
     };
     window.addEventListener('hashchange', on);
     return () => window.removeEventListener('hashchange', on);
-  }, []);
+  }, [avant]);
   return st;
 }

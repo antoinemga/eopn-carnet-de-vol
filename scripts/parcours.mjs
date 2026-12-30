@@ -3,6 +3,7 @@
 //   une erreur JavaScript ou console apparaît, un fichier de l'appli ne se charge pas,
 //   l'écran reste vide, un lien profond retombe sur sa planche au lieu d'ouvrir ce qu'il promet,
 //   ou la page déborde en largeur (défaut classique sur iPhone).
+// Vérifie aussi qu'un exercice quitté par le bouton Retour est bien compté (sauf avec --filtre).
 //
 //   npm run build && npm run parcours             tout l'appli
 //   npm run parcours -- --rapide                  les planches seulement
@@ -124,6 +125,48 @@ async function visiter(ecran, file, planches) {
   await contexte.close();
 }
 
+/** Une réponse donnée puis le bouton Retour : la séance est close, et la mission suivante part de zéro. */
+async function quitterParRetour() {
+  const contexte = await navigateur.newContext({ viewport: ECRANS[0].viewport, reducedMotion: 'reduce', serviceWorkers: 'block', locale: 'fr-FR' });
+  const page = await contexte.newPage();
+  const noter = (quoi) => defauts.push(`[exercice quitté par Retour] ${quoi}`);
+  page.on('pageerror', (e) => noter(`erreur JavaScript : ${e.message}`));
+  const seances = () =>
+    page.evaluate(
+      () =>
+        new Promise((ok, ko) => {
+          const o = indexedDB.open('eopn-carnet');
+          o.onerror = () => ko(o.error);
+          o.onsuccess = () => {
+            const r = o.result.transaction('seances').objectStore('seances').getAll();
+            r.onerror = () => ko(r.error);
+            r.onsuccess = () => (o.result.close(), ok(r.result));
+          };
+        }),
+    );
+  try {
+    await page.goto(`${base}#accueil`);
+    await page.locator('.nav').waitFor();
+    await page.evaluate(() => (location.hash = 'calcul?train=mul'));
+    await page.locator('.calc-prompt').waitFor();
+    await page.keyboard.type('1');
+    await page.keyboard.press('Enter');
+    await page.getByText('1 RÉPONSES').waitFor();
+    await page.goBack();
+    await page.locator('.nav').waitFor();
+    await page.waitForTimeout(300);
+    const apres = await seances();
+    if (apres.length !== 1 || apres[0].tentatives.length !== 1) noter(`1 séance de 1 réponse attendue, lu : ${apres.map((s) => s.tentatives.length).join(', ') || 'rien'}`);
+    else if (apres[0].fin === null) noter('la séance reste ouverte : ses réponses ne comptent pas dans la progression');
+    await page.evaluate(() => (location.hash = 'vol'));
+    const compteur = await page.locator('.route-count').innerText();
+    if (!compteur.startsWith('0 ')) noter(`la mission suivante reprend l'ancienne séance : ${compteur}`);
+  } catch (e) {
+    noter(e.message.split('\n')[0]);
+  }
+  await contexte.close();
+}
+
 await Promise.all(
   ECRANS.flatMap((ecran) => {
     const file = [...cibles];
@@ -131,6 +174,7 @@ await Promise.all(
     return Array.from({ length: PAGES_PAR_ECRAN }, () => visiter(ecran, file, planches));
   }),
 );
+if (!filtre) await quitterParRetour();
 await navigateur.close();
 await serveur.close();
 
