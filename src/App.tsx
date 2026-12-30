@@ -17,8 +17,10 @@ import { Vol } from './screens/Vol';
 import { PreVolEtat } from './shell/PreVolEtat';
 
 function Router() {
-  const { ready } = useCarnet();
-  const { route, n } = useNav();
+  const { ready, closeSeance } = useCarnet();
+  // Changer d'écran démonte l'exercice en cours : on clôt sa séance, même s'il est quitté par le bouton Retour.
+  // Sans cela, ses réponses ne comptent qu'au prochain démarrage et la mission suivante s'y ajoute.
+  const { route, n } = useNav(closeSeance);
   if (!ready) return <div className="boot serif">EOPN</div>;
   return (
     <>
